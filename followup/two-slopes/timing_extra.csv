@@ -1,0 +1,5 @@
+site,start,end,track,span_days,edges,days,net_los_mm,projection,implied_horizontal_m,optical_m,group90,quality
+P179,20260615,20260623,048,8,0,0,,0.6299,,-0.2078,,controls
+P179,20260615,20260623,098,8,0,0,,0.4711,,-0.2078,,controls
+P179,20260615,20260703,048,18,0,0,,0.6299,,-0.5786,0.7365,eligible
+P179,20260615,20260703,098,18,1,12,2.3259,0.4711,0.0042,-0.5786,0.7365,eligible

@@ -1,0 +1,9 @@
+input,model,rms,pred_048,pred_098,pred_149
+near_mm,downslope,3.6365,10.4968,2.5611,3.579
+near_mm,vertical,1.4054,6.6114,5.5678,3.4596
+near_mm,dry,0.2596,4.8278,5.2316,5.7003
+near_mm,constant,0.1579,5.3256,5.2315,5.2024
+matched_mm,downslope,4.8951,9.0441,1.3021,2.1623
+matched_mm,vertical,2.9904,6.1361,2.8741,2.5393
+matched_mm,dry,2.1304,4.2829,2.9256,4.3342
+matched_mm,constant,2.3048,4.7552,2.8756,3.8944

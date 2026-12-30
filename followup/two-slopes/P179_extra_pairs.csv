@@ -1,0 +1,13 @@
+site,i,j,band,mode,clear,support,potential,eligible
+P179_extra,0,2,red,screened,95.96,93.52,31,29
+P179_extra,0,9,red,screened,100.0,100.0,31,31
+P179_extra,1,2,red,screened,95.96,93.52,31,29
+P179_extra,1,9,red,screened,100.0,100.0,31,31
+P179_extra,0,2,red,relaxed,100.0,100.0,31,31
+P179_extra,0,9,red,relaxed,100.0,100.0,31,31
+P179_extra,1,2,red,relaxed,100.0,100.0,31,31
+P179_extra,1,9,red,relaxed,100.0,100.0,31,31
+P179_extra,0,2,nir,screened,95.96,93.52,31,29
+P179_extra,0,9,nir,screened,100.0,100.0,31,31
+P179_extra,1,2,nir,screened,95.96,93.52,31,29
+P179_extra,1,9,nir,screened,100.0,100.0,31,31

@@ -1,0 +1,5 @@
+screen,frame,indexed_pairs,matched_endpoints,days_12_24,days_25_71,days_72_96
+strict,085A_06053_131313,752,2,0,0,0
+strict,019D_06217_131313,691,1,0,0,0
+exploratory,085A_06053_131313,752,5,1,0,0
+exploratory,019D_06217_131313,691,5,0,0,0

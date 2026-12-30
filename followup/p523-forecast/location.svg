@@ -1,0 +1,11 @@
+<svg viewBox="0 0 440 355" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Point within eastern side of P523, north up">
+<defs><pattern id="grid" width="44" height="44" x="0" y="20" patternUnits="userSpaceOnUse"><path d="M44 0H0V44" fill="none" stroke="#c9dcd7"/></pattern></defs>
+<rect width="440" height="355" fill="#edf4ef"/><rect width="440" height="355" fill="url(#grid)"/>
+<path d="M112.20 263.90L114.58 117.61L157.57 118.31L158.36 69.55L201.35 70.25L202.15 21.49L245.14 22.19L240.38 314.75L197.39 314.06L198.18 265.29L112.20 263.90Z" fill="#87b7a8" fill-opacity=".4" stroke="#216255" stroke-width="2"/>
+<circle cx="220" cy="196" r="17.6" fill="#efb172" stroke="#ae4b15" stroke-width="2"/>
+<circle cx="220" cy="196" r="4" fill="#8e3714"/>
+<g font-family="Segoe UI, sans-serif" font-size="14" fill="#193d43">
+<path d="M237 196H264" stroke="#ae4b15"/><text x="270" y="192" font-weight="bold">40 m test radius</text><text x="270" y="211">Fixed center</text>
+<path d="M113 126H158" stroke="#216255"/><text x="15" y="122">Original P523</text><text x="15" y="140">boundary</text>
+<path d="M392 68V34L386 47H398L392 34" stroke="#193d43" fill="#193d43"/><text x="387" y="25">N</text>
+<path d="M24 310V316H68V310" fill="none" stroke="#193d43" stroke-width="2"/><text x="24" y="335">100 m</text><text x="276" y="334">UTM zone 45N</text></g></svg>

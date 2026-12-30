@@ -1,0 +1,13 @@
+start,end,band,min_corr,nref,point,along_m,across_m,p90_abs_m
+20170617,20260615,RGB,0.4643,19,low_correlation,,,2.197
+20170617,20260615,NIR,,13,support_or_peak,,,4.732
+20170617,20260812,RGB,0.8266,17,reverse_mismatch,,,5.883
+20170617,20260812,NIR,0.8217,14,reverse_mismatch,,,5.983
+20260615,20260812,RGB,0.4379,9,low_correlation,,,4.191
+20260615,20260812,NIR,,13,support_or_peak,,,5.939
+20260812,20261024,RGB,,0,support_or_peak,,,
+20260812,20261024,NIR,,0,support_or_peak,,,
+20201217,20241215,RGB,,13,support_or_peak,,,4.505
+20201217,20241215,NIR,,12,support_or_peak,,,2.634
+20201128,20241208,RGB,,9,support_or_peak,,,2.951
+20201128,20241208,NIR,0.3022,9,low_correlation,,,9.983

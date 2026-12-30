@@ -4,6 +4,38 @@
 
 The project started with the 2026 Langtang collapse in Nepal. A separate Sentinel-1 analysis spans the Nepal–China border. **Geographic correction** — of 195 candidate patch centers, 36 fall in Nepal and 159 in southern Tibet, including all seven selected for optical comparisons. The earlier description of the regional sample as entirely in Nepal was incorrect. A terrain unit can contain multiple disconnected features. The 195 are unconfirmed radar signals.
 
+## P523 monitoring and follow-up studies
+
+[Download the 2027 observation register](followup/p523-forecast/monitor.html) or inspect the [current status table](followup/p523-forecast/status.csv), [quarterly scores](followup/p523-forecast/scores.csv) and [observations](followup/p523-forecast/observations.csv) directly on GitHub. Download HTML reports to view them offline.
+
+**P523 remains unconfirmed.** One small area in southern Tibet showed a direction-dependent radar pattern in 2026. Earlier Sentinel-1 and optical checks did not confirm persistent downslope movement. These 68 forecasts predict relative radar range changes through September 2027. They cannot predict a landslide or its timing.
+
+| Study | Report | Supporting material |
+| --- | --- | --- |
+| Ten candidate slopes and cross-region checks | [Ten-site findings](followup/ten-sites/findings.html) | [Computed tables and sources](followup/ten-sites/evidence/) |
+| Comparing P179 and P523 | [Optical and radar checks](followup/two-slopes/findings.html) | [Derived measurements and code](followup/two-slopes/) |
+| P523 snow and terrain effects | [Fixed point and surrounding slope](followup/p523-snow/findings.html) | [Sensitivity tests](followup/p523-snow/) |
+| P523 independent checks and 2027 predictions | [Forecast and validation report](followup/p523-forecast/findings.html) | [Coordinates and test area](followup/p523-forecast/P523.kml) · [Predictions](followup/p523-forecast/predictions.csv) · [Frozen rules](followup/p523-forecast/protocol.txt) |
+
+The [checksums](followup/p523-forecast/frozen.sha256) preserve the December 30, 2026 inputs and predictions. The first three pairs started in 2026 and are descriptive. The primary January–March test requires four usable intervals per track. April–June is secondary and July–September is the replication period. Near-daily catalog checks on the project computer depend on its availability, NASA access and product releases. The register changes only when the results or their status change.
+
+### Verify the P523 release offline
+
+Use Python 3.11 or later. Run these commands from the repository root in a working copy. The tests require no NASA account or additional packages.
+
+```sh
+cd followup/p523-forecast
+python test_score.py
+python test_monitor.py
+python compare.py
+python fallback.py
+python monitor.py
+```
+
+The final command recreates the observation register using the current UTC date. Before each quarter closes, its figures are provisional. A missing or rejected pair never counts as zero. The forecast report is the original study snapshot. The register tracks observations separately.
+
+For independent replication using a downloaded NASA product, use a separate checkout and run `python ingest.py PATH_TO_GUNW.h5` in the forecast folder with h5py, NumPy, pyproj and Shapely 2.1 or later. Use the original filename and verify the publication order under the protocol before selecting a product. This reads the area around the point and records only summary values. The project-specific fetch and replay options use additional local readers and data outside this repository.
+
 ## Check the radar results in one command
 
 From the repository root, use Python 3.10 or later. No account, satellite imagery or external packages are needed to check the table.
@@ -86,10 +118,12 @@ See [input preparation](research/planet/seven_pack.py) for the exact mask logic.
 
 This release omits imagery, image chips, masks, scene orders, account files and the original working directory. Reproducing the measurements from pixels requires separate data access and reconstruction of the study inputs.
 
-PlanetScope imagery © Planet Labs PBC 2019, 2020, 2023, 2024 and 2026. Research supported by [Planet’s Education and Research Program](https://www.planet.com/industries/education-and-research/).
+PlanetScope imagery © Planet Labs PBC 2017, 2019, 2020, 2023, 2024 and 2026. Research supported by [Planet’s Education and Research Program](https://www.planet.com/industries/education-and-research/).
 
 [LiCSAR](https://comet.nerc.ac.uk/earthquakes/COMET_EIDP.html) contains modified Copernicus Sentinel data (2015–2026) analysed by the Centre for the Observation and Modelling of Earthquakes, Volcanoes and Tectonics (COMET). See [Lazecký et al. (2020)](https://doi.org/10.3390/rs12152430). Terrain context uses the [Copernicus DEM](https://registry.opendata.aws/copernicus-dem/).
 
 Patch-center classifications were checked against [geoBoundaries, Open Data Nepal, 2019, CC BY 4.0](https://www.geoboundaries.org/api/current/gbOpen/NPL/ADM0/) and [GADM 4.1](https://gadm.org/download_country.html). The boundary files are excluded.
+
+The follow-up studies include derived measurements from NASA–ISRO NISAR, NASA Harmonized Landsat Sentinel-2, Copernicus Sentinel-2 and COMET LiCSAR. NASA granule identifiers and scene references are included where available. The reports describe the masks, limits and product versions.
 
 The [MIT license](LICENSE) applies to the original software. Third-party data and imagery remain subject to their providers’ terms.

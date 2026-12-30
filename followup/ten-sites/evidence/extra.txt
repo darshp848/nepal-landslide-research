@@ -1,0 +1,1 @@
+Supplemental coverage only. Several primary looks have severe projection or coverage gaps (e.g. P498). Before further reads add all available 149 descending west, 170 ascending east, in P05023/36. Summarize separately with the same thresholds. Do not use these to relabel primary verdicts.

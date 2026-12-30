@@ -1,0 +1,2 @@
+# Preserve source hashes and the original CSV line endings across systems.
+/followup/** -text

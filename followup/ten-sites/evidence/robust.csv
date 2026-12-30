@@ -1,0 +1,4 @@
+site,track,n,positive,total_mm,max_abs_control_mm,min_omit_mm,max_omit_mm,min_omit_margin_vs_controls_mm
+P179,048,9,8,26.206,9.13,16.361,29.492,6.92
+P523,048,12,11,36.81,21.191,28.476,38.121,7.095
+P523,149,11,11,31.346,20.002,24.003,30.548,2.514
