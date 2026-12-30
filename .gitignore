@@ -225,3 +225,11 @@
 !/followup/two-slopes/timing_extra.csv
 !/followup/two-slopes/vischeck.py
 !/followup/two-slopes/visibility.csv
+
+# GitHub project guides
+!/methods/README.md
+!/followup/README.md
+!/followup/ten-sites/README.md
+!/followup/two-slopes/README.md
+!/followup/p523-snow/README.md
+!/followup/p523-forecast/README.md
