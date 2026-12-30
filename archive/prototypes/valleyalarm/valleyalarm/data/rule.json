@@ -1,0 +1,12 @@
+{
+  "name": "v1",
+  "note": "Every number that can change a decision lives here. The SHA-256 of this file is written into every record.",
+  "features": {"lp_band": [0.015, 0.06], "hf_band": [3.0, 8.0], "lp_env_s": 20, "hf_env_s": 5, "noise_s": 1800, "noise_lag_s": 180, "warm_s": 180},
+  "pick": {"lp_on": 4.0, "lp_off": 2.0, "lp_rise": 0.4, "hf_on": 4.0, "hf_off": 2.0, "hf_rise": 0.2, "window_s": 240, "hf_before_s": 60, "hf_after_s": 120, "lookback_s": 600},
+  "laws": {"lp_g0": -16.48, "lp_g1": -0.782, "lp_g2": 0.00072, "lp_v": 3.3, "lp_delay": 10.0, "lp_t_sigma": 7.0, "lp_a_sigma": 0.3,
+           "hf_v": 5.0, "hf_delay": 10.0, "hf_t_sigma": 5.0, "hf_t_sigma_rel": 0.2, "hf_a_sigma": 0.35, "hf_peak_factor": 2.5, "mlp_offset": -3.26, "cap": 4.0, "distant_prior": 0.1},
+  "decide": {"min_stations": 3, "min_lp_stations": 3, "min_hf_stations": 2, "max_misfit_sigma": 3.0, "min_p_region": 0.5, "max_r90_km": 150, "max_r90_two_km": 400, "max_age_s": 120, "max_d": -1.5, "min_d": -4.0,
+             "min_log_force": 10.5, "max_log_force": 13.0, "confirm_s": 10, "tick_s": 2, "review_s": 300, "merge_s": 240, "cancel_d": -1.0, "cancel_confirm_s": 60},
+  "size": {"mass_per_force": 0.54, "density": 2500, "factor": 2.5, "classes_mm3": [5, 30, 120]},
+  "valley": {"ratio": 4.0, "regrow": 2.0, "hold_s": 20, "stage_rise_m": 0.5, "stage_hold_s": 60, "noise_s": 600, "noise_lag_s": 60, "fast_factor": 0.33, "slow_factor": 2.5, "min_wait_s": 90, "stale_s": 60, "silence_factor": 3.0, "min_reports": 5, "outage_s": 120, "eta_spread": [0.8, 1.25], "tail_min": 30, "order_speed_ms": [2, 100]}
+}

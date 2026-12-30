@@ -1,0 +1,133 @@
+code,verdict,p2km,p500m,bad_years,why,group
+H8077,none,4,2,Y01 Y02 Y03 Y05,"Rock slopes, glacier and snow patches keep the same shape; red areas are broad snow-line change only.",1
+H6892,none,3,1,Y10,Dry slopes and small lake unchanged; red and blue patches are terrain shadow and snow.,1
+H2174,none,4,2,Y02 Y03 Y05 Y09,Gullied slopes and small ice patches unchanged; changes follow snow cover and camera stripes.,1
+H1436,none,8,4,Y04 Y08 Y15 Y38,Rock steps around icefield reappear each low-snow year; southern dark bands are shadow. South-west wall often shaded.,1
+H7931,none,4,2,Y08 Y10 Y11,Rocky ridge and valley unchanged; red patches are snow loss and the yearly shadow north-west.,1
+H9796,none,5,2,Y01 Y02 Y03 Y12,Ice cap and rock edges stable; red bands follow the western snow line; no tongue on ice.,1
+H1027,none,6,3,Y01 Y02,Dark slope above glacier unchanged; pale debris at its foot present from first pictures; changes are snow.,1
+H9137,cannot,,,Y02 Y03 Y05 Y06 Y07 Y10 Y12 Y13 Y15 Y16 Y17 Y19 Y20 Y22 Y23 Y24 Y25 Y26 Y27 Y28 Y29 Y30 Y31 Y32,"Steep west face in shadow, many years without usable pictures; no event seen in the clear ones.",1
+H6539,none,5,2,Y01 Y02 Y04 Y08,"Desert valley walls look the same in all clear summers; changes are snow, shadow and stripes.",1
+H5810,none,8,4,Y01 Y02 Y04 Y05 Y08 Y21,No fresh scar or tongue; only faint tone change on an old fan in Y10.,1
+H3550,none,5,2,Y04 Y06 Y09 Y10,No new scar or deposit; changes follow snow cover and shadow.,1
+H4576,none,5,2,Y02 Y05 Y08 Y10 Y11 Y16 Y24,"No new scar or deposit; changes follow snow cover, cloud and shadow.",1
+H7752,none,5,2,Y01 Y02 Y05 Y08 Y13 Y34,Rock ribs and ice tongues keep their shape; dark patch near centre is yearly shadow.,1
+H1439,none,5,3,Y16,"Pale rock step south of centre there from the start; ice tongues stable, red is snow-edge change.",1
+H1758,none,8,3,Y01 Y03 Y04 Y08 Y24,"Same rock walls, small glaciers and debris tongues every clear year; red patches follow snow cover only.",2
+H8942,none,14,6,Y02 Y03 Y05,Red strip east of centre in Y10 and Y12 is a snow-filled gully melting out; debris tongues present from Y01.,2
+H5535,none,5,2,Y01 Y02 Y12,"Ice-filled basin unchanged; dark spots are cloud shadow, no new scar or deposit.",2
+H9912,none,6,2,,"Good pictures throughout; gullies and debris fans keep the same shape, changes are seasonal snow.",2
+H8196,none,6,2,Y01 Y03 Y04 Y08 Y24,No new scar or tongue in clear years; changes follow the snow line.,2
+H8760,none,4,1,Y01 Y02,Glaciers and rock ribs identical through all years; red only along rock edges in years with little snow.,2
+H7693,event,68,30,Y05 Y06 Y18,"Pink lobe below the northern cliffs, absent in early years, visible from about Y11 and clear in Y12 and Y13; possibly renewed Y22.",2
+H4475,none,7,3,,South face and plateau ice unchanged; north side often in shadow; red areas are snow line shifts.,2
+H6390,none,42,25,,"Steep rockfall faces; brown patch at centre in Y29 and dark red patch on ice in Y38 are doubtful, may be shadow or lighting.",2
+H6352,none,5,2,Y01 Y03,"Canyon, fans and glacier tongue unchanged; grey areas are missing data, red is snow loss.",2
+H1373,none,8,2,Y01 Y03 Y08,"Moraines, talus and glacier edge keep their shape; red is snow loss, camera stripes or slow ice retreat.",2
+H3584,none,36,30,Y10 Y12,"Purple-brown tongue below red cliff west of centre from Y05 may be new debris, but coincides with higher snow line.",2
+H2417,none,6,2,Y01 Y03 Y04 Y08 Y24,"Small glaciers, ridges and fans unchanged in clear years; red blocks are snow line changes.",2
+H8007,none,8,4,Y02 Y04 Y05 Y06 Y11 Y19 Y20 Y24 Y25 Y29,North face mostly in shadow; clear summers show same rock and fans; Y05 brown spot is a cloud artefact.,2
+H3989,none,5,2,Y10,Snow line moves up and down one steep gullied slope; small bright patch WSW is there from the first pictures; no new scar or deposit.,3
+H7452,none,12,6,Y10 Y26,Steep snowy rock face; rock patches near the crest come and go with snow at the same places; no coherent new deposit.,3
+H4625,none,25,20,Y28,"Icefall with rock step and regenerated ice cone below from the start; cone varies a little, no clear new large deposit.",3
+H4936,none,5,2,Y13,Debris-covered tongue and rock walls unchanged; red and blue areas are seasonal snow; same shadows every autumn.,3
+H7569,none,7,3,Y04 Y10,Lake and moraines unchanged; changes follow the snow line and cloud gaps; no new tongue or scar in clear pictures.,3
+H7627,event,60,3,Y16,"New pale narrow streak on vegetated slope SSE from Y09 on, absent before, persists to the end; size near the limit.",3
+H8558,none,7,3,Y01,Snowy glacier basin; red areas are the lower glacier and moraines losing snow in summer; no compact new tongue.,3
+H8532,none,30,5,Y15,"Ice slope with fixed rock ribs; Y12 barest look shows a red tongue along the eastern rib, probably melt or patchwork.",3
+H3030,none,4,2,,"Scree fans, snow patches and shadows keep their shape; changes are snow and shadow only.",3
+H1063,none,8,3,Y01 Y18,Rock outcrops and small lake stay the same; red bands follow the snow line; no new deposit on the glacier.,3
+H8649,event,50,4,,"New pale curved track running south from northern moraine slope in Y33, still there in Y34; may be a debris flow. Central fan is old.",3
+H4978,none,27,15,Y01 Y16,Icefall with rock steps; dark band near centre and rock window in northern glacier grow slowly; no sharp new deposit.,3
+H8302,none,18,10,Y02 Y06 Y08 Y11 Y18,"Dark cliff amid ice, much cloud, shadow and snow; red areas in Y12 to Y14 and Y19 are the same old cliff losing snow.",3
+H1724,none,9,4,Y13 Y15,Same dark rock face comes bare each year; no new compact tongue or scar seen.,4
+H8540,none,4,2,Y02 Y04 Y06 Y20 Y25 Y29,Only seasonal snow changes and patchwork artefacts; no fresh scar or deposit.,4
+H5151,none,4,2,Y01 Y04 Y05 Y12 Y17 Y21 Y25,Small glaciers and rock ribs keep the same shape; red areas follow snow lines.,4
+H5052,none,2,1,Y10,Green ridge unchanged; reds are terrain shadow and cloud edges. Small bare patch in north-east there from start.,4
+H3163,none,4,2,Y01 Y03 Y08,Moraine bands on glacier steady; rock slope bares with snow line; no new tongue.,4
+H7798,none,3,1,Y10,Rocky slope unchanged; pale gully in north-east present from first year; only snow changes.,4
+H7524,none,4,2,Y01 Y03 Y04 Y08,Rubble and moraine same shape in all clear summers; reds follow snow line and stripes.,4
+H5362,event,58,12,Y31,"New bright patch on ridge south-east of centre from Y29, still there Y30 and Y31; small, size near limit.",4
+H1701,none,4,2,Y01 Y16,Bright rock patch north-west and bare spots near centre present from start; only snow line changes.,4
+H9400,none,4,2,Y01 Y03 Y08,Rock spur and side fans unchanged in every clear summer; reds are snow melt.,4
+H5265,none,5,2,Y01 Y02 Y34,Rock ribs and glacier basins unchanged; late reds are dark shadow noise.,4
+H1460,none,12,9,Y01 Y02 Y03 Y04 Y05 Y08 Y16,"Snow patches vary; small orange strip at shadow edge in Y27 and Y30, likely artefact.",4
+H3693,none,8,4,Y03 Y04 Y05 Y07 Y10 Y12 Y16,Pale rubble tongue with ponds there from first year; no new lobe; steep face often shadowed or cloudy.,4
+H9368,none,5,2,Y06,"Only snow lines and rock ribs changing with the season; same shapes return each summer, no new scar or tongue.",5
+H7181,event,65,45,Y02 Y03 Y14 Y16 Y23 Y25 Y26 Y27 Y29 Y31,"Dark bare patch appears on icy face at centre in Y21 spring, absent Y20, still there Y21-Y24; many poor years.",5
+H7647,none,5,2,Y04 Y10 Y25,"Small plateau ice and rocky south slope unchanged; red bands are snow line moves, dark areas are repeated terrain shadow.",5
+H5351,none,6,3,Y04 Y15,Cirque and gullies look the same every summer; changes are patchy snow and autumn shadow at the centre.,5
+H6314,none,5,2,Y28,Glacier tongue with icefall and bright ice at centre in all years; only snow cover and tongue edges change.,5
+H4706,none,8,4,Y01 Y02 Y03 Y04 Y05 Y08 Y12 Y15 Y19 Y33,Rock walls and debris glacier keep the same pattern; deep recurring shadow over centre; no new tongue seen.,5
+H6798,none,16,8,Y01 Y02 Y03 Y04 Y05 Y08 Y12 Y15 Y19 Y33,"Bright ice cone below icefall returns at the same place in many summers; large dark areas are shadow, no clear new deposit.",5
+H3238,none,6,2,Y01 Y03 Y04 Y08 Y09 Y24,Glacier tongue and rock spur unchanged; red patches follow snow lines; several years nearly without pictures.,5
+H8377,none,11,5,Y15,Steep wall with repeated shadow; faint red strip south-west in some years looks like seasonal snow loss beside old debris.,5
+H5211,none,6,3,Y03 Y05 Y16,"Steep rock ribs, same pattern in clear pictures; red and blue blotches follow shadow, haze and gaps.",5
+H1233,none,5,2,Y02 Y08 Y12,"Gullied green and rocky slopes unchanged; differences are snow, cloud and shadow; upper slope often hidden.",5
+H7887,none,5,2,Y05 Y06 Y18,"Same ridges, gullies and shadow every autumn; broad red bands are snow line changes.",5
+H1307,event,62,14,Y28,"Bright red streak on fresh snow north of centre in Y05 Nov-Dec, running downhill, not in earlier autumn pictures.",5
+H2360,none,8,3,Y01 Y16,Snow and ice shrink and vary by year; no new compact tongue or scar seen.,6
+H7063,event,85,15,Y10,"Y21 autumn: sharp dark lobe on fresh snow below steep east wall, north-north-east of centre, still visible in Nov-Dec.",6
+H7183,none,5,2,,"Same ridge, slopes and shadows every year; red patches are shadow, cloud and stripe edges.",6
+H2676,none,7,2,Y01 Y10 Y11,Ice plateau and rock ribs unchanged; red patches follow the snow line; no tongue on ice.,6
+H6789,none,6,2,Y01 Y02 Y04,"Valley glacier tongue and gullied slopes unchanged; differences are snow, shadow and stripes.",6
+H9392,none,8,4,Y08 Y10 Y12 Y16,"Same rock, snow patches and fans in all clear pictures; mosaics have many gaps.",6
+H9850,none,4,2,Y10,"Green slopes unchanged; red and blue patches are shadow, cloud and snow line.",6
+H3250,none,38,22,Y05 Y23,Gully north-east of centre turns brighter and wider down to the river from Y20-Y21; may be debris flow only.,6
+H6373,none,8,3,Y01 Y02 Y03 Y04 Y05 Y15 Y33,Shadowed ice face and ribs look the same; changes are snow line and shadow; first years missing.,6
+H5598,none,6,2,,Curved debris bands on glacier present from the start; red bands show snow-poor summers only.,6
+H2112,none,7,3,Y04 Y06 Y10,Debris-covered glacier tongues already there in Y02; changes are snow cover and shadow.,6
+H1984,none,7,3,Y10,Old hummocky landslide ground present from the start; only snow cover changes.,6
+H9270,none,7,3,Y10 Y11 Y24,Slope and dark debris fan in south present from Y01; only snow cover changes.,6
+H4377,cannot,,,Y01 Y02 Y03 Y04 Y06 Y07 Y08 Y09 Y11 Y12,"Snow covers the slope nearly all years; only Y05 and Y10 have summer views, partly cloudy. No collapse seen, but one could be missed.",7
+H1990,none,5,2,Y01 Y02 Y04 Y07 Y08 Y09 Y10 Y11 Y15,"Debris-covered tongue and green slope look the same in all summer views; changes are snow, terrain shadow and a camera fault in Y15.",7
+H9330,none,4,2,Y01 Y02 Y03 Y04 Y05 Y08 Y16 Y33,"Gullies, bare spur and snow patches keep the same shape; red areas are snow line shifts and camera stripes.",7
+H9870,none,15,6,Y01 Y02 Y05 Y08 Y34,"Ice cap edge and rock slopes stable. Y20 summer pale haze and Y33 dark patch south-east do not persist, probably haze and cloud shadow.",7
+H3741,none,5,2,Y01 Y02 Y03 Y04 Y05 Y08 Y10 Y13 Y15 Y19 Y25 Y33,"Same rock, ice patches and shadow each year; changes follow snow line. Many years have few pictures and deep shadow.",7
+H7047,none,4,1,,"Narrow bare strip south-west already there in Y01 and slowly greens over; other changes are cloud, shadow and season.",7
+H3059,none,4,2,Y01 Y02 Y03 Y08 Y16,Slope looks the same throughout; only snow cover changes. Some years mostly snow covered.,7
+H8681,none,4,2,Y01 Y03 Y06 Y07 Y11 Y16 Y20,Only the snow line around the central ice patch moves; no new scar or tongue.,7
+H9578,none,7,5,Y04 Y06 Y09 Y10 Y15 Y16 Y23 Y25,Small rock patch at centre reappears in the same place in every low-snow year; no new deposit on the ice.,7
+H6426,none,5,2,Y02 Y10,Banded cliff and gullies unchanged; red and blue follow snow on the cliff and shadow behind the ridge.,7
+H9426,none,6,2,Y01 Y02 Y04 Y07 Y08 Y09 Y10 Y11 Y15,Snow-filled bowl and gully debris look the same in summer views; the rest is snow and long terrain shadow.,7
+H8668,none,7,4,Y01 Y10 Y25 Y28,Glacier tongue turns dark each low-snow late summer and is snowy again later; south wall in shadow. No new deposit seen.,7
+H2020,none,3,1,Y01 Y03 Y08,"Dry valley slopes and fans unchanged; only snow patches, shadow and camera stripes differ.",7
+H4405,none,5,2,Y01 Y10 Y11 Y20 Y32,Ridge and small glaciers unchanged; only snow line shifts and shadows; no new tongue or scar in clear autumn pictures.,8
+H8586,none,6,2,Y01 Y03 Y08 Y12,Snow and glacier basin with rock spurs; red only where spurs lose snow; faint red in Y08 shadow is cloud.,8
+H5092,none,8,3,Y04 Y06 Y10 Y13 Y25,"Same cliffs, glacier tongue and snow cone every clear year; red follows snow loss; north-facing wall often shaded.",8
+H6722,none,7,3,Y01 Y02 Y03 Y05 Y08 Y16,Summit basin and gullied flank look the same each summer; brown fan present from the start; red is snow loss.,8
+H9574,none,11,5,Y01 Y02 Y04 Y06 Y07 Y08 Y09 Y10 Y18,Debris-filled gully east of centre present all along; deep shadow and few summer pictures; no new deposit seen.,8
+H1172,cannot,,,Y02 Y03 Y05 Y06 Y07 Y09 Y10 Y12 Y13 Y14 Y15 Y16 Y18 Y19 Y24 Y25 Y27 Y28 Y30 Y32,"Snow, cloud and missing seasons hide most years; dark south-west face bares repeatedly in the same shape; no clear event.",8
+H3376,none,10,4,Y03 Y04 Y05 Y06 Y08 Y10 Y16,Steep rock ribs unchanged in clear pictures; large shadow and gaps in the north and east; no fresh scar.,8
+H7057,none,8,3,Y01 Y08 Y14 Y21,Ice-covered summit ridge unchanged; Y14 red comes from a shifted picture; Y12 dark patch looks like cloud shadow.,8
+H9399,none,3,1,Y13,Gullied slope identical in all clear summer and autumn pictures; only snow patches vary.,8
+H4041,none,37,27,Y02 Y09 Y10 Y15 Y27,"Large debris fan at centre from Y01; dark brown spread over snow and glacier edge in Y17 spring, possibly only melt.",8
+H8693,none,4,2,Y01 Y02 Y03 Y04 Y10,Old debris lobe west of centre and lakes unchanged; red patches are seasonal snow loss.,8
+H6849,none,12,5,Y10 Y36,Ice cliff with regenerated glacier below unchanged; small dark arcs in Y35 and Y37 are shadow in the patchwork.,8
+H3351,none,6,3,Y01 Y03 Y08 Y12,Icy basin and dark rock spur the same each year; only snow on the spur changes.,8
+H7161,none,8,3,Y08,Snow line changes only; pink debris fan west of centre already there in Y01; no new compact scar or tongue.,9
+H5316,none,6,2,Y04 Y06 Y10,Glacier tongue slowly retreats; red areas are snow line changes and cloud blocks; no fresh scar or deposit.,9
+H3888,none,7,3,Y04 Y29,Gullied rock slopes with seasonal snow; same outlines throughout; red only from less snow.,9
+H1178,none,5,2,Y01 Y08 Y12,Glacier junction with steady rock spurs; no debris on the ice in any year; changes follow snow cover.,9
+H7710,none,4,2,Y01 Y02 Y08 Y12,Rock wall above clean glacier; ice below stays free of debris; small red patches are thawed rock spurs.,9
+H4560,none,9,4,Y02 Y04 Y06 Y25 Y29,Eroded bare peak with gullies; light debris channels present from the start; changes follow snow and cloud.,9
+H3168,none,8,5,Y03 Y08 Y13,Bright rib and gully fan near centre already present in Y01; later pictures show the same shapes.,9
+H1392,none,14,6,Y07 Y08 Y16,Mostly shadow and snow changes; faint grey dusting on eastern ice in Y27 too vague to call.,9
+H6474,none,6,2,Y01 Y02 Y05 Y08,Small glaciers and rock ribs keep their outlines; dark scree tongue in north-east is old; no new deposit.,9
+H9492,none,9,4,Y02 Y04 Y07 Y10,Steep icy peak; red belts follow the snow line; small bare patch near centre in Y23 is thawed rock.,9
+H3788,event,85,42,Y01 Y04 Y07 Y10 Y11 Y15 Y16 Y23 Y25 Y26,"Y14 barest look shows sharp brown fan on glacier north-west of summit, narrow top, widening downhill, absent before, gone later.",9
+H3893,none,6,2,Y03,Glacier basins and bare southern-facing slope unchanged apart from snow; moraine bands on eastern glacier move slowly.,9
+H6668,none,10,4,Y10 Y15 Y18,Steep mixed face with patchy snow and shadow; pink streak north in Y23 looks like thin cloud.,9
+H5589,none,2,1,Y02 Y03 Y05,Gentle ridge and gullied slopes look the same in all clear years; only snow and cloud change.,10
+H1869,none,9,2,Y01 Y02 Y10,"Debris-covered glacier, lake and moraines unchanged; northern ice tongue slowly shrinks and bares rubble, no sudden fan or scar.",10
+H4235,none,4,2,Y03,Same rock ribs and shrinking ice patches in every clear autumn; red areas are snow loss. Pale northern slope present from start.,10
+H2848,none,8,3,Y08 Y38,"Glacier basin and lake unchanged; red patches follow shadow and snow lines, no compact tongue. South wall often in shadow.",10
+H7578,none,3,1,Y01 Y02 Y11 Y28,Smooth snow domes; bare rock strips keep the same shape and vary only with snow cover.,10
+H4810,none,4,1,Y08 Y13,"Ridge, small ice patches and valley fans keep their shape; red areas are snow loss only.",10
+H8049,none,7,3,Y15 Y25,"Glacier medial moraines and nunatak stable; red along snow lines, camera stripes and shadowed wall, no new lobe.",10
+H5992,none,3,1,Y03 Y05,"Ice patch, shadowed trough and gullied slopes identical in all clear summers; changes are snow and camera stripes.",10
+H6707,none,5,2,Y01 Y02 Y04,"Dry gullied valley walls unchanged; red and blue lie in the shadowed slope, bright patches are cloud.",10
+H2639,none,16,4,Y08 Y10 Y15,"Dark rubble bands on north-east glacier in Y26 and Y38 summers look like melt-out in low-snow years; much shadow, no clear new lobe.",10
+H1398,none,4,1,Y01 Y03 Y04 Y08,"Ice patches shrink, slope below unchanged in clear autumns; red areas are snow line shifts.",10
+H5636,none,10,4,Y08 Y38,"Rubble-covered glacier tongue and moraine present from the start, same shape later; steep shadowed south wall hard to judge.",10
+H1765,none,5,2,Y03 Y04 Y08 Y15,Glacier edges and rock slopes stable; pale eastern patch present from Y01; red areas are snow loss.,10

@@ -1,0 +1,5 @@
+measure,count,of,share,low95,high95
+events found (slope called event),10,16,0.625,0.386,0.815
+events found with the right year by at least one reader,10,16,0.625,0.386,0.815
+"false calls, of judged empty slopes",0,12,0.0,0.0,0.242
+readers agree,29,32,0.906,0.758,0.968

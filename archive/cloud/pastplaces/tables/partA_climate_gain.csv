@@ -1,0 +1,43 @@
+test,kind,unseen,diff,lo,hi
+allsteep,forest,CHU,0.05191,0.0237,0.0861
+allsteep,forest,GLBA,0.01278,-0.03513,0.05164
+allsteep,forest,STE,0.06922,0.03634,0.1
+allsteep,forest,mean,0.04464,0.02407,0.06399
+allsteep,logistic,CHU,-0.2227,-0.3832,-0.02557
+allsteep,logistic,GLBA,0.09612,0.03129,0.2069
+allsteep,logistic,STE,-0.004683,-0.06496,0.1067
+allsteep,logistic,mean,-0.04374,-0.1105,0.04101
+far check,forest,HMA,-0.02034,-0.1241,0.08451
+far check,logistic,HMA,0.03338,-0.08903,0.192
+main,forest,CHU,0.06002,0.02367,0.09961
+main,forest,GLBA,0.02675,-0.03473,0.08578
+main,forest,STE,0.06151,0.03207,0.08963
+main,forest,mean,0.04943,0.02494,0.07486
+main,logistic,CHU,-0.2741,-0.4336,-0.02945
+main,logistic,GLBA,0.08856,0.01614,0.1828
+main,logistic,STE,-0.0183,-0.07553,0.08312
+main,logistic,mean,-0.06796,-0.1328,0.03179
+repeats once,forest,CHU,0.1057,0.07635,0.1345
+repeats once,forest,GLBA,0.03591,-0.02739,0.09316
+repeats once,forest,STE,0.06114,0.02454,0.08967
+repeats once,forest,mean,0.06758,0.04154,0.08903
+repeats once,logistic,CHU,-0.1743,-0.3306,0.009094
+repeats once,logistic,GLBA,0.1038,0.02029,0.1875
+repeats once,logistic,STE,0.01767,-0.03469,0.08208
+repeats once,logistic,mean,-0.01761,-0.07757,0.04277
+shaking added,forest,CHU,0.04841,0.008812,0.1021
+shaking added,forest,GLBA,0.02923,-0.03219,0.09243
+shaking added,forest,STE,0.06308,0.03235,0.08824
+shaking added,forest,mean,0.04691,0.02123,0.07632
+shaking added,logistic,CHU,-0.2824,-0.4508,-0.02142
+shaking added,logistic,GLBA,0.08784,0.02773,0.1808
+shaking added,logistic,STE,-0.02087,-0.08477,0.07111
+shaking added,logistic,mean,-0.07182,-0.1358,0.02154
+strict 2015 on,forest,CHU,0.06413,0.03075,0.1076
+strict 2015 on,forest,GLBA,0.03772,-0.01703,0.09114
+strict 2015 on,forest,STE,0.07991,0.01048,0.1284
+strict 2015 on,forest,mean,0.06059,0.0285,0.08779
+strict 2015 on,logistic,CHU,-0.1851,-0.3218,0.03868
+strict 2015 on,logistic,GLBA,0.08482,-0.01669,0.2014
+strict 2015 on,logistic,STE,0.04771,-0.004306,0.1279
+strict 2015 on,logistic,mean,-0.01753,-0.06835,0.07133

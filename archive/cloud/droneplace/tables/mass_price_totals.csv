@@ -1,0 +1,4 @@
+version,mass_kg,parts_usd,under_2kg,under_400_usd
+bare rock: three glue pads,1.56,572,True,False
+hard ice: motor ice screw,1.83,682,True,False
+loose rock: line round boulder,1.56,597,True,False

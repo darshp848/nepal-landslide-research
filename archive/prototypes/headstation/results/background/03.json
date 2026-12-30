@@ -1,0 +1,87 @@
+{
+ "station": "21.UT57",
+ "channel": "HHZ",
+ "start": "2026-01-04",
+ "days": 30,
+ "coverage": 0.9461566358024691,
+ "exit_code": 0,
+ "safe": false,
+ "python_alarms": [
+  {
+   "t": 264216,
+   "onset": 264193,
+   "peak_um_s": 15.79441601909012,
+   "background_um_s": 0.3368951612042934,
+   "top_s": 12,
+   "by_override": false
+  },
+  {
+   "t": 596557,
+   "onset": 596540,
+   "peak_um_s": 6.363916387979095,
+   "background_um_s": 0.4006381227141344,
+   "top_s": 18,
+   "by_override": false
+  },
+  {
+   "t": 1763927,
+   "onset": 1763910,
+   "peak_um_s": 9.344467729930603,
+   "background_um_s": 0.3673867783907905,
+   "top_s": 15,
+   "by_override": false
+  },
+  {
+   "t": 1833939,
+   "onset": 1833924,
+   "peak_um_s": 14.094906393239517,
+   "background_um_s": 0.3673867783907905,
+   "top_s": 13,
+   "by_override": false
+  }
+ ],
+ "c_alarms": [
+  264216,
+  596557,
+  1763927,
+  1833939
+ ],
+ "node_alarms": [
+  264216.08,
+  596558.08,
+  1202222.08,
+  1763929.08,
+  1833388.08
+ ],
+ "shifted_alarms": [
+  [
+   263941,
+   632650
+  ],
+  [
+   264220,
+   632652,
+   1833117,
+   1833939
+  ],
+  [
+   264216,
+   622032,
+   632651,
+   1763927
+  ]
+ ],
+ "sent_ms": [
+  1649,
+  1717,
+  1655,
+  1935,
+  1689
+ ],
+ "end": "END seconds 2592000 alarms 5 health 4335 max_health_gap_ms 604732 max_silence_ms 1994 max_episode_s 900 worst_send_ms 1935 votes 704 airtime_ms 5874323 dropped 0 faults 0 pages 80259 history_min 43199 bg_um_s 0.3360 waiting 0",
+ "episodes": 1134,
+ "background_um_s": 0.3368951612042934,
+ "skipped_for_gaps": [
+  "2023-10-23"
+ ]
+}

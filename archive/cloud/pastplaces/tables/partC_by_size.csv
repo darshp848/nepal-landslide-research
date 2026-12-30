@@ -1,0 +1,73 @@
+list,size,days,trend,n,years,mean_u,lo,hi,share_u90
+Italian Alps,"1,000 to 100,000",7,removed,23,11,0.4674,0.3492,0.5641,0.08696
+Italian Alps,"1,000 to 100,000",7,left in,23,11,0.463,0.3526,0.5573,0.08696
+Italian Alps,"1,000 to 100,000",30,removed,23,11,0.4341,0.3348,0.5174,0.04348
+Italian Alps,"1,000 to 100,000",30,left in,23,11,0.4406,0.3455,0.5155,0.04348
+Italian Alps,"1,000 to 100,000",90,removed,23,11,0.4297,0.3193,0.5477,0.04348
+Italian Alps,"1,000 to 100,000",90,left in,23,11,0.429,0.3288,0.5358,0.04348
+Italian Alps,"100,000 to 1 million",7,removed,11,8,0.5909,0.4048,0.8021,0.3636
+Italian Alps,"100,000 to 1 million",7,left in,11,8,0.5879,0.4064,0.8001,0.3636
+Italian Alps,"100,000 to 1 million",30,removed,11,8,0.5379,0.3273,0.77,0.1818
+Italian Alps,"100,000 to 1 million",30,left in,11,8,0.5341,0.3375,0.7591,0.09091
+Italian Alps,"100,000 to 1 million",90,removed,11,8,0.5379,0.3859,0.705,0
+Italian Alps,"100,000 to 1 million",90,left in,11,8,0.5455,0.4111,0.6955,0.09091
+Italian Alps,above 1 million,7,removed,1,1,0.5333,,,0
+Italian Alps,above 1 million,7,left in,1,1,0.5333,,,0
+Italian Alps,above 1 million,30,removed,1,1,0.6333,,,0
+Italian Alps,above 1 million,30,left in,1,1,0.6333,,,0
+Italian Alps,above 1 million,90,removed,1,1,0.6,,,0
+Italian Alps,above 1 million,90,left in,1,1,0.5667,,,0
+Italian Alps,"under 1,000 m3",7,removed,54,17,0.4991,0.4355,0.5556,0.05556
+Italian Alps,"under 1,000 m3",7,left in,54,17,0.4997,0.4387,0.5523,0.03704
+Italian Alps,"under 1,000 m3",30,removed,54,17,0.3685,0.2962,0.4588,0
+Italian Alps,"under 1,000 m3",30,left in,54,17,0.3773,0.3087,0.4583,0
+Italian Alps,"under 1,000 m3",90,removed,54,17,0.3883,0.2767,0.5159,0.07407
+Italian Alps,"under 1,000 m3",90,left in,54,17,0.3966,0.2967,0.517,0.07407
+Italian Alps,volume unknown,7,removed,85,14,0.5128,0.4432,0.5847,0.1059
+Italian Alps,volume unknown,7,left in,85,14,0.5119,0.4422,0.5849,0.1059
+Italian Alps,volume unknown,30,removed,85,14,0.4694,0.3847,0.5787,0.1412
+Italian Alps,volume unknown,30,left in,85,14,0.4743,0.3923,0.5757,0.1294
+Italian Alps,volume unknown,90,removed,85,14,0.4474,0.3641,0.5491,0.05882
+Italian Alps,volume unknown,90,left in,85,14,0.4493,0.3717,0.5449,0.04706
+Large collapses,"1,000 to 100,000",7,removed,2,2,0.5336,,,0
+Large collapses,"1,000 to 100,000",7,left in,2,2,0.6127,,,0
+Large collapses,"1,000 to 100,000",30,removed,2,2,0.6947,,,0
+Large collapses,"1,000 to 100,000",30,left in,2,2,0.7402,,,0
+Large collapses,"1,000 to 100,000",90,removed,2,2,0.7164,,,0
+Large collapses,"1,000 to 100,000",90,left in,2,2,0.7479,,,0
+Large collapses,"100,000 to 1 million",7,removed,4,4,0.6408,0.389,0.85,0.25
+Large collapses,"100,000 to 1 million",7,left in,4,4,0.6491,0.3849,0.8625,0.25
+Large collapses,"100,000 to 1 million",30,removed,4,4,0.3627,0.3125,0.4083,0
+Large collapses,"100,000 to 1 million",30,left in,4,4,0.3796,0.3417,0.4167,0
+Large collapses,"100,000 to 1 million",90,removed,4,4,0.3399,0.05,0.6298,0
+Large collapses,"100,000 to 1 million",90,left in,4,4,0.3575,0.075,0.6399,0
+Large collapses,above 1 million,7,removed,22,14,0.4967,0.3778,0.6194,0.04545
+Large collapses,above 1 million,7,left in,22,14,0.5084,0.3827,0.6348,0.04545
+Large collapses,above 1 million,30,removed,22,14,0.5873,0.4727,0.7109,0.09091
+Large collapses,above 1 million,30,left in,22,14,0.5939,0.4814,0.7039,0.09091
+Large collapses,above 1 million,90,removed,22,14,0.5705,0.4745,0.6655,0.04545
+Large collapses,above 1 million,90,left in,22,14,0.5935,0.4934,0.6922,0.09091
+Large collapses,volume unknown,7,removed,2,2,0.2307,,,0
+Large collapses,volume unknown,7,left in,2,2,0.2307,,,0
+Large collapses,volume unknown,30,removed,2,2,0.2079,,,0
+Large collapses,volume unknown,30,left in,2,2,0.2412,,,0
+Large collapses,volume unknown,90,removed,2,2,0.2605,,,0
+Large collapses,volume unknown,90,left in,2,2,0.3763,,,0
+Yosemite,"1,000 to 100,000",7,removed,12,10,0.47,0.3556,0.6259,0.08333
+Yosemite,"1,000 to 100,000",7,left in,12,10,0.4559,0.3424,0.6087,0.08333
+Yosemite,"1,000 to 100,000",30,removed,12,10,0.4341,0.2962,0.5923,0.08333
+Yosemite,"1,000 to 100,000",30,left in,12,10,0.4333,0.2936,0.5924,0.08333
+Yosemite,"1,000 to 100,000",90,removed,12,10,0.595,0.4368,0.7455,0.08333
+Yosemite,"1,000 to 100,000",90,left in,12,10,0.5938,0.4289,0.7439,0.25
+Yosemite,"100,000 to 1 million",7,removed,1,1,0.8333,,,0
+Yosemite,"100,000 to 1 million",7,left in,1,1,0.8333,,,0
+Yosemite,"100,000 to 1 million",30,removed,1,1,0.1458,,,0
+Yosemite,"100,000 to 1 million",30,left in,1,1,0.1458,,,0
+Yosemite,"100,000 to 1 million",90,removed,1,1,0.6222,,,0
+Yosemite,"100,000 to 1 million",90,left in,1,1,0.5333,,,0
+Yosemite,"under 1,000 m3",7,removed,267,25,0.4732,0.4166,0.5331,0.09738
+Yosemite,"under 1,000 m3",7,left in,267,25,0.4752,0.4197,0.536,0.09363
+Yosemite,"under 1,000 m3",30,removed,267,25,0.4372,0.3687,0.5185,0.05993
+Yosemite,"under 1,000 m3",30,left in,267,25,0.439,0.3689,0.5141,0.06367
+Yosemite,"under 1,000 m3",90,removed,267,25,0.4228,0.3212,0.5385,0.05993
+Yosemite,"under 1,000 m3",90,left in,267,25,0.4186,0.3198,0.5303,0.05618

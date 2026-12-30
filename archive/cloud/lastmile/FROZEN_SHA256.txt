@@ -1,0 +1,4 @@
+Frozen 2026-12-24 06:55:42 UTC, before any option was compared
+0ddc257b871ac91d8272d8b7ea5912e5e5688bca241c483d2156485819445741  lastmile_model.py
+312514747e287f6218093b6b4ecd15704018d01604833498ff811d9119c4c6d8  lastmile_inputs.json
+b1fa44205568d16c59ccdfddbf84ac15a638875deafa73a23438f84e8bbbe4b0  lastmile_frozen_plan.md

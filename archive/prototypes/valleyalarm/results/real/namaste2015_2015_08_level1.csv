@@ -1,0 +1,3 @@
+# REAL recordings, network namaste2015, 2015 months [8]. Rule v1 95ac1e84c1ac9755. Every level 1, true or false.
+time,incident,start,lat,lon,r90_km,log_force,ml_hf,index,n_lp,n_hf,withdrawn
+2015-08-18 21:31:36,VA-20150818T213008Z-1,2015-08-18T21:30:08Z,29.001,84.494,80.9,10.59,2.21,-1.59,6,3,False

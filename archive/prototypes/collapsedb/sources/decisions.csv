@@ -1,0 +1,100 @@
+a,b,decision,reason
+chugach-72,usgs-190,same,"same day, 0.1 km"
+comcat-ak023bt2cfip,usgs-325,same,11 seconds apart
+comcat-ak024a41p7cx,usgs-326,same,6 seconds apart
+comcat-ak025a7d7cil,usgs-350,same,17 seconds apart
+comcat-nc71158741,usgs-99,same,7 seconds apart
+comcat-nc72424086,usgs-60,same,2 seconds apart; places differ by 8 km
+comcat-us20009nlg,usgs-4,same,same second
+comcat-us6000qu4q,usgs-351,same,1 second apart
+comcat-us7000kx2u,usgs-322,same,45 seconds apart
+comcat-usb000r40g,usgs-13,same,5 seconds apart
+gf-as-10,hma-38-2,same,"same valley, dates overlap"
+gf-as-12,hma-37-3,same,"same place, dates overlap"
+gf-as-13,hma-37-2,same,"same place, dates overlap"
+gf-as-14,hma-38-6,same,"same place, dates overlap"
+gf-as-15,hma-37-1,same,"same place, same month"
+gf-as-16,hma-38-5,same,"same place, dates overlap"
+gf-as-17,hma-38-4,same,"same place, dates overlap"
+gf-as-18,hma-38-3,same,"same place, dates overlap"
+gf-as-19,hma-43-1,same,"same place, dates overlap"
+gf-as-2,hma-23,same,"same place, month and volume"
+gf-as-20,hma-43-2,same,"same place, dates overlap"
+gf-as-28,hma-60,same,"same place, month and volume"
+gf-as-29,hma-4,same,the Langtang avalanche of the 2015 earthquake in both
+gf-as-3,hma-24,same,"same place, month and volume"
+gf-as-35,hma-11,same,"same place, same range October 2000 to April 2001"
+gf-as-37,hma-13,same,"same place, same range October 2001 to February 2002"
+gf-as-4,hma-49-4,same,"same place, dates overlap"
+gf-as-40,hma-52-1,same,"same valley, same month"
+gf-as-41,hma-51,same,"same valley, same month, similar volume"
+gf-as-42,hma-50-2,same,"same place, same month"
+gf-as-43,hma-50-5,same,"same place, same year"
+gf-as-44,hma-50-3,same,"same place, December 1973 lies in the range 1968 to 1974"
+gf-as-46,hma-58,same,"same valley, same month, 97 deaths in both"
+gf-as-5,hma-49-3,same,"same place, dates overlap"
+gf-as-6,hma-49-2,same,"same place, dates overlap"
+gf-as-7,hma-49-1,same,"same place, dates overlap"
+gf-as-8,hma-40,same,"same place, month and volume"
+gf-as-9,hma-38-1,same,"same valley, same month"
+gf-eu-15,usgs-304,same,same day and volume
+gf-eu-28,usgs-349,same,"same day, 0.6 km"
+gf-na-11,usgs-149,same,"same day, 0.8 km; volumes differ, both kept"
+gf-na-12,usgs-161,same,"same day, 1.8 km; the lists name different glaciers of one volcano"
+gf-na-14,usgs-160,same,same day
+gf-na-15,usgs-159,same,same day
+gf-na-16,usgs-75,same,same day
+gf-na-17,usgs-50,same,same day and volume
+gf-na-18,usgs-46,same,same day
+gf-na-19,usgs-45,same,same day
+gf-na-2,usgs-65,same,same day
+gf-na-20,usgs-47,same,same day and volume
+gf-na-21,usgs-54,same,"same day; volumes differ, both kept"
+gf-na-29,usgs-56,same,"same day, glacier and similar volume"
+gf-na-3,usgs-76,same,same day
+gf-na-30,usgs-55,same,"same day, glacier and similar volume"
+gf-na-31,usgs-57,same,"same day, glacier and volume"
+gf-na-32,usgs-164,same,same day
+gf-na-33,usgs-181,same,same day
+gf-na-4,usgs-77,same,"one day apart, evening in UTC"
+gf-na-40,usgs-128,same,same day and glacier
+gf-na-41,usgs-156,same,same day and volume
+gf-na-42,usgs-111,same,"main collapse of that evening, similar volume"
+gf-na-43,usgs-117,same,"same day, similar volume"
+gf-na-44,usgs-115,same,same day
+gf-na-7,usgs-105,same,"same event in local and UTC date, same volume"
+glacierbay-13,usgs-131,same,"time lies in the image range, 0.0 km, same area"
+glacierbay-24,usgs-81,same,same day and area
+glacierbay-26,usgs-133,same,"time lies in the image range, 0.0 km, same area"
+glacierbay-3,usgs-130,same,"time lies in the image range, 0.0 km, same area"
+glacierbay-4,usgs-19,same,same day and area
+glacierbay-7,usgs-189,same,"time lies in the image range, place within the stated error"
+glacierbay-8,usgs-18,same,same day
+hma-33,usgs-271,same,"same glacier and month, 1.3 km"
+hma-53-1,usgs-270,same,the Yigong landslide of April 2000 in both
+stelias-161,usgs-187,same,"same day, 0.5 km"
+stelias-188,usgs-59,same,"Taan Fjord in both, local and UTC date"
+stelias-204,usgs-127,same,same day and area
+chugach-116,comcat-ak024asss6ov,different,the image with the deposit is a month older than the shaking
+comcat-usb000r40g,usgs-31,different,a smaller slide ten hours before the main one
+gf-as-11,hma-37-1,different,July and August 2016 are two events; the August one matches gf-as-15
+gf-as-34,hma-11,different,only the year 2000 is given; gf-as-35 has the matching range
+gf-as-37,hma-10,different,another gully
+gf-as-37,hma-12,different,another gully
+gf-as-38,hma-10,different,another gully
+gf-as-38,hma-13,different,another gully
+gf-as-39,hma-10,different,another gully
+gf-as-39,hma-13,different,another gully
+gf-as-9,hma-42-2,different,another valley
+gf-eu-192,usgs-202,different,ice at another place on another day
+gf-eu-193,usgs-202,different,ice at another place on another day
+gf-eu-239,usgs-202,different,ice at another place on another day
+gf-eu-261,usgs-202,different,ice at another place on another day
+gf-na-13,usgs-160,different,three weeks apart; the July event matches gf-na-14
+gf-na-42,usgs-112,different,a smaller follower eight minutes later
+gf-na-42,usgs-113,different,a follower half an hour later
+gf-na-43,usgs-110,different,another event two weeks later
+glacierbay-24,usgs-336,different,a smaller follower two hours later
+glacierbay-4,usgs-41,different,a smaller follower six minutes later
+gf-as-86,hma-31,same,"same month, 2.3 km, both cite the same paper; the lists name different materials, ice and rock"
+gf-as-36,hma-10,same,"same place to the metre; the year 2000 cannot be right, since the source names the earthquake of November 2001 as the trigger"

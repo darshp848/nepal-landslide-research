@@ -1,0 +1,71 @@
+valid 195 [84.54372 27.98917 86.52856 28.73622]
+NPL.geojson EPSG:4326 1
+NPL centre 36 any 42 within 34 within 150m border 2
+ground Counter({'rock or soil slope': 111, 'cannot tell': 60, 'debris on ice or rock glacier': 24})
+ice_free Counter({'yes': 168, 'no': 27})
+block Counter({'B01': 65, 'B13': 51, 'B14': 41, 'B00': 22, 'B02': 16})
+look_frame Counter({'019D_06217_131313': 58, '085A_06053_131313': 49, '121D_06267_131313': 45, '085A_06253_131313': 33, '012A_06241_131313': 10})
+looks_flagging Counter({'085A': 69, '019D': 48, '121D': 32, '085A;019D': 13, '085A;121D': 11, '085A;012A': 7, '019D;121D': 6, '012A': 5, '085A;019D;121D': 2, '085A;012A;121D': 2})
+both_directions Counter({'only one direction can measure it': 150, 'ascending and descending both flag it': 28, 'other direction measured, not above threshold': 17})
+line_of_sight Counter({'away from the satellite': 192, 'towards the satellite': 3})
+method Counter({'smoothed stack;phase-rate search': 95, 'smoothed stack': 94, 'phase-rate search': 6})
+flagged_to_2019 Counter({'True': 164, 'False': 31})
+flagged_from_2020 Counter({'True': 144, 'False': 51})
+two flags 128
+heights and speeds [('mean_height_m', array([4023. , 4927. , 5117. , 5257.5, 5736. ])), ('speed_pairs_72_96d', array([0.9337, 2.0212, 2.5969, 3.339 , 6.3481])), ('speed_pairs_to_24d', array([1.5979 , 3.38165, 3.9824 , 4.9726 , 9.2945 ])), ('n_pixels', array([  4.,   6.,   9.,  14., 174.]))]
+overlap among 195 245 total area km2 27.49241216226777
+candidates_attributed.gpkg EPSG:32645 106
+rgi_all.gpkg EPSG:4326 3004
+glacier bounds [ 202916.47067023 3056819.95222097  510551.68775439 3210649.51681553]
+CH_All_Points.shp EPSG:4326 10060
+rock glacier bounds [77.95880144 27.4207223  89.03285319 31.35249425]
+Meena 908.0183909340494 [(0, 0), (70, 0), (150, 0), (300, 0), (500, 0), (1000, 1)]
+RGI 0.0 [(0, 4), (70, 6), (150, 10), (300, 26), (500, 50), (1000, 92)]
+Jones 0.0 [(0, 8), (70, 25), (150, 45), (300, 77), (500, 106), (1000, 144)]
+separate patches 0.0 [(0, 47), (70, 47), (150, 53), (300, 58), (500, 80), (1000, 107)]
+distanced rock sites
+0 110 68 0
+150 102 61 0
+300 81 45 0
+500 53 29 0
+Nepal41.json EPSG:4326 1
+GADM 36 0
+unit rep 34
+Gorkha Counter({'-1': 165, '0': 29, '2': 1}) [('0.0', 158), ('1.0', 25), ('0.39', 1), ('0.59', 1), ('0.44', 1)]
+both directions check Counter({('rock or soil slope', True): 12, ('cannot tell', True): 11, ('debris on ice or rock glacier', True): 4, ('rock or soil slope', False): 1})
+connected components and overlap 239 3586.504663247615
+old_state Counter({'not yet examined (no search on record)': 195})
+old_was_unsearched Counter({'True': 195})
+block_trustworthy Counter({'True': 195})
+pairtest_basis Counter({'72-96 days': 195})
+inside True 36 Counter({'rock or soil slope': 14, 'cannot tell': 12, 'debris on ice or rock glacier': 10}) Counter({'B01': 19, 'B00': 8, 'B13': 7, 'B14': 2}) 5 2.6714
+inside False 159 Counter({'rock or soil slope': 97, 'cannot tell': 48, 'debris on ice or rock glacier': 14}) Counter({'B01': 46, 'B13': 44, 'B14': 39, 'B02': 16, 'B00': 14}) 23 2.4962
+quiet candidates in nearby controls
+389 115
+T 0 ['ID'] []
+TPRoGI polygon subset size 0
+GH_Poly_Subsample.shp EPSG:4326 2070
+bounds sampled [73.15427947 27.25657797 93.79044106 35.59492603]
+distance counts [(0, 9), (70, 11), (150, 12), (300, 15)] share [(0, 9), (0.1, 6), (0.5, 0)]
+distance counts [(0, 2), (70, 2), (150, 6), (300, 15)] share [(0, 2), (0.1, 1), (0.5, 0)]
+rock or soil slope 1 0 3
+cannot tell 2 0 3
+debris on ice or rock glacier 6 0 6
+clear rock 0 109 12 2
+clear rock 70 108 12 2
+clear rock 150 99 10 1
+clear rock 300 80 6 1
+screened [('P179', 'B01'), ('P250', 'B01'), ('P269', 'B01'), ('P427', 'B14'), ('P468', 'B14'), ('P498', 'B14'), ('P523', 'B01'), ('P563', 'B14'), ('P602', 'B01'), ('P640', 'B01')]
+example RGU270790N1001625E 19727
+available 0
+velocity list 19727 matching TPRoGI in window 0
+marker distance 0 8 9 of 389
+marker distance 70 25 16 of 389
+marker distance 150 45 32 of 389
+marker distance 300 77 64 of 389
+marker distance 500 106 103 of 389
+sample overlaps with no marker inside 150 3
+subset in Nepal 1
+marked nearby by group [('debris on ice or rock glacier', 16), ('rock or soil slope', 7), ('cannot tell', 22)]
+candidates median over individual quotients 0.6190288507015608
+all7 in Nepal [('P128', False), ('P276', False), ('P370', False), ('P388', False), ('P397', False), ('P426', False), ('P493', False)]

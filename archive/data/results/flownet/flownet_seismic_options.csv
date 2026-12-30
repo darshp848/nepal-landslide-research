@@ -1,0 +1,129 @@
+valley,people,option,sensors,pct_of_perfect
+A,all people,"existing distant stations, range x1",3,58.7
+A,all people,"existing distant stations, range x2",3,76.5
+A,all people,"existing distant stations, range x4",3,87.9
+A,all people,"seismic stations, Nepal side only, range x0.5",1,70.2
+A,all people,"seismic stations, Nepal side only, range x0.5",2,77.8
+A,all people,"seismic stations, Nepal side only, range x0.5",3,82.1
+A,all people,"seismic stations at random river sites (median of 200), range x0.5",1,47.7
+A,all people,"seismic stations at random river sites (median of 200), range x0.5",2,67.3
+A,all people,"seismic stations at random river sites (median of 200), range x0.5",3,72.5
+A,all people,"seismic stations in the valley, 3 min, range x0.5",1,69.8
+A,all people,"seismic stations in the valley, 3 min, range x0.5",2,83.3
+A,all people,"seismic stations in the valley, 3 min, range x0.5",3,87.1
+A,all people,"seismic stations in the valley, 3 min, range x0.5",5,91.1
+A,all people,"seismic stations, Nepal side only, range x1",1,85.8
+A,all people,"seismic stations, Nepal side only, range x1",2,92.5
+A,all people,"seismic stations, Nepal side only, range x1",3,93.7
+A,all people,"seismic stations at random river sites (median of 200), range x1",1,68.4
+A,all people,"seismic stations at random river sites (median of 200), range x1",2,85.2
+A,all people,"seismic stations at random river sites (median of 200), range x1",3,89.3
+A,all people,"seismic stations in the valley, 3 min, range x1",1,83.8
+A,all people,"seismic stations in the valley, 3 min, range x1",2,94.7
+A,all people,"seismic stations in the valley, 3 min, range x1",3,96.6
+A,all people,"seismic stations in the valley, 3 min, range x1",5,98.8
+A,all people,"seismic stations in the valley, 3 min, range x2",1,90.8
+A,all people,"seismic stations in the valley, 3 min, range x2",2,98.3
+A,all people,"seismic stations in the valley, 3 min, range x2",3,99.4
+A,all people,"seismic stations in the valley, 3 min, range x2",5,99.5
+A,all people,"stream posts, chosen",1,79.8
+A,all people,"stream posts, chosen",2,85.8
+A,all people,"stream posts, chosen",3,88.2
+A,all people,"stream posts, chosen",5,93.1
+A,all people,"stream posts, chosen",10,95.8
+A,near people (60 min),"existing distant stations, range x1",3,62.7
+A,near people (60 min),"existing distant stations, range x2",3,77.3
+A,near people (60 min),"existing distant stations, range x4",3,82.8
+A,near people (60 min),"seismic stations, Nepal side only, range x0.5",1,75.9
+A,near people (60 min),"seismic stations, Nepal side only, range x0.5",2,84.7
+A,near people (60 min),"seismic stations, Nepal side only, range x0.5",3,85.9
+A,near people (60 min),"seismic stations at random river sites (median of 200), range x0.5",1,51.9
+A,near people (60 min),"seismic stations at random river sites (median of 200), range x0.5",2,70.5
+A,near people (60 min),"seismic stations at random river sites (median of 200), range x0.5",3,75.5
+A,near people (60 min),"seismic stations in the valley, 3 min, range x0.5",1,69.0
+A,near people (60 min),"seismic stations in the valley, 3 min, range x0.5",2,82.4
+A,near people (60 min),"seismic stations in the valley, 3 min, range x0.5",3,85.6
+A,near people (60 min),"seismic stations in the valley, 3 min, range x0.5",5,89.1
+A,near people (60 min),"seismic stations, Nepal side only, range x1",1,82.8
+A,near people (60 min),"seismic stations, Nepal side only, range x1",2,90.6
+A,near people (60 min),"seismic stations, Nepal side only, range x1",3,91.7
+A,near people (60 min),"seismic stations at random river sites (median of 200), range x1",1,70.2
+A,near people (60 min),"seismic stations at random river sites (median of 200), range x1",2,85.2
+A,near people (60 min),"seismic stations at random river sites (median of 200), range x1",3,88.3
+A,near people (60 min),"seismic stations in the valley, 3 min, range x1",1,81.5
+A,near people (60 min),"seismic stations in the valley, 3 min, range x1",2,91.0
+A,near people (60 min),"seismic stations in the valley, 3 min, range x1",3,92.3
+A,near people (60 min),"seismic stations in the valley, 3 min, range x1",5,92.9
+A,near people (60 min),"seismic stations in the valley, 3 min, range x2",1,80.3
+A,near people (60 min),"seismic stations in the valley, 3 min, range x2",2,91.7
+A,near people (60 min),"seismic stations in the valley, 3 min, range x2",3,92.8
+A,near people (60 min),"seismic stations in the valley, 3 min, range x2",5,93.0
+A,near people (60 min),"stream posts, chosen",1,27.7
+A,near people (60 min),"stream posts, chosen",2,43.5
+A,near people (60 min),"stream posts, chosen",3,49.5
+A,near people (60 min),"stream posts, chosen",5,58.0
+A,near people (60 min),"stream posts, chosen",10,70.3
+B,all people,"existing distant stations, range x1",3,57.4
+B,all people,"existing distant stations, range x2",3,71.3
+B,all people,"existing distant stations, range x4",3,84.5
+B,all people,"seismic stations, Nepal side only, range x0.5",1,72.6
+B,all people,"seismic stations, Nepal side only, range x0.5",2,84.5
+B,all people,"seismic stations, Nepal side only, range x0.5",3,89.5
+B,all people,"seismic stations at random river sites (median of 200), range x0.5",1,63.0
+B,all people,"seismic stations at random river sites (median of 200), range x0.5",2,76.6
+B,all people,"seismic stations at random river sites (median of 200), range x0.5",3,81.2
+B,all people,"seismic stations in the valley, 3 min, range x0.5",1,70.1
+B,all people,"seismic stations in the valley, 3 min, range x0.5",2,83.0
+B,all people,"seismic stations in the valley, 3 min, range x0.5",3,90.1
+B,all people,"seismic stations in the valley, 3 min, range x0.5",5,93.6
+B,all people,"seismic stations, Nepal side only, range x1",1,76.4
+B,all people,"seismic stations, Nepal side only, range x1",2,90.8
+B,all people,"seismic stations, Nepal side only, range x1",3,93.5
+B,all people,"seismic stations at random river sites (median of 200), range x1",1,75.6
+B,all people,"seismic stations at random river sites (median of 200), range x1",2,89.7
+B,all people,"seismic stations at random river sites (median of 200), range x1",3,92.6
+B,all people,"seismic stations in the valley, 3 min, range x1",1,76.4
+B,all people,"seismic stations in the valley, 3 min, range x1",2,95.7
+B,all people,"seismic stations in the valley, 3 min, range x1",3,98.1
+B,all people,"seismic stations in the valley, 3 min, range x1",5,98.9
+B,all people,"seismic stations in the valley, 3 min, range x2",1,81.6
+B,all people,"seismic stations in the valley, 3 min, range x2",2,98.9
+B,all people,"seismic stations in the valley, 3 min, range x2",3,99.5
+B,all people,"seismic stations in the valley, 3 min, range x2",5,99.6
+B,all people,"stream posts, chosen",1,72.9
+B,all people,"stream posts, chosen",2,86.6
+B,all people,"stream posts, chosen",3,89.9
+B,all people,"stream posts, chosen",5,94.9
+B,all people,"stream posts, chosen",10,97.2
+B,near people (60 min),"existing distant stations, range x1",3,56.4
+B,near people (60 min),"existing distant stations, range x2",3,68.9
+B,near people (60 min),"existing distant stations, range x4",3,78.2
+B,near people (60 min),"seismic stations, Nepal side only, range x0.5",1,73.9
+B,near people (60 min),"seismic stations, Nepal side only, range x0.5",2,81.8
+B,near people (60 min),"seismic stations, Nepal side only, range x0.5",3,84.3
+B,near people (60 min),"seismic stations at random river sites (median of 200), range x0.5",1,64.6
+B,near people (60 min),"seismic stations at random river sites (median of 200), range x0.5",2,74.4
+B,near people (60 min),"seismic stations at random river sites (median of 200), range x0.5",3,78.1
+B,near people (60 min),"seismic stations in the valley, 3 min, range x0.5",1,73.9
+B,near people (60 min),"seismic stations in the valley, 3 min, range x0.5",2,81.8
+B,near people (60 min),"seismic stations in the valley, 3 min, range x0.5",3,85.5
+B,near people (60 min),"seismic stations in the valley, 3 min, range x0.5",5,89.4
+B,near people (60 min),"seismic stations, Nepal side only, range x1",1,80.2
+B,near people (60 min),"seismic stations, Nepal side only, range x1",2,87.7
+B,near people (60 min),"seismic stations, Nepal side only, range x1",3,89.2
+B,near people (60 min),"seismic stations at random river sites (median of 200), range x1",1,74.6
+B,near people (60 min),"seismic stations at random river sites (median of 200), range x1",2,84.9
+B,near people (60 min),"seismic stations at random river sites (median of 200), range x1",3,87.3
+B,near people (60 min),"seismic stations in the valley, 3 min, range x1",1,77.2
+B,near people (60 min),"seismic stations in the valley, 3 min, range x1",2,89.3
+B,near people (60 min),"seismic stations in the valley, 3 min, range x1",3,91.3
+B,near people (60 min),"seismic stations in the valley, 3 min, range x1",5,92.0
+B,near people (60 min),"seismic stations in the valley, 3 min, range x2",1,87.7
+B,near people (60 min),"seismic stations in the valley, 3 min, range x2",2,92.3
+B,near people (60 min),"seismic stations in the valley, 3 min, range x2",3,92.4
+B,near people (60 min),"seismic stations in the valley, 3 min, range x2",5,92.4
+B,near people (60 min),"stream posts, chosen",1,24.4
+B,near people (60 min),"stream posts, chosen",2,34.2
+B,near people (60 min),"stream posts, chosen",3,44.3
+B,near people (60 min),"stream posts, chosen",5,54.7
+B,near people (60 min),"stream posts, chosen",10,68.4

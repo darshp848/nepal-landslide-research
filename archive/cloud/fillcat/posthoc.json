@@ -1,0 +1,97 @@
+{
+ "same look 085A": [
+  225,
+  161,
+  0.0138
+ ],
+ "same look 012A": [
+  56,
+  47,
+  0.0378
+ ],
+ "same look 019D": [
+  166,
+  115,
+  0.0392
+ ],
+ "same look 121D": [
+  142,
+  127,
+  0.0308
+ ],
+ "flagged p1 in a look where downslope is towards": [
+  34,
+  23
+ ],
+ "repeat not on rock glacier": {
+  "flagged_first": 277,
+  "flagged_again": 198,
+  "share": 0.715,
+  "matched_share": 0.0801,
+  "ratio": 8.9
+ },
+ "repeat no glacier at all": {
+  "flagged_first": 204,
+  "flagged_again": 143,
+  "share": 0.701,
+  "matched_share": 0.0794,
+  "ratio": 8.8
+ },
+ "towards": {
+  "km2": 357,
+  "down_px": 407,
+  "up_px": 0,
+  "down_clusters": 60,
+  "share": 0.012377592603856213
+ },
+ "away": {
+  "km2": 6570,
+  "down": 0.021363547619599136,
+  "up": 0.0003441463680976317
+ },
+ "opposite sense, other direction": {
+  "units": 72,
+  "downslope": 62,
+  "uphill": 4,
+  "zero": 6
+ },
+ "change calibrated": {
+  "hi": 1.21,
+  "lo": -1.21,
+  "n": 461,
+  "faster": 18,
+  "slower": 39,
+  "luck": 10.5,
+  "median_change": -0.26,
+  "median_sigma": 1.12,
+  "v1": 4.629370769420466,
+  "v2": 4.397934677193117
+ },
+ "planted": {
+  "3": {
+   "0.1": 0.15,
+   "0.5": 0.5,
+   "1.0": 0.61
+  },
+  "5": {
+   "0.1": 0.39,
+   "0.5": 0.84,
+   "1.0": 0.92
+  },
+  "10": {
+   "0.1": 0.77,
+   "0.5": 0.99,
+   "1.0": 1.0
+  },
+  "20": {
+   "0.1": 0.89,
+   "0.5": 1.0,
+   "1.0": 1.0
+  },
+  "50": {
+   "0.1": 0.5,
+   "0.5": 0.86,
+   "1.0": 0.93
+  }
+ }
+}

@@ -1,0 +1,730 @@
+name,region,date,source,reason
+Balikabok 2026 (would be long),Philippines,2026-08-30,10.5281/zenodo.22803826,no published source point good to 1 arc minute: two gazetteers put the summit 5 km apart
+Huascaran 1962 (would be long),Andes,1962-01-10,10.1016/j.enggeo.2009.06.020,"start point, width and size were already measured in the first run, so not unseen; distance rests on press"
+Kolka 1902,Caucasus,1902-07,10.5194/nhess-5-173-2005,"same start as the first-run case Kolka 2002, width already seen; ice rather than rock"
+Barun / Langmale 2017,Himalaya,2017-04-20,literature search,no published volume of the rock fall
+"Baisari, Kali Gandaki 2015",Himalaya,2015-05-24,literature search,about 0.3 million m3: too small; broke after 15 h
+El Altar 2000,Andes,2000-10,literature search,0.36 million m3: too small
+Lake 513 / Hualcan 2010,Andes,2010-04-11,literature search,under 0.5 million m3
+Dharbang 1988,Himalaya,1988,10.5281/zenodo.25033689,dam broke within hours; no distance of the flood seen: cannot tell
+Sunkoshi 1984,Himalaya,1984-08-16,10.5281/zenodo.25033689,"no point, no distance"
+"Labubesi, Budhi Gandaki 1968",Himalaya,1968-08,literature search,dam held over a day; no distance seen
+"Totsugawa dams 1889 (Shiono, Ui, Hayashi, Kubotani, others)",Japan,1889-08-20,Tabata 2001 table,broke within hours to days; no flood distance for a single dam: cannot tell
+"Ohata, Nishi River 1889",Japan,1889-08-20,10.3133/ofr91239,"dam still stands, but the only point in hand belongs to another dam of the same village"
+"Makio, Aizu River 1889",Japan,1889-08-20,10.5281/zenodo.25033689,dams broke within hours; no distance seen: cannot tell
+Nonoo 2005,Japan,2005-09-06,10.5281/zenodo.25033689,dam broke after 0.2 day; no distance seen: cannot tell
+Papandayan 2002,Indonesia,2002-11,literature search,no volume or distance seen
+Aobamba 1998,Andes,1998-02-27,literature search,"loose glacial ground, not shown to be a rock collapse"
+Sacsara / Santa Teresa 1998,Andes,1998-01-13,literature search,"loose glacial ground, not shown to be a rock collapse"
+Jinwuco 2020,SE Tibet,2020-06-25,literature search,"moraine slope, not rock"
+South Lhonak 2023,Himalaya,2023-10-03,literature search,"frozen moraine, not rock"
+Suku River 2018,Papua New Guinea,2018-02,literature search,dam held about 3 days; distance not seen
+"Santa Cruz, Argentina 2005",Andes,2005-01,literature search,size and source not seen
+Bairaman main dam 1985,Papua New Guinea,1985-05-11,10.1144/gsl.qjeg.1989.022.04.02,"rock, 39 km debris flow, but the dam held 16 months: wide count only; no source point"
+Hattian Bala 2005,Himalaya,2005-10-08,10.1007/s10346-011-0280-x,dam broke years later; no source point in hand
+Mount Adams (NZ) 1999,New Zealand,1999-10-06,10.1007/s10346-010-0222-z,dam broke after 6 days; distance not seen
+Mayunmarca 1974,Andes,1974-04-25,10.3133/ofr91239,dam broke after 42 days: wide count only; source point not in hand
+La Josefina 1993,Andes,1993-03-29,10.5281/zenodo.25033689,dam broke after 33 days: wide count only; only a dam point
+Tsatichhu 2003,Himalaya,2003-09-10,10.1007/s10346-005-0032-x,"rock, flood over 35 km, but the dam held 10 months: wide count only; no point"
+Kaiapit 1988,Papua New Guinea,1988-09,literature search,dams broke within months; distance not seen
+Devastation Creek 1931,W Canada,1931-10,10.5194/nhess-12-1277-2012,debris flow of 3 million m3; distance not seen
+Devastation Creek 1947,W Canada,1947,10.5194/nhess-12-1277-2012,no statement seen of where it stopped
+Devastation Glacier 1975,W Canada,1975-07-22,10.5194/nhess-12-1277-2012,no statement seen of where it stopped in a source I could open
+Capricorn Creek 1998,W Canada,1998-07-29,10.1139/e00-042,debris flow that dammed Meager Creek; what became of the dam not seen
+Mombacho 1570,Central America,1570,USGS OFR 01-455,no volume
+Donghekou 2008,SE Tibet-Hengduan,2008-05-12,10.5194/nhess-14-1195-2014,"stopped after 2.45 km, but its dam broke after 10 days; distance of that flood not seen: cannot tell"
+Jiufengershan 1999,Taiwan,1999-09-21,10.1016/j.geomorph.2005.02.004,dammed two streams; what became of them not seen
+Jiweishan 2009,China,2009-06-05,10.5194/nhess-13-2851-2013,"stopped after 2.2 km, but no published source point good to 1 arc minute"
+Guanling 2010,China,2010-06-28,10.3389/feart.2020.543937,"stopped after 1.5 km, but no published source point good to 1 arc minute"
+Nayong 2017,China,2017-08-28,10.3389/feart.2020.543937,"stopped after 0.8 km, but no published source point good to 1 arc minute"
+Touzhaigou 1991,China,1991-09-23,10.5281/zenodo.25033689,no statement seen of where it stopped
+Khait 1949,Tajikistan,1949-07-10,10.1016/j.enggeo.2009.08.007,"point of the buried town only, not of the source"
+Devdorak 2014,Caucasus,2014-05-17,10.15201/hungeobull.68.1.2,"ended 10.2 km out at the Terek, but only the glacier has a point, not the source"
+Laguna Safuna Alta 2002,Andes,2002-04-22,10.1002/esp.1198,"only the lake has a point, not the source"
+Yate 1965,Andes,1965-02-19,literature search,no source seen that gives the run
+Grijalva 2007,Mexico,2007-11-04,10.18268/bsgm2011v63n1a2,channel dug through the dam; no published source point good to 1 arc minute
+Aratozawa 2008,Japan,2008-06-14,10.1007/s10346-010-0226-8,no published source point good to 1 arc minute
+"Kii slides 2011 (Akatani, Nagatono, Shimizu, Kitamata)",Japan,2011-09-04,10.5194/esurf-7-439-2019,no published source point good to 1 arc minute in the text
+Nishiyoshino 1982,Japan,1982-08-04,10.3133/ofr91239,no published source point good to 1 arc minute
+Mahavel 1965,Reunion,1965-05-06,10.1029/2022jf006944,no published source point good to 1 arc minute
+Wayanad 2024,India,2024-07-30,literature search,mostly soil; bodies were carried far down the Chaliyar: cannot tell
+Bureya 2018,Russia,2018-12-11,10.21046/2070-7401-2019-16-2-273-277,fell straight into a reservoir; no published source point good to 1 arc minute
+Askja 2014,Iceland,2014-07-21,10.1038/s41467-022-28296-7,ended in a lake without an outlet; no published source point good to 1 arc minute
+Morsarjokull 2007,Iceland,2007-03-20,literature search,point of the glacier only
+Hitardalur 2018,Iceland,2018-07-07,10.3390/app10175848,no published source point good to 1 arc minute for the source
+Etache 2020,Alps,2020-06-18,10.1002/esp.5881,under 0.5 million m3 or size not seen
+Crammont 2008,Alps,2008-12-24,10.1007/978-3-642-31337-0_52,stopped after 3 km; size not seen
+Elm 1881,Alps,1881-09-11,literature search,no published source point good to 1 arc minute
+Derborence 1749,Alps,1749-07-23,10.3133/ofr91239,lake still exists; only the lake has a point
+Antrona 1642,Alps,1642-07-27,10.3133/ofr91239,dam did not fail; only the lake has a point
+"Slide Lake, Otatso Creek 1910",W USA,1910,10.3133/ofr91239,lakes still exist; only the lake has a point
+Tsar Mountain 2001,W Canada,2001,10.1002/esp.2037,stopped after 2.2 km; two gazetteers put the mountain 7 km apart
+Tahoma Glacier 1910-27,W USA,1919,USGS SIR 2007-5276,no published source point good to 1 arc minute
+"Avalanche Gorge, Mount Baker 1890-91",W USA,1891,10.3133/pp1630,no published source point good to 1 arc minute
+Carbon Glacier 1916,W USA,1916,10.3133/pp1630,end given only as more than 6 km: cannot tell
+Matakitaki 1929,New Zealand,1929-06-17,10.3389/feart.2020.543937,no published source point good to 1 arc minute
+Falling Mountain 1929,New Zealand,1929-03-09,literature search,no statement seen of where it stopped in a source I could open
+Mount Spurr 2019,Alaska,2019-07-15,10.5281/zenodo.19477908,no statement seen of where it stopped
+"Iliamna 1994, 2003",Alaska,2003-07-25,10.5281/zenodo.19477908,"mostly ice, or not known whether rock failed"
+North Nahanni 1985,W Canada,1985-10-05,10.1016/j.enggeo.2018.10.015,no statement seen of where it stopped (paper not open)
+Todagin Creek 2006,W Canada,2006-10-03,10.1007/s10346-011-0273-9,no statement seen of where it stopped (paper not open)
+Mount Cayley 1984,W Canada,1984-06,10.1139/t92-069,no published source point good to 1 arc minute
+Sutherland 2005,W Canada,2005,10.3389/feart.2020.543937,no published source point good to 1 arc minute
+Nomash 1999,W Canada,1999-04-26,10.3389/feart.2020.543937,rock source about 0.3 million m3: too small
+"Frobisher I and II, Tweedsmuir, Jarvis, Towagh",W Canada,various,10.1016/j.enggeo.2005.06.028,run length missing in the copy of the table I could read
+"Mitchell list: prehistoric cases (Cheam, Flims, Round Top)",various,prehistoric,10.3389/feart.2020.543937,not in the historical record
+"Mitchell list: Eagle Pass, Preonzo, Su Village",various,various,10.3389/feart.2020.543937,under 0.5 million m3
+"Mitchell list: Meager 2010, Joffre 2019 (2), Xinmo, Bondo, Santa Lucia, Baige (2), West Salt Creek",various,various,10.3389/feart.2020.543937,already in the first run
+Kharismalatri list (188 landslides),various,various,supplement of the paper,list not seen: publisher answered 503 twice
+"Alpine rock slope failures, a century (Zurich)",Alps,various,10.5167/uzh-435616,list not seen: server closed the connection
+Langtang Lirung 2026; Chamar 2026,Himalaya,2026,TASK.md,kept out of the count by the task; reported last
+dam row 1: Antrona,IT,1642.7.27,10.5281/zenodo.25033689,no point in the list
+dam row 2: Cedar Creek,US,1988.11.19-25,10.5281/zenodo.25033689,no point in the list
+dam row 5: ChiottiSant'Anna,IT,1966.04.,10.5281/zenodo.25033689,no point in the list
+dam row 7: Comineto,IT,1980,10.5281/zenodo.25033689,"dam failed or was cut after ""Several months"" (days unless said); flood distance not given: cannot tell"
+dam row 18: Jackson Creek Lake,US,1980.5.18,10.5281/zenodo.25033689,no point in the list
+dam row 19: Kitakami River,JP,2008.6.14,10.5281/zenodo.25033689,no point in the list
+dam row 20: Kitakami River,JP,2008.6.14,10.5281/zenodo.25033689,no point in the list
+dam row 21: Kitakami River,JP,2008.6.14,10.5281/zenodo.25033689,no point in the list
+dam row 22: Kitakami River,JP,2008.6.14,10.5281/zenodo.25033689,no point in the list
+dam row 23: Koshibu River,JP,1961.6.29,10.5281/zenodo.25033689,no point in the list
+dam row 34: PratoCasarile,IT,1953?,10.5281/zenodo.25033689,dam failed or was cut; when and how far the flood ran is not given: cannot tell
+dam row 41: Shinano River,JP,2004.10.23,10.5281/zenodo.25033689,no point in the list
+dam row 44: Sunkoshi River,NP,1984.8.16,10.5281/zenodo.25033689,no point in the list
+dam row 48: Tenryu River,JP,1953.7.17,10.5281/zenodo.25033689,no point in the list
+dam row 53: Vajont,IT,1963.10.09,10.5281/zenodo.25033689,no point in the list
+dam row 58: Yamatogawa. Moth,JP,1931-1933,10.5281/zenodo.25033689,no point in the list
+dam row 63: Camorone,IT,2002.11.27,10.5281/zenodo.25033689,no point in the list
+dam row 65: Casteldell'Alpi,IT,1951.02,10.5281/zenodo.25033689,no point in the list
+dam row 66: Corniolo,IT,2010.03.18,10.5281/zenodo.25033689,no point in the list
+dam row 69: Himekawa,JP,1939.4.21,10.5281/zenodo.25033689,no point in the list
+dam row 70: Val Pola,IT,1987.07.28,10.5281/zenodo.25033689,no point in the list
+dam row 77: Tensho earthquake (Mt. Kaerikumo),JP,1586.1.18,10.5281/zenodo.25033689,"dam failed or was cut after ""19.68"" (days unless said); flood distance not given: cannot tell"
+"dam row 79: Totsukawa River, Shigesato New Lake",JP,1889.8.19,10.5281/zenodo.25033689,"dam failed or was cut after ""8.9"" (days unless said); flood distance not given: cannot tell"
+"dam row 80: Totsukawa River, Nohirose New Lake",JP,1889.8.19,10.5281/zenodo.25033689,dam failed or was cut; when and how far the flood ran is not given: cannot tell
+"dam row 82: Totsukawa River, Nishi-no-Onji New Lake",JP,1889.8.19,10.5281/zenodo.25033689,"dam failed or was cut after ""8.9"" (days unless said); flood distance not given: cannot tell"
+"dam row 86: Totsukawa River, Kubotani New Lake",JP,1889.8.19,10.5281/zenodo.25033689,"dam failed or was cut after ""8.9"" (days unless said); flood distance not given: cannot tell"
+"dam row 90: Mt. Yake, Taisho Pond",JP,1915.6.6,10.5281/zenodo.25033689,"dam did not fail, but the row does not show a rock collapse (volcanic mudflow, or in the first run already)"
+"dam row 91: Mt. Yake, Taisho Pond",JP,1926.7.23,10.5281/zenodo.25033689,"dam did not fail, but the row does not show a rock collapse (volcanic mudflow, or in the first run already)"
+dam row 92: Qishan River (Namasia District),CN,2009.8.8,10.5281/zenodo.25033689,no point in the list
+"dam row 96: After the Nobi earthquake, Koshiyamadani",JP,1965.9.13,10.5281/zenodo.25033689,dam failed or was cut; when and how far the flood ran is not given: cannot tell
+"dam row 97: Nadachi River, Odajima",JP,1751.5.21,10.5281/zenodo.25033689,dam failed or was cut; when and how far the flood ran is not given: cannot tell
+"dam row 99: Mt. Tateyama, Tombi landslide (Yukawa River, Dojo Pond)",JP,1858.4.9,10.5281/zenodo.25033689,"dam failed or was cut after ""59"" (days unless said); flood distance not given: cannot tell"
+"dam row 100: Hime River, Hiedayama landslide",JP,1911.8.8,10.5281/zenodo.25033689,"dam failed or was cut after ""8333"" (days unless said); flood distance not given: cannot tell"
+dam row 108: Zoumalinggou,CN,2010.8.13,10.5281/zenodo.25033689,"dam failed or was cut after ""Long time"" (days unless said); flood distance not given: cannot tell"
+dam row 113: Zhouqu,CN,1981.7,10.5281/zenodo.25033689,dam failed or was cut; when and how far the flood ran is not given: cannot tell
+dam row 114: Zhouqu,CN,1963.10.2,10.5281/zenodo.25033689,dam failed or was cut; when and how far the flood ran is not given: cannot tell
+dam row 115: Zhouqu,CN,1981.4.8,10.5281/zenodo.25033689,dam failed or was cut; when and how far the flood ran is not given: cannot tell
+dam row 119: Zhamulongba,CN,1900,10.5281/zenodo.25033689,"dam failed or was cut after ""1 minute"" (days unless said); flood distance not given: cannot tell"
+dam row 124: Yunyang,CN,1982.9,10.5281/zenodo.25033689,"dam failed or was cut after ""2 years"" (days unless said); flood distance not given: cannot tell"
+dam row 127: Yunling,CN,1979.8.15,10.5281/zenodo.25033689,dam failed or was cut; when and how far the flood ran is not given: cannot tell
+dam row 135: Yiwanshuigou,CN,2010.8.14,10.5281/zenodo.25033689,dam failed or was cut; when and how far the flood ran is not given: cannot tell
+dam row 155: Xiezigou,CN,2010.8,10.5281/zenodo.25033689,"dam failed or was cut after ""Long time"" (days unless said); flood distance not given: cannot tell"
+dam row 157: Xide,CN,1963.1,10.5281/zenodo.25033689,dam failed or was cut; when and how far the flood ran is not given: cannot tell
+dam row 159: Xichang,CN,1965.10.21,10.5281/zenodo.25033689,"dam failed or was cut after ""Long time"" (days unless said); flood distance not given: cannot tell"
+dam row 165: Wushan,CN,1991.6.17,10.5281/zenodo.25033689,dam failed or was cut; when and how far the flood ran is not given: cannot tell
+dam row 167: Wudu,CN,1987.5.22,10.5281/zenodo.25033689,no point in the list
+dam row 173: Wenjiagou,CN,2010.8.13,10.5281/zenodo.25033689,"dam failed or was cut after ""Brief"" (days unless said); flood distance not given: cannot tell"
+dam row 174: Wenjiagou,CN,2008.9.24,10.5281/zenodo.25033689,dam failed or was cut; when and how far the flood ran is not given: cannot tell
+dam row 191: Tsao-Ling Lake,CN,1941.12.17,10.5281/zenodo.25033689,"dam failed or was cut after ""3669"" (days unless said); flood distance not given: cannot tell"
+dam row 192: Tsao-Ling Lake,CN,1979.8.15,10.5281/zenodo.25033689,"dam failed or was cut after ""9"" (days unless said); flood distance not given: cannot tell"
+dam row 195: Tianshui,CN,1965.7.7,10.5281/zenodo.25033689,dam failed or was cut; when and how far the flood ran is not given: cannot tell
+dam row 196: Tianmogou,CN,2007.9.4,10.5281/zenodo.25033689,"dam failed or was cut after ""1 hour"" (days unless said); flood distance not given: cannot tell"
+dam row 200: Tianmogou,CN,2018.7.11,10.5281/zenodo.25033689,"dam failed or was cut after ""1"" (days unless said); flood distance not given: cannot tell"
+dam row 214: Tanchang County,CN,1976.7.25,10.5281/zenodo.25033689,dam failed or was cut; when and how far the flood ran is not given: cannot tell
+dam row 215: Tanchang County,CN,1982.7,10.5281/zenodo.25033689,dam failed or was cut; when and how far the flood ran is not given: cannot tell
+dam row 221: Taidong,CN,2006.7.16,10.5281/zenodo.25033689,dam failed or was cut; when and how far the flood ran is not given: cannot tell
+dam row 223: Taibei,CN,2009.8.8,10.5281/zenodo.25033689,"dam failed or was cut after ""Within 10 days"" (days unless said); flood distance not given: cannot tell"
+dam row 231: Silvelle,IT,1619.12.21,10.5281/zenodo.25033689,no point in the list
+dam row 232: Signatico,IT,1947,10.5281/zenodo.25033689,"dam failed or was cut after ""Several years"" (days unless said); flood distance not given: cannot tell"
+dam row 234: Sichuan,CN,1981.7.9,10.5281/zenodo.25033689,no point in the list
+dam row 250: Sedongpugou,CN,2018.10.17,10.5281/zenodo.25033689,"dam failed or was cut after ""3"" (days unless said); flood distance not given: cannot tell"
+dam row 255: Sedongpugou,CN,2018.10.29,10.5281/zenodo.25033689,"dam failed or was cut after ""Brief"" (days unless said); flood distance not given: cannot tell"
+dam row 256: Sanyanyugou,CN,2010.8.7,10.5281/zenodo.25033689,dam failed or was cut; when and how far the flood ran is not given: cannot tell
+dam row 270: Rio Brusago,IT,1882.9,10.5281/zenodo.25033689,"dam failed or was cut after ""Several hours"" (days unless said); flood distance not given: cannot tell"
+dam row 281: Qingchuan,CN,2008.5.12,10.5281/zenodo.25033689,"dam failed or was cut after ""Within 10 days"" (days unless said); flood distance not given: cannot tell"
+dam row 289: Qiaojia,CN,1965.11.20,10.5281/zenodo.25033689,"dam failed or was cut after ""8 months"" (days unless said); flood distance not given: cannot tell"
+dam row 290: Qainyang,CN,1988.11.3,10.5281/zenodo.25033689,dam failed or was cut; when and how far the flood ran is not given: cannot tell
+dam row 291: Pubugou,CN,2010,10.5281/zenodo.25033689,"dam failed or was cut after ""1"" (days unless said); flood distance not given: cannot tell"
+dam row 299: Pingdong,CN,2009.8.8,10.5281/zenodo.25033689,"dam failed or was cut after ""Within 10 days"" (days unless said); flood distance not given: cannot tell"
+dam row 302: Pengzhou,CN,1990.9.29,10.5281/zenodo.25033689,"dam failed or was cut after ""Long time"" (days unless said); flood distance not given: cannot tell"
+dam row 308: Panzhou,CN,1983.8.3,10.5281/zenodo.25033689,"dam failed or was cut after ""Long time"" (days unless said); flood distance not given: cannot tell"
+dam row 318: Niumiangou,CN,2010.8,10.5281/zenodo.25033689,dam failed or was cut; when and how far the flood ran is not given: cannot tell
+dam row 324: Nantou,CN,1999.9.21,10.5281/zenodo.25033689,dam failed or was cut; when and how far the flood ran is not given: cannot tell
+dam row 341: Moscardo,IT,1829,10.5281/zenodo.25033689,"dam failed or was cut after ""Several years"" (days unless said); flood distance not given: cannot tell"
+dam row 353: Mianxian,CN,1981.9.12,10.5281/zenodo.25033689,dam failed or was cut; when and how far the flood ran is not given: cannot tell
+dam row 354: Meager Creek,CA,1998.7.29,10.5281/zenodo.25033689,"dam failed or was cut after ""400"" (days unless said); flood distance not given: cannot tell"
+dam row 357: Mayangdiangou,CN,2010.8.14,10.5281/zenodo.25033689,dam failed or was cut; when and how far the flood ran is not given: cannot tell
+dam row 362: Mantaro River,PE,1974.4.25,10.5281/zenodo.25033689,"dam failed or was cut after ""42"" (days unless said); flood distance not given: cannot tell"
+dam row 384: Lijiang,CN,1966,10.5281/zenodo.25033689,dam failed or was cut; when and how far the flood ran is not given: cannot tell
+dam row 391: LagoCostantino,IT,1972.12.31,10.5281/zenodo.25033689,"dam failed or was cut after ""Several years"" (days unless said); flood distance not given: cannot tell"
+dam row 393: Kushuigou,CN,2010.8.13,10.5281/zenodo.25033689,"dam failed or was cut after ""Short time"" (days unless said); flood distance not given: cannot tell"
+dam row 399: Jinsha river,CN,1935.11.29,10.5281/zenodo.25033689,"dam failed or was cut after ""3"" (days unless said); flood distance not given: cannot tell"
+dam row 413: jiala(yaluzangbujiang),CN,2018.10,10.5281/zenodo.25033689,no point in the list
+dam row 414: jiala#2(yaluzangbujiang),CN,2018.10,10.5281/zenodo.25033689,no point in the list
+dam row 421: Isarco River,IT,1921.8.9,10.5281/zenodo.25033689,"dam failed or was cut after ""10"" (days unless said); flood distance not given: cannot tell"
+dam row 424: Heixiluogou,CN,2020.8.31,10.5281/zenodo.25033689,"dam failed or was cut after ""30 minutes"" (days unless said); flood distance not given: cannot tell"
+dam row 430: Huidong,CN,1935.11.25,10.5281/zenodo.25033689,"dam failed or was cut after ""3"" (days unless said); flood distance not given: cannot tell"
+dam row 437: Hualian,CN,2009.8.8,10.5281/zenodo.25033689,dam failed or was cut; when and how far the flood ran is not given: cannot tell
+dam row 446: Hime River,JP,1971.7.16,10.5281/zenodo.25033689,"dam failed or was cut after ""4"" (days unless said); flood distance not given: cannot tell"
+dam row 447: Hime River,JP,1911.8.9,10.5281/zenodo.25033689,"dam failed or was cut after ""4"" (days unless said); flood distance not given: cannot tell"
+dam row 466: guxianggou,CN,1953.9.29,10.5281/zenodo.25033689,dam failed or was cut; when and how far the flood ran is not given: cannot tell
+dam row 491: Gaoxiong,CN,2009.8.8,10.5281/zenodo.25033689,"dam failed or was cut after ""Within 10 days"" (days unless said); flood distance not given: cannot tell"
+dam row 516: Flag Mountain Pass (Naka Natsugu),CN,2009.8.8,10.5281/zenodo.25033689,dam failed or was cut; when and how far the flood ran is not given: cannot tell
+dam row 533: Dharbang,NP,1988,10.5281/zenodo.25033689,"dam failed or was cut after ""0.25"" (days unless said); flood distance not given: cannot tell"
+dam row 559: Contr. Rocca Fisauli,IT,1954.1.28,10.5281/zenodo.25033689,dam failed or was cut; when and how far the flood ran is not given: cannot tell
+dam row 577: Chamoli,IN,2021.2.7,10.5281/zenodo.25033689,dam failed or was cut; when and how far the flood ran is not given: cannot tell
+dam row 598: Benedello,IT,1979.2.21,10.5281/zenodo.25033689,"dam failed or was cut after ""Several days"" (days unless said); flood distance not given: cannot tell"
+dam row 607: Batang,CN,1870.4.11,10.5281/zenodo.25033689,"dam failed or was cut after ""Long time"" (days unless said); flood distance not given: cannot tell"
+dam row 614: Banan,CN,1998.8.10,10.5281/zenodo.25033689,dam failed or was cut; when and how far the flood ran is not given: cannot tell
+dam row 621: Bailong River,CN,1976.7.25,10.5281/zenodo.25033689,dam failed or was cut; when and how far the flood ran is not given: cannot tell
+dam row 624: Baige#2(Jinsha River),CN,2018.11.3,10.5281/zenodo.25033689,"dam failed or was cut after ""10"" (days unless said); flood distance not given: cannot tell"
+dam row 626: Azusa River,JP,1915.6.6,10.5281/zenodo.25033689,"dam did not fail, but the row does not show a rock collapse (volcanic mudflow, or in the first run already)"
+dam row 627: Azusa River,JP,1926.7.23,10.5281/zenodo.25033689,"dam did not fail, but the row does not show a rock collapse (volcanic mudflow, or in the first run already)"
+dam row 636: Donghekou,CN,2008.5.12,10.5281/zenodo.25033689,no point in the list
+dam row 638: Hongshihe,CN,2008.5.12,10.5281/zenodo.25033689,no point in the list
+dam row 642: Pisque,EC,1990.1.2,10.5281/zenodo.25033689,no point in the list
+dam row 650: Kaminirau River,JP,1788.7.26,10.5281/zenodo.25033689,no point in the list
+dam row 651: Pilsque River,EC,1990.1.2,10.5281/zenodo.25033689,no point in the list
+dam row 652: Wyoming,US,1925.6.23,10.5281/zenodo.25033689,no point in the list
+dam row 655: Adda river,IT,1987.7.28,10.5281/zenodo.25033689,no point in the list
+dam row 656: After the Nobi earthquake. Sasayama Shiratani,JP,1965.9.13,10.5281/zenodo.25033689,no point in the list
+"dam row 665: Arida River, Kingoji",JP,1953.7.20,10.5281/zenodo.25033689,no point in the list
+dam row 670: Atogawa Nonoo,JP,2005.9.6,10.5281/zenodo.25033689,"dam failed or was cut after ""0.2"" (days unless said); flood distance not given: cannot tell"
+dam row 671: Baige 1,CN,2018.10.11,10.5281/zenodo.25033689,"dam failed or was cut after ""25"" (days unless said); flood distance not given: cannot tell"
+dam row 672: Baige 2,CN,2018.11.03,10.5281/zenodo.25033689,"dam failed or was cut after ""10"" (days unless said); flood distance not given: cannot tell"
+dam row 673: Baige#1(Jinsha River),CN,2018.10.10,10.5281/zenodo.25033689,"dam failed or was cut after ""2.5"" (days unless said); flood distance not given: cannot tell"
+dam row 677: Bairaman River,PG,1985.5.11,10.5281/zenodo.25033689,no point in the list
+dam row 680: Banjo River (bansaku river. Okarino),JP,1943.9.19-20,10.5281/zenodo.25033689,no point in the list
+dam row 684: Benedello,IT,1979.2.21,10.5281/zenodo.25033689,dam failed or was cut; when and how far the flood ran is not given: cannot tell
+dam row 685: Birehi Ganga River,IN,1893.9.22,10.5281/zenodo.25033689,no point in the list
+dam row 690: Boesimo Creek,IT,1690.4.11,10.5281/zenodo.25033689,dam failed or was cut; when and how far the flood ran is not given: cannot tell
+dam row 699: Buonamico River,IT,1973.1,10.5281/zenodo.25033689,no point in the list
+dam row 701: Cache Creek,US,1906.5.1,10.5281/zenodo.25033689,no point in the list
+dam row 703: Campigno Creek,IT,1899,10.5281/zenodo.25033689,no point in the list
+dam row 705: Camporella,IT,1792,10.5281/zenodo.25033689,dam failed or was cut; when and how far the flood ran is not given: cannot tell
+dam row 714: Cerredolo,IT,1960.04.23,10.5281/zenodo.25033689,dam failed or was cut; when and how far the flood ran is not given: cannot tell
+dam row 723: Clearwater Creek,PG,1935.9.20,10.5281/zenodo.25033689,no point in the list
+dam row 725: Contr. Bellicci I,IT,1693.1.11,10.5281/zenodo.25033689,dam failed or was cut; when and how far the flood ran is not given: cannot tell
+dam row 752: Dadu River,CN,1786.8.16,10.5281/zenodo.25033689,no point in the list
+dam row 758: Diexi(Dahaizi),CN,1933.8.25,10.5281/zenodo.25033689,"dam failed or was cut after ""45"" (days unless said); flood distance not given: cannot tell"
+dam row 760: Diexi(Xiaohaizi),CN,1933.8.25,10.5281/zenodo.25033689,"dam failed or was cut after ""Long time"" (days unless said); flood distance not given: cannot tell"
+dam row 761: Diexi(xiaoqiao),CN,1933.8.25,10.5281/zenodo.25033689,"dam failed or was cut after ""45"" (days unless said); flood distance not given: cannot tell"
+dam row 765: Draga,IT,2010.2.15,10.5281/zenodo.25033689,dam failed or was cut; when and how far the flood ran is not given: cannot tell
+dam row 780: Gamberara,IT,1899.4.15,10.5281/zenodo.25033689,"dam failed or was cut after ""Several years"" (days unless said); flood distance not given: cannot tell"
+dam row 781: Ganhaizi,CN,1920,10.5281/zenodo.25033689,no point in the list
+dam row 792: Guantan,CN,2008.5,10.5281/zenodo.25033689,dam failed or was cut; when and how far the flood ran is not given: cannot tell
+dam row 795: Halden Creek,CA,1996,10.5281/zenodo.25033689,no point in the list
+dam row 799: Higashi Takezawa,JP,2004.10.23,10.5281/zenodo.25033689,dam failed or was cut; when and how far the flood ran is not given: cannot tell
+dam row 803: Hongshihe,CN,2008.5,10.5281/zenodo.25033689,"dam failed or was cut after ""10"" (days unless said); flood distance not given: cannot tell"
+dam row 804: Hongshiyan,CN,2014.8.3,10.5281/zenodo.25033689,"dam failed or was cut after ""9"" (days unless said); flood distance not given: cannot tell"
+dam row 805: Hsiaolin village,CN,2009.8,10.5281/zenodo.25033689,"dam failed or was cut after ""0.04"" (days unless said); flood distance not given: cannot tell"
+dam row 806: Hunza River,PK,2010.1.4,10.5281/zenodo.25033689,"dam did not fail, but the row does not show a rock collapse (volcanic mudflow, or in the first run already)"
+dam row 807: Hunza River,PK,1858,10.5281/zenodo.25033689,"dam failed or was cut after ""180"" (days unless said); flood distance not given: cannot tell"
+dam row 810: Imanishi River,JP,1889.8.20,10.5281/zenodo.25033689,no point in the list
+dam row 811: Imanishi River,JP,1889.8.20,10.5281/zenodo.25033689,no point in the list
+dam row 812: Indus River,PK,1840.12,10.5281/zenodo.25033689,"dam failed or was cut after ""150"" (days unless said); flood distance not given: cannot tell"
+dam row 816: Jhelum River,PK,2005.10.8,10.5281/zenodo.25033689,no point in the list
+dam row 819: Jiguanling,CN,1994.4.30,10.5281/zenodo.25033689,"dam failed or was cut after ""Long time"" (days unless said); flood distance not given: cannot tell"
+dam row 820: Jipazi,CN,1982.7.18,10.5281/zenodo.25033689,no point in the list
+dam row 822: Kaifu River,JP,1892.7.25,10.5281/zenodo.25033689,no point in the list
+dam row 829: Kashiwa River,JP,1889.8.20,10.5281/zenodo.25033689,no point in the list
+dam row 830: Kawarabitsu River,JP,1889.8.21,10.5281/zenodo.25033689,no point in the list
+dam row 831: Kitakami River,JP,2008.6.14,10.5281/zenodo.25033689,no point in the list
+dam row 833: Kolob Creek,US,1990.5,10.5281/zenodo.25033689,no point in the list
+dam row 835: Kuzhuba,CN,2008.5,10.5281/zenodo.25033689,dam failed or was cut; when and how far the flood ran is not given: cannot tell
+dam row 836: La Josefina,EC,1993.3.29,10.5281/zenodo.25033689,"dam failed or was cut after ""33"" (days unless said); flood distance not given: cannot tell"
+dam row 855: Lizzano,IT,1814.1.31,10.5281/zenodo.25033689,"dam failed or was cut after ""Several months"" (days unless said); flood distance not given: cannot tell"
+dam row 858: Luquan,CN,1965.11.22,10.5281/zenodo.25033689,"dam failed or was cut after ""240"" (days unless said); flood distance not given: cannot tell"
+dam row 861: Ma River,JP,1858.2.26,10.5281/zenodo.25033689,no point in the list
+dam row 868: Macaotan upstream,CN,2008.5,10.5281/zenodo.25033689,dam failed or was cut; when and how far the flood ran is not given: cannot tell
+dam row 871: Mantaro River,PE,1945.8.16,10.5281/zenodo.25033689,"dam failed or was cut after ""73"" (days unless said); flood distance not given: cannot tell"
+dam row 873: Mantaro River,PE,1974.4.25,10.5281/zenodo.25033689,"dam failed or was cut after ""42"" (days unless said); flood distance not given: cannot tell"
+dam row 879: Matsu River,JP,1891.6,10.5281/zenodo.25033689,no point in the list
+dam row 888: Mogami River,JP,1993.6.15,10.5281/zenodo.25033689,no point in the list
+dam row 896: Mt Adams,NZ,1999.10.6,10.5281/zenodo.25033689,no point in the list
+dam row 898: Murgab River; Lake Sarez,USSR,1911.2.18,10.5281/zenodo.25033689,no point in the list
+dam row 902: Nakatsu River,JP,1683,10.5281/zenodo.25033689,no point in the list
+dam row 904: Nanba,CN,2008.5,10.5281/zenodo.25033689,dam failed or was cut; when and how far the flood ran is not given: cannot tell
+dam row 912: Nishi River,JP,1889.8.20,10.5281/zenodo.25033689,no point in the list
+dam row 913: Nishi River,JP,1889.8,10.5281/zenodo.25033689,no point in the list
+dam row 914: Nishi River,JP,1889.8,10.5281/zenodo.25033689,no point in the list
+dam row 921: Oi River,JP,1889.8.20,10.5281/zenodo.25033689,no point in the list
+dam row 922: Ojika River,JP,1683.9.1,10.5281/zenodo.25033689,no point in the list
+dam row 925: Otaki River,JP,1984.9.14,10.5281/zenodo.25033689,no point in the list
+dam row 926: Ovesca Torrent,IT,1642.7.27,10.5281/zenodo.25033689,no point in the list
+dam row 938: Poerua River,NZ,1999.10.6,10.5281/zenodo.25033689,"dam failed or was cut after ""6"" (days unless said); flood distance not given: cannot tell"
+dam row 940: Ponui Stream,NZ,1976.10.24,10.5281/zenodo.25033689,no point in the list
+dam row 941: Popiglio (La Lima),IT,1933.12.15,10.5281/zenodo.25033689,dam failed or was cut; when and how far the flood ran is not given: cannot tell
+dam row 946: Ram Creek,NZ,1968.5.24,10.5281/zenodo.25033689,"dam failed or was cut after ""5475"" (days unless said); flood distance not given: cannot tell"
+dam row 952: Rio Amerillo,IT,1693.1.11,10.5281/zenodo.25033689,no point in the list
+dam row 954: Rio Paute,EC,1993,10.5281/zenodo.25033689,"dam failed or was cut after ""33"" (days unless said); flood distance not given: cannot tell"
+dam row 955: Rio Toro River,CR,1992.6.13,10.5281/zenodo.25033689,"dam failed or was cut after ""30"" (days unless said); flood distance not given: cannot tell"
+dam row 964: Sai River,JP,1847,10.5281/zenodo.25033689,no point in the list
+dam row 965: Sakauchi River,JP,1891.10.28,10.5281/zenodo.25033689,"dam failed or was cut after ""6"" (days unless said); flood distance not given: cannot tell"
+dam row 983: Shibangou,CN,2008.5,10.5281/zenodo.25033689,dam failed or was cut; when and how far the flood ran is not given: cannot tell
+dam row 984: Shijiapo,CN,1981.8.23,10.5281/zenodo.25033689,no point in the list
+dam row 987: Shiratani River,JP,1889.8.19,10.5281/zenodo.25033689,"dam failed or was cut after ""5"" (days unless said); flood distance not given: cannot tell"
+dam row 989: Shiratani River,JP,1788.8.27,10.5281/zenodo.25033689,no point in the list
+dam row 991: Sho River,JP,1586.1.18,10.5281/zenodo.25033689,"dam failed or was cut after ""20"" (days unless said); flood distance not given: cannot tell"
+dam row 1001: Sunjiayuanzi,CN,2008.5,10.5281/zenodo.25033689,dam failed or was cut; when and how far the flood ran is not given: cannot tell
+dam row 1002: Susobana River,JP,1847.3.24,10.5281/zenodo.25033689,no point in the list
+dam row 1003: Szohony Stream,HU,"1863,1910,1929",10.5281/zenodo.25033689,no point in the list
+dam row 1008: Tanggudong,CN,1967.6.8,10.5281/zenodo.25033689,"dam failed or was cut after ""6 hours"" (days unless said); flood distance not given: cannot tell"
+dam row 1009: Tangjiashan,CN,2008.5.12,10.5281/zenodo.25033689,"dam failed or was cut after ""29"" (days unless said); flood distance not given: cannot tell"
+dam row 1013: Terano landslide dam,JP,2004.10.23,10.5281/zenodo.25033689,dam failed or was cut; when and how far the flood ran is not given: cannot tell
+dam row 1022: Tortum River,TR,1700s,10.5281/zenodo.25033689,dam failed or was cut; when and how far the flood ran is not given: cannot tell
+dam row 1026: Totsu River,JP,1889.8.20,10.5281/zenodo.25033689,no point in the list
+dam row 1027: Totsu River,JP,1889.8.20,10.5281/zenodo.25033689,no point in the list
+dam row 1028: Totsu River,JP,1889.8.20,10.5281/zenodo.25033689,no point in the list
+dam row 1029: Totsu River,JP,1889.8.20,10.5281/zenodo.25033689,no point in the list
+dam row 1032: Touzhaigou,CN,1991.9.23,10.5281/zenodo.25033689,"dam failed or was cut after ""Long time"" (days unless said); flood distance not given: cannot tell"
+dam row 1033: Tramarecchia,IT,1945.12.15,10.5281/zenodo.25033689,dam failed or was cut; when and how far the flood ran is not given: cannot tell
+dam row 1038: Tsao-Ling Lake,CN,1941.12.17,10.5281/zenodo.25033689,no point in the list
+dam row 1039: Tsao-Ling Lake,CN,1942.08.10,10.5281/zenodo.25033689,no point in the list
+dam row 1040: Tsao-Ling Lake,CN,1979.8.15,10.5281/zenodo.25033689,no point in the list
+dam row 1041: Tsatichuu River,BT,2003.9.10,10.5281/zenodo.25033689,no point in the list
+dam row 1043: Tuki Tuki River,NZ,1968.7.1,10.5281/zenodo.25033689,no point in the list
+dam row 1044: Tunawaea Stream Valley,NZ,1991.8.17,10.5281/zenodo.25033689,no point in the list
+dam row 1068: Xianfeng,CN,1856.6.10,10.5281/zenodo.25033689,no point in the list
+dam row 1070: Xiaogangjian upstream,CN,2008.5,10.5281/zenodo.25033689,dam failed or was cut; when and how far the flood ran is not given: cannot tell
+dam row 1071: Xiaojiaqiao,CN,2008.5,10.5281/zenodo.25033689,"dam failed or was cut after ""25"" (days unless said); flood distance not given: cannot tell"
+dam row 1073: Xinjie Village,CN,2008.5,10.5281/zenodo.25033689,dam failed or was cut; when and how far the flood ran is not given: cannot tell
+dam row 1076: Yamate River,JP,1889.8.20,10.5281/zenodo.25033689,no point in the list
+dam row 1078: Yanagikubo River,JP,1847.3.24,10.5281/zenodo.25033689,no point in the list
+dam row 1081: Yanyangtan,CN,2008.5,10.5281/zenodo.25033689,dam failed or was cut; when and how far the flood ran is not given: cannot tell
+dam row 1087: Yigong,CN,2000.4.9,10.5281/zenodo.25033689,"dam failed or was cut after ""32"" (days unless said); flood distance not given: cannot tell"
+dam row 1094: Zhebozu,CN,1965.10.21,10.5281/zenodo.25033689,no point in the list
+dam row 1096: Zhongyangcun,CN,1988.1.10,10.5281/zenodo.25033689,dam failed or was cut; when and how far the flood ran is not given: cannot tell
+"dam row 1102: Kitakami River, Iwai River, Ubume River",JP,2008.6.14,10.5281/zenodo.25033689,dam failed or was cut; when and how far the flood ran is not given: cannot tell
+"dam row 1103: Kitakami River, Iwai River, Ichinonohara",JP,2008.6.14,10.5281/zenodo.25033689,dam failed or was cut; when and how far the flood ran is not given: cannot tell
+"dam row 1105: Kitakami River, Sanhasama River, Numakura-Urasawa",JP,2008.6.14,10.5281/zenodo.25033689,"dam failed or was cut after ""6.9"" (days unless said); flood distance not given: cannot tell"
+"dam row 1111: Nagara River, Yoshida River, Upper Mizusawa",JP,1586.1.18,10.5281/zenodo.25033689,"dam failed or was cut after ""72916.7"" (days unless said); flood distance not given: cannot tell"
+"dam row 1112: Yamato River, Kamenose",JP,1931-1933,10.5281/zenodo.25033689,dam failed or was cut; when and how far the flood ran is not given: cannot tell
+"dam row 1114: Mimi River, Nonoo",JP,2005.9.6,10.5281/zenodo.25033689,"dam failed or was cut after ""0.2"" (days unless said); flood distance not given: cannot tell"
+"dam row 1117: Fuji River, Mt. Shiratori",JP,1707.10.28,10.5281/zenodo.25033689,"dam failed or was cut after ""3"" (days unless said); flood distance not given: cannot tell"
+"dam row 1118: Fuji River, Mt. Shiratori",JP,1854.12.23,10.5281/zenodo.25033689,"dam failed or was cut after ""1"" (days unless said); flood distance not given: cannot tell"
+"dam row 1121: Fuji River, Shimobe, Yunooku",JP,1707.10.28,10.5281/zenodo.25033689,dam failed or was cut; when and how far the flood ran is not given: cannot tell
+"dam row 1124: Kurobe River, Mt. Jizo",JP,1858.9,10.5281/zenodo.25033689,dam failed or was cut; when and how far the flood ran is not given: cannot tell
+"dam row 1125: Ara River, Yanase",JP,1742.8.30,10.5281/zenodo.25033689,dam failed or was cut; when and how far the flood ran is not given: cannot tell
+"dam row 1127: Hime River, Mt. Manaita",JP,1502.1.28,10.5281/zenodo.25033689,dam failed or was cut; when and how far the flood ran is not given: cannot tell
+"dam row 1131: Longquan River landslide-dammed lake (Haiduan Township, Taitung County)",CN,2006.4,10.5281/zenodo.25033689,dam failed or was cut; when and how far the flood ran is not given: cannot tell
+"dam row 1133: Kiso River, Mt. Odanairiyama",JP,1661,10.5281/zenodo.25033689,"dam failed or was cut after ""85 years"" (days unless said); flood distance not given: cannot tell"
+"dam row 1134: Naka River, Mt. Takaiso",JP,1892.7.25,10.5281/zenodo.25033689,"dam failed or was cut after ""3.5"" (days unless said); flood distance not given: cannot tell"
+"dam row 1135: Nobi earthquake, Neo Nishitani River",JP,1891.10.28,10.5281/zenodo.25033689,dam failed or was cut; when and how far the flood ran is not given: cannot tell
+"dam row 1136: After the Nobi earthquake, Tokuyama Shiratani",JP,1965.9.13,10.5281/zenodo.25033689,no point in the list
+"dam row 1137: Western shore of Lake Biwa, Machii landslide",JP,1662.6.16,10.5281/zenodo.25033689,"dam failed or was cut after ""13.888888888888888"" (days unless said); flood distance not given: cannot tell"
+"dam row 1138: Niyodo River, Kamaida, Maegahana",JP,1707.10.28,10.5281/zenodo.25033689,"dam failed or was cut after ""4.1"" (days unless said); flood distance not given: cannot tell"
+"dam row 1139: Zenkoji earthquake, Toshin River",JP,1847.5.8,10.5281/zenodo.25033689,no point in the list
+"dam row 1140: Jintsu River, Miya River, Hokibayashi",JP,1858.4.9,10.5281/zenodo.25033689,"dam failed or was cut after ""150.5"" (days unless said); flood distance not given: cannot tell"
+"dam row 1141: Jintsu River, Miya River, Motoda",JP,1858.4.9,10.5281/zenodo.25033689,"dam failed or was cut after ""0.5"" (days unless said); flood distance not given: cannot tell"
+"dam row 1142: Jintsu River, Miya River, Maruyama",JP,1858.4.9,10.5281/zenodo.25033689,"dam failed or was cut after ""2.4"" (days unless said); flood distance not given: cannot tell"
+"dam row 1143: Totsukawa River, Kubotani New Lake",JP,1889.8.19,10.5281/zenodo.25033689,"dam failed or was cut after ""0.37"" (days unless said); flood distance not given: cannot tell"
+"dam row 1146: Tenryu River, Koshibu River, Mt. Onishi",JP,1953.6.27,10.5281/zenodo.25033689,dam failed or was cut; when and how far the flood ran is not given: cannot tell
+dam row 1149: Tensho earthquake (Lower Sho River),JP,1586.1.18,10.5281/zenodo.25033689,no point in the list
+"dam row 1150: Tanabe River, Aizu River, Mt. Makiyama",JP,1889.8.19,10.5281/zenodo.25033689,"dam failed or was cut after ""0.21"" (days unless said); flood distance not given: cannot tell"
+"dam row 1151: Tanabe River, Right Aizu River, Mt. Takao",JP,1889.8.19,10.5281/zenodo.25033689,"dam failed or was cut after ""0.13"" (days unless said); flood distance not given: cannot tell"
+"dam row 1158: Shinano River, Imo River, Higashi Takezawa",JP,2004.10.23,10.5281/zenodo.25033689,dam failed or was cut; when and how far the flood ran is not given: cannot tell
+"dam row 1163: Shinano River, Nakatsu River, Kiriake, west side",JP,1847.5.8,10.5281/zenodo.25033689,dam failed or was cut; when and how far the flood ran is not given: cannot tell
+"dam row 1164: Shinano River, Azusa River, Tobata landslide",JP,1757.6.24,10.5281/zenodo.25033689,dam failed or was cut; when and how far the flood ran is not given: cannot tell
+"dam row 1166: Omono River, Zenchijimazawa Creek, Akaishidai",JP,1896.8.31,10.5281/zenodo.25033689,dam failed or was cut; when and how far the flood ran is not given: cannot tell
+"dam row 1169: Hitotsuse River, Sanno River, Sanno",JP,1642.9.3,10.5281/zenodo.25033689,dam failed or was cut; when and how far the flood ran is not given: cannot tell
+"dam row 1170: Ibo River, Fukuchi, Ichinomiya landslide",JP,1976.9.13,10.5281/zenodo.25033689,dam failed or was cut; when and how far the flood ran is not given: cannot tell
+"dam row 1171: Ibi River, Sakauchi River, Nanno collapse",JP,1891.10.28,10.5281/zenodo.25033689,"dam failed or was cut after ""6"" (days unless said); flood distance not given: cannot tell"
+"dam row 1175: Hime River, Mt. Kazahari",JP,1939.4.21,10.5281/zenodo.25033689,"dam failed or was cut after ""1"" (days unless said); flood distance not given: cannot tell"
+"dam row 1176: Hime River, Mt. Iwato",JP,1714.4.28,10.5281/zenodo.25033689,"dam failed or was cut after ""3"" (days unless said); flood distance not given: cannot tell"
+"dam row 1177: Hime River, Nakatani River, Mt. Shimizu",JP,1502.1.28,10.5281/zenodo.25033689,dam failed or was cut; when and how far the flood ran is not given: cannot tell
+"dam row 1180: Sho River, Umi",JP,1586.1.18,10.5281/zenodo.25033689,"dam failed or was cut after ""3703"" (days unless said); flood distance not given: cannot tell"
+dam row 1181: Middle Oirase River,JP,1793.2.8,10.5281/zenodo.25033689,"dam failed or was cut after ""15"" (days unless said); flood distance not given: cannot tell"
+"dam row 1182: Mogami River, Tatetani Sawa River, Makurezawa",JP,1993.6.15,10.5281/zenodo.25033689,dam failed or was cut; when and how far the flood ran is not given: cannot tell
+dam row 1185: Contr. Bellicci I,IT,1693.11.1,10.5281/zenodo.25033689,dam failed or was cut; when and how far the flood ran is not given: cannot tell
+dam row 1186: Tensho earthquake (Lower Oshirakawa),JP,1586.1.18,10.5281/zenodo.25033689,no point in the list
+dam row 1187: Tensho earthquake (Upper Oshirakawa),JP,1586.1.18,10.5281/zenodo.25033689,no point in the list
+"dam row 1188: Totsukawa River, Tsukiai New Lake",JP,1889.8.19,10.5281/zenodo.25033689,"dam failed or was cut after ""27.8"" (days unless said); flood distance not given: cannot tell"
+"dam row 1189: Totsukawa River, Tateri New Lake",JP,1889.8.19,10.5281/zenodo.25033689,"dam failed or was cut after ""6.9"" (days unless said); flood distance not given: cannot tell"
+dam row 1190: Tegermach River (Lake Yashinkul),USSR,1835,10.5281/zenodo.25033689,no point in the list
+dam row 1192: Oshiro River,JP,1586.11.29,10.5281/zenodo.25033689,dam failed or was cut; when and how far the flood ran is not given: cannot tell
+dam row 1193: Neijiang,CN,2008.5.12,10.5281/zenodo.25033689,no point in the list
+dam row 1198: Gohna Tal,IN,1893.9.3,10.5281/zenodo.25033689,"dam failed or was cut after ""78 years"" (days unless said); flood distance not given: cannot tell"
+dam row 1199: Dujiangyan,CN,2008.5.12,10.5281/zenodo.25033689,"dam failed or was cut after ""Within 10 days"" (days unless said); flood distance not given: cannot tell"
+dam row 1200: Chongzhou,CN,2008.5.12,10.5281/zenodo.25033689,"dam failed or was cut after ""Within 10 days"" (days unless said); flood distance not given: cannot tell"
+dam row 1201: Cache Creek,US,1906.5.1,10.5281/zenodo.25033689,no point in the list
+dam row 1203: Wenchuan,CN,2008.5.12,10.5281/zenodo.25033689,no point in the list
+dam row 1204: Tanggudong,CN,1967.6.8,10.5281/zenodo.25033689,"dam failed or was cut after ""9"" (days unless said); flood distance not given: cannot tell"
+dam row 1205: Iketsu River,JP,1889.8.19,10.5281/zenodo.25033689,no point in the list
+dam row 1210: Mianzhu,CN,2008.5.12,10.5281/zenodo.25033689,"dam failed or was cut after ""Within 10 days"" (days unless said); flood distance not given: cannot tell"
+dam row 1225: Bireh-Ganga River,IN,1983.9.22,10.5281/zenodo.25033689,no point in the list
+Costa & Schuster: Ajar River; Chiltan Lake,Afghanistan,1960's (early),10.3133/ofr91239,list gives no point; dam did not fail (used only where another list gives the point)
+Costa & Schuster: E Branch Barwon River; Lake Elizabeth,Australia,1952; 6/23,10.3133/ofr91239,"list gives no point; time to failure ""414""; flood distance not given (used only where another list gives the point)"
+Costa & Schuster: Crowsnest River,Canada,1903; 4/29,10.3133/ofr91239,"list gives no point; time to failure ""1.5""; flood distance not given (used only where another list gives the point)"
+Costa & Schuster: Cheakamus River,Canada,1855 - 1856 (winter),10.3133/ofr91239,"list gives no point; time to failure ""?""; flood distance not given (used only where another list gives the point)"
+Costa & Schuster: Lake Pellaifa,Chile,1960; S/22,10.3133/ofr91239,list gives no point; dam did not fail (used only where another list gives the point)
+Costa & Schuster: Jiang Han River,China,1981; 8/23,10.3133/ofr91239,"list gives no point; time to failure ""?""; flood distance not given (used only where another list gives the point)"
+Costa & Schuster: Min River,China,1933; 8/25,10.3133/ofr91239,"list gives no point; time to failure ""7""; flood distance not given (used only where another list gives the point)"
+Costa & Schuster: Min River,China,1933; 8/25,10.3133/ofr91239,"list gives no point; time to failure "". 19""; flood distance not given (used only where another list gives the point)"
+Costa & Schuster: Min River,China,1933; 8/25,10.3133/ofr91239,"list gives no point; time to failure ""16""; flood distance not given (used only where another list gives the point)"
+Costa & Schuster: Songping River; Gongpeng Lake,China,1933; 8/25,10.3133/ofr91239,"list gives no point; time to failure ""?""; flood distance not given (used only where another list gives the point)"
+Costa & Schuster: Dadu River,China,1786; 10/10,10.3133/ofr91239,"list gives no point; time to failure ""10""; flood distance not given (used only where another list gives the point)"
+Costa & Schuster: Xixi River; Yansai Lake,China,1988; 1/10,10.3133/ofr91239,"list gives no point; time to failure ""?""; flood distance not given (used only where another list gives the point)"
+Costa & Schuster: Dong River,China,1965; 10/27,10.3133/ofr91239,"list gives no point; time to failure ""210""; flood distance not given (used only where another list gives the point)"
+Costa & Schuster: Lagunilla River,Colombia,1984; 11/7,10.3133/ofr91239,"list gives no point; time to failure ""365""; flood distance not given (used only where another list gives the point)"
+Costa & Schuster: ?,Czechoslovakia,1872,10.3133/ofr91239,"list gives no point; time to failure ""?""; flood distance not given (used only where another list gives the point)"
+Costa & Schuster: St. Claude Torrent,France,1877; 6·7/?,10.3133/ofr91239,"list gives no point; time to failure ""1825""; flood distance not given (used only where another list gives the point)"
+Costa & Schuster: Tirthan River; Lake Barwar.,India,1905; 4/4,10.3133/ofr91239,"list gives no point; time to failure ""450""; flood distance not given (used only where another list gives the point)"
+"Costa & Schuster: Rishiganga River, trib. of Dhauliganga River",India,1968; 2/4,10.3133/ofr91239,"list gives no point; time to failure ""900""; flood distance not given (used only where another list gives the point)"
+Costa & Schuster: Birehi Ganga River; Gohna Lake,India,1893; 9/22,10.3133/ofr91239,"list gives no point; time to failure ""338""; flood distance not given (used only where another list gives the point)"
+Costa & Schuster: Buonamico River headwaters,Italy,1973; 1/?,10.3133/ofr91239,"list gives no point; time to failure ""0.5 (a few hours)""; flood distance not given (used only where another list gives the point)"
+Costa & Schuster: Buonamico River; Lake Costantino,Italy,1973; 1/3-4,10.3133/ofr91239,"list gives no point; time to failure ""31""; flood distance not given (used only where another list gives the point)"
+Costa & Schuster: Viaont Torrent,Italy,1963; 10/9,10.3133/ofr91239,"list gives no point; time to failure ""?""; flood distance not given (used only where another list gives the point)"
+Costa & Schuster: Alba River,Italy,1896; 10/20,10.3133/ofr91239,"list gives no point; time to failure ""1,460""; flood distance not given (used only where another list gives the point)"
+Costa & Schuster: Tagliamento River,Italy,1692; 8/15,10.3133/ofr91239,"list gives no point; time to failure ""50""; flood distance not given (used only where another list gives the point)"
+Costa & Schuster: Mera River,Italy,1618; 9/4,10.3133/ofr91239,list gives no point; dam did not fail (used only where another list gives the point)
+Costa & Schuster: Ambria Stream,Italy,1888; 9/13,10.3133/ofr91239,"list gives no point; time to failure ""?""; flood distance not given (used only where another list gives the point)"
+Costa & Schuster: Adda River,Italy,1807; 12/7,10.3133/ofr91239,"list gives no point; time to failure ""180""; flood distance not given (used only where another list gives the point)"
+Costa & Schuster: OVesca Torrent; Lake Antronapiana,Italy,1642; 7/27,10.3133/ofr91239,list gives no point; dam did not fail (used only where another list gives the point)
+Costa & Schuster: Diveria River,Italy,1958; 8/20,10.3133/ofr91239,"list gives no point; time to failure ""1 (a short time)""; flood distance not given (used only where another list gives the point)"
+Costa & Schuster: Rotbach Torrent,Italy,1878; 8/17,10.3133/ofr91239,"list gives no point; time to failure ""FAILURE MECHANISM:  ""; flood distance not given (used only where another list gives the point)"
+Costa & Schuster: Dora di Veny,Italy,1920; 11/?,10.3133/ofr91239,"list gives no point; time to failure ""?""; flood distance not given (used only where another list gives the point)"
+Costa & Schuster: Boite Torrent,Italy,1814; 4/21,10.3133/ofr91239,"list gives no point; time to failure ""?""; flood distance not given (used only where another list gives the point)"
+Costa & Schuster: Yallahs River,Jamaica,1692; 10/18·19,10.3133/ofr91239,"list gives no point; time to failure ""?""; flood distance not given (used only where another list gives the point)"
+Costa & Schuster: Naruse River,Japan,1984; 9/?,10.3133/ofr91239,"list gives no point; time to failure ""?""; flood distance not given (used only where another list gives the point)"
+Costa & Schuster: Sho River,Japan,1586; 11/29,10.3133/ofr91239,"list gives no point; time to failure ""20""; flood distance not given (used only where another list gives the point)"
+Costa & Schuster: Matsu River,Japan,1891; 6/?,10.3133/ofr91239,list gives no point; dam did not fail (used only where another list gives the point)
+Costa & Schuster: Susobana River,Japan,1847; 3/24,10.3133/ofr91239,"list gives no point; time to failure ""110""; flood distance not given (used only where another list gives the point)"
+Costa & Schuster: Sai River,Japan,1847; 3/24,10.3133/ofr91239,"list gives no point; time to failure ""19""; flood distance not given (used only where another list gives the point)"
+Costa & Schuster: Koshibu River,Japan,1961; 6/29,10.3133/ofr91239,"list gives no point; time to failure ""<10 (within a few da""; flood distance not given (used only where another list gives the point)"
+Costa & Schuster: Yanagikubo River,Japan,1847; 3/24,10.3133/ofr91239,"list gives no point; time to failure ""?""; flood distance not given (used only where another list gives the point)"
+Costa & Schuster: Totsu River,Japan,1889; 8/20,10.3133/ofr91239,"list gives no point; time to failure ""0.3""; flood distance not given (used only where another list gives the point)"
+Costa & Schuster: Totsu River,Japan,1889; 8/20,10.3133/ofr91239,"list gives no point; time to failure ""0.2""; flood distance not given (used only where another list gives the point)"
+Costa & Schuster: Totsu River,Japan,1889; 8/19,10.3133/ofr91239,"list gives no point; time to failure ""?""; flood distance not given (used only where another list gives the point)"
+Costa & Schuster: Totsu River,Japan,1889; 8/20,10.3133/ofr91239,"list gives no point; time to failure ""0.7""; flood distance not given (used only where another list gives the point)"
+Costa & Schuster: Asahi River,Japan,1889; 8/19,10.3133/ofr91239,"list gives no point; time to failure ""0.2""; flood distance not given (used only where another list gives the point)"
+"Costa & Schuster: Kano River, trib. of Totsu River",Japan,1889; 8/19,10.3133/ofr91239,"list gives no point; time to failure ""?""; flood distance not given (used only where another list gives the point)"
+Costa & Schuster: Totsu River,Japan,1889; 8/20,10.3133/ofr91239,"list gives no point; time to failure ""0.08""; flood distance not given (used only where another list gives the point)"
+"Costa & Schuster: Nishi River, trib. of Totsu River",Japan,1889; 8/20,10.3133/ofr91239,list gives no point; dam did not fail (used only where another list gives the point)
+Costa & Schuster: Niu River,Japan,1982; 8/4,10.3133/ofr91239,list gives no point; dam did not fail (used only where another list gives the point)
+Costa & Schuster: Yamato River,Japan,1931 • 1932; 11/? - 71?,10.3133/ofr91239,list gives no point; dam did not fail (used only where another list gives the point)
+"Costa & Schuster: lmanishi River, trib. of Totsu River",Japan,1889; 8/20,10.3133/ofr91239,"list gives no point; time to failure ""FAILURE MECHANISM:  ""; flood distance not given (used only where another list gives the point)"
+"Costa & Schuster: Yamate River, trib. of Totsu River",Japan,1889; 8/20,10.3133/ofr91239,"list gives no point; time to failure ""22""; flood distance not given (used only where another list gives the point)"
+"Costa & Schuster: Oi River, trib. of Totsu River",Japan,1889; 8/20,10.3133/ofr91239,"list gives no point; time to failure ""10""; flood distance not given (used only where another list gives the point)"
+"Costa & Schuster: Nishi River, trib. of Totsu River",Japan,1889; 8/20,10.3133/ofr91239,"list gives no point; time to failure ""0.4""; flood distance not given (used only where another list gives the point)"
+"Costa & Schuster: Kashiwa River, trib. of Totsu River",Japan,1889; 8/20,10.3133/ofr91239,"list gives no point; time to failure ""22""; flood distance not given (used only where another list gives the point)"
+Costa & Schuster: Nagasawa River,Japan,1978; 4/21,10.3133/ofr91239,"list gives no point; time to failure ""?""; flood distance not given (used only where another list gives the point)"
+"Costa & Schuster: Tokonami River, trib. of Agano River",Japan,"1961; 6/?""",10.3133/ofr91239,"list gives no point; time to failure ""30""; flood distance not given (used only where another list gives the point)"
+Costa & Schuster: Banjo River,Japan,1943; 9/19-20,10.3133/ofr91239,"list gives no point; time to failure ""?""; flood distance not given (used only where another list gives the point)"
+Costa & Schuster: Ojika River; Ikari Lake,Japan,1683; 9/1,10.3133/ofr91239,"list gives no point; time to failure """"; flood distance not given (used only where another list gives the point)"
+Costa & Schuster: Oya River,Japan,1949; 12/26,10.3133/ofr91239,list gives no point; dam did not fail (used only where another list gives the point)
+Costa & Schuster: Kaifu River,Japan,1892: 7/25,10.3133/ofr91239,"list gives no point; time to failure ""?""; flood distance not given (used only where another list gives the point)"
+Costa & Schuster: Naka River,Japan,1893; 7/25,10.3133/ofr91239,"list gives no point; time to failure ""3""; flood distance not given (used only where another list gives the point)"
+Costa & Schuster: Arida River,Japan,1953; 7/18,10.3133/ofr91239,"list gives no point; time to failure ""0.01""; flood distance not given (used only where another list gives the point)"
+"Costa & Schuster: Shiratani River, trib. of Arida River",Japan,1953; 7/1B,10.3133/ofr91239,list gives no point; dam did not fail (used only where another list gives the point)
+Costa & Schuster: Arida River,Japan,1953; 7/20,10.3133/ofr91239,"list gives no point; time to failure ""67""; flood distance not given (used only where another list gives the point)"
+Costa & Schuster: Chirling Khola (River),Nepal,1978; ?,10.3133/ofr91239,"list gives no point; time to failure ""350""; flood distance not given (used only where another list gives the point)"
+"Costa & Schuster: Tadi Khola River, trib. of Trisuli River",Nepal,1927; 7/25,10.3133/ofr91239,"list gives no point; time to failure ""0.2""; flood distance not given (used only where another list gives the point)"
+"Costa & Schuster: Yangma Khola River, trib. of Tamar River",Nepal,1980; 6/23·24,10.3133/ofr91239,"list gives no point; time to failure ""FAILURE MECHANISM:  ""; flood distance not given (used only where another list gives the point)"
+Costa & Schuster: S~.r~koshi   River Cat confluence with Gresun Khola),Nepal,1984; 8/?,10.3133/ofr91239,"list gives no point; time to failure ""0.08""; flood distance not given (used only where another list gives the point)"
+Costa & Schuster: Sunkoshi River (confluence with Majhuwa Khola),Nepal,1984; 8/16,10.3133/ofr91239,"list gives no point; time to failure ""0.08""; flood distance not given (used only where another list gives the point)"
+Costa & Schuster: Dhankuta Khola (River),Nepal,1974,10.3133/ofr91239,"list gives no point; time to failure ""?""; flood distance not given (used only where another list gives the point)"
+Costa & Schuster: Saptagandaki River tributary,Nepal,1930; 8/?,10.3133/ofr91239,"list gives no point; time to failure ""?""; flood distance not given (used only where another list gives the point)"
+Costa & Schuster: Kaligandaki River,Nepal,1936; 7/1,10.3133/ofr91239,"list gives no point; time to failure ""1.25""; flood distance not given (used only where another list gives the point)"
+"Costa & Schuster: Thompson Stream, trib. of Poulter River",New Zealand,1929; 3/9,10.3133/ofr91239,"list gives no point; time to failure ""?""; flood distance not given (used only where another list gives the point)"
+Costa & Schuster: Hangaroa River,New Zealand,1988; 3/7,10.3133/ofr91239,"list gives no point; time to failure ""7""; flood distance not given (used only where another list gives the point)"
+Costa & Schuster: Tuki Tuki River; Lake Folger,New Zealand,1968; 7/1,10.3133/ofr91239,list gives no point; dam did not fail (used only where another list gives the point)
+Costa & Schuster: Matakitaki River; Mud Lake,New Zealand,1929; 6/17,10.3133/ofr91239,"list gives no point; time to failure ""?""; flood distance not given (used only where another list gives the point)"
+Costa & Schuster: Maruia River,New Zealand,1929; 6/17,10.3133/ofr91239,"list gives no point; time to failure ""2""; flood distance not given (used only where another list gives the point)"
+Costa & Schuster: Mokihinui River; Lake Perrine,New Zealand,1929; 6/17,10.3133/ofr91239,"list gives no point; time to failure """"; flood distance not given (used only where another list gives the point)"
+Costa & Schuster: Matiri River; Matiri Lake (lower),New Zealand,1929; 6/17,10.3133/ofr91239,list gives no point; dam did not fail (used only where another list gives the point)
+Costa & Schuster: Ram Creek,New Zealand,1968; 5/24,10.3133/ofr91239,"list gives no point; time to failure ""5,475""; flood distance not given (used only where another list gives the point)"
+"Costa & Schuster: Ruamahanga River, Lake Bruce",New Zealand,1855; 1/23,10.3133/ofr91239,list gives no point; dam did not fail (used only where another list gives the point)
+Costa & Schuster: Indus River,Pakistan,1840; 12/?,10.3133/ofr91239,"list gives no point; time to failure ""150""; flood distance not given (used only where another list gives the point)"
+Costa & Schuster: Hunza River,Pakistan,1858,10.3133/ofr91239,"list gives no point; time to failure ""180""; flood distance not given (used only where another list gives the point)"
+Costa & Schuster: Bairaman River,Papua New Guinea,1985; 5/11,10.3133/ofr91239,"list gives no point; time to failure ""489""; flood distance not given (used only where another list gives the point)"
+"Costa & Schuster: Bairaman River, (NE headwaters)",Papua New Guinea,1985; 5/11,10.3133/ofr91239,list gives no point; dam did not fail (used only where another list gives the point)
+Costa & Schuster: Clearwater Creek; Lake lmbia,Papua New Guinea,1935; 9/20,10.3133/ofr91239,list gives no point; dam did not fail (used only where another list gives the point)
+"Costa & Schuster: Tiaru River, (W headwaters)",Papua New Guinea,1985; S/11,10.3133/ofr91239,list gives no point; dam did not fail (used only where another list gives the point)
+Costa & Schuster: Nepena River,Peru,1970; 5/31,10.3133/ofr91239,list gives no point; dam did not fail (used only where another list gives the point)
+Costa & Schuster: Shacsha River; Upper Llanganuco Lake,Peru,1970; 5/31,10.3133/ofr91239,list gives no point; dam did not fail (used only where another list gives the point)
+Costa & Schuster: Pelagatos River,Peru,1946; 11/10,10.3133/ofr91239,"list gives no point; time to failure ""?""; flood distance not given (used only where another list gives the point)"
+Costa & Schuster: Mantaro River,Peru,1945; 8/16,10.3133/ofr91239,"list gives no point; time to failure ""73""; flood distance not given (used only where another list gives the point)"
+Costa & Schuster: Wetlina River; Srebrne (Silver) Lake,Poland,1980; 7/25,10.3133/ofr91239,"list gives no point; time to failure ""2,920""; flood distance not given (used only where another list gives the point)"
+Costa & Schuster: Mongga River tributary,Solomon Islands,1986; 5/23,10.3133/ofr91239,"list gives no point; time to failure """"; flood distance not given (used only where another list gives the point)"
+Costa & Schuster: Linth River tributary,Switzerland,1594; 7/3,10.3133/ofr91239,"list gives no point; time to failure ""9""; flood distance not given (used only where another list gives the point)"
+Costa & Schuster: Vorderrhein River,Switzerland,1683; 6/29,10.3133/ofr91239,"list gives no point; time to failure ""0.1""; flood distance not given (used only where another list gives the point)"
+Costa & Schuster: Brenno River,Switzerland,1513; 9/30,10.3133/ofr91239,"list gives no point; time to failure ""597""; flood distance not given (used only where another list gives the point)"
+Costa & Schuster: Traversagna Torrent,Switzerland,1928; 10/2,10.3133/ofr91239,"list gives no point; time to failure ""?""; flood distance not given (used only where another list gives the point)"
+Costa & Schuster: Grosse Schliere Torrent,Switzerland,1910,10.3133/ofr91239,"list gives no point; time to failure ""?""; flood distance not given (used only where another list gives the point)"
+Costa & Schuster: Derborence Torrent; Lake of'Derborence,Switzerland,1749; 7/23,10.3133/ofr91239,list gives no point; dam did not fail (used only where another list gives the point)
+Costa & Schuster: Tha Di River,Thailand,1988; 11/19-21,10.3133/ofr91239,"list gives no point; time to failure ""4""; flood distance not given (used only where another list gives the point)"
+Costa & Schuster: Haui Sao River,Thailand,1988; 11/19·23,10.3133/ofr91239,"list gives no point; time to failure ""FAILURE MECHANISM: O""; flood distance not given (used only where another list gives the point)"
+Costa & Schuster: Gorge from Cehennem-Dere Glacier,Turkey,1840; 6/20,10.3133/ofr91239,"list gives no point; time to failure ""3""; flood distance not given (used only where another list gives the point)"
+Costa & Schuster: Degirmen River,Turkey,1988; 6/23,10.3133/ofr91239,list gives no point; dam did not fail (used only where another list gives the point)
+Costa & Schuster: Chavkhun-bak River,U.S.S.R.,1970; 5/14,10.3133/ofr91239,"list gives no point; time to failure ""?""; flood distance not given (used only where another list gives the point)"
+Costa & Schuster: Tegermach River; Lake Yashilkul,U.S.S.R.,1835,10.3133/ofr91239,"list gives no point; time to failure ""48,000 (130 yrs)""; flood distance not given (used only where another list gives the point)"
+Costa & Schuster: Murgab River; Lake Sarez,U.S.S.R.,1911; 2/18,10.3133/ofr91239,list gives no point; dam did not fail (used only where another list gives the point)
+Costa & Schuster: Box Canyon Cre!!k,United States,1964; 3/27,10.3133/ofr91239,list gives no point; dam did not fail (used only where another list gives the point)
+Costa & Schuster: Jap Creek,United States,1964; 3/27,10.3133/ofr91239,list gives no point; dam did not fail (used only where another list gives the point)
+Costa & Schuster: South Fork American River; Pony Express Lake,United States,1983; 4/9,10.3133/ofr91239,"list gives no point; time to failure ""0.35""; flood distance not given (used only where another list gives the point)"
+Costa & Schuster: Corralitos Creek,United St.ates,1989; 10/17,10.3133/ofr91239,list gives no point; dam did not fail (used only where another list gives the point)
+Costa & Schuster: Hinckley Creek,United States,1989; 10/17,10.3133/ofr91239,list gives no point; dam did not fail (used only where another list gives the point)
+Costa & Schuster: Corralitos Creek,United States,1989; 10/17,10.3133/ofr91239,list gives no point; dam did not fail (used only where another list gives the point)
+Costa & Schuster: Trinity River,United States,1890; 213,10.3133/ofr91239,"list gives no point; time to failure ""0.6""; flood distance not given (used only where another list gives the point)"
+Costa & Schuster: Otatso Creek; Slide Pond,United States,1910,10.3133/ofr91239,list gives no point; dam did not fail (used only where another list gives the point)
+Costa & Schuster: Otatso Creek; Slide Lake,United States,1910,10.3133/ofr91239,list gives no point; dam did not fail (used only where another list gives the point)
+Costa & Schuster: Madison River; Earthquake Lake,United States,1959; 8/17,10.3133/ofr91239,list gives no point; dam did not fail (used only where another list gives the point)
+Costa & Schuster: Silver Creek,United States,1988 - 1989; (winter),10.3133/ofr91239,"list gives no point; time to failure ""365 (failed 1/2·3/90""; flood distance not given (used only where another list gives the point)"
+Costa & Schuster: Virgin River,United States,1923,10.3133/ofr91239,"list gives no point; time to failure ""7""; flood distance not given (used only where another list gives the point)"
+Costa & Schuster: Virgin River,United States,1941,10.3133/ofr91239,"list gives no point; time to failure ""7""; flood distance not given (used only where another list gives the point)"
+"Costa & Schuster: Kolob Creek, trib. of Virgin River",United States,1990; 5/?,10.3133/ofr91239,list gives no point; dam did not fail (used only where another list gives the point)
+Costa & Schuster: Lake Whatcom tributary,United States,1983; 1/10,10.3133/ofr91239,list gives no point; dam did not fail (used only where another list gives the point)
+Costa & Schuster: Vatasha River,Yugoslavia,1956; 9/5,10.3133/ofr91239,list gives no point; dam did not fail (used only where another list gives the point)
+Fischer list 1: Fletschhorn,Alps,19 March 1901,10.5194/nhess-12-241-2012,no statement seen of where it stopped for this row
+Fischer list 2: Kleiner Spannort I,Alps,14 May 1905,10.5194/nhess-12-241-2012,"under 1 million m3 by class, size not given"
+Fischer list 4: Felik,Alps,4 August 1936,10.5194/nhess-12-241-2012,"under 1 million m3 by class, size not given"
+Fischer list 5: Jungfrau,Alps,6 October 1937,10.5194/nhess-12-241-2012,"under 1 million m3 by class, size not given"
+Fischer list 6: Matterhorn,Alps,9 July/18 August 1943,10.5194/nhess-12-241-2012,"under 1 million m3 by class, size not given"
+Fischer list 7: Miage I,Alps,spring 1945,10.5194/nhess-12-241-2012,"under 1 million m3 by class, size not given"
+Fischer list 8: Six des eaux froides,Alps,30 May 1946,10.5194/nhess-12-241-2012,no statement seen of where it stopped for this row
+Fischer list 9: Drus I,Alps,1950,10.5194/nhess-12-241-2012,"under 1 million m3 by class, size not given"
+Fischer list 10: Becca di Luseney,Alps,8 June 1952,10.5194/nhess-12-241-2012,no statement seen of where it stopped for this row
+Fischer list 11: Feegletscher,Alps,7 July 1954,10.5194/nhess-12-241-2012,"under 1 million m3 by class, size not given"
+Fischer list 12: Monte Rosa I,Alps,1980,10.5194/nhess-12-241-2012,"under 1 million m3 by class, size not given"
+Fischer list 13: Druesberg,Alps,March 1987,10.5194/nhess-12-241-2012,"under 1 million m3 by class, size not given"
+Fischer list 15: Piz Scerscen,Alps,autumn 1988,10.5194/nhess-12-241-2012,"under 1 million m3 by class, size not given"
+Fischer list 16: Tschierva,Alps,29 October 1988,10.5194/nhess-12-241-2012,"under 1 million m3 by class, size not given"
+Fischer list 17: Combin de Grafeneire,Alps,–,10.5194/nhess-12-241-2012,"under 1 million m3 by class, size not given"
+Fischer list 18: Gugla,Alps,–,10.5194/nhess-12-241-2012,"under 1 million m3 by class, size not given"
+Fischer list 19: Jungfraujoch,Alps,1991,10.5194/nhess-12-241-2012,"under 1 million m3 by class, size not given"
+Fischer list 20: Randa,Alps,"18 April, 19 May 1991",10.5194/nhess-12-241-2012,no statement seen of where it stopped for this row
+Fischer list 21: Miage II,Alps,Mai/June 1991,10.5194/nhess-12-241-2012,"under 1 million m3 by class, size not given"
+Fischer list 22: Zuetribistock,Alps,24 January/03 March 1996,10.5194/nhess-12-241-2012,no statement seen of where it stopped for this row
+Fischer list 23: Drus II,Alps,17 September 1997,10.5194/nhess-12-241-2012,"under 1 million m3 by class, size not given"
+Fischer list 25: Mont Collon,Alps,–,10.5194/nhess-12-241-2012,"under 1 million m3 by class, size not given"
+Fischer list 26: Maettenberg,Alps,08 September 2000,10.5194/nhess-12-241-2012,"under 1 million m3 by class, size not given"
+Fischer list 27: Gruben,Alps,July/August 2002,10.5194/nhess-12-241-2012,"under 1 million m3 by class, size not given"
+Fischer list 28: Drus III,Alps,2 August 2003,10.5194/nhess-12-241-2012,"under 1 million m3 by class, size not given"
+Fischer list 29: Trubinasca,Alps,July 2003,10.5194/nhess-12-241-2012,"under 1 million m3 by class, size not given"
+Fischer list 30: Chalchagn,Alps,summer 2003,10.5194/nhess-12-241-2012,"under 1 million m3 by class, size not given"
+Fischer list 31: Cengalo,Alps,July/August 2003,10.5194/nhess-12-241-2012,"under 1 million m3 by class, size not given"
+Fischer list 32: Monte Rosa II,Alps,July/August 2003,10.5194/nhess-12-241-2012,"under 1 million m3 by class, size not given"
+Fischer list 33: Dent Blanche,Alps,summer 2003,10.5194/nhess-12-241-2012,"under 1 million m3 by class, size not given"
+Fischer list 34: Piz Balzet,Alps,summer 2003,10.5194/nhess-12-241-2012,"under 1 million m3 by class, size not given"
+Fischer list 35: Corn Boval,Alps,summer 2003,10.5194/nhess-12-241-2012,"under 1 million m3 by class, size not given"
+"Fischer list 36: Matterhorn, Arete du Lion",Alps,summer 2003,10.5194/nhess-12-241-2012,"under 1 million m3 by class, size not given"
+Fischer list 37: Hoernligrat,Alps,15 July 2003,10.5194/nhess-12-241-2012,"under 1 million m3 by class, size not given"
+"Fischer list 38: Matterhorn, La Cheminee",Alps,August 2003,10.5194/nhess-12-241-2012,"under 1 million m3 by class, size not given"
+Fischer list 39: Marco e Rosa,Alps,August 2003,10.5194/nhess-12-241-2012,"under 1 million m3 by class, size not given"
+Fischer list 40: Mont Velan,Alps,2 August 2003,10.5194/nhess-12-241-2012,"under 1 million m3 by class, size not given"
+Fischer list 41: Jaegerhorn,Alps,4 Augus 2003,10.5194/nhess-12-241-2012,"under 1 million m3 by class, size not given"
+Fischer list 42: Walker Pfeiler,Alps,7 August 2003,10.5194/nhess-12-241-2012,"under 1 million m3 by class, size not given"
+Fischer list 43: Aiguille du Midi,Alps,7 August 2003,10.5194/nhess-12-241-2012,"under 1 million m3 by class, size not given"
+Fischer list 44: Piz Vadret,Alps,12 August 2003,10.5194/nhess-12-241-2012,"under 1 million m3 by class, size not given"
+Fischer list 45: Gross Ruchen,Alps,4 September 2004,10.5194/nhess-12-241-2012,"under 1 million m3 by class, size not given"
+Fischer list 46: Thurwieser,Alps,18 September 2004,10.5194/nhess-12-241-2012,no statement seen of where it stopped for this row
+Fischer list 47: Drus IV,Alps,29 June 2005,10.5194/nhess-12-241-2012,"under 1 million m3 by class, size not given"
+Fischer list 48: Roc Noir,Alps,2006,10.5194/nhess-12-241-2012,"under 1 million m3 by class, size not given"
+Fischer list 49: Eiger,Alps,June/July 2006,10.5194/nhess-12-241-2012,"under 1 million m3 by class, size not given"
+Fischer list 50: La Crasta,Alps,July 2006,10.5194/nhess-12-241-2012,"under 1 million m3 by class, size not given"
+Fischer list 51: Dent du Midi,Alps,29 October 2006,10.5194/nhess-12-241-2012,no statement seen of where it stopped for this row
+Fischer list 52: Dents Blanches,Alps,8 November 2006,10.5194/nhess-12-241-2012,no statement seen of where it stopped for this row
+Fischer list 53: Kleiner Spannort II,Alps,2007,10.5194/nhess-12-241-2012,"under 1 million m3 by class, size not given"
+Fischer list 54: Monte Rosa III,Alps,21 April 2007,10.5194/nhess-12-241-2012,"under 1 million m3 by class, size not given"
+Fischer list 55: Saentis,Alps,22 May 2007,10.5194/nhess-12-241-2012,"under 1 million m3 by class, size not given"
+Fischer list 56: Kärpf,Alps,29 September 2007,10.5194/nhess-12-241-2012,"under 1 million m3 by class, size not given"
+Allen list: Mt Isobel I and II,New Zealand,,10.1007/s10346-010-0222-z,arc-minute point in the gazetteer could be one of two mountains of that name
+Allen list: Mt Vancouver 1974-75,New Zealand,,10.1007/s10346-010-0222-z,no area or reach
+Allen list: Murchison Glacier 1975,New Zealand,,10.1007/s10346-010-0222-z,no named source point
+Allen list: Beelzebub Glacier 1980-84,New Zealand,,10.1007/s10346-010-0222-z,no named source point
+Allen list: Vampire Peak 2003 and 2008,New Zealand,,10.1007/s10346-010-0222-z,not in the gazetteer
+Allen list: Mt Beatrice 2004,New Zealand,,10.1007/s10346-010-0222-z,not in the gazetteer
+Allen list: Anzac Peaks 2007-08,New Zealand,,10.1007/s10346-010-0222-z,no area
+"Allen list: Douglas Peak 2008, Mt Spencer 2008",New Zealand,,10.1007/s10346-010-0222-z,too small
+Allen list: Mt Haast 2013,New Zealand,,10.1007/s10346-010-0222-z,in the first run already
+Canadian database LS01371: Mount Steele,W Canada,200707DD,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS01386: Rock slide,W Canada,2003-2012,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS01416: July 2021 rock avalanche,W Canada,202107DD,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS01420: Todagin Creek,W Canada,2006MMDD,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS01432: Ecstall River Rock avalanche,W Canada,202208DD,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS01450: Mount Colonel Foster,W Canada,1946MMDD,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS01454: Cathedral Creek landslide,W Canada,1996-1997,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS01457: Aug 2017 rock avalanche,W Canada,201704DD,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS01462: North Nahanni,W Canada,19851005,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS01466: 1975 rock avalanche,W Canada,1975MMDD,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS01467: Devastation Glacier,W Canada,1975MMDD,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS01469: Mount Meager,W Canada,20100806,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS01493: Joffre rock avalanche,W Canada,20190513; 20190516,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS01817: Koidern 2020,W Canada,Jan 20-31 2020,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS01880: Vulcan/Jessie Creek slide,W Canada,Aug-Sept 2014,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS01903: December 2020 Taku Rock Slide,W Canada,202012DD,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS01916: Cassiar Cannery,W Canada,1959MMDD,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS01920: 1976 rock slide,W Canada,1976MMDD,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS01927: Amsbury,W Canada,1931MMDD,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS01929: Dorreen,W Canada,1953MMDD,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS01936: December 2021 landslide,W Canada,2021MMDD,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS01985: 2020 Elliot Creek landslide,W Canada,20201128,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS01993: 2012 rock slide,W Canada,2012MMDD,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS02024: Sunset Beach,W Canada,1957MMDD,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS02025: Porteau Cove,W Canada,2008MMDD,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS02027: Britannia Beach,W Canada,1963MMDD,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS02029: Cypress Bowl,W Canada,1974MMDD,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS02031: Jane Camp,W Canada,1915MMDD,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS02085: Chehalis Lake Landslide,W Canada,200712DD,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS02092: Fountain Indian Reserve,W Canada,1965MMDD,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS02116: Boothroyd,W Canada,1958MMDD,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS02121: Hope Mountain,W Canada,20220506,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS02128: Othello,W Canada,1927MMDD,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS02140: Iago train station,W Canada,1917MMDD,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS02149: Anglesey,W Canada,1947MMDD,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS02150: West of Coquihalla,W Canada,1916MMDD,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS02151: Between Brodie-Juliet stations,W Canada,1930MMDD,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS02166: 2018 Old Fort Landslide,W Canada,201809DD,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS02167: Granite Creek,W Canada,1962MMDD,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS02193: Messiter,W Canada,1958MMDD,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS02263: 1903 rock slide,W Canada,1903MMDD,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS02314: Rock slide,W Canada,202206DD,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS02340: L'epiphanie,W Canada,20130129,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS02388: Bell Island,W Canada,1914MMDD,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS02522: Mount Stenbraten,W Canada,July 17-30; 2012,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS02531: Tipella East Rock Slide,W Canada,202111DD,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS02534: Bennett Range,W Canada,202106DD,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS02698: Tlakwa Rock Avalanche,W Canada,2012-2015,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS02940: Snowpatch Sprire,W Canada,December 17-20; 2022,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS03135: Thetford Mine,W Canada,2009MMDD,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS03661: Rock slide,W Canada,20230117,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS03704: Rock slide,W Canada,20230119,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS05079: Callan Road rock slide,W Canada,20140706,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS05081: Tanzanite Place Rock Slide,W Canada,20101212,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS05084: Jacklah River rock slide,W Canada,1946?,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS05951: Job Peak Rock Slide,W Canada,20230512,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS06541: Lee Creek Rockslide,W Canada,2020MMDD,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS06641: Rock slide,W Canada,Nov-Dec 2022,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS06643: Rock slide,W Canada,Dec 2022-Apr 2023,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS06772: Epaulette Mountain Rock Slide,W Canada,202311DD,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS07647: Scuzzy Creek,W Canada,20211115,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS07861: July Mountain Fire,W Canada,20211115,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS07862: July Mountain Fire,W Canada,20211115,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS08303: Mt Alfred Upper Eldred Rock Avalanche,W Canada,1982-1986,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS08305: Sooke River Road,W Canada,20231205,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS08373: 16 km N Horseshoe bay,W Canada,19560608,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS08377: Mile 1 (1 6km N HSB),W Canada,19561120,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS08378: Mile 23.5 (2 5km N Sunset Beach),W Canada,19561124,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS08379: Mile 15.2 (1 6km N Sunset Beach),W Canada,19570313,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS08380: Mile 22 (2 3km N Sunset Beach),W Canada,19570416,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS08381: 28 8 km N of Squamish,W Canada,19570417,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS08383: 9 6 km N Horseshoe Bay,W Canada,19570424,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS08387: Brunswick Beach,W Canada,19580123,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS08391: Mile 18 (Porteau),W Canada,19600127,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS08392: Porteau Cove,W Canada,19600324,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS08395: Mile 209(4 8km S Britannia Beach),W Canada,19631021,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS08396: Porteau Cove (25 3km),W Canada,19641126,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS08400: 5 km N Lions Bay,W Canada,19690212,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS08415: 3.2 km S of Porteau = Brunswick Point,W Canada,19740420,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS08417: 200m N of L ons Bay=   berta Creek,W Canada,19760901,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS08419: 2 km N Sunset Beach,W Canada,19811004,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS08426: Brunswick Pt,W Canada,19820116,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS08430: N M-Creek bridge,W Canada,19821203,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS08433: 30 4 km Cheakamus Canyon,W Canada,19830107,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS08434: M-Creek,W Canada,19830110,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS08449: Loggers Ck,W Canada,19851031,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS08453: 16 km N Whistler,W Canada,19860203,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS08477: Murrin Pt,W Canada,19940228,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS08481: Turpin Ck,W Canada,19941227,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS08507: 19.1 km N Horseshoe Bay,W Canada,20031016,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS08514:  Ansell   Place,W Canada,20070204,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS08515: 4km North Horeshoe Bay,W Canada,200707DD,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS08913: Swift Creek Rock slide,W Canada,202108DD,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS09060: Anuk Valley Rock Avalanche,W Canada,201907DD,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS09274: Mt. Moloch rock avalanche,W Canada,20150702,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS09294: Rock avalanche,W Canada,2020-2022,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS09295: Rock avalanche,W Canada,20015-2017,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS09296: Rock avalanche,W Canada,Pre-2015,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS09489: Rock avalanche,W Canada,May 14-17; 2018,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS09547: Rock slide,W Canada,2018-2022,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS09581: Chandindu River rock slide,W Canada,20250923,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS09582: RAD-1a,W Canada,27 Jul-14 Aug 2016,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS09583: RAD-1b,W Canada,July 20-31; 2008,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS09584: RAD-2,W Canada,1950-1958,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS10190: Babine River rockslide dam,W Canada,1951MMDD,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS10239: Tahltan Rock Slide,W Canada,2014MMDD,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS10535: Labiche tributary landslide dam,W Canada,2008MMDD,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS10756: Mount Gilbert rock and ice avalanche,W Canada,2014MMDD,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS10882: Canyon Wall rock slide,W Canada,2014MMDD,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS10896: North Tlakwa 1,W Canada,March 16 2024 to April 5 2024,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS10945: Big Bar landslide,W Canada,2019MMDD,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS11582: Zygamotitz River rock avalanche,W Canada,20221209,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS11727: Hardy Falls rock slide,W Canada,20090324,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS11731: Goat Bluff rock slide,W Canada,200810DD,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS11732: North Beach Road rock slide,W Canada,20230828,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS11733: Rock slide,W Canada,Jan 31 to Feb 2 2019,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS11734: Rock slide,W Canada,20140706,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS11859: Rock slide,W Canada,202210DD,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS13621: Rock avalanche,W Canada,2007MMDD,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS14116: Long runout landslide,W Canada,June 26 to 29 2022,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS14125: Rock avalanche,W Canada,August 16 to 26 2022,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS14209: Planar rock slide,W Canada,Pre-2017,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS14210: Planar rock slide,W Canada,2019 to 2020,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS14965: Fairwell Canyon Crack,W Canada,2024MMDD,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS15423: Spectre rock avalanche 1,W Canada,2016-2017,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS15424: Spectre rock avalanche 2,W Canada,2016-2017,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS15785: Rockslide at Hoodoo bridge,W Canada,19340423,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS15795: Rockslide,W Canada,19751204,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS15797: Rockslide,W Canada,19791204,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS15807: Rock slide,W Canada,19471017,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS15813: Rock slide,W Canada,19721225,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS23713: Planar rock slide,W Canada,2021-2023,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS27647: Rock avalanche on glacier,W Canada,20251206,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS27648: Rock avalanche on glacier,W Canada,20251206,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS27649: Rock avalanche on glacier,W Canada,20251206,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS27650: Rock avalanche on glacier,W Canada,20251206,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS27651: Rock avalanche on glacier,W Canada,20251206,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS27652: Rock avalanche on glacier,W Canada,20251206,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS27653: Rock avalanche on glacier,W Canada,20251206,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS27654: Rock avalanche on glacier,W Canada,20251206,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS27655: Rock avalanche on glacier,W Canada,20251206,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS27656: Rock avalanche on glacier,W Canada,20251206,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS27657: Rock avalanche on glacier,W Canada,20251206,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS27658: Rock avalanche on glacier,W Canada,20251206,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS27659: Rock avalanche on glacier,W Canada,20251206,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS27660: Rock avalanche on glacier,W Canada,20251206,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS27661: Rock avalanche on glacier,W Canada,20251206,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS27662: Rock avalanche on glacier,W Canada,20251206,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS27663: Rock avalanche on glacier,W Canada,20251206,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS27664: Rock avalanche on glacier,W Canada,20251206,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS27665: Rock avalanche on glacier,W Canada,20251206,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS27666: Rock avalanche on glacier,W Canada,20251206,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS27911: Tats SE3 rock avalanche,W Canada,1994-1995,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS28658: Rock avalanche,W Canada,Late Jan-early Feb 2024,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS28984: Planar rock slide,W Canada,20260312,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS29000: Rock avalanche,W Canada,202209DD,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS29078: Road cut failure,W Canada,19032026,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS29607: Majestic rock avalanche,W Canada,202109DD,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS30241: Planar rock slide,W Canada,20260425,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS32228: MOFKB356,W Canada,1992-1997,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS32237: MOFKB366,W Canada,1992-1997,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS32243: MOFKB372,W Canada,1992-1997,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS32245: MOFKB374,W Canada,1992-1997,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS32255: MOFKB384,W Canada,1992-1997,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS32266: MOFKB395,W Canada,1992-1997,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS32272: MOFKB401,W Canada,1992-1997,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS32273: MOFKB402,W Canada,1992-1997,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS32274: MOFKB403,W Canada,1992-1997,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS32309: MOFKB445,W Canada,1992-1997,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS32312: MOFKB449,W Canada,1977-1992,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS32313: MOFKB450,W Canada,1977-1992,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS32315: MOFKB452,W Canada,1977-1992,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS32407: MOFKB560,W Canada,1977-1992,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS32590: MOFKB754,W Canada,1977-1992,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS32779: MOFKB1035,W Canada,1947-1977,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS32979: MOFKB1238,W Canada,1993-1998,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS32995: MOFKB1254,W Canada,1947-1977,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS33054: MOFKB1313,W Canada,1977-1992,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS33085: MOFKB1344,W Canada,1977-1992,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS33147: MOFKB1406,W Canada,1977-1995,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS33194: MOFKB1453,W Canada,1992-1999,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS33195: MOFKB1454,W Canada,1992-1999,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS33284: MOFKB1543,W Canada,1978-1993,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS33288: MOFKB1547,W Canada,1991-1996,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS33425: MOFKB1706,W Canada,1949-1979,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS34696: Planar rock slide,W Canada,2016-2025,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS35016: Rock slide,W Canada,20261006,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS35233: Planar rock slide,W Canada,2009-2025,10.5281/zenodo.24750942,"database gives no run length, and mostly no size"
+Canadian database LS35315: Tats NW2 Rock avalanche,W Canada,"March 2-4, 2026",10.5281/zenodo.24750942,"database gives no run length, and mostly no size"

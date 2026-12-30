@@ -1,0 +1,17 @@
+angles,group,unseen_pct,lo,hi
+typed angles,Sentinel-1 alone,25.0,21.8,28.1
+typed angles,NISAR alone,29.3,25.7,32.8
+typed angles,Sentinel-1 and NISAR,19.2,16.1,22.0
+typed angles,both and ICEYE,0.9,0.6,1.2
+typed angles,both and Capella,1.5,1.1,2.0
+typed angles,both and Synspective StriX,0.5,0.3,0.8
+typed angles,both and iQPS,0.6,0.3,0.8
+typed angles,both and Umbra,3.4,2.6,4.4
+makers' angles,Sentinel-1 alone,25.0,21.7,28.0
+makers' angles,NISAR alone,29.3,25.7,32.6
+makers' angles,Sentinel-1 and NISAR,19.2,16.1,22.0
+makers' angles,both and ICEYE,0.8,0.5,1.1
+makers' angles,both and Capella,0.7,0.5,1.0
+makers' angles,both and Synspective StriX,0.4,0.2,0.6
+makers' angles,both and iQPS,0.3,0.2,0.5
+makers' angles,both and Umbra,4.8,3.7,5.9

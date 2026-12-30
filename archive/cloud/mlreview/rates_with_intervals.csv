@@ -1,0 +1,9 @@
+measure,k,n,share,low95,high95
+"Failures with acceleration seen beforehand (30 Chinese landslides, Zeng 2024)",11,30,0.3667,0.2187,0.5449
+"Failures with enough data for a time forecast (same 30, Zeng 2024)",8,30,0.2667,0.1418,0.4445
+"Bulletin anomalies given a cause (Valle d’Aosta, Confuorto 2021)",598,3324,0.1799,0.1672,0.1933
+"Labelled motion signals re-found by a neural net (same-region test, Mondini 2026 preprint)",109,117,0.9316,0.8709,0.9649
+Sites with a falsely detected acceleration onset (Leinauer 2023),2,14,0.1429,0.0401,0.3994
+"Red alerts that ended in collapse (Veslemannen, Kristensen 2021)",1,16,0.0625,0.0111,0.2833
+"Slope-failure alarms that were real (2019 replay, Wenner 2021)",3,7,0.4286,0.1582,0.7495
+"Detections confirmed by imagery (Prince William Sound, Karasözen 2025)",7,28,0.25,0.1268,0.4336

@@ -1,0 +1,6 @@
+Order: make_cases.py -> pool.py freeze 4 -> pool.py measure 2 -> scores2.py TABLES -> figures2.py TABLES OUT. repro.py reruns two first-run cases. chips.py, outlines2.py and check_outlines.py were used to draw outlines; dispositions.py lists what became of every listed failure.
+Set OP_ROOT (work folder), OP_RGI (folder of RGI 6.0 region shapefiles), OP_PACKET (folder with cases_all.json, an empty cases.json {} and any optical_scar_outline.geojson with one feature zone=scar, because the frozen sites.py opens both), FIRST (first_run folder) and PYTHONPATH (this folder).
+make_cases.py, dispositions.py, chips.py, check_outlines.py and repro.py hold fixed ./work paths: change them for another machine.
+Unchanged from the first run (same hash): track.c, pipeline.py, sites.py, freeze.py, measure.py, test_a.py, gate.py. lib.py differs by one line, marked REPAIR. dev_*.py, extras*.py, run_all.py, shape_make.py and make_tables_figures.py are the first run's, not run again.
+Finished after the scores were known: figures2.py, which only draws the tables, and cases.csv, which only lists the cases.
+frozen/*.json list where like slopes are, so the comparison can be repeated. Speed tables use shuffled numbers and no positions: a fast like slope is not a warning.

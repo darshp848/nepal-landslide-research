@@ -1,0 +1,8 @@
+NOTES AFTER THE FREEZE (software, recipe, station choice and judging scripts unchanged)
+- 17 main cases were left after the station check, so no collapses were added.
+- Control: the software's own held-out landslides, run with its own scripts here, give its published table exactly (control_seen.csv). Its test suite passes here.
+- The software's list has Elliot Creek at 14:12:00 UTC; the published origin used here is 14:52:56, so its own held-out test looked at the wrong 75 minutes. It is still counted as seen.
+- Quiet days: after 87 days the download was changed to one request per network-day (na_quiet_bulk.py) to save time. Three days done both ways are identical. Days, order and counting unchanged.
+- Cause label: "short-period shaking on 1 stations, 2 needed" is filed by the script under "position step" (stations do not fit together); this is one case, West Salt Creek; the software itself calls it "looks like a distant earthquake", and the report lists it so.
+- Earthquakes: the 359 of notquake are 359 pairs of an earthquake and a station pair, 341 different earthquakes (the notquake report did not say so). na_quake.py first dropped the 18 repeats; changed before the run
+  so that all 359 are used, as the task says.

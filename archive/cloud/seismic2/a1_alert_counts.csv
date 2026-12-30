@@ -1,0 +1,22 @@
+test,years,files_read,usable_days,strong_events,alerts,per_30_days,ci95_low,ci95_high
+rule as fixed,all,1292,977.2,11474,149,4.57,3.87,5.37
+rule as fixed,2021,230,180.4,2099,21,3.49,2.16,5.34
+rule as fixed,2022,150,107.3,902,5,1.4,0.45,3.26
+rule as fixed,2023,307,212.1,1918,12,1.7,0.88,2.97
+rule as fixed,2024,207,151.1,1444,8,1.59,0.69,3.13
+rule as fixed,2025,162,124.3,3047,86,20.76,16.6,25.63
+rule as fixed,2026,236,202.0,2064,17,2.52,1.47,4.04
+repeats merged (<90 s),all,1292,977.2,8829,52,1.6,1.19,2.09
+repeats merged (<90 s),2021,230,180.4,1669,5,0.83,0.27,1.94
+repeats merged (<90 s),2022,150,107.3,706,2,0.56,0.07,2.02
+repeats merged (<90 s),2023,307,212.1,1504,1,0.14,0.0,0.79
+repeats merged (<90 s),2024,207,151.1,1118,1,0.2,0.01,1.11
+repeats merged (<90 s),2025,162,124.3,2262,39,9.41,6.69,12.87
+repeats merged (<90 s),2026,236,202.0,1570,4,0.59,0.16,1.52
+control: delay reversed,all,1292,977.2,12391,184,5.65,4.86,6.53
+control: delay reversed,2021,230,180.4,2103,20,3.33,2.03,5.14
+control: delay reversed,2022,150,107.3,882,7,1.96,0.79,4.03
+control: delay reversed,2023,307,212.1,1669,7,0.99,0.4,2.04
+control: delay reversed,2024,207,151.1,1245,4,0.79,0.22,2.03
+control: delay reversed,2025,162,124.3,4352,129,31.13,25.99,36.99
+control: delay reversed,2026,236,202.0,2140,17,2.52,1.47,4.04

@@ -1,0 +1,13 @@
+weather,version,unit,n,mean_u,lo,hi,p_one_sided,n_ge_09,share_ge_09
+ERA5,HEAT01 rule,every case,53,0.507,0.428,0.587,0.4267,5,9.4
+ERA5,HEAT01 rule,each place once (mean of its cases),37,0.483,0.398,0.563,0.6433,1,2.7
+ERA5,no trend removed,every case,53,0.513,0.435,0.59,0.3711,5,9.4
+ERA5,no trend removed,each place once (mean of its cases),37,0.491,0.409,0.569,0.5797,1,2.7
+NCEP,HEAT01 rule,every case,51,0.565,0.486,0.644,0.0539,7,13.7
+NCEP,HEAT01 rule,each place once (mean of its cases),35,0.566,0.469,0.656,0.089,4,11.4
+NCEP,no trend removed,every case,51,0.552,0.471,0.631,0.0971,6,11.8
+NCEP,no trend removed,each place once (mean of its cases),35,0.551,0.458,0.643,0.1456,3,8.6
+NASA POWER,HEAT01 rule,every case,53,0.51,0.437,0.583,0.3963,7,13.2
+NASA POWER,HEAT01 rule,each place once (mean of its cases),37,0.495,0.418,0.574,0.5409,2,5.4
+NASA POWER,no trend removed,every case,53,0.527,0.454,0.6,0.2458,6,11.3
+NASA POWER,no trend removed,each place once (mean of its cases),37,0.517,0.439,0.594,0.3653,2,5.4

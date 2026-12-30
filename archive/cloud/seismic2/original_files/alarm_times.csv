@@ -1,0 +1,6 @@
+station,distance_km,stream_delay_s,"primary alarm, s after 02:52:10","sensitive alarm, s after 02:52:10","primary alarm, s after 02:52:10 (gaps ignored, exploratory)","sensitive alarm, s after 02:52:10 (gaps ignored, exploratory)","SP 3x noise, s","SP 10x noise, s","LP 5x noise, s","LP 20x noise, s"
+NK.KKN,59.3,20,missed,32,missed,32,4,22,31,39
+NQ.KTNP2,67.2,not live (hours to weeks),missed,missed,missed,missed,62,never,never,never
+NQ.KNSET,73.7,not live (hours to weeks),missed,missed,missed,missed,60,never,never,never
+IO.EVN,131.4,not live (hours to weeks),55,55,missed,missed,0,37,33,39
+IN.SHL,697.0,7,182,missed,182,missed,132,never,127,175

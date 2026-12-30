@@ -1,0 +1,27 @@
+{
+ "main": {},
+ "intensity": {
+  "method": "intensity"
+ },
+ "one_by_one": {
+  "ensemble": false
+ },
+ "ncc": {
+  "method": "ncc",
+  "min_peak": 0.5
+ },
+ "optical": {
+  "method": "optical",
+  "min_peak": 0.5
+ },
+ "ncc_fixed": {
+  "fixed_ref": true,
+  "method": "ncc",
+  "min_peak": 0.5
+ },
+ "optical_fixed": {
+  "fixed_ref": true,
+  "method": "optical",
+  "min_peak": 0.5
+ }
+}

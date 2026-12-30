@@ -1,0 +1,10 @@
+id,name,alarm_min,share_of_rivers,p_low,p_mid,p_high,weeks,usd,person_min_if_it_works,person_min_expected,B,S,score,rank,rank_people_only,rank_equal,rank_chance_heavy,rank_speed_heavy,rank_expected_person_min,share_first,share_top3,rank_median
+4,Desk rule: seismic desk phones flood desk,10.0,1.0,0.3,0.5,0.7,4,0,139371.664,69685.832,0.779,0.667,0.673,1,3,1,1,1,1,0.547,0.938,1.0
+1,"Seismic ""not a quake"" alarm",4.0,1.0,0.2,0.4,0.6,6,500,154447.38,61778.952,0.863,0.571,0.666,2,2,2,3,2,2,0.11,0.827,2.0
+29,Speeding-up small quakes at one station,-155.0,1.0,0.01,0.05,0.15,8,500,178895.024,8944.751,1.0,0.5,0.615,3,1,3,9,4,6,0.171,0.478,4.0
+3,"Two keys: seismic flag, then first silent gauge",12.8,0.5,0.35,0.55,0.75,8,500,65425.005,35983.753,0.366,0.5,0.448,4,5,5,5,5,3,0.015,0.133,5.0
+2,Two silent gauges,22.8,0.5,0.4,0.6,0.8,4,0,41757.782,25054.669,0.233,0.667,0.43,5,6,4,2,3,4,0.109,0.436,4.0
+19,"Machine may send, human cancels",22.8,1.0,0.15,0.3,0.5,12,0,83515.564,25054.669,0.467,0.4,0.403,6,4,6,8,6,4,0.0,0.0,6.0
+17,Break-wire siren upstream,8.2,0.071,0.5,0.7,0.85,12,2000,10274.713,7192.299,0.057,0.4,0.319,7,7,7,4,7,7,0.041,0.135,7.0
+34,Register of slopes that did not fall,,1.0,0.4,0.6,0.8,12,1000,0.0,0.0,0.0,0.4,0.26,8,9,8,6,8,9,0.007,0.051,8.0
+16,Ground shakes or river roars: climb,,1.0,0.25,0.45,0.65,12,1500,5943.075,2674.384,0.033,0.4,0.232,9,8,9,7,9,8,0.0,0.002,8.0

@@ -1,0 +1,46 @@
+farflow2
+STEP 1: rules fixed before any search for new cases and before any height data
+2026-12-24 15:14:45 UTC
+db3b1984c7f318cc7fd761c0eb18a8d9b7be7939f9225536a4a9c586f1951052  rules.json
+3aac1de8a36a89403e51d5c74ef215bebc98947028ffa9f166fb0e22acb0e55f  protocol2.md
+931c9c32a37d95558e51284fb1f4b1fac1b3261ddb5d460ca7186b26b21c8af4  scripts/10_rules.py
+59059a1889bb1c0d3b5cc0a4f307a6b6bc7e274fb678f828e60f0d1fea6980a7  TASK.md
+2deccc1beda0f8e2ebbe047edc4e168cf56223ab7be4baaa3a8a3acd170cd3b7  first_run/protocol.md
+8fa3aea5fb0a3a9ea55d3ae4f1daa34d007745a303a06fdcd784033499bb5e49  first_run/cases.csv
+8302eb1ae901dc9a87e1b9ffeab629631148107a78432c58fcbcf12ee181b580  first_run/tables/final_model.json
+8b9d5986842875bde896c488d6ad07ef9a3b00e47cde93f75ab0ec1a45e73227  first_run/scripts/03_paths.py
+
+STEP 2: new cases, outcomes and left-out cases fixed; no height data opened before this time
+2026-12-24 15:47:32 UTC
+8c7c39fc0e232aa7c70caf962adca756bd9499f1587c51ab5f92de0f438dcd60  tables/cases_frozen.csv
+5a9d65bff31b8c01df01a8489e9a30b9f7cef01bb932c5fb64b500780b9d3444  tables/aspect.csv
+8efee23a1a93de94b3c090eee4b08c9e1b6c60a4e47ec563f75132e0bd77eae1  tables/left_out.csv
+45b09e866ca9b2eae506512c80b31d77de056ddd78cab8cdba7d70e7e33b55dc  scripts/11_cases.py
+cb99f9d87be1c89b9c3bfc2b8c8c1e5cb73b2e2e0ab15850ab2ab0cc97f29afd  scripts/12_dois.py
+c698f44fc1484f838aed805069d03d53ea339a8fc4e4b5bbdeb74d83a6860253  scripts/03_paths.py
+987c8ddaf4beecb2a9ade2ae71ba5c577428499e8c720b1fbf76333ab8d034bd  scripts/13_score.py
+
+STEP 3: first height data opened
+2026-12-24 15:48:16 UTC
+
+STEP 3: scores of the frozen cases with the frozen rules
+2026-12-24 15:58:44 UTC
+23513b381123303f6205aaf3ad62bf0c77e84b07ca2e800e4bc9b3cef04fb628  paths/paths.csv
+4492597a7c9e78c029d744b8d71019a696c6a4ef91ce0d0a38acdb9cfcce3583  paths/path_lines.json
+33c03cba17b9be5108524bfd0d67373531267ce751b72149c368a1378c45a35e  tables/cases_scored.csv
+d6346a352bdd4979ee6fba4c3cc132774d7987ba95f842b21fa61a8d51b62e2d  tables/scores_new.csv
+08adb2973857e490fb81d0bc10bf86641d2886d548c1cb74588b1ed5845f6e1d  tables/within_region_new.csv
+205f2622a8aaca4423115c65c98f545915dde4db392e81ae5be06fac21240028  tables/gate.json
+a75e226545233b4210c38566094c6045f86009e5408e14ac78992656c1860ab8  tables/pooled.csv
+b77b3370ad4b08fe53b88565455153393e9bc3d81869f87ffd0fc5bbe1d1b1aa  tables/events_2026_last.csv
+
+STEP 4: made after the scores (check of three paths, figures, report)
+2026-12-24 16:01:16 UTC
+06f25f8653afff6326cbd83ce47c9d13687248de106e5ac6110aa3a91b8cb5cb  after/after_check.csv
+2aff674dcfbf598d38cd731d9dc3924ff2196ea52b68d791e0818717a6a14bfc  scripts/14_after_check.py
+9d5e96b898f2ddb4d773290e9d2c9fc42b9f481ae553e279f055c35e5ac5208f  scripts/15_figures.py
+777a14852605368677c629b2d8aa5e29657a2625298c846394925788a8592b6c  fig1_widths.png
+bee5104ff7643752cf2971e303d284db699055a300c17e2c4940966f31ba9c69  fig2_rules.png
+819d04271b03a361520fa4f5fa6f96a147a423bb43b90b774675b49571c3d543  farflow2.md
+1317e694395b2b2e56aef6f3093a0d307e6e2adf060e32c2873aaddff089d1e2  README.md
+27c3ee25f0fb788cc8fa2f04d9e78ec14e0e2bbef2f2d6bccaa6d32525ff4f2f  tables/dois.csv

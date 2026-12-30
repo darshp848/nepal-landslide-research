@@ -1,0 +1,9 @@
+Counting rules, written before any hard-case result was seen. PASS_MARKS.md gives the expectations but does not define these words.
+- Usable picture: at most half hidden. Clear day: at least 3 usable pictures of 11 (same 3 as in M1).
+- Called MOVED on a day: at least one picture with state MOVED whose moved list holds a zone truly on the block.
+- Most: more than half of the clear days. Creep counts only pictures with true total >= 6 cm.
+- Jump measured: median of all measured values after the jump, within 5 cm of 75. Called MOVED: as above, on any day after it.
+- Gap: MOVED on the first or second clear day after day 18 (end of the blind days).
+- Working again: a STILL verdict within 120 h after the knock, or after the end of the two snowy days (t = 48 h).
+- False MOVED: a picture with state MOVED while nothing has moved yet, or, after a move, whose reported zone has no part on the block.
+  Episode: as in score.py, a gap of 24 h or more starts a new one. Zones only partly on the block are listed apart, not as false.

@@ -1,0 +1,8 @@
+injected_east_m,recovered_source_m,recovered_controls_median_m,recovered_controls_p05,recovered_controls_p95
+0.5,0.412,0.408,0.371,0.465
+1,0.836,0.818,0.747,0.96
+2,1.74,1.68,1.54,2.08
+4,3.98,3.7,3.44,4.6
+8,8.36,8.33,8.18,8.45
+15,15.3,15,14.6,15.7
+30,30,30,30,30

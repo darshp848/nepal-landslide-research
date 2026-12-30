@@ -1,0 +1,997 @@
+channel,part,station,block,day,wet_season,state,measurable_hours,alarms_a,alarms_b,pair_hours,alarms_c_a,alarms_c_b,silences_5min
+Drift River,sealed,DFR,wet6,2007-06-12,True,measured,24.0,0.0,0.0,0.0,,,0
+Drift River,sealed,DFR,wet6,2007-06-13,True,measured,23.72,0.0,0.0,0.0,,,1
+Drift River,sealed,DFR,wet6,2007-06-14,True,measured,24.0,0.0,0.0,0.0,,,0
+Drift River,sealed,DFR,wet3,2007-09-23,True,measured,24.0,0.0,0.0,0.0,,,0
+Drift River,sealed,DFR,wet3,2007-09-24,True,measured,23.75,0.0,0.0,0.0,,,2
+Drift River,sealed,DFR,wet3,2007-09-25,True,measured,24.0,0.0,0.0,0.0,,,0
+Drift River,sealed,DFR,dry4,2007-10-09,False,measured,24.0,0.0,0.0,0.0,,,0
+Drift River,sealed,DFR,dry4,2007-10-10,False,measured,24.0,0.0,0.0,0.0,,,0
+Drift River,sealed,DFR,dry4,2007-10-11,False,measured,24.0,0.0,0.0,0.0,,,0
+Drift River,sealed,DFR,dry2,2007-11-13,False,measured,23.9,0.0,0.0,0.0,,,0
+Drift River,sealed,DFR,dry2,2007-11-14,False,measured,24.0,0.0,0.0,0.0,,,0
+Drift River,sealed,DFR,dry2,2007-11-15,False,measured,24.0,0.0,0.0,0.0,,,0
+Drift River,sealed,DFR,dry5,2007-11-19,False,measured,23.94,0.0,0.0,0.0,,,0
+Drift River,sealed,DFR,dry5,2007-11-20,False,measured,24.0,0.0,0.0,0.0,,,0
+Drift River,sealed,DFR,dry5,2007-11-21,False,measured,23.97,0.0,0.0,0.0,,,0
+Drift River,sealed,DFR,dry9,2008-02-11,False,measured,24.0,0.0,0.0,0.0,,,0
+Drift River,sealed,DFR,dry9,2008-02-12,False,measured,23.96,0.0,0.0,0.0,,,0
+Drift River,sealed,DFR,dry9,2008-02-13,False,measured,23.87,1.0,0.0,0.0,,,1
+Drift River,sealed,DFR,wet12,2008-07-28,True,measured,24.0,0.0,0.0,0.0,,,0
+Drift River,sealed,DFR,wet12,2008-07-29,True,measured,23.89,1.0,0.0,0.0,,,0
+Drift River,sealed,DFR,wet12,2008-07-30,True,measured,24.0,1.0,0.0,0.0,,,0
+Drift River,sealed,DFR,wet1,2008-08-31,True,measured,24.0,0.0,0.0,0.0,,,0
+Drift River,sealed,DFR,wet1,2008-09-01,True,measured,24.0,0.0,0.0,0.0,,,0
+Drift River,sealed,DFR,wet1,2008-09-02,True,measured,24.0,0.0,0.0,0.0,,,0
+Drift River,sealed,DFR,wet2,2008-09-25,True,measured,23.98,9.0,0.0,0.0,,,0
+Drift River,sealed,DFR,wet2,2008-09-26,True,measured,23.98,1.0,0.0,0.0,,,0
+Drift River,sealed,DFR,wet2,2008-09-27,True,measured,24.0,0.0,0.0,0.0,,,0
+Drift River,sealed,DFR,dry8,2010-04-02,False,measured,24.0,0.0,0.0,0.0,,,0
+Drift River,sealed,DFR,dry8,2010-04-03,False,measured,24.0,0.0,0.0,0.0,,,0
+Drift River,sealed,DFR,dry8,2010-04-04,False,measured,24.0,0.0,0.0,0.0,,,0
+Drift River,sealed,DFR,wet13,2010-05-27,True,measured,24.0,0.0,0.0,0.0,,,0
+Drift River,sealed,DFR,wet13,2010-05-28,True,measured,24.0,0.0,0.0,0.0,,,0
+Drift River,sealed,DFR,wet13,2010-05-29,True,measured,24.0,0.0,0.0,0.0,,,0
+Drift River,sealed,DFR,wet4,2010-06-21,True,measured,24.0,0.0,0.0,0.0,,,0
+Drift River,sealed,DFR,wet4,2010-06-22,True,measured,23.98,0.0,0.0,0.0,,,0
+Drift River,sealed,DFR,wet4,2010-06-23,True,measured,23.97,0.0,0.0,0.0,,,0
+Drift River,sealed,DFR,dry6,2010-10-29,False,missing,0.0,,,0.0,,,0
+Drift River,sealed,DFR,dry6,2010-10-30,False,missing,0.0,,,0.0,,,0
+Drift River,sealed,DFR,dry6,2010-10-31,False,missing,0.0,,,0.0,,,0
+Drift River,sealed,DFR,wet11,2011-08-28,True,measured,20.55,0.0,0.0,0.0,,,1
+Drift River,sealed,DFR,wet11,2011-08-29,True,measured,23.62,0.0,0.0,0.0,,,3
+Drift River,sealed,DFR,wet11,2011-08-30,True,measured,23.09,0.0,0.0,0.0,,,2
+Drift River,sealed,DFR,wet9,2011-09-24,True,measured,23.75,0.0,0.0,0.0,,,0
+Drift River,sealed,DFR,wet9,2011-09-25,True,measured,23.79,0.0,0.0,0.0,,,0
+Drift River,sealed,DFR,wet9,2011-09-26,True,measured,22.38,0.0,0.0,0.0,,,1
+Drift River,sealed,DFR,dry11,2011-11-18,False,measured,24.0,0.0,0.0,0.0,,,0
+Drift River,sealed,DFR,dry11,2011-11-19,False,measured,24.0,0.0,0.0,0.0,,,0
+Drift River,sealed,DFR,dry11,2011-11-20,False,measured,23.99,0.0,0.0,0.0,,,0
+Drift River,sealed,DFR,dry12,2012-02-25,False,measured,23.46,0.0,0.0,0.0,,,1
+Drift River,sealed,DFR,dry12,2012-02-26,False,measured,22.84,0.0,0.0,0.0,,,1
+Drift River,sealed,DFR,dry12,2012-02-27,False,measured,23.99,0.0,0.0,0.0,,,0
+Drift River,sealed,DFR,dry3,2012-03-13,False,measured,24.0,0.0,0.0,0.0,,,0
+Drift River,sealed,DFR,dry3,2012-03-14,False,measured,24.0,0.0,0.0,0.0,,,0
+Drift River,sealed,DFR,dry3,2012-03-15,False,measured,23.96,0.0,0.0,0.0,,,0
+Drift River,sealed,DFR,wet10,2012-05-31,True,measured,23.77,0.0,0.0,0.0,,,0
+Drift River,sealed,DFR,wet10,2012-06-01,True,measured,23.99,0.0,0.0,0.0,,,0
+Drift River,sealed,DFR,wet10,2012-06-02,True,measured,23.93,0.0,0.0,0.0,,,0
+Drift River,sealed,DFR,wet5,2012-06-12,True,measured,23.77,0.0,0.0,0.0,,,0
+Drift River,sealed,DFR,wet5,2012-06-13,True,measured,23.95,0.0,0.0,0.0,,,0
+Drift River,sealed,DFR,wet5,2012-06-14,True,measured,23.29,0.0,0.0,0.0,,,1
+Drift River,sealed,DFR,wet8,2012-07-15,True,measured,21.22,0.0,0.0,0.0,,,1
+Drift River,sealed,DFR,wet8,2012-07-16,True,not measurable,19.64,,,0.0,,,2
+Drift River,sealed,DFR,wet8,2012-07-17,True,not measurable,17.77,,,0.0,,,1
+Drift River,sealed,DFR,wet7,2012-08-31,True,missing,0.0,,,0.0,,,0
+Drift River,sealed,DFR,wet7,2012-09-01,True,not measurable,11.83,,,0.0,,,0
+Drift River,sealed,DFR,wet7,2012-09-02,True,measured,24.0,0.0,0.0,0.0,,,0
+Drift River,sealed,DFR,dry1,2012-10-07,False,measured,24.0,0.0,0.0,0.0,,,0
+Drift River,sealed,DFR,dry1,2012-10-08,False,measured,24.0,0.0,0.0,0.0,,,0
+Drift River,sealed,DFR,dry1,2012-10-09,False,measured,24.0,0.0,0.0,0.0,,,0
+Drift River,sealed,DFR,dry7,2012-10-21,False,measured,24.0,0.0,0.0,0.0,,,0
+Drift River,sealed,DFR,dry7,2012-10-22,False,measured,24.0,0.0,0.0,0.0,,,0
+Drift River,sealed,DFR,dry7,2012-10-23,False,measured,22.63,0.0,0.0,0.0,,,1
+Drift River,sealed,DFR,dry10,2012-11-09,False,measured,24.0,0.0,0.0,0.0,,,0
+Drift River,sealed,DFR,dry10,2012-11-10,False,measured,24.0,0.0,0.0,0.0,,,0
+Drift River,sealed,DFR,dry10,2012-11-11,False,measured,24.0,0.0,0.0,0.0,,,0
+Casamicciola (Ischia),sealed,IOCA,dry1,2019-03-10,False,measured,24.0,0.0,0.0,,,,0
+Casamicciola (Ischia),sealed,IOCA,dry1,2019-03-11,False,measured,24.0,0.0,0.0,,,,0
+Casamicciola (Ischia),sealed,IOCA,dry1,2019-03-12,False,measured,24.0,0.0,0.0,,,,0
+Casamicciola (Ischia),sealed,IOCA,dry4,2019-08-12,False,measured,24.0,0.0,0.0,,,,0
+Casamicciola (Ischia),sealed,IOCA,dry4,2019-08-13,False,measured,24.0,0.0,0.0,,,,0
+Casamicciola (Ischia),sealed,IOCA,dry4,2019-08-14,False,measured,24.0,0.0,0.0,,,,0
+Casamicciola (Ischia),sealed,IOCA,dry3,2019-08-16,False,measured,24.0,0.0,0.0,,,,0
+Casamicciola (Ischia),sealed,IOCA,dry3,2019-08-17,False,measured,24.0,0.0,0.0,,,,0
+Casamicciola (Ischia),sealed,IOCA,dry3,2019-08-18,False,measured,24.0,0.0,0.0,,,,0
+Casamicciola (Ischia),sealed,IOCA,wet5,2019-12-24,True,measured,24.0,0.0,0.0,,,,0
+Casamicciola (Ischia),sealed,IOCA,wet5,2019-12-25,True,measured,24.0,0.0,0.0,,,,0
+Casamicciola (Ischia),sealed,IOCA,wet5,2019-12-26,True,measured,24.0,0.0,0.0,,,,0
+Casamicciola (Ischia),sealed,IOCA,dry5,2022-04-29,False,measured,24.0,0.0,0.0,,,,0
+Casamicciola (Ischia),sealed,IOCA,dry5,2022-04-30,False,measured,24.0,0.0,0.0,,,,0
+Casamicciola (Ischia),sealed,IOCA,dry5,2022-05-01,False,measured,24.0,0.0,0.0,,,,0
+Casamicciola (Ischia),sealed,IOCA,dry2,2022-07-07,False,measured,24.0,0.0,0.0,,,,0
+Casamicciola (Ischia),sealed,IOCA,dry2,2022-07-08,False,measured,24.0,0.0,0.0,,,,0
+Casamicciola (Ischia),sealed,IOCA,dry2,2022-07-09,False,measured,24.0,0.0,0.0,,,,0
+Casamicciola (Ischia),sealed,IOCA,wet6,2022-11-19,True,measured,24.0,0.0,0.0,,,,0
+Casamicciola (Ischia),sealed,IOCA,wet6,2022-11-20,True,measured,24.0,0.0,0.0,,,,0
+Casamicciola (Ischia),sealed,IOCA,wet6,2022-11-21,True,measured,24.0,0.0,0.0,,,,0
+Casamicciola (Ischia),sealed,IOCA,wet4,2022-12-06,True,measured,24.0,0.0,0.0,,,,0
+Casamicciola (Ischia),sealed,IOCA,wet4,2022-12-07,True,measured,24.0,0.0,0.0,,,,0
+Casamicciola (Ischia),sealed,IOCA,wet4,2022-12-08,True,measured,24.0,0.0,0.0,,,,0
+Casamicciola (Ischia),sealed,IOCA,wet3,2023-01-02,True,measured,24.0,0.0,0.0,,,,0
+Casamicciola (Ischia),sealed,IOCA,wet3,2023-01-03,True,measured,24.0,0.0,0.0,,,,0
+Casamicciola (Ischia),sealed,IOCA,wet3,2023-01-04,True,measured,24.0,0.0,0.0,,,,0
+Casamicciola (Ischia),sealed,IOCA,wet2,2023-01-22,True,measured,24.0,0.0,0.0,,,,0
+Casamicciola (Ischia),sealed,IOCA,wet2,2023-01-23,True,measured,24.0,0.0,0.0,,,,0
+Casamicciola (Ischia),sealed,IOCA,wet2,2023-01-24,True,measured,24.0,0.0,0.0,,,,0
+Casamicciola (Ischia),sealed,IOCA,wet1,2023-12-30,True,measured,24.0,0.0,0.0,,,,0
+Casamicciola (Ischia),sealed,IOCA,wet1,2023-12-31,True,measured,24.0,0.0,0.0,,,,0
+Casamicciola (Ischia),sealed,IOCA,wet1,2024-01-01,True,measured,24.0,0.0,0.0,,,,0
+South Coldwater Creek,sealed,JRO,wet1,2017-01-22,True,measured,24.0,0.0,0.0,,,,0
+South Coldwater Creek,sealed,JRO,wet1,2017-01-23,True,measured,24.0,0.0,0.0,,,,0
+South Coldwater Creek,sealed,JRO,wet1,2017-01-24,True,measured,24.0,0.0,0.0,,,,0
+South Coldwater Creek,sealed,JRO,wet5,2017-12-14,True,measured,24.0,0.0,4.0,,,,0
+South Coldwater Creek,sealed,JRO,wet5,2017-12-15,True,measured,24.0,0.0,0.0,,,,0
+South Coldwater Creek,sealed,JRO,wet5,2017-12-16,True,measured,24.0,0.0,0.0,,,,0
+South Coldwater Creek,sealed,JRO,dry6,2018-03-09,False,measured,24.0,0.0,0.0,,,,0
+South Coldwater Creek,sealed,JRO,dry6,2018-03-10,False,measured,24.0,0.0,2.0,,,,0
+South Coldwater Creek,sealed,JRO,dry6,2018-03-11,False,measured,24.0,0.0,0.0,,,,0
+South Coldwater Creek,sealed,JRO,dry9,2018-03-18,False,measured,24.0,0.0,0.0,,,,0
+South Coldwater Creek,sealed,JRO,dry9,2018-03-19,False,measured,24.0,0.0,0.0,,,,0
+South Coldwater Creek,sealed,JRO,dry9,2018-03-20,False,measured,24.0,0.0,0.0,,,,0
+South Coldwater Creek,sealed,JRO,dry10,2018-06-09,False,measured,24.0,0.0,0.0,,,,0
+South Coldwater Creek,sealed,JRO,dry10,2018-06-10,False,measured,24.0,0.0,0.0,,,,0
+South Coldwater Creek,sealed,JRO,dry10,2018-06-11,False,measured,24.0,0.0,0.0,,,,0
+South Coldwater Creek,sealed,JRO,wet9,2018-10-08,True,measured,24.0,0.0,0.0,,,,0
+South Coldwater Creek,sealed,JRO,wet9,2018-10-09,True,measured,24.0,0.0,0.0,,,,0
+South Coldwater Creek,sealed,JRO,wet9,2018-10-10,True,measured,24.0,0.0,0.0,,,,0
+South Coldwater Creek,sealed,JRO,wet4,2019-01-11,True,measured,24.0,0.0,0.0,,,,0
+South Coldwater Creek,sealed,JRO,wet4,2019-01-12,True,measured,24.0,0.0,0.0,,,,0
+South Coldwater Creek,sealed,JRO,wet4,2019-01-13,True,measured,24.0,0.0,0.0,,,,0
+South Coldwater Creek,sealed,JRO,dry5,2019-02-28,False,measured,24.0,0.0,0.0,,,,0
+South Coldwater Creek,sealed,JRO,dry5,2019-03-01,False,measured,24.0,0.0,0.0,,,,0
+South Coldwater Creek,sealed,JRO,dry5,2019-03-02,False,measured,24.0,0.0,0.0,,,,0
+South Coldwater Creek,sealed,JRO,wet7,2019-10-20,True,measured,24.0,0.0,0.0,,,,0
+South Coldwater Creek,sealed,JRO,wet7,2019-10-21,True,measured,24.0,0.0,0.0,,,,0
+South Coldwater Creek,sealed,JRO,wet7,2019-10-22,True,measured,24.0,0.0,0.0,,,,0
+South Coldwater Creek,sealed,JRO,wet2,2020-01-19,True,measured,24.0,0.0,0.0,,,,0
+South Coldwater Creek,sealed,JRO,wet2,2020-01-20,True,measured,24.0,0.0,0.0,,,,0
+South Coldwater Creek,sealed,JRO,wet2,2020-01-21,True,measured,24.0,0.0,0.0,,,,0
+South Coldwater Creek,sealed,JRO,dry2,2020-04-13,False,measured,24.0,0.0,0.0,,,,0
+South Coldwater Creek,sealed,JRO,dry2,2020-04-14,False,measured,24.0,0.0,0.0,,,,0
+South Coldwater Creek,sealed,JRO,dry2,2020-04-15,False,measured,24.0,0.0,0.0,,,,0
+South Coldwater Creek,sealed,JRO,dry8,2020-06-16,False,measured,23.99,0.0,0.0,,,,0
+South Coldwater Creek,sealed,JRO,dry8,2020-06-17,False,measured,23.99,0.0,0.0,,,,0
+South Coldwater Creek,sealed,JRO,dry8,2020-06-18,False,measured,24.0,0.0,0.0,,,,0
+South Coldwater Creek,sealed,JRO,wet11,2020-10-01,True,measured,24.0,0.0,0.0,,,,0
+South Coldwater Creek,sealed,JRO,wet11,2020-10-02,True,measured,23.99,0.0,0.0,,,,0
+South Coldwater Creek,sealed,JRO,wet11,2020-10-03,True,measured,23.99,0.0,0.0,,,,0
+South Coldwater Creek,sealed,JRO,wet10,2020-12-06,True,measured,24.0,0.0,0.0,,,,0
+South Coldwater Creek,sealed,JRO,wet10,2020-12-07,True,measured,24.0,0.0,0.0,,,,0
+South Coldwater Creek,sealed,JRO,wet10,2020-12-08,True,measured,24.0,0.0,0.0,,,,0
+South Coldwater Creek,sealed,JRO,dry3,2021-08-30,False,measured,24.0,0.0,0.0,,,,0
+South Coldwater Creek,sealed,JRO,dry3,2021-08-31,False,measured,23.99,0.0,0.0,,,,0
+South Coldwater Creek,sealed,JRO,dry3,2021-09-01,False,measured,24.0,0.0,0.0,,,,0
+South Coldwater Creek,sealed,JRO,wet6,2021-11-05,True,measured,24.0,0.0,0.0,,,,0
+South Coldwater Creek,sealed,JRO,wet6,2021-11-06,True,measured,24.0,0.0,0.0,,,,0
+South Coldwater Creek,sealed,JRO,wet6,2021-11-07,True,measured,24.0,0.0,0.0,,,,0
+South Coldwater Creek,sealed,JRO,wet8,2022-05-10,True,measured,23.97,0.0,1.0,,,,0
+South Coldwater Creek,sealed,JRO,wet8,2022-05-11,True,measured,24.0,0.0,0.0,,,,0
+South Coldwater Creek,sealed,JRO,wet8,2022-05-12,True,measured,24.0,0.0,0.0,,,,0
+South Coldwater Creek,sealed,JRO,wet3,2022-10-06,True,measured,24.0,0.0,0.0,,,,0
+South Coldwater Creek,sealed,JRO,wet3,2022-10-07,True,measured,23.99,0.0,0.0,,,,0
+South Coldwater Creek,sealed,JRO,wet3,2022-10-08,True,measured,24.0,0.0,0.0,,,,0
+South Coldwater Creek,sealed,JRO,dry4,2023-02-18,False,measured,24.0,0.0,0.0,,,,0
+South Coldwater Creek,sealed,JRO,dry4,2023-02-19,False,measured,24.0,0.0,0.0,,,,0
+South Coldwater Creek,sealed,JRO,dry4,2023-02-20,False,measured,23.99,0.0,0.0,,,,0
+South Coldwater Creek,sealed,JRO,dry7,2023-03-13,False,measured,24.0,0.0,0.0,,,,0
+South Coldwater Creek,sealed,JRO,dry7,2023-03-14,False,measured,24.0,0.0,0.0,,,,0
+South Coldwater Creek,sealed,JRO,dry7,2023-03-15,False,measured,24.0,0.0,0.0,,,,0
+South Coldwater Creek,sealed,JRO,dry1,2023-04-12,False,measured,24.0,0.0,0.0,,,,0
+South Coldwater Creek,sealed,JRO,dry1,2023-04-13,False,measured,24.0,0.0,0.0,,,,0
+South Coldwater Creek,sealed,JRO,dry1,2023-04-14,False,measured,24.0,0.0,0.0,,,,0
+Kennicott River,sealed,MCAR,wet1,2016-08-20,True,measured,24.0,0.0,0.0,,,,0
+Kennicott River,sealed,MCAR,wet1,2016-08-21,True,measured,24.0,0.0,0.0,,,,0
+Kennicott River,sealed,MCAR,wet1,2016-08-22,True,measured,24.0,0.0,0.0,,,,0
+Kennicott River,sealed,MCAR,dry8,2017-01-24,False,measured,24.0,0.0,1.0,,,,0
+Kennicott River,sealed,MCAR,dry8,2017-01-25,False,measured,24.0,0.0,1.0,,,,0
+Kennicott River,sealed,MCAR,dry8,2017-01-26,False,measured,24.0,1.0,0.0,,,,0
+Kennicott River,sealed,MCAR,dry6,2017-05-13,False,measured,24.0,0.0,0.0,,,,0
+Kennicott River,sealed,MCAR,dry6,2017-05-14,False,measured,24.0,0.0,0.0,,,,0
+Kennicott River,sealed,MCAR,dry6,2017-05-15,False,measured,24.0,0.0,0.0,,,,0
+Kennicott River,sealed,MCAR,dry1,2017-12-06,False,measured,24.0,0.0,0.0,,,,0
+Kennicott River,sealed,MCAR,dry1,2017-12-07,False,measured,24.0,0.0,0.0,,,,0
+Kennicott River,sealed,MCAR,dry1,2017-12-08,False,measured,24.0,0.0,0.0,,,,0
+Kennicott River,sealed,MCAR,wet5,2018-06-11,True,measured,23.31,0.0,1.0,,,,1
+Kennicott River,sealed,MCAR,wet5,2018-06-12,True,measured,24.0,0.0,0.0,,,,0
+Kennicott River,sealed,MCAR,wet5,2018-06-13,True,measured,24.0,0.0,0.0,,,,0
+Kennicott River,sealed,MCAR,wet6,2018-07-03,True,measured,24.0,0.0,0.0,,,,0
+Kennicott River,sealed,MCAR,wet6,2018-07-04,True,measured,24.0,0.0,0.0,,,,0
+Kennicott River,sealed,MCAR,wet6,2018-07-05,True,measured,24.0,0.0,0.0,,,,0
+Kennicott River,sealed,MCAR,wet11,2018-09-20,True,measured,24.0,0.0,0.0,,,,0
+Kennicott River,sealed,MCAR,wet11,2018-09-21,True,measured,24.0,0.0,0.0,,,,0
+Kennicott River,sealed,MCAR,wet11,2018-09-22,True,measured,24.0,0.0,0.0,,,,0
+Kennicott River,sealed,MCAR,dry4,2018-11-17,False,measured,24.0,0.0,0.0,,,,0
+Kennicott River,sealed,MCAR,dry4,2018-11-18,False,measured,24.0,0.0,0.0,,,,0
+Kennicott River,sealed,MCAR,dry4,2018-11-19,False,measured,24.0,0.0,0.0,,,,0
+Kennicott River,sealed,MCAR,dry7,2019-03-15,False,missing,0.0,,,,,,0
+Kennicott River,sealed,MCAR,dry7,2019-03-16,False,missing,0.0,,,,,,0
+Kennicott River,sealed,MCAR,dry7,2019-03-17,False,missing,0.0,,,,,,0
+Kennicott River,sealed,MCAR,dry9,2019-03-26,False,missing,0.0,,,,,,0
+Kennicott River,sealed,MCAR,dry9,2019-03-27,False,missing,0.0,,,,,,0
+Kennicott River,sealed,MCAR,dry9,2019-03-28,False,missing,0.0,,,,,,0
+Kennicott River,sealed,MCAR,wet9,2019-06-06,True,measured,24.0,0.0,0.0,,,,0
+Kennicott River,sealed,MCAR,wet9,2019-06-07,True,measured,24.0,0.0,0.0,,,,0
+Kennicott River,sealed,MCAR,wet9,2019-06-08,True,measured,24.0,0.0,0.0,,,,0
+Kennicott River,sealed,MCAR,dry10,2020-02-27,False,measured,24.0,0.0,0.0,,,,0
+Kennicott River,sealed,MCAR,dry10,2020-02-28,False,measured,24.0,0.0,1.0,,,,0
+Kennicott River,sealed,MCAR,dry10,2020-02-29,False,measured,24.0,0.0,1.0,,,,0
+Kennicott River,sealed,MCAR,dry2,2020-03-27,False,measured,24.0,0.0,0.0,,,,0
+Kennicott River,sealed,MCAR,dry2,2020-03-28,False,measured,24.0,0.0,1.0,,,,0
+Kennicott River,sealed,MCAR,dry2,2020-03-29,False,measured,24.0,0.0,0.0,,,,0
+Kennicott River,sealed,MCAR,wet3,2021-06-14,True,measured,24.0,0.0,0.0,,,,0
+Kennicott River,sealed,MCAR,wet3,2021-06-15,True,measured,24.0,0.0,0.0,,,,0
+Kennicott River,sealed,MCAR,wet3,2021-06-16,True,measured,24.0,0.0,0.0,,,,0
+Kennicott River,sealed,MCAR,wet12,2021-07-08,True,measured,24.0,0.0,0.0,,,,0
+Kennicott River,sealed,MCAR,wet12,2021-07-09,True,measured,24.0,0.0,0.0,,,,0
+Kennicott River,sealed,MCAR,wet12,2021-07-10,True,measured,24.0,0.0,0.0,,,,0
+Kennicott River,sealed,MCAR,wet10,2022-08-18,True,measured,24.0,0.0,0.0,,,,0
+Kennicott River,sealed,MCAR,wet10,2022-08-19,True,measured,24.0,0.0,0.0,,,,0
+Kennicott River,sealed,MCAR,wet10,2022-08-20,True,measured,24.0,0.0,0.0,,,,0
+Kennicott River,sealed,MCAR,dry3,2023-03-07,False,measured,24.0,0.0,0.0,,,,0
+Kennicott River,sealed,MCAR,dry3,2023-03-08,False,measured,24.0,1.0,0.0,,,,0
+Kennicott River,sealed,MCAR,dry3,2023-03-09,False,measured,24.0,0.0,0.0,,,,0
+Kennicott River,sealed,MCAR,wet8,2023-08-01,True,measured,24.0,0.0,1.0,,,,0
+Kennicott River,sealed,MCAR,wet8,2023-08-02,True,measured,24.0,0.0,0.0,,,,0
+Kennicott River,sealed,MCAR,wet8,2023-08-03,True,measured,24.0,0.0,0.0,,,,0
+Kennicott River,sealed,MCAR,wet4,2023-08-27,True,measured,24.0,0.0,0.0,,,,0
+Kennicott River,sealed,MCAR,wet4,2023-08-28,True,measured,24.0,0.0,0.0,,,,0
+Kennicott River,sealed,MCAR,wet4,2023-08-29,True,measured,24.0,0.0,0.0,,,,0
+Kennicott River,sealed,MCAR,dry5,2024-04-19,False,measured,24.0,0.0,0.0,,,,0
+Kennicott River,sealed,MCAR,dry5,2024-04-20,False,measured,24.0,0.0,0.0,,,,0
+Kennicott River,sealed,MCAR,dry5,2024-04-21,False,measured,24.0,0.0,0.0,,,,0
+Kennicott River,sealed,MCAR,wet2,2024-09-09,True,measured,24.0,0.0,0.0,,,,0
+Kennicott River,sealed,MCAR,wet2,2024-09-10,True,measured,24.0,0.0,0.0,,,,0
+Kennicott River,sealed,MCAR,wet2,2024-09-11,True,measured,24.0,0.0,0.0,,,,0
+Kennicott River,sealed,MCAR,wet7,2025-08-14,True,measured,24.0,0.0,0.0,,,,0
+Kennicott River,sealed,MCAR,wet7,2025-08-15,True,measured,24.0,0.0,0.0,,,,0
+Kennicott River,sealed,MCAR,wet7,2025-08-16,True,measured,24.0,0.0,0.0,,,,0
+Bhotekoshi River,sealed,NEP07,wet2,2015-07-04,True,measured,23.99,0.0,0.0,23.99,0.0,0.0,0
+Bhotekoshi River,sealed,NEP07,wet2,2015-07-05,True,measured,23.99,0.0,0.0,23.99,0.0,0.0,0
+Bhotekoshi River,sealed,NEP07,wet2,2015-07-06,True,measured,23.99,0.0,0.0,23.99,0.0,0.0,0
+Bhotekoshi River,sealed,NEP07,wet5,2015-08-14,True,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Bhotekoshi River,sealed,NEP07,wet5,2015-08-15,True,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Bhotekoshi River,sealed,NEP07,wet5,2015-08-16,True,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Bhotekoshi River,sealed,NEP07,wet11,2015-08-24,True,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Bhotekoshi River,sealed,NEP07,wet11,2015-08-25,True,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Bhotekoshi River,sealed,NEP07,wet11,2015-08-26,True,measured,23.73,0.0,0.0,23.73,0.0,0.0,1
+Bhotekoshi River,sealed,NEP07,wet7,2015-08-28,True,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Bhotekoshi River,sealed,NEP07,wet7,2015-08-29,True,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Bhotekoshi River,sealed,NEP07,wet7,2015-08-30,True,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Bhotekoshi River,sealed,NEP07,wet10,2015-09-02,True,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Bhotekoshi River,sealed,NEP07,wet10,2015-09-03,True,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Bhotekoshi River,sealed,NEP07,wet10,2015-09-04,True,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Bhotekoshi River,sealed,NEP07,dry10,2015-11-24,False,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Bhotekoshi River,sealed,NEP07,dry10,2015-11-25,False,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Bhotekoshi River,sealed,NEP07,dry10,2015-11-26,False,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Bhotekoshi River,sealed,NEP07,dry1,2015-12-26,False,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Bhotekoshi River,sealed,NEP07,dry1,2015-12-27,False,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Bhotekoshi River,sealed,NEP07,dry1,2015-12-28,False,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Bhotekoshi River,sealed,NEP07,dry2,2016-01-11,False,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Bhotekoshi River,sealed,NEP07,dry2,2016-01-12,False,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Bhotekoshi River,sealed,NEP07,dry2,2016-01-13,False,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Bhotekoshi River,sealed,NEP07,dry7,2016-05-05,False,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Bhotekoshi River,sealed,NEP07,dry7,2016-05-06,False,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Bhotekoshi River,sealed,NEP07,dry7,2016-05-07,False,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Bhotekoshi River,sealed,NEP07,dry4,2016-05-26,False,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Bhotekoshi River,sealed,NEP07,dry4,2016-05-27,False,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Bhotekoshi River,sealed,NEP07,dry4,2016-05-28,False,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Bhotekoshi River,sealed,NEP07,wet9,2016-06-17,True,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Bhotekoshi River,sealed,NEP07,wet9,2016-06-18,True,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Bhotekoshi River,sealed,NEP07,wet9,2016-06-19,True,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Bhotekoshi River,sealed,NEP07,wet6,2016-07-16,True,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Bhotekoshi River,sealed,NEP07,wet6,2016-07-17,True,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Bhotekoshi River,sealed,NEP07,wet6,2016-07-18,True,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Bhotekoshi River,sealed,NEP07,wet1,2016-07-23,True,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Bhotekoshi River,sealed,NEP07,wet1,2016-07-24,True,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Bhotekoshi River,sealed,NEP07,wet1,2016-07-25,True,measured,23.79,0.0,0.0,23.79,0.0,0.0,1
+Bhotekoshi River,sealed,NEP07,dry3,2016-10-22,False,measured,23.81,0.0,0.0,23.63,0.0,0.0,1
+Bhotekoshi River,sealed,NEP07,dry3,2016-10-23,False,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Bhotekoshi River,sealed,NEP07,dry3,2016-10-24,False,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Bhotekoshi River,sealed,NEP07,dry5,2016-12-01,False,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Bhotekoshi River,sealed,NEP07,dry5,2016-12-02,False,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Bhotekoshi River,sealed,NEP07,dry5,2016-12-03,False,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Bhotekoshi River,sealed,NEP07,dry9,2017-04-06,False,missing,0.0,,,0.0,,,0
+Bhotekoshi River,sealed,NEP07,dry9,2017-04-07,False,missing,0.0,,,0.0,,,0
+Bhotekoshi River,sealed,NEP07,dry9,2017-04-08,False,missing,0.0,,,0.0,,,0
+Bhotekoshi River,sealed,NEP07,wet4,2017-07-18,True,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Bhotekoshi River,sealed,NEP07,wet4,2017-07-19,True,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Bhotekoshi River,sealed,NEP07,wet4,2017-07-20,True,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Bhotekoshi River,sealed,NEP07,wet3,2017-08-11,True,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Bhotekoshi River,sealed,NEP07,wet3,2017-08-12,True,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Bhotekoshi River,sealed,NEP07,wet3,2017-08-13,True,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Bhotekoshi River,sealed,NEP07,wet8,2017-08-16,True,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Bhotekoshi River,sealed,NEP07,wet8,2017-08-17,True,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Bhotekoshi River,sealed,NEP07,wet8,2017-08-18,True,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Bhotekoshi River,sealed,NEP07,dry8,2017-11-03,False,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Bhotekoshi River,sealed,NEP07,dry8,2017-11-04,False,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Bhotekoshi River,sealed,NEP07,dry8,2017-11-05,False,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Bhotekoshi River,sealed,NEP07,dry6,2017-12-01,False,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Bhotekoshi River,sealed,NEP07,dry6,2017-12-02,False,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Bhotekoshi River,sealed,NEP07,dry6,2017-12-03,False,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Montecito creeks,sealed,QAD,wet19,2014-01-22,True,missing,0.0,,,,,,0
+Montecito creeks,sealed,QAD,wet19,2014-01-23,True,missing,0.0,,,,,,0
+Montecito creeks,sealed,QAD,wet19,2014-01-24,True,missing,0.0,,,,,,0
+Montecito creeks,sealed,QAD,wet15,2014-02-01,True,missing,0.0,,,,,,0
+Montecito creeks,sealed,QAD,wet15,2014-02-02,True,missing,0.0,,,,,,0
+Montecito creeks,sealed,QAD,wet15,2014-02-03,True,missing,0.0,,,,,,0
+Montecito creeks,sealed,QAD,wet9,2014-03-06,True,missing,0.0,,,,,,0
+Montecito creeks,sealed,QAD,wet9,2014-03-07,True,missing,0.0,,,,,,0
+Montecito creeks,sealed,QAD,wet9,2014-03-08,True,missing,0.0,,,,,,0
+Montecito creeks,sealed,QAD,wet3,2014-03-20,True,missing,0.0,,,,,,0
+Montecito creeks,sealed,QAD,wet3,2014-03-21,True,missing,0.0,,,,,,0
+Montecito creeks,sealed,QAD,wet3,2014-03-22,True,missing,0.0,,,,,,0
+Montecito creeks,sealed,QAD,dry11,2014-06-26,False,missing,0.0,,,,,,0
+Montecito creeks,sealed,QAD,dry11,2014-06-27,False,missing,0.0,,,,,,0
+Montecito creeks,sealed,QAD,dry11,2014-06-28,False,missing,0.0,,,,,,0
+Montecito creeks,sealed,QAD,dry19,2014-10-23,False,missing,0.0,,,,,,0
+Montecito creeks,sealed,QAD,dry19,2014-10-24,False,missing,0.0,,,,,,0
+Montecito creeks,sealed,QAD,dry19,2014-10-25,False,missing,0.0,,,,,,0
+Montecito creeks,sealed,QAD,wet8,2014-12-04,True,missing,0.0,,,,,,0
+Montecito creeks,sealed,QAD,wet8,2014-12-05,True,missing,0.0,,,,,,0
+Montecito creeks,sealed,QAD,wet8,2014-12-06,True,missing,0.0,,,,,,0
+Montecito creeks,sealed,QAD,wet16,2015-02-05,True,missing,0.0,,,,,,0
+Montecito creeks,sealed,QAD,wet16,2015-02-06,True,missing,0.0,,,,,,0
+Montecito creeks,sealed,QAD,wet16,2015-02-07,True,missing,0.0,,,,,,0
+Montecito creeks,sealed,QAD,wet5,2015-03-15,True,missing,0.0,,,,,,0
+Montecito creeks,sealed,QAD,wet5,2015-03-16,True,missing,0.0,,,,,,0
+Montecito creeks,sealed,QAD,wet5,2015-03-17,True,missing,0.0,,,,,,0
+Montecito creeks,sealed,QAD,dry12,2015-11-03,False,missing,0.0,,,,,,0
+Montecito creeks,sealed,QAD,dry12,2015-11-04,False,missing,0.0,,,,,,0
+Montecito creeks,sealed,QAD,dry12,2015-11-05,False,missing,0.0,,,,,,0
+Montecito creeks,sealed,QAD,wet12,2016-02-22,True,missing,0.0,,,,,,0
+Montecito creeks,sealed,QAD,wet12,2016-02-23,True,missing,0.0,,,,,,0
+Montecito creeks,sealed,QAD,wet12,2016-02-24,True,missing,0.0,,,,,,0
+Montecito creeks,sealed,QAD,wet6,2016-03-01,True,missing,0.0,,,,,,0
+Montecito creeks,sealed,QAD,wet6,2016-03-02,True,missing,0.0,,,,,,0
+Montecito creeks,sealed,QAD,wet6,2016-03-03,True,missing,0.0,,,,,,0
+Montecito creeks,sealed,QAD,dry20,2016-07-20,False,missing,0.0,,,,,,0
+Montecito creeks,sealed,QAD,dry20,2016-07-21,False,missing,0.0,,,,,,0
+Montecito creeks,sealed,QAD,dry20,2016-07-22,False,missing,0.0,,,,,,0
+Montecito creeks,sealed,QAD,dry18,2016-07-26,False,missing,0.0,,,,,,0
+Montecito creeks,sealed,QAD,dry18,2016-07-27,False,missing,0.0,,,,,,0
+Montecito creeks,sealed,QAD,dry18,2016-07-28,False,missing,0.0,,,,,,0
+Montecito creeks,sealed,QAD,wet20,2016-12-02,True,missing,0.0,,,,,,0
+Montecito creeks,sealed,QAD,wet20,2016-12-03,True,missing,0.0,,,,,,0
+Montecito creeks,sealed,QAD,wet20,2016-12-04,True,missing,0.0,,,,,,0
+Montecito creeks,sealed,QAD,wet7,2016-12-29,True,missing,0.0,,,,,,0
+Montecito creeks,sealed,QAD,wet7,2016-12-30,True,missing,0.0,,,,,,0
+Montecito creeks,sealed,QAD,wet7,2016-12-31,True,missing,0.0,,,,,,0
+Montecito creeks,sealed,QAD,wet1,2017-02-12,True,missing,0.0,,,,,,0
+Montecito creeks,sealed,QAD,wet1,2017-02-13,True,missing,0.0,,,,,,0
+Montecito creeks,sealed,QAD,wet1,2017-02-14,True,missing,0.0,,,,,,0
+Montecito creeks,sealed,QAD,wet18,2017-02-21,True,missing,0.0,,,,,,0
+Montecito creeks,sealed,QAD,wet18,2017-02-22,True,missing,0.0,,,,,,0
+Montecito creeks,sealed,QAD,wet18,2017-02-23,True,missing,0.0,,,,,,0
+Montecito creeks,sealed,QAD,dry4,2017-08-02,False,measured,24.0,0.0,1.0,,,,0
+Montecito creeks,sealed,QAD,dry4,2017-08-03,False,measured,24.0,0.0,0.0,,,,0
+Montecito creeks,sealed,QAD,dry4,2017-08-04,False,measured,24.0,0.0,0.0,,,,0
+Montecito creeks,sealed,QAD,dry5,2017-10-02,False,measured,24.0,0.0,1.0,,,,0
+Montecito creeks,sealed,QAD,dry5,2017-10-03,False,measured,24.0,0.0,0.0,,,,0
+Montecito creeks,sealed,QAD,dry5,2017-10-04,False,measured,24.0,0.0,0.0,,,,0
+Montecito creeks,sealed,QAD,dry6,2018-04-01,False,measured,24.0,0.0,0.0,,,,0
+Montecito creeks,sealed,QAD,dry6,2018-04-02,False,measured,24.0,0.0,0.0,,,,0
+Montecito creeks,sealed,QAD,dry6,2018-04-03,False,measured,24.0,0.0,0.0,,,,0
+Montecito creeks,sealed,QAD,dry7,2018-07-01,False,measured,24.0,0.0,0.0,,,,0
+Montecito creeks,sealed,QAD,dry7,2018-07-02,False,measured,24.0,0.0,0.0,,,,0
+Montecito creeks,sealed,QAD,dry7,2018-07-03,False,measured,24.0,0.0,0.0,,,,0
+Montecito creeks,sealed,QAD,dry3,2018-07-10,False,measured,24.0,0.0,1.0,,,,0
+Montecito creeks,sealed,QAD,dry3,2018-07-11,False,measured,24.0,0.0,0.0,,,,0
+Montecito creeks,sealed,QAD,dry3,2018-07-12,False,measured,24.0,0.0,0.0,,,,0
+Montecito creeks,sealed,QAD,dry16,2019-06-20,False,measured,23.99,0.0,0.0,,,,0
+Montecito creeks,sealed,QAD,dry16,2019-06-21,False,measured,23.99,0.0,0.0,,,,0
+Montecito creeks,sealed,QAD,dry16,2019-06-22,False,measured,24.0,0.0,0.0,,,,0
+Montecito creeks,sealed,QAD,dry9,2019-07-11,False,measured,24.0,0.0,0.0,,,,0
+Montecito creeks,sealed,QAD,dry9,2019-07-12,False,measured,24.0,0.0,0.0,,,,0
+Montecito creeks,sealed,QAD,dry9,2019-07-13,False,measured,24.0,0.0,0.0,,,,0
+Montecito creeks,sealed,QAD,wet2,2019-12-04,True,measured,24.0,0.0,0.0,,,,0
+Montecito creeks,sealed,QAD,wet2,2019-12-05,True,measured,24.0,0.0,0.0,,,,0
+Montecito creeks,sealed,QAD,wet2,2019-12-06,True,measured,24.0,0.0,0.0,,,,0
+Montecito creeks,sealed,QAD,wet13,2019-12-11,True,measured,24.0,0.0,0.0,,,,0
+Montecito creeks,sealed,QAD,wet13,2019-12-12,True,measured,24.0,0.0,0.0,,,,0
+Montecito creeks,sealed,QAD,wet13,2019-12-13,True,measured,24.0,0.0,0.0,,,,0
+Montecito creeks,sealed,QAD,wet10,2020-01-06,True,measured,24.0,0.0,0.0,,,,0
+Montecito creeks,sealed,QAD,wet10,2020-01-07,True,measured,24.0,0.0,0.0,,,,0
+Montecito creeks,sealed,QAD,wet10,2020-01-08,True,measured,23.99,0.0,0.0,,,,0
+Montecito creeks,sealed,QAD,wet4,2020-01-19,True,measured,24.0,0.0,0.0,,,,0
+Montecito creeks,sealed,QAD,wet4,2020-01-20,True,measured,24.0,0.0,0.0,,,,0
+Montecito creeks,sealed,QAD,wet4,2020-01-21,True,measured,23.99,0.0,0.0,,,,0
+Montecito creeks,sealed,QAD,wet14,2020-02-05,True,measured,24.0,0.0,0.0,,,,0
+Montecito creeks,sealed,QAD,wet14,2020-02-06,True,measured,24.0,0.0,0.0,,,,0
+Montecito creeks,sealed,QAD,wet14,2020-02-07,True,measured,24.0,0.0,0.0,,,,0
+Montecito creeks,sealed,QAD,wet11,2020-02-11,True,measured,24.0,0.0,0.0,,,,0
+Montecito creeks,sealed,QAD,wet11,2020-02-12,True,measured,24.0,0.0,0.0,,,,0
+Montecito creeks,sealed,QAD,wet11,2020-02-13,True,measured,24.0,0.0,0.0,,,,0
+Montecito creeks,sealed,QAD,dry13,2020-04-05,False,measured,24.0,0.0,0.0,,,,0
+Montecito creeks,sealed,QAD,dry13,2020-04-06,False,measured,24.0,0.0,0.0,,,,0
+Montecito creeks,sealed,QAD,dry13,2020-04-07,False,measured,24.0,0.0,0.0,,,,0
+Montecito creeks,sealed,QAD,dry10,2020-09-02,False,measured,24.0,0.0,0.0,,,,0
+Montecito creeks,sealed,QAD,dry10,2020-09-03,False,measured,24.0,0.0,0.0,,,,0
+Montecito creeks,sealed,QAD,dry10,2020-09-04,False,measured,24.0,0.0,0.0,,,,0
+Montecito creeks,sealed,QAD,dry15,2020-10-06,False,measured,24.0,0.0,0.0,,,,0
+Montecito creeks,sealed,QAD,dry15,2020-10-07,False,measured,24.0,0.0,0.0,,,,0
+Montecito creeks,sealed,QAD,dry15,2020-10-08,False,measured,24.0,0.0,0.0,,,,0
+Montecito creeks,sealed,QAD,dry17,2020-10-15,False,measured,24.0,0.0,0.0,,,,0
+Montecito creeks,sealed,QAD,dry17,2020-10-16,False,measured,24.0,0.0,0.0,,,,0
+Montecito creeks,sealed,QAD,dry17,2020-10-17,False,measured,24.0,0.0,0.0,,,,0
+Montecito creeks,sealed,QAD,dry1,2020-11-17,False,measured,24.0,0.0,0.0,,,,0
+Montecito creeks,sealed,QAD,dry1,2020-11-18,False,measured,24.0,0.0,0.0,,,,0
+Montecito creeks,sealed,QAD,dry1,2020-11-19,False,measured,23.94,0.0,0.0,,,,0
+Montecito creeks,sealed,QAD,wet17,2021-01-18,True,measured,24.0,0.0,0.0,,,,0
+Montecito creeks,sealed,QAD,wet17,2021-01-19,True,measured,24.0,0.0,0.0,,,,0
+Montecito creeks,sealed,QAD,wet17,2021-01-20,True,measured,24.0,0.0,0.0,,,,0
+Montecito creeks,sealed,QAD,dry2,2021-04-17,False,not measurable,0.0,,,,,,1
+Montecito creeks,sealed,QAD,dry2,2021-04-18,False,not measurable,0.0,,,,,,2
+Montecito creeks,sealed,QAD,dry2,2021-04-19,False,not measurable,0.0,,,,,,1
+Montecito creeks,sealed,QAD,dry14,2021-05-29,False,measured,24.0,0.0,0.0,,,,0
+Montecito creeks,sealed,QAD,dry14,2021-05-30,False,measured,24.0,0.0,0.0,,,,0
+Montecito creeks,sealed,QAD,dry14,2021-05-31,False,measured,24.0,0.0,0.0,,,,0
+Montecito creeks,sealed,QAD,dry8,2021-10-24,False,measured,24.0,0.0,0.0,,,,0
+Montecito creeks,sealed,QAD,dry8,2021-10-25,False,measured,24.0,0.0,0.0,,,,0
+Montecito creeks,sealed,QAD,dry8,2021-10-26,False,measured,24.0,0.0,0.0,,,,0
+South Fork Toutle River,sealed,SEP,wet10,2013-01-24,True,measured,23.99,0.0,0.0,,,,0
+South Fork Toutle River,sealed,SEP,wet10,2013-01-25,True,measured,24.0,0.0,0.0,,,,0
+South Fork Toutle River,sealed,SEP,wet10,2013-01-26,True,measured,23.83,0.0,0.0,,,,1
+South Fork Toutle River,sealed,SEP,dry4,2013-02-22,False,missing,0.0,,,,,,0
+South Fork Toutle River,sealed,SEP,dry4,2013-02-23,False,missing,0.0,,,,,,0
+South Fork Toutle River,sealed,SEP,dry4,2013-02-24,False,missing,0.0,,,,,,0
+South Fork Toutle River,sealed,SEP,dry13,2013-03-04,False,missing,0.0,,,,,,0
+South Fork Toutle River,sealed,SEP,dry13,2013-03-05,False,missing,0.0,,,,,,0
+South Fork Toutle River,sealed,SEP,dry13,2013-03-06,False,missing,0.0,,,,,,0
+South Fork Toutle River,sealed,SEP,dry3,2013-06-08,False,measured,24.0,0.0,0.0,,,,0
+South Fork Toutle River,sealed,SEP,dry3,2013-06-09,False,measured,24.0,0.0,0.0,,,,0
+South Fork Toutle River,sealed,SEP,dry3,2013-06-10,False,measured,24.0,0.0,0.0,,,,0
+South Fork Toutle River,sealed,SEP,dry14,2013-07-29,False,measured,24.0,0.0,0.0,,,,0
+South Fork Toutle River,sealed,SEP,dry14,2013-07-30,False,measured,24.0,0.0,0.0,,,,0
+South Fork Toutle River,sealed,SEP,dry14,2013-07-31,False,measured,24.0,0.0,0.0,,,,0
+South Fork Toutle River,sealed,SEP,wet14,2013-10-04,True,measured,23.9,0.0,0.0,,,,1
+South Fork Toutle River,sealed,SEP,wet14,2013-10-05,True,measured,23.94,0.0,0.0,,,,0
+South Fork Toutle River,sealed,SEP,wet14,2013-10-06,True,measured,23.88,0.0,0.0,,,,1
+South Fork Toutle River,sealed,SEP,wet9,2013-11-11,True,measured,24.0,0.0,0.0,,,,0
+South Fork Toutle River,sealed,SEP,wet9,2013-11-12,True,measured,24.0,0.0,0.0,,,,0
+South Fork Toutle River,sealed,SEP,wet9,2013-11-13,True,measured,23.33,0.0,0.0,,,,2
+South Fork Toutle River,sealed,SEP,dry8,2014-02-19,False,measured,23.98,0.0,0.0,,,,0
+South Fork Toutle River,sealed,SEP,dry8,2014-02-20,False,measured,23.66,0.0,0.0,,,,1
+South Fork Toutle River,sealed,SEP,dry8,2014-02-21,False,measured,23.98,0.0,0.0,,,,0
+South Fork Toutle River,sealed,SEP,dry5,2014-06-29,False,not measurable,14.76,,,,,,1
+South Fork Toutle River,sealed,SEP,dry5,2014-06-30,False,measured,23.95,0.0,0.0,,,,0
+South Fork Toutle River,sealed,SEP,dry5,2014-07-01,False,measured,23.95,0.0,0.0,,,,0
+South Fork Toutle River,sealed,SEP,dry1,2014-08-22,False,missing,0.0,,,,,,0
+South Fork Toutle River,sealed,SEP,dry1,2014-08-23,False,missing,0.0,,,,,,0
+South Fork Toutle River,sealed,SEP,dry1,2014-08-24,False,missing,0.0,,,,,,0
+South Fork Toutle River,sealed,SEP,wet15,2014-10-22,True,measured,23.95,0.0,1.0,,,,0
+South Fork Toutle River,sealed,SEP,wet15,2014-10-23,True,measured,23.95,0.0,0.0,,,,0
+South Fork Toutle River,sealed,SEP,wet15,2014-10-24,True,measured,23.95,0.0,1.0,,,,0
+South Fork Toutle River,sealed,SEP,wet11,2014-11-05,True,measured,23.91,0.0,0.0,,,,0
+South Fork Toutle River,sealed,SEP,wet11,2014-11-06,True,measured,23.92,0.0,0.0,,,,0
+South Fork Toutle River,sealed,SEP,wet11,2014-11-07,True,measured,23.95,0.0,0.0,,,,0
+South Fork Toutle River,sealed,SEP,wet12,2014-12-18,True,missing,0.0,,,,,,0
+South Fork Toutle River,sealed,SEP,wet12,2014-12-19,True,missing,0.0,,,,,,0
+South Fork Toutle River,sealed,SEP,wet12,2014-12-20,True,missing,0.0,,,,,,0
+South Fork Toutle River,sealed,SEP,dry11,2015-04-18,False,missing,0.0,,,,,,0
+South Fork Toutle River,sealed,SEP,dry11,2015-04-19,False,missing,0.0,,,,,,0
+South Fork Toutle River,sealed,SEP,dry11,2015-04-20,False,missing,0.0,,,,,,0
+South Fork Toutle River,sealed,SEP,dry7,2015-05-22,False,missing,0.0,,,,,,0
+South Fork Toutle River,sealed,SEP,dry7,2015-05-23,False,missing,0.0,,,,,,0
+South Fork Toutle River,sealed,SEP,dry7,2015-05-24,False,missing,0.0,,,,,,0
+South Fork Toutle River,sealed,SEP,wet2,2015-09-04,True,measured,23.38,0.0,0.0,,,,2
+South Fork Toutle River,sealed,SEP,wet2,2015-09-05,True,measured,23.7,0.0,0.0,,,,0
+South Fork Toutle River,sealed,SEP,wet2,2015-09-06,True,measured,23.54,0.0,0.0,,,,0
+South Fork Toutle River,sealed,SEP,wet16,2015-09-24,True,measured,23.98,0.0,0.0,,,,0
+South Fork Toutle River,sealed,SEP,wet16,2015-09-25,True,measured,23.94,0.0,0.0,,,,0
+South Fork Toutle River,sealed,SEP,wet16,2015-09-26,True,measured,23.93,0.0,0.0,,,,0
+South Fork Toutle River,sealed,SEP,wet3,2015-10-18,True,measured,23.97,0.0,0.0,,,,0
+South Fork Toutle River,sealed,SEP,wet3,2015-10-19,True,measured,23.91,0.0,0.0,,,,0
+South Fork Toutle River,sealed,SEP,wet3,2015-10-20,True,measured,23.81,0.0,0.0,,,,0
+South Fork Toutle River,sealed,SEP,wet5,2015-12-26,True,missing,0.0,,,,,,0
+South Fork Toutle River,sealed,SEP,wet5,2015-12-27,True,missing,0.0,,,,,,0
+South Fork Toutle River,sealed,SEP,wet5,2015-12-28,True,missing,0.0,,,,,,0
+South Fork Toutle River,sealed,SEP,dry15,2016-02-21,False,not measurable,11.98,,,,,,5
+South Fork Toutle River,sealed,SEP,dry15,2016-02-22,False,measured,23.94,0.0,0.0,,,,0
+South Fork Toutle River,sealed,SEP,dry15,2016-02-23,False,measured,23.77,0.0,0.0,,,,0
+South Fork Toutle River,sealed,SEP,dry2,2016-03-23,False,missing,0.0,,,,,,0
+South Fork Toutle River,sealed,SEP,dry2,2016-03-24,False,missing,0.0,,,,,,0
+South Fork Toutle River,sealed,SEP,dry2,2016-03-25,False,missing,0.0,,,,,,0
+South Fork Toutle River,sealed,SEP,wet13,2016-10-05,True,measured,23.99,0.0,0.0,,,,0
+South Fork Toutle River,sealed,SEP,wet13,2016-10-06,True,measured,23.97,0.0,1.0,,,,0
+South Fork Toutle River,sealed,SEP,wet13,2016-10-07,True,measured,23.67,5.0,1.0,,,,1
+South Fork Toutle River,sealed,SEP,wet4,2016-11-28,True,measured,23.98,0.0,2.0,,,,0
+South Fork Toutle River,sealed,SEP,wet4,2016-11-29,True,measured,23.98,0.0,0.0,,,,0
+South Fork Toutle River,sealed,SEP,wet4,2016-11-30,True,measured,23.99,0.0,0.0,,,,0
+South Fork Toutle River,sealed,SEP,wet7,2016-12-30,True,measured,23.94,0.0,0.0,,,,0
+South Fork Toutle River,sealed,SEP,wet7,2016-12-31,True,measured,23.98,0.0,0.0,,,,0
+South Fork Toutle River,sealed,SEP,wet7,2017-01-01,True,measured,23.99,0.0,0.0,,,,0
+South Fork Toutle River,sealed,SEP,wet8,2017-01-28,True,measured,23.97,0.0,0.0,,,,0
+South Fork Toutle River,sealed,SEP,wet8,2017-01-29,True,measured,23.99,0.0,0.0,,,,0
+South Fork Toutle River,sealed,SEP,wet8,2017-01-30,True,measured,23.97,0.0,0.0,,,,0
+South Fork Toutle River,sealed,SEP,dry12,2017-04-17,False,missing,0.0,,,,,,0
+South Fork Toutle River,sealed,SEP,dry12,2017-04-18,False,missing,0.0,,,,,,0
+South Fork Toutle River,sealed,SEP,dry12,2017-04-19,False,missing,0.0,,,,,,0
+South Fork Toutle River,sealed,SEP,dry6,2018-02-19,False,missing,0.0,,,,,,0
+South Fork Toutle River,sealed,SEP,dry6,2018-02-20,False,missing,0.0,,,,,,0
+South Fork Toutle River,sealed,SEP,dry6,2018-02-21,False,missing,0.0,,,,,,0
+South Fork Toutle River,sealed,SEP,dry10,2018-06-14,False,measured,24.0,0.0,0.0,,,,0
+South Fork Toutle River,sealed,SEP,dry10,2018-06-15,False,measured,24.0,0.0,0.0,,,,0
+South Fork Toutle River,sealed,SEP,dry10,2018-06-16,False,measured,24.0,0.0,1.0,,,,0
+South Fork Toutle River,sealed,SEP,dry9,2018-08-07,False,measured,23.52,0.0,0.0,,,,0
+South Fork Toutle River,sealed,SEP,dry9,2018-08-08,False,measured,24.0,0.0,0.0,,,,0
+South Fork Toutle River,sealed,SEP,dry9,2018-08-09,False,measured,24.0,0.0,0.0,,,,0
+South Fork Toutle River,sealed,SEP,wet1,2018-09-25,True,measured,24.0,0.0,0.0,,,,0
+South Fork Toutle River,sealed,SEP,wet1,2018-09-26,True,measured,23.47,0.0,0.0,,,,1
+South Fork Toutle River,sealed,SEP,wet1,2018-09-27,True,measured,23.99,0.0,0.0,,,,0
+South Fork Toutle River,sealed,SEP,wet6,2018-11-26,True,measured,24.0,0.0,0.0,,,,0
+South Fork Toutle River,sealed,SEP,wet6,2018-11-27,True,measured,23.98,0.0,0.0,,,,0
+South Fork Toutle River,sealed,SEP,wet6,2018-11-28,True,not measurable,12.17,,,,,,1
+White River (Mount Hood),sealed,TIMB,dry12,2013-05-16,False,missing,0.0,,,0.0,,,0
+White River (Mount Hood),sealed,TIMB,dry12,2013-05-17,False,missing,0.0,,,0.0,,,0
+White River (Mount Hood),sealed,TIMB,dry12,2013-05-18,False,missing,0.0,,,0.0,,,0
+White River (Mount Hood),sealed,TIMB,dry3,2013-05-27,False,missing,0.0,,,0.0,,,0
+White River (Mount Hood),sealed,TIMB,dry3,2013-05-28,False,missing,0.0,,,0.0,,,0
+White River (Mount Hood),sealed,TIMB,dry3,2013-05-29,False,missing,0.0,,,0.0,,,0
+White River (Mount Hood),sealed,TIMB,wet7,2013-09-04,True,missing,0.0,,,0.0,,,0
+White River (Mount Hood),sealed,TIMB,wet7,2013-09-05,True,missing,0.0,,,0.0,,,0
+White River (Mount Hood),sealed,TIMB,wet7,2013-09-06,True,missing,0.0,,,0.0,,,0
+White River (Mount Hood),sealed,TIMB,wet12,2013-11-05,True,measured,23.33,0.0,0.0,0.0,,,0
+White River (Mount Hood),sealed,TIMB,wet12,2013-11-06,True,measured,23.18,0.0,0.0,0.0,,,0
+White River (Mount Hood),sealed,TIMB,wet12,2013-11-07,True,measured,23.33,0.0,0.0,0.0,,,0
+White River (Mount Hood),sealed,TIMB,dry10,2014-02-01,False,measured,23.98,0.0,0.0,0.0,,,0
+White River (Mount Hood),sealed,TIMB,dry10,2014-02-02,False,measured,23.9,0.0,0.0,0.0,,,0
+White River (Mount Hood),sealed,TIMB,dry10,2014-02-03,False,measured,23.95,0.0,0.0,0.0,,,0
+White River (Mount Hood),sealed,TIMB,dry13,2014-03-08,False,measured,23.77,0.0,0.0,0.0,,,1
+White River (Mount Hood),sealed,TIMB,dry13,2014-03-09,False,measured,23.93,0.0,0.0,0.0,,,0
+White River (Mount Hood),sealed,TIMB,dry13,2014-03-10,False,measured,23.91,0.0,0.0,0.0,,,0
+White River (Mount Hood),sealed,TIMB,dry11,2014-06-05,False,missing,0.0,,,0.0,,,0
+White River (Mount Hood),sealed,TIMB,dry11,2014-06-06,False,not measurable,0.0,,,0.0,,,0
+White River (Mount Hood),sealed,TIMB,dry11,2014-06-07,False,not measurable,17.5,,,0.0,,,0
+White River (Mount Hood),sealed,TIMB,wet2,2014-07-11,True,measured,23.99,0.0,0.0,0.0,,,0
+White River (Mount Hood),sealed,TIMB,wet2,2014-07-12,True,measured,24.0,0.0,0.0,0.0,,,0
+White River (Mount Hood),sealed,TIMB,wet2,2014-07-13,True,measured,23.98,0.0,0.0,0.0,,,0
+White River (Mount Hood),sealed,TIMB,wet5,2014-09-24,True,measured,23.86,0.0,0.0,0.0,,,1
+White River (Mount Hood),sealed,TIMB,wet5,2014-09-25,True,measured,23.62,0.0,1.0,0.0,,,1
+White River (Mount Hood),sealed,TIMB,wet5,2014-09-26,True,measured,23.7,0.0,1.0,0.0,,,2
+White River (Mount Hood),sealed,TIMB,wet13,2014-11-23,True,measured,24.0,0.0,0.0,0.0,,,0
+White River (Mount Hood),sealed,TIMB,wet13,2014-11-24,True,measured,23.52,0.0,0.0,0.0,,,1
+White River (Mount Hood),sealed,TIMB,wet13,2014-11-25,True,measured,24.0,0.0,0.0,0.0,,,0
+White River (Mount Hood),sealed,TIMB,dry4,2015-01-03,False,measured,24.0,0.0,0.0,0.0,,,0
+White River (Mount Hood),sealed,TIMB,dry4,2015-01-04,False,measured,23.99,0.0,0.0,0.0,,,0
+White River (Mount Hood),sealed,TIMB,dry4,2015-01-05,False,measured,23.95,0.0,0.0,0.0,,,0
+White River (Mount Hood),sealed,TIMB,dry2,2015-01-29,False,measured,23.94,0.0,0.0,0.0,,,0
+White River (Mount Hood),sealed,TIMB,dry2,2015-01-30,False,measured,23.93,0.0,0.0,0.0,,,0
+White River (Mount Hood),sealed,TIMB,dry2,2015-01-31,False,measured,23.87,0.0,0.0,0.0,,,1
+White River (Mount Hood),sealed,TIMB,dry9,2015-04-29,False,measured,23.97,0.0,0.0,0.0,,,0
+White River (Mount Hood),sealed,TIMB,dry9,2015-04-30,False,measured,23.92,0.0,0.0,0.0,,,0
+White River (Mount Hood),sealed,TIMB,dry9,2015-05-01,False,measured,23.98,0.0,0.0,0.0,,,0
+White River (Mount Hood),sealed,TIMB,dry7,2015-06-02,False,measured,23.96,0.0,0.0,23.9,0.0,0.0,0
+White River (Mount Hood),sealed,TIMB,dry7,2015-06-03,False,measured,23.96,0.0,0.0,23.91,0.0,0.0,0
+White River (Mount Hood),sealed,TIMB,dry7,2015-06-04,False,measured,23.92,0.0,0.0,23.86,0.0,0.0,0
+White River (Mount Hood),sealed,TIMB,wet6,2015-08-15,True,measured,23.57,0.0,0.0,23.5,0.0,0.0,1
+White River (Mount Hood),sealed,TIMB,wet6,2015-08-16,True,not measurable,3.0,,,3.0,,,1
+White River (Mount Hood),sealed,TIMB,wet6,2015-08-17,True,measured,20.08,0.0,0.0,20.06,0.0,0.0,0
+White River (Mount Hood),sealed,TIMB,wet3,2015-09-25,True,measured,23.97,0.0,2.0,23.96,1.0,0.0,0
+White River (Mount Hood),sealed,TIMB,wet3,2015-09-26,True,measured,23.67,0.0,0.0,23.45,0.0,0.0,1
+White River (Mount Hood),sealed,TIMB,wet3,2015-09-27,True,measured,23.96,0.0,1.0,23.92,0.0,0.0,0
+White River (Mount Hood),sealed,TIMB,wet8,2016-10-14,True,measured,23.73,0.0,0.0,23.67,0.0,0.0,2
+White River (Mount Hood),sealed,TIMB,wet8,2016-10-15,True,measured,23.72,0.0,0.0,23.52,0.0,0.0,1
+White River (Mount Hood),sealed,TIMB,wet8,2016-10-16,True,measured,24.0,0.0,0.0,23.97,0.0,0.0,0
+White River (Mount Hood),sealed,TIMB,dry6,2017-03-01,False,measured,23.98,0.0,0.0,14.13,,,0
+White River (Mount Hood),sealed,TIMB,dry6,2017-03-02,False,measured,23.91,0.0,0.0,20.29,0.0,0.0,0
+White River (Mount Hood),sealed,TIMB,dry6,2017-03-03,False,measured,23.54,0.0,0.0,2.94,,,1
+White River (Mount Hood),sealed,TIMB,wet9,2017-08-21,True,measured,23.99,0.0,0.0,23.97,0.0,0.0,0
+White River (Mount Hood),sealed,TIMB,wet9,2017-08-22,True,measured,23.96,0.0,4.0,23.86,0.0,0.0,0
+White River (Mount Hood),sealed,TIMB,wet9,2017-08-23,True,measured,23.98,0.0,0.0,23.94,0.0,0.0,0
+White River (Mount Hood),sealed,TIMB,wet11,2017-09-18,True,measured,23.97,0.0,0.0,23.95,0.0,0.0,0
+White River (Mount Hood),sealed,TIMB,wet11,2017-09-19,True,measured,23.83,0.0,0.0,23.77,0.0,0.0,1
+White River (Mount Hood),sealed,TIMB,wet11,2017-09-20,True,measured,23.95,0.0,0.0,23.89,0.0,0.0,0
+White River (Mount Hood),sealed,TIMB,wet4,2017-10-22,True,measured,23.92,0.0,0.0,23.88,0.0,0.0,0
+White River (Mount Hood),sealed,TIMB,wet4,2017-10-23,True,measured,23.87,0.0,0.0,23.82,0.0,0.0,1
+White River (Mount Hood),sealed,TIMB,wet4,2017-10-24,True,measured,23.97,0.0,0.0,23.91,1.0,0.0,0
+White River (Mount Hood),sealed,TIMB,wet10,2017-11-01,True,measured,23.96,0.0,0.0,23.95,0.0,0.0,0
+White River (Mount Hood),sealed,TIMB,wet10,2017-11-02,True,measured,23.99,0.0,0.0,23.94,0.0,0.0,0
+White River (Mount Hood),sealed,TIMB,wet10,2017-11-03,True,measured,23.98,0.0,0.0,23.9,0.0,0.0,0
+White River (Mount Hood),sealed,TIMB,dry1,2018-01-05,False,measured,23.99,0.0,0.0,23.86,0.0,0.0,0
+White River (Mount Hood),sealed,TIMB,dry1,2018-01-06,False,measured,24.0,0.0,0.0,23.9,0.0,0.0,0
+White River (Mount Hood),sealed,TIMB,dry1,2018-01-07,False,measured,24.0,0.0,0.0,23.82,0.0,0.0,0
+White River (Mount Hood),sealed,TIMB,dry5,2018-03-09,False,missing,0.0,,,0.0,,,0
+White River (Mount Hood),sealed,TIMB,dry5,2018-03-10,False,missing,0.0,,,0.0,,,0
+White River (Mount Hood),sealed,TIMB,dry5,2018-03-11,False,missing,0.0,,,0.0,,,0
+White River (Mount Hood),sealed,TIMB,wet1,2018-08-27,True,measured,23.79,0.0,2.0,23.71,1.0,1.0,1
+White River (Mount Hood),sealed,TIMB,wet1,2018-08-28,True,measured,23.91,0.0,1.0,23.79,0.0,0.0,0
+White River (Mount Hood),sealed,TIMB,wet1,2018-08-29,True,measured,20.77,0.0,3.0,20.6,0.0,0.0,1
+White River (Mount Hood),sealed,TIMB,dry8,2018-12-13,False,measured,23.87,0.0,0.0,23.78,0.0,0.0,0
+White River (Mount Hood),sealed,TIMB,dry8,2018-12-14,False,measured,23.87,0.0,0.0,23.75,0.0,0.0,0
+White River (Mount Hood),sealed,TIMB,dry8,2018-12-15,False,measured,23.31,0.0,0.0,23.24,0.0,0.0,3
+Kidazgeni Creek (Mount Spurr),tuning,CKN,dry5,2013-10-22,False,measured,23.26,0.0,0.0,23.21,0.0,0.0,0
+Kidazgeni Creek (Mount Spurr),tuning,CKN,dry5,2013-10-23,False,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Kidazgeni Creek (Mount Spurr),tuning,CKN,dry5,2013-10-24,False,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Kidazgeni Creek (Mount Spurr),tuning,CKN,dry1,2014-04-02,False,measured,23.97,0.0,0.0,23.97,0.0,0.0,0
+Kidazgeni Creek (Mount Spurr),tuning,CKN,dry1,2014-04-03,False,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Kidazgeni Creek (Mount Spurr),tuning,CKN,dry1,2014-04-04,False,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Kidazgeni Creek (Mount Spurr),tuning,CKN,wet1,2014-07-01,True,measured,24.0,0.0,0.0,23.99,0.0,0.0,0
+Kidazgeni Creek (Mount Spurr),tuning,CKN,wet1,2014-07-02,True,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Kidazgeni Creek (Mount Spurr),tuning,CKN,wet1,2014-07-03,True,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Kidazgeni Creek (Mount Spurr),tuning,CKN,wet6,2014-07-11,True,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Kidazgeni Creek (Mount Spurr),tuning,CKN,wet6,2014-07-12,True,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Kidazgeni Creek (Mount Spurr),tuning,CKN,wet6,2014-07-13,True,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Kidazgeni Creek (Mount Spurr),tuning,CKN,wet11,2014-09-28,True,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Kidazgeni Creek (Mount Spurr),tuning,CKN,wet11,2014-09-29,True,measured,23.97,0.0,0.0,23.97,0.0,0.0,0
+Kidazgeni Creek (Mount Spurr),tuning,CKN,wet11,2014-09-30,True,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Kidazgeni Creek (Mount Spurr),tuning,CKN,dry3,2015-01-03,False,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Kidazgeni Creek (Mount Spurr),tuning,CKN,dry3,2015-01-04,False,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Kidazgeni Creek (Mount Spurr),tuning,CKN,dry3,2015-01-05,False,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Kidazgeni Creek (Mount Spurr),tuning,CKN,dry7,2015-02-04,False,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Kidazgeni Creek (Mount Spurr),tuning,CKN,dry7,2015-02-05,False,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Kidazgeni Creek (Mount Spurr),tuning,CKN,dry7,2015-02-06,False,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Kidazgeni Creek (Mount Spurr),tuning,CKN,wet12,2015-05-11,True,measured,24.0,1.0,0.0,24.0,0.0,0.0,0
+Kidazgeni Creek (Mount Spurr),tuning,CKN,wet12,2015-05-12,True,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Kidazgeni Creek (Mount Spurr),tuning,CKN,wet12,2015-05-13,True,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Kidazgeni Creek (Mount Spurr),tuning,CKN,wet10,2015-07-30,True,measured,23.99,0.0,0.0,23.99,0.0,0.0,0
+Kidazgeni Creek (Mount Spurr),tuning,CKN,wet10,2015-07-31,True,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Kidazgeni Creek (Mount Spurr),tuning,CKN,wet10,2015-08-01,True,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Kidazgeni Creek (Mount Spurr),tuning,CKN,dry10,2015-11-22,False,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Kidazgeni Creek (Mount Spurr),tuning,CKN,dry10,2015-11-23,False,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Kidazgeni Creek (Mount Spurr),tuning,CKN,dry10,2015-11-24,False,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Kidazgeni Creek (Mount Spurr),tuning,CKN,dry11,2016-03-04,False,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Kidazgeni Creek (Mount Spurr),tuning,CKN,dry11,2016-03-05,False,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Kidazgeni Creek (Mount Spurr),tuning,CKN,dry11,2016-03-06,False,measured,24.0,0.0,0.0,24.0,1.0,0.0,0
+Kidazgeni Creek (Mount Spurr),tuning,CKN,wet13,2016-05-26,True,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Kidazgeni Creek (Mount Spurr),tuning,CKN,wet13,2016-05-27,True,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Kidazgeni Creek (Mount Spurr),tuning,CKN,wet13,2016-05-28,True,measured,24.0,0.0,1.0,24.0,0.0,0.0,0
+Kidazgeni Creek (Mount Spurr),tuning,CKN,wet8,2016-06-14,True,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Kidazgeni Creek (Mount Spurr),tuning,CKN,wet8,2016-06-15,True,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Kidazgeni Creek (Mount Spurr),tuning,CKN,wet8,2016-06-16,True,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Kidazgeni Creek (Mount Spurr),tuning,CKN,wet7,2016-07-23,True,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Kidazgeni Creek (Mount Spurr),tuning,CKN,wet7,2016-07-24,True,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Kidazgeni Creek (Mount Spurr),tuning,CKN,wet7,2016-07-25,True,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Kidazgeni Creek (Mount Spurr),tuning,CKN,dry12,2017-01-22,False,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Kidazgeni Creek (Mount Spurr),tuning,CKN,dry12,2017-01-23,False,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Kidazgeni Creek (Mount Spurr),tuning,CKN,dry12,2017-01-24,False,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Kidazgeni Creek (Mount Spurr),tuning,CKN,dry6,2017-01-26,False,measured,24.0,1.0,0.0,24.0,0.0,0.0,0
+Kidazgeni Creek (Mount Spurr),tuning,CKN,dry6,2017-01-27,False,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Kidazgeni Creek (Mount Spurr),tuning,CKN,dry6,2017-01-28,False,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Kidazgeni Creek (Mount Spurr),tuning,CKN,dry13,2017-02-14,False,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Kidazgeni Creek (Mount Spurr),tuning,CKN,dry13,2017-02-15,False,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Kidazgeni Creek (Mount Spurr),tuning,CKN,dry13,2017-02-16,False,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Kidazgeni Creek (Mount Spurr),tuning,CKN,dry8,2017-04-03,False,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Kidazgeni Creek (Mount Spurr),tuning,CKN,dry8,2017-04-04,False,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Kidazgeni Creek (Mount Spurr),tuning,CKN,dry8,2017-04-05,False,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Kidazgeni Creek (Mount Spurr),tuning,CKN,wet14,2017-05-25,True,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Kidazgeni Creek (Mount Spurr),tuning,CKN,wet14,2017-05-26,True,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Kidazgeni Creek (Mount Spurr),tuning,CKN,wet14,2017-05-27,True,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Kidazgeni Creek (Mount Spurr),tuning,CKN,wet4,2017-06-24,True,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Kidazgeni Creek (Mount Spurr),tuning,CKN,wet4,2017-06-25,True,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Kidazgeni Creek (Mount Spurr),tuning,CKN,wet4,2017-06-26,True,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Kidazgeni Creek (Mount Spurr),tuning,CKN,wet2,2017-09-10,True,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Kidazgeni Creek (Mount Spurr),tuning,CKN,wet2,2017-09-11,True,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Kidazgeni Creek (Mount Spurr),tuning,CKN,wet2,2017-09-12,True,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Kidazgeni Creek (Mount Spurr),tuning,CKN,dry9,2018-04-06,False,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Kidazgeni Creek (Mount Spurr),tuning,CKN,dry9,2018-04-07,False,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Kidazgeni Creek (Mount Spurr),tuning,CKN,dry9,2018-04-08,False,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Kidazgeni Creek (Mount Spurr),tuning,CKN,dry2,2018-04-26,False,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Kidazgeni Creek (Mount Spurr),tuning,CKN,dry2,2018-04-27,False,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Kidazgeni Creek (Mount Spurr),tuning,CKN,dry2,2018-04-28,False,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Kidazgeni Creek (Mount Spurr),tuning,CKN,wet3,2018-09-04,True,missing,0.0,,,0.0,,,0
+Kidazgeni Creek (Mount Spurr),tuning,CKN,wet3,2018-09-05,True,missing,0.0,,,0.0,,,0
+Kidazgeni Creek (Mount Spurr),tuning,CKN,wet3,2018-09-06,True,missing,0.0,,,0.0,,,0
+Kidazgeni Creek (Mount Spurr),tuning,CKN,wet9,2019-05-31,True,missing,0.0,,,0.0,,,0
+Kidazgeni Creek (Mount Spurr),tuning,CKN,wet9,2019-06-01,True,missing,0.0,,,0.0,,,0
+Kidazgeni Creek (Mount Spurr),tuning,CKN,wet9,2019-06-02,True,missing,0.0,,,0.0,,,0
+Kidazgeni Creek (Mount Spurr),tuning,CKN,wet5,2019-06-19,True,missing,0.0,,,0.0,,,0
+Kidazgeni Creek (Mount Spurr),tuning,CKN,wet5,2019-06-20,True,missing,0.0,,,0.0,,,0
+Kidazgeni Creek (Mount Spurr),tuning,CKN,wet5,2019-06-21,True,missing,0.0,,,0.0,,,0
+Kidazgeni Creek (Mount Spurr),tuning,CKN,dry4,2019-12-09,False,missing,0.0,,,0.0,,,0
+Kidazgeni Creek (Mount Spurr),tuning,CKN,dry4,2019-12-10,False,missing,0.0,,,0.0,,,0
+Kidazgeni Creek (Mount Spurr),tuning,CKN,dry4,2019-12-11,False,missing,0.0,,,0.0,,,0
+Whangaehu River,tuning,DRZ,wet5,2004-09-12,True,measured,24.0,0.0,0.0,,,,0
+Whangaehu River,tuning,DRZ,wet5,2004-09-13,True,measured,24.0,0.0,0.0,,,,0
+Whangaehu River,tuning,DRZ,wet5,2004-09-14,True,measured,24.0,0.0,0.0,,,,0
+Whangaehu River,tuning,DRZ,dry8,2005-03-10,False,measured,23.98,0.0,0.0,,,,0
+Whangaehu River,tuning,DRZ,dry8,2005-03-11,False,measured,24.0,0.0,0.0,,,,0
+Whangaehu River,tuning,DRZ,dry8,2005-03-12,False,measured,24.0,0.0,0.0,,,,0
+Whangaehu River,tuning,DRZ,dry3,2005-05-09,False,measured,24.0,0.0,0.0,,,,0
+Whangaehu River,tuning,DRZ,dry3,2005-05-10,False,measured,24.0,0.0,0.0,,,,0
+Whangaehu River,tuning,DRZ,dry3,2005-05-11,False,measured,24.0,0.0,0.0,,,,0
+Whangaehu River,tuning,DRZ,wet10,2005-11-06,True,measured,24.0,0.0,1.0,,,,0
+Whangaehu River,tuning,DRZ,wet10,2005-11-07,True,measured,24.0,0.0,0.0,,,,0
+Whangaehu River,tuning,DRZ,wet10,2005-11-08,True,measured,24.0,0.0,0.0,,,,0
+Whangaehu River,tuning,DRZ,wet1,2006-09-19,True,measured,24.0,0.0,0.0,,,,0
+Whangaehu River,tuning,DRZ,wet1,2006-09-20,True,measured,24.0,0.0,0.0,,,,0
+Whangaehu River,tuning,DRZ,wet1,2006-09-21,True,measured,24.0,0.0,0.0,,,,0
+Whangaehu River,tuning,DRZ,wet2,2006-10-09,True,measured,24.0,0.0,0.0,,,,0
+Whangaehu River,tuning,DRZ,wet2,2006-10-10,True,measured,24.0,0.0,0.0,,,,0
+Whangaehu River,tuning,DRZ,wet2,2006-10-11,True,measured,24.0,0.0,0.0,,,,0
+Whangaehu River,tuning,DRZ,dry4,2007-02-25,False,measured,24.0,0.0,0.0,,,,0
+Whangaehu River,tuning,DRZ,dry4,2007-02-26,False,measured,24.0,0.0,0.0,,,,0
+Whangaehu River,tuning,DRZ,dry4,2007-02-27,False,measured,24.0,0.0,0.0,,,,0
+Whangaehu River,tuning,DRZ,dry1,2007-05-21,False,measured,24.0,0.0,0.0,,,,0
+Whangaehu River,tuning,DRZ,dry1,2007-05-22,False,measured,24.0,0.0,5.0,,,,0
+Whangaehu River,tuning,DRZ,dry1,2007-05-23,False,measured,24.0,1.0,1.0,,,,0
+Whangaehu River,tuning,DRZ,wet9,2007-10-18,True,measured,24.0,0.0,0.0,,,,0
+Whangaehu River,tuning,DRZ,wet9,2007-10-19,True,not measurable,19.8,,,,,,1
+Whangaehu River,tuning,DRZ,wet9,2007-10-20,True,measured,24.0,0.0,0.0,,,,0
+Whangaehu River,tuning,DRZ,dry7,2008-03-13,False,measured,24.0,0.0,0.0,,,,0
+Whangaehu River,tuning,DRZ,dry7,2008-03-14,False,measured,24.0,0.0,0.0,,,,0
+Whangaehu River,tuning,DRZ,dry7,2008-03-15,False,measured,24.0,0.0,0.0,,,,0
+Whangaehu River,tuning,DRZ,dry2,2008-04-16,False,measured,24.0,0.0,0.0,,,,0
+Whangaehu River,tuning,DRZ,dry2,2008-04-17,False,measured,24.0,0.0,0.0,,,,0
+Whangaehu River,tuning,DRZ,dry2,2008-04-18,False,measured,24.0,0.0,0.0,,,,0
+Whangaehu River,tuning,DRZ,dry5,2008-07-06,False,measured,24.0,0.0,0.0,,,,0
+Whangaehu River,tuning,DRZ,dry5,2008-07-07,False,measured,24.0,0.0,0.0,,,,0
+Whangaehu River,tuning,DRZ,dry5,2008-07-08,False,measured,24.0,0.0,0.0,,,,0
+Whangaehu River,tuning,DRZ,wet7,2008-09-01,True,measured,24.0,0.0,0.0,,,,0
+Whangaehu River,tuning,DRZ,wet7,2008-09-02,True,measured,24.0,0.0,0.0,,,,0
+Whangaehu River,tuning,DRZ,wet7,2008-09-03,True,measured,24.0,0.0,0.0,,,,0
+Whangaehu River,tuning,DRZ,wet4,2008-11-19,True,measured,24.0,0.0,0.0,,,,0
+Whangaehu River,tuning,DRZ,wet4,2008-11-20,True,measured,24.0,0.0,0.0,,,,0
+Whangaehu River,tuning,DRZ,wet4,2008-11-21,True,measured,24.0,0.0,0.0,,,,0
+Whangaehu River,tuning,DRZ,dry6,2009-01-11,False,measured,24.0,1.0,4.0,,,,0
+Whangaehu River,tuning,DRZ,dry6,2009-01-12,False,measured,24.0,0.0,2.0,,,,0
+Whangaehu River,tuning,DRZ,dry6,2009-01-13,False,measured,24.0,0.0,2.0,,,,0
+Whangaehu River,tuning,DRZ,wet6,2009-11-12,True,measured,24.0,0.0,0.0,,,,0
+Whangaehu River,tuning,DRZ,wet6,2009-11-13,True,measured,24.0,0.0,0.0,,,,0
+Whangaehu River,tuning,DRZ,wet6,2009-11-14,True,measured,24.0,0.0,0.0,,,,0
+Whangaehu River,tuning,DRZ,wet8,2009-11-23,True,measured,24.0,0.0,0.0,,,,0
+Whangaehu River,tuning,DRZ,wet8,2009-11-24,True,measured,24.0,0.0,0.0,,,,0
+Whangaehu River,tuning,DRZ,wet8,2009-11-25,True,measured,24.0,0.0,0.0,,,,0
+Whangaehu River,tuning,DRZ,dry10,2010-01-22,False,measured,24.0,0.0,0.0,,,,0
+Whangaehu River,tuning,DRZ,dry10,2010-01-23,False,measured,24.0,0.0,0.0,,,,0
+Whangaehu River,tuning,DRZ,dry10,2010-01-24,False,measured,24.0,0.0,0.0,,,,0
+Whangaehu River,tuning,DRZ,dry9,2010-06-15,False,measured,24.0,0.0,0.0,,,,0
+Whangaehu River,tuning,DRZ,dry9,2010-06-16,False,measured,24.0,0.0,0.0,,,,0
+Whangaehu River,tuning,DRZ,dry9,2010-06-17,False,measured,24.0,0.0,0.0,,,,0
+Whangaehu River,tuning,DRZ,wet3,2010-12-06,True,measured,24.0,0.0,0.0,,,,0
+Whangaehu River,tuning,DRZ,wet3,2010-12-07,True,measured,24.0,0.0,0.0,,,,0
+Whangaehu River,tuning,DRZ,wet3,2010-12-08,True,measured,24.0,0.0,0.0,,,,0
+Whangaehu River,tuning,DRZ,wet11,2010-12-19,True,measured,24.0,0.0,0.0,,,,0
+Whangaehu River,tuning,DRZ,wet11,2010-12-20,True,measured,24.0,0.0,0.0,,,,0
+Whangaehu River,tuning,DRZ,wet11,2010-12-21,True,measured,24.0,0.0,0.0,,,,0
+Illgraben,tuning,IGB02,dry3,2013-01-08,False,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Illgraben,tuning,IGB02,dry3,2013-01-09,False,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Illgraben,tuning,IGB02,dry3,2013-01-10,False,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Illgraben,tuning,IGB02,dry5,2013-02-06,False,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Illgraben,tuning,IGB02,dry5,2013-02-07,False,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Illgraben,tuning,IGB02,dry5,2013-02-08,False,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Illgraben,tuning,IGB02,wet9,2013-05-29,True,missing,0.0,,,0.0,,,0
+Illgraben,tuning,IGB02,wet9,2013-05-30,True,missing,0.0,,,0.0,,,0
+Illgraben,tuning,IGB02,wet9,2013-05-31,True,missing,0.0,,,0.0,,,0
+Illgraben,tuning,IGB02,wet11,2013-09-01,True,not measurable,0.0,,,0.0,,,1
+Illgraben,tuning,IGB02,wet11,2013-09-02,True,missing,0.0,,,0.0,,,0
+Illgraben,tuning,IGB02,wet11,2013-09-03,True,missing,0.0,,,0.0,,,0
+Illgraben,tuning,IGB02,wet6,2013-09-20,True,missing,0.0,,,0.0,,,0
+Illgraben,tuning,IGB02,wet6,2013-09-21,True,missing,0.0,,,0.0,,,0
+Illgraben,tuning,IGB02,wet6,2013-09-22,True,missing,0.0,,,0.0,,,0
+Illgraben,tuning,IGB02,dry8,2013-11-14,False,missing,0.0,,,0.0,,,0
+Illgraben,tuning,IGB02,dry8,2013-11-15,False,missing,0.0,,,0.0,,,0
+Illgraben,tuning,IGB02,dry8,2013-11-16,False,missing,0.0,,,0.0,,,0
+Illgraben,tuning,IGB02,dry2,2013-11-19,False,missing,0.0,,,0.0,,,0
+Illgraben,tuning,IGB02,dry2,2013-11-20,False,missing,0.0,,,0.0,,,0
+Illgraben,tuning,IGB02,dry2,2013-11-21,False,missing,0.0,,,0.0,,,0
+Illgraben,tuning,IGB02,dry6,2013-12-14,False,missing,0.0,,,0.0,,,0
+Illgraben,tuning,IGB02,dry6,2013-12-15,False,missing,0.0,,,0.0,,,0
+Illgraben,tuning,IGB02,dry6,2013-12-16,False,missing,0.0,,,0.0,,,0
+Illgraben,tuning,IGB02,dry10,2014-01-31,False,missing,0.0,,,0.0,,,0
+Illgraben,tuning,IGB02,dry10,2014-02-01,False,missing,0.0,,,0.0,,,0
+Illgraben,tuning,IGB02,dry10,2014-02-02,False,missing,0.0,,,0.0,,,0
+Illgraben,tuning,IGB02,dry9,2014-02-07,False,missing,0.0,,,0.0,,,0
+Illgraben,tuning,IGB02,dry9,2014-02-08,False,missing,0.0,,,0.0,,,0
+Illgraben,tuning,IGB02,dry9,2014-02-09,False,missing,0.0,,,0.0,,,0
+Illgraben,tuning,IGB02,dry1,2014-02-16,False,missing,0.0,,,0.0,,,0
+Illgraben,tuning,IGB02,dry1,2014-02-17,False,missing,0.0,,,0.0,,,0
+Illgraben,tuning,IGB02,dry1,2014-02-18,False,missing,0.0,,,0.0,,,0
+Illgraben,tuning,IGB02,dry7,2014-03-07,False,measured,24.0,0.0,0.0,0.0,,,0
+Illgraben,tuning,IGB02,dry7,2014-03-08,False,measured,24.0,0.0,0.0,0.0,,,0
+Illgraben,tuning,IGB02,dry7,2014-03-09,False,measured,24.0,0.0,0.0,0.0,,,0
+Illgraben,tuning,IGB02,dry4,2014-03-16,False,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Illgraben,tuning,IGB02,dry4,2014-03-17,False,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Illgraben,tuning,IGB02,dry4,2014-03-18,False,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Illgraben,tuning,IGB02,wet3,2014-05-03,True,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Illgraben,tuning,IGB02,wet3,2014-05-04,True,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Illgraben,tuning,IGB02,wet3,2014-05-05,True,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Illgraben,tuning,IGB02,wet1,2014-06-13,True,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Illgraben,tuning,IGB02,wet1,2014-06-14,True,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Illgraben,tuning,IGB02,wet1,2014-06-15,True,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Illgraben,tuning,IGB02,wet2,2014-06-18,True,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Illgraben,tuning,IGB02,wet2,2014-06-19,True,measured,24.0,1.0,1.0,24.0,1.0,1.0,0
+Illgraben,tuning,IGB02,wet2,2014-06-20,True,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Illgraben,tuning,IGB02,wet8,2014-08-04,True,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Illgraben,tuning,IGB02,wet8,2014-08-05,True,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Illgraben,tuning,IGB02,wet8,2014-08-06,True,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Illgraben,tuning,IGB02,wet10,2014-08-09,True,measured,24.0,0.0,1.0,24.0,0.0,0.0,0
+Illgraben,tuning,IGB02,wet10,2014-08-10,True,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Illgraben,tuning,IGB02,wet10,2014-08-11,True,measured,24.0,2.0,1.0,24.0,0.0,0.0,0
+Illgraben,tuning,IGB02,wet7,2014-08-22,True,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Illgraben,tuning,IGB02,wet7,2014-08-23,True,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Illgraben,tuning,IGB02,wet7,2014-08-24,True,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Illgraben,tuning,IGB02,wet4,2014-09-13,True,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Illgraben,tuning,IGB02,wet4,2014-09-14,True,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Illgraben,tuning,IGB02,wet4,2014-09-15,True,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Illgraben,tuning,IGB02,wet5,2014-09-17,True,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Illgraben,tuning,IGB02,wet5,2014-09-18,True,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Illgraben,tuning,IGB02,wet5,2014-09-19,True,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Kautz Creek,tuning,MILD,wet3,2022-10-31,True,measured,23.96,0.0,0.0,23.94,0.0,0.0,0
+Kautz Creek,tuning,MILD,wet3,2022-11-01,True,measured,23.89,0.0,0.0,23.76,0.0,0.0,0
+Kautz Creek,tuning,MILD,wet3,2022-11-02,True,measured,23.95,0.0,0.0,23.87,0.0,0.0,0
+Kautz Creek,tuning,MILD,dry5,2022-12-20,False,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Kautz Creek,tuning,MILD,dry5,2022-12-21,False,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Kautz Creek,tuning,MILD,dry5,2022-12-22,False,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Kautz Creek,tuning,MILD,dry3,2023-01-01,False,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Kautz Creek,tuning,MILD,dry3,2023-01-02,False,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Kautz Creek,tuning,MILD,dry3,2023-01-03,False,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Kautz Creek,tuning,MILD,dry10,2023-05-01,False,missing,0.0,,,0.0,,,0
+Kautz Creek,tuning,MILD,dry10,2023-05-02,False,missing,0.0,,,0.0,,,0
+Kautz Creek,tuning,MILD,dry10,2023-05-03,False,missing,0.0,,,0.0,,,0
+Kautz Creek,tuning,MILD,wet11,2023-07-24,True,measured,23.82,0.0,0.0,23.81,0.0,0.0,1
+Kautz Creek,tuning,MILD,wet11,2023-07-25,True,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Kautz Creek,tuning,MILD,wet11,2023-07-26,True,measured,23.64,0.0,0.0,23.64,0.0,0.0,2
+Kautz Creek,tuning,MILD,wet8,2023-08-29,True,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Kautz Creek,tuning,MILD,wet8,2023-08-30,True,measured,23.82,0.0,0.0,23.82,0.0,0.0,1
+Kautz Creek,tuning,MILD,wet8,2023-08-31,True,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Kautz Creek,tuning,MILD,wet5,2023-11-22,True,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Kautz Creek,tuning,MILD,wet5,2023-11-23,True,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Kautz Creek,tuning,MILD,wet5,2023-11-24,True,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Kautz Creek,tuning,MILD,dry1,2024-05-16,False,measured,24.0,0.0,0.0,23.99,0.0,0.0,0
+Kautz Creek,tuning,MILD,dry1,2024-05-17,False,measured,24.0,0.0,0.0,23.99,0.0,0.0,0
+Kautz Creek,tuning,MILD,dry1,2024-05-18,False,measured,23.99,0.0,0.0,23.99,0.0,0.0,0
+Kautz Creek,tuning,MILD,dry9,2024-05-20,False,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Kautz Creek,tuning,MILD,dry9,2024-05-21,False,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Kautz Creek,tuning,MILD,dry9,2024-05-22,False,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Kautz Creek,tuning,MILD,wet4,2024-11-13,True,measured,24.0,0.0,0.0,23.96,0.0,0.0,0
+Kautz Creek,tuning,MILD,wet4,2024-11-14,True,measured,23.99,0.0,0.0,23.99,0.0,0.0,0
+Kautz Creek,tuning,MILD,wet4,2024-11-15,True,measured,23.99,0.0,0.0,23.99,0.0,0.0,0
+Kautz Creek,tuning,MILD,wet2,2024-11-24,True,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Kautz Creek,tuning,MILD,wet2,2024-11-25,True,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Kautz Creek,tuning,MILD,wet2,2024-11-26,True,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Kautz Creek,tuning,MILD,dry4,2024-12-11,False,not measurable,17.83,,,17.83,,,0
+Kautz Creek,tuning,MILD,dry4,2024-12-12,False,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Kautz Creek,tuning,MILD,dry4,2024-12-13,False,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Kautz Creek,tuning,MILD,dry2,2025-01-09,False,measured,23.98,0.0,0.0,1.98,,,0
+Kautz Creek,tuning,MILD,dry2,2025-01-10,False,measured,24.0,0.0,0.0,11.3,,,0
+Kautz Creek,tuning,MILD,dry2,2025-01-11,False,measured,23.98,0.0,0.0,0.0,,,0
+Kautz Creek,tuning,MILD,dry6,2025-03-31,False,measured,24.0,0.0,0.0,23.99,0.0,0.0,0
+Kautz Creek,tuning,MILD,dry6,2025-04-01,False,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Kautz Creek,tuning,MILD,dry6,2025-04-02,False,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Kautz Creek,tuning,MILD,dry8,2025-06-13,False,measured,22.97,0.0,0.0,22.97,0.0,0.0,2
+Kautz Creek,tuning,MILD,dry8,2025-06-14,False,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Kautz Creek,tuning,MILD,dry8,2025-06-15,False,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Kautz Creek,tuning,MILD,dry7,2025-06-18,False,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Kautz Creek,tuning,MILD,dry7,2025-06-19,False,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Kautz Creek,tuning,MILD,dry7,2025-06-20,False,measured,23.82,0.0,0.0,23.82,0.0,0.0,1
+Kautz Creek,tuning,MILD,wet10,2025-10-23,True,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Kautz Creek,tuning,MILD,wet10,2025-10-24,True,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Kautz Creek,tuning,MILD,wet10,2025-10-25,True,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Kautz Creek,tuning,MILD,wet6,2025-11-27,True,measured,24.0,0.0,0.0,0.0,,,0
+Kautz Creek,tuning,MILD,wet6,2025-11-28,True,measured,24.0,0.0,0.0,18.5,,,0
+Kautz Creek,tuning,MILD,wet6,2025-11-29,True,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Kautz Creek,tuning,MILD,wet7,2026-08-06,True,measured,23.64,0.0,0.0,23.64,0.0,0.0,2
+Kautz Creek,tuning,MILD,wet7,2026-08-07,True,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Kautz Creek,tuning,MILD,wet7,2026-08-08,True,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Kautz Creek,tuning,MILD,wet9,2026-09-05,True,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Kautz Creek,tuning,MILD,wet9,2026-09-06,True,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Kautz Creek,tuning,MILD,wet9,2026-09-07,True,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Kautz Creek,tuning,MILD,wet1,2026-10-25,True,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Kautz Creek,tuning,MILD,wet1,2026-10-26,True,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Kautz Creek,tuning,MILD,wet1,2026-10-27,True,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Tahoma Creek,tuning,RER,dry4,2014-06-24,False,measured,23.8,0.0,0.0,,,,0
+Tahoma Creek,tuning,RER,dry4,2014-06-25,False,measured,23.75,0.0,0.0,,,,0
+Tahoma Creek,tuning,RER,dry4,2014-06-26,False,measured,23.73,0.0,0.0,,,,0
+Tahoma Creek,tuning,RER,wet2,2014-07-19,True,measured,23.66,0.0,0.0,,,,0
+Tahoma Creek,tuning,RER,wet2,2014-07-20,True,measured,23.39,0.0,0.0,,,,0
+Tahoma Creek,tuning,RER,wet2,2014-07-21,True,measured,23.55,0.0,0.0,,,,0
+Tahoma Creek,tuning,RER,wet1,2014-08-07,True,measured,23.77,0.0,0.0,,,,0
+Tahoma Creek,tuning,RER,wet1,2014-08-08,True,measured,23.63,0.0,0.0,,,,0
+Tahoma Creek,tuning,RER,wet1,2014-08-09,True,measured,23.71,0.0,0.0,,,,0
+Tahoma Creek,tuning,RER,wet10,2014-10-07,True,measured,23.68,0.0,0.0,,,,0
+Tahoma Creek,tuning,RER,wet10,2014-10-08,True,measured,23.63,0.0,0.0,,,,0
+Tahoma Creek,tuning,RER,wet10,2014-10-09,True,measured,23.6,0.0,0.0,,,,0
+Tahoma Creek,tuning,RER,dry1,2014-12-07,False,measured,23.75,0.0,0.0,,,,0
+Tahoma Creek,tuning,RER,dry1,2014-12-08,False,measured,23.75,0.0,0.0,,,,0
+Tahoma Creek,tuning,RER,dry1,2014-12-09,False,measured,23.77,0.0,0.0,,,,0
+Tahoma Creek,tuning,RER,dry5,2015-05-10,False,measured,23.59,0.0,0.0,,,,0
+Tahoma Creek,tuning,RER,dry5,2015-05-11,False,measured,23.62,0.0,0.0,,,,0
+Tahoma Creek,tuning,RER,dry5,2015-05-12,False,measured,23.45,0.0,0.0,,,,0
+Tahoma Creek,tuning,RER,dry8,2016-06-25,False,measured,23.51,0.0,0.0,,,,0
+Tahoma Creek,tuning,RER,dry8,2016-06-26,False,not measurable,2.06,,,,,,1
+Tahoma Creek,tuning,RER,dry8,2016-06-27,False,not measurable,0.0,,,,,,0
+Tahoma Creek,tuning,RER,wet7,2016-08-20,True,measured,23.43,0.0,0.0,,,,0
+Tahoma Creek,tuning,RER,wet7,2016-08-21,True,measured,23.68,0.0,0.0,,,,0
+Tahoma Creek,tuning,RER,wet7,2016-08-22,True,measured,23.8,0.0,0.0,,,,0
+Tahoma Creek,tuning,RER,dry6,2017-06-10,False,not measurable,18.59,,,,,,8
+Tahoma Creek,tuning,RER,dry6,2017-06-11,False,not measurable,14.21,,,,,,5
+Tahoma Creek,tuning,RER,dry6,2017-06-12,False,not measurable,13.34,,,,,,12
+Tahoma Creek,tuning,RER,wet6,2017-09-22,True,measured,24.0,0.0,0.0,,,,0
+Tahoma Creek,tuning,RER,wet6,2017-09-23,True,measured,23.99,0.0,0.0,,,,0
+Tahoma Creek,tuning,RER,wet6,2017-09-24,True,measured,23.94,0.0,0.0,,,,0
+Tahoma Creek,tuning,RER,dry11,2017-12-04,False,measured,23.99,0.0,0.0,,,,0
+Tahoma Creek,tuning,RER,dry11,2017-12-05,False,measured,23.99,0.0,0.0,,,,0
+Tahoma Creek,tuning,RER,dry11,2017-12-06,False,measured,24.0,0.0,0.0,,,,0
+Tahoma Creek,tuning,RER,dry2,2018-03-25,False,measured,23.97,0.0,0.0,,,,0
+Tahoma Creek,tuning,RER,dry2,2018-03-26,False,measured,23.99,0.0,0.0,,,,0
+Tahoma Creek,tuning,RER,dry2,2018-03-27,False,measured,23.99,0.0,0.0,,,,0
+Tahoma Creek,tuning,RER,dry10,2019-03-05,False,measured,23.76,0.0,0.0,,,,1
+Tahoma Creek,tuning,RER,dry10,2019-03-06,False,measured,24.0,0.0,0.0,,,,0
+Tahoma Creek,tuning,RER,dry10,2019-03-07,False,measured,23.99,0.0,0.0,,,,0
+Tahoma Creek,tuning,RER,wet11,2019-09-11,True,measured,24.0,0.0,0.0,,,,0
+Tahoma Creek,tuning,RER,wet11,2019-09-12,True,measured,23.95,0.0,0.0,,,,0
+Tahoma Creek,tuning,RER,wet11,2019-09-13,True,measured,23.97,0.0,0.0,,,,0
+Tahoma Creek,tuning,RER,wet4,2019-11-25,True,measured,24.0,0.0,0.0,,,,0
+Tahoma Creek,tuning,RER,wet4,2019-11-26,True,measured,23.99,0.0,0.0,,,,0
+Tahoma Creek,tuning,RER,wet4,2019-11-27,True,measured,23.99,2.0,1.0,,,,0
+Tahoma Creek,tuning,RER,dry7,2019-12-22,False,measured,23.99,0.0,0.0,,,,0
+Tahoma Creek,tuning,RER,dry7,2019-12-23,False,measured,23.98,0.0,0.0,,,,0
+Tahoma Creek,tuning,RER,dry7,2019-12-24,False,measured,23.93,0.0,0.0,,,,0
+Tahoma Creek,tuning,RER,wet12,2020-07-25,True,measured,24.0,0.0,0.0,,,,0
+Tahoma Creek,tuning,RER,wet12,2020-07-26,True,measured,23.95,0.0,0.0,,,,0
+Tahoma Creek,tuning,RER,wet12,2020-07-27,True,measured,23.98,0.0,0.0,,,,0
+Tahoma Creek,tuning,RER,dry9,2021-06-05,False,measured,23.84,0.0,0.0,,,,0
+Tahoma Creek,tuning,RER,dry9,2021-06-06,False,measured,23.15,0.0,0.0,,,,1
+Tahoma Creek,tuning,RER,dry9,2021-06-07,False,measured,23.75,0.0,0.0,,,,0
+Tahoma Creek,tuning,RER,wet3,2021-07-28,True,measured,23.66,0.0,0.0,,,,1
+Tahoma Creek,tuning,RER,wet3,2021-07-29,True,measured,23.96,0.0,0.0,,,,0
+Tahoma Creek,tuning,RER,wet3,2021-07-30,True,measured,23.81,0.0,0.0,,,,0
+Tahoma Creek,tuning,RER,wet9,2021-09-10,True,missing,0.0,,,,,,0
+Tahoma Creek,tuning,RER,wet9,2021-09-11,True,missing,0.0,,,,,,0
+Tahoma Creek,tuning,RER,wet9,2021-09-12,True,missing,0.0,,,,,,0
+Tahoma Creek,tuning,RER,dry3,2022-03-13,False,measured,23.88,0.0,0.0,,,,0
+Tahoma Creek,tuning,RER,dry3,2022-03-14,False,measured,23.91,0.0,0.0,,,,0
+Tahoma Creek,tuning,RER,dry3,2022-03-15,False,measured,23.57,0.0,0.0,,,,1
+Tahoma Creek,tuning,RER,wet8,2022-07-22,True,measured,24.0,0.0,0.0,,,,0
+Tahoma Creek,tuning,RER,wet8,2022-07-23,True,measured,24.0,0.0,0.0,,,,0
+Tahoma Creek,tuning,RER,wet8,2022-07-24,True,measured,23.99,0.0,0.0,,,,0
+Tahoma Creek,tuning,RER,wet5,2022-08-17,True,measured,23.98,0.0,0.0,,,,0
+Tahoma Creek,tuning,RER,wet5,2022-08-18,True,measured,24.0,0.0,0.0,,,,0
+Tahoma Creek,tuning,RER,wet5,2022-08-19,True,measured,23.99,0.0,0.0,,,,0
+Tahoma Creek,tuning,TABR,wet3,2022-11-12,True,measured,23.98,0.0,0.0,23.98,0.0,0.0,0
+Tahoma Creek,tuning,TABR,wet3,2022-11-13,True,measured,23.97,0.0,0.0,23.97,0.0,0.0,0
+Tahoma Creek,tuning,TABR,wet3,2022-11-14,True,measured,23.92,0.0,0.0,23.91,0.0,0.0,0
+Tahoma Creek,tuning,TABR,wet7,2022-11-21,True,measured,23.93,0.0,0.0,23.93,0.0,0.0,0
+Tahoma Creek,tuning,TABR,wet7,2022-11-22,True,measured,23.86,0.0,0.0,23.86,0.0,0.0,0
+Tahoma Creek,tuning,TABR,wet7,2022-11-23,True,measured,23.99,0.0,0.0,23.99,0.0,0.0,0
+Tahoma Creek,tuning,TABR,wet11,2022-11-28,True,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Tahoma Creek,tuning,TABR,wet11,2022-11-29,True,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Tahoma Creek,tuning,TABR,wet11,2022-11-30,True,measured,23.82,0.0,0.0,23.82,0.0,0.0,1
+Tahoma Creek,tuning,TABR,dry4,2023-05-09,False,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Tahoma Creek,tuning,TABR,dry4,2023-05-10,False,measured,24.0,0.0,0.0,23.99,0.0,0.0,0
+Tahoma Creek,tuning,TABR,dry4,2023-05-11,False,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Tahoma Creek,tuning,TABR,dry1,2023-05-31,False,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Tahoma Creek,tuning,TABR,dry1,2023-06-01,False,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Tahoma Creek,tuning,TABR,dry1,2023-06-02,False,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Tahoma Creek,tuning,TABR,wet4,2023-09-08,True,not measurable,15.15,,,15.15,,,1
+Tahoma Creek,tuning,TABR,wet4,2023-09-09,True,not measurable,0.0,,,0.0,,,2
+Tahoma Creek,tuning,TABR,wet4,2023-09-10,True,measured,20.5,0.0,0.0,20.5,0.0,0.0,0
+Tahoma Creek,tuning,TABR,wet5,2023-10-26,True,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Tahoma Creek,tuning,TABR,wet5,2023-10-27,True,measured,23.99,0.0,0.0,23.99,0.0,0.0,0
+Tahoma Creek,tuning,TABR,wet5,2023-10-28,True,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Tahoma Creek,tuning,TABR,dry3,2024-01-23,False,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Tahoma Creek,tuning,TABR,dry3,2024-01-24,False,measured,23.99,0.0,0.0,23.99,0.0,0.0,0
+Tahoma Creek,tuning,TABR,dry3,2024-01-25,False,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Tahoma Creek,tuning,TABR,dry8,2024-04-12,False,measured,23.96,0.0,0.0,23.96,0.0,0.0,0
+Tahoma Creek,tuning,TABR,dry8,2024-04-13,False,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Tahoma Creek,tuning,TABR,dry8,2024-04-14,False,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Tahoma Creek,tuning,TABR,dry7,2024-05-19,False,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Tahoma Creek,tuning,TABR,dry7,2024-05-20,False,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Tahoma Creek,tuning,TABR,dry7,2024-05-21,False,measured,24.0,0.0,0.0,23.99,0.0,0.0,0
+Tahoma Creek,tuning,TABR,wet10,2024-07-08,True,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Tahoma Creek,tuning,TABR,wet10,2024-07-09,True,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Tahoma Creek,tuning,TABR,wet10,2024-07-10,True,measured,24.0,0.0,0.0,23.9,0.0,0.0,0
+Tahoma Creek,tuning,TABR,wet8,2024-07-31,True,not measurable,17.92,,,17.92,,,0
+Tahoma Creek,tuning,TABR,wet8,2024-08-01,True,not measurable,14.65,,,14.65,,,1
+Tahoma Creek,tuning,TABR,wet8,2024-08-02,True,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Tahoma Creek,tuning,TABR,wet1,2024-08-07,True,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Tahoma Creek,tuning,TABR,wet1,2024-08-08,True,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Tahoma Creek,tuning,TABR,wet1,2024-08-09,True,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Tahoma Creek,tuning,TABR,dry6,2024-12-01,False,not measurable,0.0,,,0.0,,,0
+Tahoma Creek,tuning,TABR,dry6,2024-12-02,False,not measurable,17.0,,,17.0,,,0
+Tahoma Creek,tuning,TABR,dry6,2024-12-03,False,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Tahoma Creek,tuning,TABR,dry9,2025-04-21,False,measured,23.99,0.0,0.0,23.99,0.0,0.0,0
+Tahoma Creek,tuning,TABR,dry9,2025-04-22,False,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Tahoma Creek,tuning,TABR,dry9,2025-04-23,False,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Tahoma Creek,tuning,TABR,dry2,2025-06-25,False,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Tahoma Creek,tuning,TABR,dry2,2025-06-26,False,measured,24.0,0.0,0.0,23.99,0.0,0.0,0
+Tahoma Creek,tuning,TABR,dry2,2025-06-27,False,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Tahoma Creek,tuning,TABR,wet2,2025-07-09,True,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Tahoma Creek,tuning,TABR,wet2,2025-07-10,True,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Tahoma Creek,tuning,TABR,wet2,2025-07-11,True,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Tahoma Creek,tuning,TABR,wet9,2025-08-14,True,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Tahoma Creek,tuning,TABR,wet9,2025-08-15,True,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Tahoma Creek,tuning,TABR,wet9,2025-08-16,True,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Tahoma Creek,tuning,TABR,dry11,2025-12-24,False,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Tahoma Creek,tuning,TABR,dry11,2025-12-25,False,measured,24.0,0.0,0.0,23.99,0.0,0.0,0
+Tahoma Creek,tuning,TABR,dry11,2025-12-26,False,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Tahoma Creek,tuning,TABR,dry5,2026-02-06,False,measured,24.0,0.0,0.0,22.94,0.0,0.0,0
+Tahoma Creek,tuning,TABR,dry5,2026-02-07,False,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Tahoma Creek,tuning,TABR,dry5,2026-02-08,False,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Tahoma Creek,tuning,TABR,dry10,2026-04-16,False,measured,23.99,0.0,0.0,23.99,0.0,0.0,0
+Tahoma Creek,tuning,TABR,dry10,2026-04-17,False,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Tahoma Creek,tuning,TABR,dry10,2026-04-18,False,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Tahoma Creek,tuning,TABR,wet6,2026-08-19,True,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Tahoma Creek,tuning,TABR,wet6,2026-08-20,True,measured,24.0,0.0,0.0,24.0,0.0,0.0,0
+Tahoma Creek,tuning,TABR,wet6,2026-08-21,True,measured,23.97,0.0,0.0,23.97,0.0,0.0,0

@@ -1,0 +1,28 @@
+event,time_npt,min_after_collapse,what,place,km_from_source,kind,confidence,source,lead_if_alarm_plus1,lead_if_alarm_plus3,lead_if_alarm_plus5
+Langtang 26 Aug 2026,~04:00-08:20,-277 to -17,"small seismic events, rate rising",near source,0,precursor,"several groups, retrospective",Esfahani; Adhikari; CLaSH,,,
+Langtang 26 Aug 2026,08:20,-17,ML 2.5-2.6 earthquake,<10 km SE of source,,precursor,"located, origin debated",Adhikari et al. (Seismica); ICIMOD/DMG,,,
+Langtang 26 Aug 2026,08:37:10,0,collapse begins (02:52:10 UTC; other solutions 02:52:16 and 02:52:23),north flank of Langtang Lirung massif,0,event,good to ~15 s,USGS us7000tbwb; GFZ gfz2026qrfy; Seismica,,,
+Langtang 26 Aug 2026,08:40,3,"last gauge report, 1.62 m (warning level 6.0 m); not an arrival",Rasuwagadhi,22,gauge,logged,Acharya; Kathmandu Post,,,
+Langtang 26 Aug 2026,08:44:53,7.7,front reaches port (range 6.2-9.2 min),Gyirong Port / Rasuwagadhi,22,arrival,"camera time, good",CCTV via Acharya; CLaSH 08:44:48,5.2-8.2,3.2-6.2,1.2-4.2
+Langtang 26 Aug 2026,08:45-08:53,8-16,front arrives,Timure,25,arrival,"poor, +/-5 min or more",Dahal; CLaSH,7.0-15.0,5.0-13.0,3.0-11.0
+Langtang 26 Aug 2026,08:50,13,Rasuwagadhi report missing; Syabrubesi last report 3.80 m,"Rasuwagadhi, Syabrubesi",,gauge,logged; news merges the two stations,Acharya,,,
+Langtang 26 Aug 2026,08:50-09:00,12.8-22.8,gauge lost,Syabrubesi,35,arrival,10-min gauge bracket,Acharya; Dahal 18 min,11.8-21.8,9.8-19.8,7.8-17.8
+Langtang 26 Aug 2026,09:00-09:05,23-28,phone calls reach the Flood Forecasting Division,Kathmandu,,warning,reported,Kathmandu Post; Acharya,,,
+Langtang 26 Aug 2026,09:15-09:16,38-39,"first public warning; mass SMS, 679,295 messages","Rasuwa, Nuwakot, Dhading, Chitwan",,warning,reported,Kathmandu Post; NDRRMA,,,
+Langtang 26 Aug 2026,09:20-09:30,42.8-52.8,gauge lost,Betrawati,69,arrival,10-min gauge bracket,Acharya; Dahal 49 min,41.8-51.8,39.8-49.8,37.8-47.8
+Langtang 26 Aug 2026,09:42,65,one survivor receives the SMS,Hakubesi,,warning,single account,Kathmandu Post,,,
+Langtang 26 Aug 2026,10:00-10:10,82.8-92.8,rise begins,Tadi confluence / Devighat,,arrival,10-min gauge bracket,Acharya,81.8-91.8,79.8-89.8,77.8-87.8
+Langtang 26 Aug 2026,10:20-10:30,102.8-112.8,"rise begins; peak 10:50, +8.5-9 m",Galchhi,88-102,arrival,10-min gauge bracket,Acharya; Dahal 116 min,101.8-111.8,99.8-109.8,97.8-107.8
+Langtang 26 Aug 2026,10:28,111,further warnings issued,downstream districts,,warning,reported,Kathmandu Post,,,
+Langtang 26 Aug 2026,11:26,168.8,danger level crossed; bridge lost 11:43,Malekhu,,arrival,"threshold time, not first rise",Acharya,167.8,165.8,163.8
+Langtang 26 Aug 2026,11:45:35,188.4,"second slide, M 4.2",28.328 N 85.480 E,,event,good,USGS us7000tc90,,,
+Langtang 26 Aug 2026,by 13:00,<=262.8,flood confirmed past,Mugling,,arrival,upper bound only,Kathmandu Post; Acharya,<=261.8,<=259.8,<=257.8
+Langtang 26 Aug 2026,13:10,272.8,"rise begins; danger 14:14-14:20, peak 12.3 m",Kali Khola,,arrival,gauge,Acharya,271.8,269.8,267.8
+Langtang 26 Aug 2026,14:30-14:40,352.8-362.8,"rise begins; peak 16:00, 6.57 m, 5850 m3/s",Devghat,178-201,arrival,10-min gauge bracket,Acharya,351.8-361.8,349.8-359.8,347.8-357.8
+Langtang 26 Aug 2026,18:30,593,receding,Devghat,,gauge,reported,Acharya,,,
+Budhi Gandaki 11 Oct 2026,04:22:40,0,collapse begins (22:37:40 UTC 10 Oct),Chamar massif south face,0,event,good,Calvelage et al.,,,
+Budhi Gandaki 11 Oct 2026,~04:26,3,debris reaches and blocks river,Syar Khola,8.7,arrival,modelled/seismic,Calvelage et al.,,,
+Budhi Gandaki 11 Oct 2026,~04:30-04:40,7-17,first surge,Salleri,22.6,arrival,eyewitness/seismic,Calvelage; Sah,,,
+Budhi Gandaki 11 Oct 2026,04:59,36,local warning on Facebook,Budhi Gandaki valley,,warning,reported,Sah,,,
+Budhi Gandaki 11 Oct 2026,~06:00-06:15,97-112,landslide dam breaches,Ungilung-Syar,,event,field team and gauges; Petley saw no collapse,Stimson Center; Sah,,,
+Budhi Gandaki 11 Oct 2026,"06:30, 07:50, after 08:40","127, 207, >257","three or more rises, 07:50 at 5.01 m, largest last",Arughat,63,arrival,gauge,Sah,,,

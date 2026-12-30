@@ -1,0 +1,3 @@
+event,volume_m3,width_m,fall_m,ice_share,N,M,s_M,B,s_B,reported_outcome
+"Langtang Lirung, 26 Aug 2026",100000000.0,570.0,1361.849609375,0.1607142857142857,1.0,1.0,4.929856667107432,1.0,1.5523415264585563,"long: more than 100 km (preprints and Kutoglu 2026, 10.3390/rs18213727)"
+"Chamar, 10-11 Oct 2026",13000000.0,390.0,2289.13037109375,0.4090909090909091,1.0,1.0,3.922989119682023,1.0,1.1256169820546837,"long: dam, then flood 63 km to Arughat (Sah, preprint 10.31223/x5qj8g)"

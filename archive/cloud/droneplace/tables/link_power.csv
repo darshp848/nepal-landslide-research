@@ -1,0 +1,13 @@
+option,link_Wh_day,with_relay_Wh_day,battery_Wh,battery_kg,battery_usd,panel_W,few_bytes,photo_hour,waveforms,note
+"Starlink Mini, always on",720.0,732.0,9150,83.2,4575,496,True,True,True,"25-40 W by its sheet, 30 W taken"
+"Starlink Mini, always on, top of range",960.0,972.0,12150,110.5,6075,659,True,True,True,40 W
+"Starlink Mini, once a day (10 min start at 60 W in cold + 5 min at 40 W)",13.3,25.3,317,2.9,158,17,True,True,True,"photos and waveforms wait up to a day; start reported 2-5 min, 10 min taken"
+"Starlink Mini, 4 times a day",53.3,65.3,817,7.4,408,44,True,True,True,delay up to 6 h
+"Starlink Mini, only on alarm (1 alarm + 1 weekly test in the week)",5.7,17.7,221,2.0,111,12,True,False,True,needs a second always-ready link to be trusted
+"Fixed satellite, small messages (ST 6100 class)",0.4,12.4,155,1.4,78,8,True,False,False,"8 W sending, 0.7 W listening"
+"Fixed satellite, small messages, always listening",17.1,29.1,364,3.3,182,20,True,False,False,can be called from outside
+"Iridium 9603, 8 messages a day",0.1,12.1,152,1.4,76,8,True,False,False,0.8 W while passing a message
+"Iridium IMT (9704), photo an hour at 2 kbit/s",14.8,26.8,335,3.0,167,18,True,True,False,rate is a guess; 100 kB per message
+"Mobile network (4G), 8 sessions a day",1.2,13.2,165,1.5,82,9,True,True,False,3 W for 3 min
+"Mobile network, photo an hour",2.9,14.9,186,1.7,93,10,True,True,True,waveforms if signal is good: +2 Wh
+"OneWeb terminal, always on",3120.0,3132.0,39150,355.9,19575,2124,True,True,True,130 W typical

@@ -1,0 +1,17 @@
+station,peak_over_rms,planted,caught_similar,caught_counts,caught_shaking
+KKN,3,21,0,2,0
+KKN,5,20,6,1,0
+KKN,10,21,20,6,0
+KKN,20,19,18,6,0
+LAUCH,3,24,0,1,1
+LAUCH,5,24,15,1,1
+LAUCH,10,24,20,5,0
+LAUCH,20,24,22,3,1
+NUUG,3,22,1,0,0
+NUUG,5,21,4,1,0
+NUUG,10,21,14,4,0
+NUUG,20,21,19,4,0
+R32K,3,23,4,1,2
+R32K,5,24,13,0,0
+R32K,10,23,15,0,1
+R32K,20,24,19,1,0

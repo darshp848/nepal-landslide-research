@@ -1,0 +1,391 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "3c207390-b760-5436-9f52-b42a149c7b94")
+	(paper "A4")
+	(title_block
+		(title "Valley unit: one board, two halves, three uses")
+		(date "2026-12-24")
+		(rev "A, for review")
+		(company "Research prototype. Not a warning system.")
+		(comment 1 "Not built, not measured. Order nothing before a person has reviewed it.")
+	)
+	(lib_symbols)
+	(text "Panel, cells, charger, 3.3 V, quiet 3.0 V"
+		(exclude_from_sim no)
+		(at 21.59 60.96 0)
+		(effects
+			(font
+				(size 1.7 1.7)
+			)
+			(justify left top)
+		)
+		(uuid "513f05b8-ac0a-544f-9f05-363c259926ab")
+	)
+	(text "Geophone input and 24-bit converter"
+		(exclude_from_sim no)
+		(at 21.59 101.6 0)
+		(effects
+			(font
+				(size 1.7 1.7)
+			)
+			(justify left top)
+		)
+		(uuid "69314087-9efe-5e0a-a9cd-d7ef8ccecf6d")
+	)
+	(text "Processor with radio, 16 MB recorder, service"
+		(exclude_from_sim no)
+		(at 158.75 60.96 0)
+		(effects
+			(font
+				(size 1.7 1.7)
+			)
+			(justify left top)
+		)
+		(uuid "7a0dfc64-a0c3-5085-9e98-eb33c4597f37")
+	)
+	(text "VALLEY UNIT"
+		(exclude_from_sim no)
+		(at 17.78 20.32 0)
+		(effects
+			(font
+				(size 4 4)
+				(bold yes)
+			)
+			(justify left top)
+		)
+		(uuid "7e8a4994-050e-5914-836c-b6656e3e2fbd")
+	)
+	(text "Limited supply and RS-485 to the radar box"
+		(exclude_from_sim no)
+		(at 158.75 101.6 0)
+		(effects
+			(font
+				(size 1.7 1.7)
+			)
+			(justify left top)
+		)
+		(uuid "9c65cb73-1e5f-5ec5-942e-321178141931")
+	)
+	(text "Antenna, siren contact, earth"
+		(exclude_from_sim no)
+		(at 21.59 142.24 0)
+		(effects
+			(font
+				(size 1.7 1.7)
+			)
+			(justify left top)
+		)
+		(uuid "c82b6af6-a193-5704-8636-f58ad7ef00ff")
+	)
+	(text "The half that is cut off and hangs above the water"
+		(exclude_from_sim no)
+		(at 158.75 142.24 0)
+		(effects
+			(font
+				(size 1.7 1.7)
+			)
+			(justify left top)
+		)
+		(uuid "dffcdc29-3876-5df4-aad0-fa3b9f268e4b")
+	)
+	(text "River unit, head station and radio end of the gateway on one board.\nDrawn, checked by program, never built. Research prototype, not a warning system."
+		(exclude_from_sim no)
+		(at 17.78 30.48 0)
+		(effects
+			(font
+				(size 1.6 1.6)
+			)
+			(justify left top)
+		)
+		(uuid "faeaab81-3349-5c43-bdf8-0db4e954f175")
+	)
+	(sheet
+		(at 17.78 50.8)
+		(size 116.84 25.4)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill
+			(color 245 245 235 1)
+		)
+		(uuid "0b829bb7-9a65-559c-adc8-8adfc674c185")
+		(property "Sheetname" "power"
+			(at 17.78 49.53 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.8 1.8)
+					(bold yes)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "power.kicad_sch"
+			(at 17.78 77.47 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "valley-board"
+				(path "/3c207390-b760-5436-9f52-b42a149c7b94"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 154.94 132.08)
+		(size 116.84 25.4)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill
+			(color 245 245 235 1)
+		)
+		(uuid "3cf1245d-5d02-5b27-b026-50409eac1399")
+		(property "Sheetname" "radarhalf"
+			(at 154.94 130.81 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.8 1.8)
+					(bold yes)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "radarhalf.kicad_sch"
+			(at 154.94 158.75 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "valley-board"
+				(path "/3c207390-b760-5436-9f52-b42a149c7b94"
+					(page "7")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 17.78 91.44)
+		(size 116.84 25.4)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill
+			(color 245 245 235 1)
+		)
+		(uuid "60e22c00-94d6-5f18-9cb8-9096cfd51b05")
+		(property "Sheetname" "geophone"
+			(at 17.78 90.17 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.8 1.8)
+					(bold yes)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "geophone.kicad_sch"
+			(at 17.78 118.11 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "valley-board"
+				(path "/3c207390-b760-5436-9f52-b42a149c7b94"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 17.78 132.08)
+		(size 116.84 25.4)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill
+			(color 245 245 235 1)
+		)
+		(uuid "677e4b04-1aa7-5d8a-938b-175c341f0682")
+		(property "Sheetname" "outside"
+			(at 17.78 130.81 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.8 1.8)
+					(bold yes)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "outside.kicad_sch"
+			(at 17.78 158.75 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "valley-board"
+				(path "/3c207390-b760-5436-9f52-b42a149c7b94"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 154.94 50.8)
+		(size 116.84 25.4)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill
+			(color 245 245 235 1)
+		)
+		(uuid "88c17d3e-cf27-512e-bac1-78313c82e807")
+		(property "Sheetname" "processor"
+			(at 154.94 49.53 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.8 1.8)
+					(bold yes)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "processor.kicad_sch"
+			(at 154.94 77.47 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "valley-board"
+				(path "/3c207390-b760-5436-9f52-b42a149c7b94"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 154.94 91.44)
+		(size 116.84 25.4)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill
+			(color 245 245 235 1)
+		)
+		(uuid "e2815f27-e6e3-576c-ba4d-ecc992ef074c")
+		(property "Sheetname" "cable"
+			(at 154.94 90.17 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.8 1.8)
+					(bold yes)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "cable.kicad_sch"
+			(at 154.94 118.11 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "valley-board"
+				(path "/3c207390-b760-5436-9f52-b42a149c7b94"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+)

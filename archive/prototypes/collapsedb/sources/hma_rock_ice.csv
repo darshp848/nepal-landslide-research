@@ -1,0 +1,61 @@
+row,id,country,date,lon,lat,location,type,casualty,volume_Mm3,damage,trigger,reference
+3,1,India,Feb 2021,79.732471,30.376542,"Ronti Gad, Rishiganga, and Dhauliganga valleys, Chamoli, Uttarakhand",Rock-ice avalanche,200,27,2 hydroelectric projects destroyed,Rising temperatures and high meltwater input,(Shugar et al. 2021)
+4,2,Nepal,Apr 2015,85.499152,28.242592,"Langtang valley, Rasuwa district, Bagmati",Rock-ice avalanche,350,8,A village destroyed,Earthquake (M7.9),"(Lacroix 2016, Fujita et al. 2017)"
+5,3,Nepal,May 2012/Prehistoric/Historic,84.051029,28.530416,"Seti Khola Valley, Pokhara City, Gandaki",Rock-ice avalanche,72,10~15,Several houses destroyed,,"(Hanisch 2013, Schwanghart et al. 2016)"
+6,4,India,Nov 2015,88.290547,27.640378,"Sakkyong, Sikkim",Rock-ice avalanche,,,,Heavy rain,(Zhang and Wang 2022)
+7,5,Bhutan,Nov or Dec 2015,89.578027,28.123849,"Mo Chu River valley, Gasa",Rock-ice avalanche,,,,,Report by Dr. Mikhail D. Dokukin (https://twitter.com/inrushmd/status/997780618179239937)
+8,6,Ind & Chi,Oct 2021,92.666814,27.925814,Upper Kameng River,Rock-ice avalanche,,,,,Report by AGU (https://blogs.agu.org/landslideblog/2021/11/19/the-29-october-2021-kameng-river-rock-and-ice-avalanche-in-india/)
+9,7,Ind & Chi,Aug 2020 (?),92.67647,27.932072,Upper Kameng River,Rock avalanche,,,,,Report by AGU (https://blogs.agu.org/landslideblog/2021/11/19/the-29-october-2021-kameng-river-rock-and-ice-avalanche-in-india/)
+10,8,China,Oct 2001 ~ Feb 2002,94.250686,35.670207,"Golmud City, Ximenggu Prefecture, Qinghai",Ice avalanche,,1~4,,Earthquake (M7.9),(van der Woerd et al. 2004)
+11,9,China,Oct 2000 ~ Apr 2001,93.530595,35.753655,"Zhiduo County, Yushu Prefecture, Qinghai",Ice avalanche,,1~2,,Earthquake (M7.9),(van der Woerd et al. 2004)
+12,10,China,Oct 2001 ~ Feb 2002,94.198879,35.666963,"Golmud City, Ximenggu Prefecture, Qinghai",Ice avalanche,,1~4,,Earthquake (M7.9),(van der Woerd et al. 2004)
+13,11,China,Oct 2001 ~ Feb 2002,94.223439,35.668764,"Golmud City, Ximenggu Prefecture, Qinghai",Ice avalanche,,0.7~1.5,,Earthquake (M7.9),(van der Woerd et al. 2004)
+14,12,China,Jul 2018,96.994005,29.053125,"Yazong Village, ShangChayu Township, Chayu County, Linzhi City, Tibet",Rock avalanche,,,A country road and a bridge destroyed,,Report by Dr. Yang's in WeChat public website (https://mp.weixin.qq.com/s/PQU-CmXDK6xWfjRzQEg0tg) and (Zhong 2022)
+15,13,China,Sep 2007/Jul 2010/Sep 2010,95.290302,29.955521,"Tianmo Gully, Bomi County, Linzhi City, Tibet",Rock-ice avalanche,8,1,"A car, 2 ha of farmland, 2 houses, and a highway destroyed","Freeze-thaw weathering, heavy precipitation","(Wei et al. 2018, Zhai 2022)"
+16,14,China,Jul 1953,95.471208,29.97261,"Guxiang Gully, Bomi County, Linzhi City, Tibet",Rock-ice avalanche,140,11,"Several country road, farmland and bridges, 8 houses destroyed",Heavy precipitation and pre-earthquake activity (M8.5),"(Zhu et al. 1997, Tong et al. 2020)"
+17,15,China,Prehistoric,99.941728,30.213748,"Luanshibao, Litang County, Ganzi Prefecture, Sichuan",Rock avalanche,,64~94,,Tectonic activity,(Wang et al. 2018)
+18,16,China,Sep 2014,96.775744,29.167579,"Azha Glacier, ShangChayu Township, Chayu County, Linzhi City, Tibet",Rock avalanche,,,,,(Zhong 2022)
+19,17,China,Aug 2020,97.494504,28.40625,"XiaChayu Township, Chayu County, Linzhi City, Tibet",Rock avalanche,,,,,(Zhong 2022)
+20,18,China,Nov 2016,99.038082,31.82763,"Dege County, Ganzi Prefecture, Sichuan",Rock-ice avalanche,,,,,(Zhong 2022)
+21,19,China,Nov 2021/2016~2022,101.940987,29.571044,"Hailuogou Glacier, Moxi Township, Luding County, Ganzi Prefecture, Sichuan",Ice avalanche,,,,,(Liu et al. 2022)
+22,20,China,Mar 2004/Apr 2005,100.18447,27.090639,"Yulong Mountain, Lijiang City, Yunnan",Rock-ice avalanche,,2~4,,,(Zhang et al. 2007)
+23,21,China,Jul 2016,82.243666,34.018816,"Aru Range, Rutok County, Ngari Prefecture, Tibet",Ice avalanche,9,68,,Rising temperatures and high liquid water input from melting and precipitation,(Kääb et al. 2018)
+24,22,China,Sep 2016,82.254926,34.005936,"Aru Range, Rutok County, Ngari Prefecture, Tibet",Ice avalanche,,83,,Rising temperatures and high liquid water input from melting and precipitation,(Kääb et al. 2018)
+25,23,China,Prehistoric,90.231304,29.543704,"Nyixoi Chongco, Lhasa City, Tibet",Rock avalanche,,28,,,(Wang et al. 2019a)
+26,24,Pakistan,Apr 2012,76.812211,35.222935,"Gayari military base, Ghanche District, Gilgit-Baltistan",Ice avalanche,148,3.8,A military base destroyed,"Large ice crevasses form, causing liquid water to percolate to the base of the glacier",(Mahboob et al. 2015)
+27,25,Pakistan,Prehistoric,74.952522,36.065578,"Barpu glacier basin, Gilgit-Baltistan",Rock avalanche,,,,,"(Hewitt 1988, 2002, 2009a, b)"
+28,25,Pakistan,Prehistoric,74.929731,36.141406,"Barpu glacier basin, Gilgit-Baltistan",Rock-ice avalanche,,200,,,"(Hewitt 1988, 2002, 2009a, b)"
+29,26,Pakistan,1890,74.728767,36.16583,"Bualtar glacier basin, Gilgit-Baltistan",Rock avalanche,,,,,"(Hewitt 1988, 2002, 2009a, b)"
+30,26,Pakistan,Jul 1986,74.718805,36.159354,"Bualtar glacier basin, Gilgit-Baltistan",Rock avalanche,,20,,,"(Hewitt 1988, 2002, 2009a, b)"
+31,27,Pakistan,Apr 2009,74.794931,36.279374,"Hunza Nagar Valley, Gilgit-Baltistan",Rock avalanche,,,A Road berms,,"(Zhu et al. 2014, Zhu et al. 2022)"
+32,27,Pakistan,Historic,74.794931,36.279374,"Hunza Nagar Valley, Gilgit-Baltistan",Rock avalanche,,,Many forts and villages and extensive areas of agricultural lands destroyed,,(Evans and Delaney 2011)
+33,28,Pak & Ind,Sep 2010,77.157909,35.406231,"Siachen Glacier, Ladakh, Kashmir",Rock avalanche,,109,,,(Coe 2020)
+34,29,Pakistan,Jul 2021,74.085186,36.220482,"Upper Naltar valley, Gilgit District, Gilgit-Baltistan",Rock avalanche,4,14,Several buildings destroyed,,(Gardezi et al. 2022)
+35,30,Pakistan,1991 or 1992,74.091974,36.749109,"Chillinji Glacier, Gilgit-Baltistan",Rock avalanche,,2~3,,,(Deline et al. 2015)
+36,31,Pak & Ind,Apr or May 2000,77.341067,35.356675,"North Terong Glacier, Ladakh, Kashmir",Rock avalanche,,7.6,,,(Bhutiyani and Mahto 2018)
+37,32,Tajikistan,Aug 2016/Sep 2003/Aug 2006,70.853594,38.972455,"Shuraki Kapali detachment, Tajikabad",Rock-ice avalanche,,,,Rising temperatures,"(Kääb et al. 2021, Leinss et al. 2021)"
+38,32,Tajikistan,Jul 2017/Aug 1973/Jul 1994/Sep 2004/Sep 2010/Jun 2019,70.842649,38.972603,"Shuraki Kapali detachment, Tajikabad",Rock-ice avalanche,,8~11,,Rising temperatures,"(Kääb et al. 2021, Leinss et al. 2021)"
+39,33,China,Historic,75.201932,38.104359,"Tagarma, Tashkurgan Tajik Autonomous County, Kashgar Region, Xinjiang",Rock avalanche,,110,,Ancient earthquake,(Wang et al. 2019b)
+40,34,Tajikistan,Aug 2019,70.688658,38.985107,"Degilmoni Poyon detachment, Tajikabad",Rock-ice avalanche,,8.6,,Rising temperatures,"(Kääb et al. 2021, Leinss et al. 2021)"
+41,35,Tajikistan,Apr 2009,70.936716,39.020861,"Shikorchi detachment, Tajikabad",Rock-ice avalanche,,,,Rising temperatures,(Leinss et al. 2021)
+42,35,Tajikistan,Mar 2001/Jun 2017,70.921248,39.016392,"Shikorchi detachment, Tajikabad",Rock-ice avalanche,,,,Rising temperatures,(Leinss et al. 2021)
+43,36,Tajikistan,Jul 2019/Aug 2006,70.993374,39.014638,"Shaklysu detachment, Tajikabad",Rock-ice avalanche,,,,Rising temperatures,(Leinss et al. 2021)
+44,37,Kyrgyzstan,Prehistoric,72.711689,39.397461,"Komansu, Alai valley, Chong-Alay District, Osh Region",Rock-ice avalanche,,4000,,Ancient earthquake (>M7.0),"(Robinson et al. 2014, Strom 2014)"
+45,38,China,Prehistoric,75.074837,39.143003,"Iymek, Ucha County, Kizilsu Kirgiz Prefecture, Xinjiang",Rock avalanche,,1000,,,(Shi et al. 2023)
+46,39,Tajikistan,Feb 1911,71.409327,37.408008,"Usoi, Rushon",Rock avalanche,,2200,,Earthquake,"(Strom 1998, Schuster and Alford 2004)"
+47,40,Tajikistan,Historic,72.059785,37.605632,"Shugnan, district of Gorno-Badakhshan Autonomous Oblast region",Rock avalanche,,,,,"(Saidov et al. 2018, Shakya 2020)"
+48,41,Tajikistan,Feb 1911,72.616046,38.307344,"Sarez village, Rushon District, Gorno-Badakhshan",Rock avalanche,302,2200,A village destroyed,Earthquake (M6.5~7.0),(Schuster and Alford 2004)
+49,42,China,Jan 2004/Sep 2007/Oct 2016/Jul 2019,99.437168,34.823704,"Amney Machen mountain, Xiao Ma Valley, Xueshan Township, Maqan County, Golog Prefecture, Qinghai",Rock-ice avalanche,,20~25,A country road destroyed,,"(Paul 2019, Kääb et al. 2021)"
+50,43,China,Oct and Dec 2017/Dec 1973/Jun 1977/Nov 2014,94.951749,29.818611,"Sedongpu Gully, Pai Township, Milin County, Linzhi City, Tibet",Rock-ice avalanche,,50,,Earthquake (M6.9),"(Yang 2019, Kääb et al. 2021, Zhao et al. 2022)"
+51,43,China,Oct 2018,94.955434,29.800175,"Sedongpu Gully, Pai Township, Milin County, Linzhi City, Tibet",Rock-ice avalanche,,139,Affected 5758 people,,"(Yang 2019, Kääb et al. 2021, Zhao et al. 2022)"
+52,43,China,Mar 2021/Oct 2019,94.947812,29.819987,"Sedongpu Gully, Pai Township, Milin County, Linzhi City, Tibet",Rock-ice avalanche,,50,,"Positive air temperature anomalies, high meltwater inputand long-term seismic activity",(Zhao et al. 2022)
+53,44,China,Apr 2000/1900,94.995175,30.23354,"Zhamunong Gully, Yigong Township, Bomi County, Linzhi City, Tibet",Rock-ice avalanche,30,91,"Over 500,000 people have had their homes destroyed, over a dozen kilometres of road damaged, more than 20 bridges destroyed and a national highway disrupted for three months","Rising temperatures, high meltwater input and special geological conditions",(Delaney and Evans 2015)
+54,45,China,Aug 2015/Jun 1985/Jun 1986/1989~1990,94.933781,30.091611,"Peilong Gully, Bayi District, Linzhi City, Tibet",Rock avalanche,,1~5,"A bridge, several houses destroyed",Rising temperatures and high liquid water input from melting and precipitation,"(Cheng and Wu 2011, Wang et al. 2021)"
+55,45,China,Jul 1983,94.935556,30.083017,"Peilong Gully, Bayi District, Linzhi City, Tibet",Rock-ice avalanche,,,"A bridge, 3 cars, 10 houses destroyed",Rising temperatures and high liquid water input from melting and precipitation,(Zhai 2022)
+56,45,China,Jul 1984,94.935411,30.084797,"Peilong Gully, Bayi District, Linzhi City, Tibet",Rock-ice avalanche,6,,"5 bridges, 79 cars destroyed",Rising temperatures and high liquid water input from melting and precipitation,(Zhai 2022)
+57,46,China,May 2017,94.086453,30.272549,"Bomi County, Linzhi City, Tibet",Rock avalanche,,,,,(Zhong 2022)
+58,47,China,Aug 1950,95.003591,29.642539,"Zelongnong Glacier, Zhibai village, Milin County, Linzhi City, Tibet",Rock-ice avalanche,97,,A village destroyed,Earthquake (M8.5),"(Zhang 1985, 1992, Tong et al. 2020)"
+59,48,India,Oct 2009,76.754722,33.15545,"Miyar glacier, Lahaul And Spiti Districts, Himachal Pradesh",Rock avalanche,,1~2,,,(Zhang and Wang 2022)
+60,49,Kyrgyzstan,Jul 2022,77.858991,41.950232,"Pereval Dzhuku, Issyk-Kul",Rock-ice avalanche,,2,,,Report by The Third Pole (https://www.thethirdpole.net/en/climate/aftermath-of-kyrgyzstans-viral-glacier-collapse/)
+61,50,Kyrgyzstan,Prehistoric,72.698947,41.468436,Toktogul,Rock avalanche,,2~2.5,,,(Strom 1998)
+62,51,Kyrgyzstan,Prehistoric,74.409653,40.940178,Aktara,Rock avalanche,,1,,,(Strom 1998)

@@ -1,0 +1,14 @@
+{
+  "placeholder": true,
+  "note": "INVENTED PLACEHOLDER VALUES. Costs and benefits are in arbitrary units (1 = one night shift of staff). Only local authorities can set real values, together with the people who live in the valley.",
+  "set_by": "",
+  "set_on": "",
+  "events_per_year": 0.05,
+  "events_per_year_note": "PLACEHOLDER: one damaging collapse in twenty years in the watched valleys",
+  "actions": [
+    {"code": "STAFF", "name": "Wake duty staff, call valley contacts", "level": 1, "cost": 0.1, "benefit": 200, "lead_min": 0, "tolerable_false_per_year": 24},
+    {"code": "ROAD", "name": "Close the river road and the border post", "level": 1, "cost": 20, "benefit": 2000, "lead_min": 5, "tolerable_false_per_year": 2},
+    {"code": "INTAKE", "name": "Stop hydropower intake, workers leave the river", "level": 1, "cost": 30, "benefit": 3000, "lead_min": 10, "tolerable_false_per_year": 2},
+    {"code": "BANK", "name": "Evacuate the river bank", "level": 2, "cost": 200, "benefit": 50000, "lead_min": 10, "tolerable_false_per_year": 0.5}
+  ]
+}

@@ -1,0 +1,47 @@
+RECIPE, track netalarm. Written and hashed before any case, quiet day or earthquake was run through the software.
+
+SOFTWARE  valleyalarm, rule v1, used as it came (software/, hashes in FROZEN.txt). Nothing in it is changed. It is called through fast_run(), its own fast path, with its own
+ packet length and delay (5 s and 5 s). Each event runs from 1500 s before to 880 s after the published time, on records that start 3600 s before it, as in its scripts/real_data.py.
+
+STATIONS  (metadata only)
+ Every open vertical broadband channel (BHZ or HHZ, 20 samples a second or more) within 300 km, from the station lists of track notquake (all open data centres).
+ A channel counts as broadband if its published response at 0.02 Hz is at least 0.7 of that at 1 Hz (the notquake rule). Copies of one site: BH before HH, then location code, then centre.
+ Sites are taken nearest first; a site closer than 8 km to one already taken is skipped (the software's own spacing). A site is usable if the software's own "ok" flag is true at the
+ published second (that is a test for gaps and dead channels, not for loudness); otherwise the next site is tried, 60 at most. Stop at eight.
+ (a) = up to eight stations. (b) = the nearest three of them. Network (a) is the one the marks apply to.
+ Description only, no mark: the nearest 3, 4, 5, 6, 7, 8.
+
+NETWORK FILE  centre = the true place moved at random by up to 0.4 degrees in latitude and 0.8 in longitude (uniform; the software's own amounts), numpy default_rng([20261224, case number]).
+ Watched region 200 km. No valleys, no valley sensors. Scale = published gain at 1 Hz. min_stations is not set, so the rule asks for three stations.
+ Description only: nine more random centres per case, to see how much the answer hangs on the centre.
+
+CASES  the sealed notquake list of 55 (cases_sealed.csv, sha a976ddfe...). development = same event as a "dev" line of SLIDES in fetch_events.py; seen = same event as a "held" line; new = the rest.
+ MAIN RESULT: new cases of 10 million m3 or more with three or more usable stations, network (a).
+ If fewer than 15 such cases remain, more are added from published lists by the notquake case rule and sealed before their records are opened.
+ Also given: new cases without those at a place (within 20 km) where a development or seen event also lies; each place counted once (first case in time).
+ CAUGHT = a level 1 issued from the published time error before (60 s at least) to 300 s after the published time, whose stated start lies within 120 s of it (within the time error, if that is larger).
+ The software's own stricter count (0 to 300 s, 120 s) is given beside it.
+
+QUIET DAYS  one network per place: places closer than 50 km are merged and the case with the most stations is kept (ties: the later). All sets, development too, since the task asks for the same networks.
+ A day is drawn at random (UTC day) from the days on which by metadata all stations of that network were open; if those are fewer than 60, all but one, and so on, never fewer than three.
+ Random numbers: default_rng([20261224, 7, network number]). Not within 1.5 days of any of the 97 listed collapses. The same number of days for each network, in rounds over all networks.
+ Aim: 480 live days or more in total (12 network-months = 365 days); stop only at the end of a round, never by looking at alarms.
+ Live time = time with at least three stations "ok". A day counts towards the round if it has 12 live hours or more; shorter days still add their live time and alarms.
+ FALSE = every level 1 issued on such a day, withdrawn or not. One that fits a landslide of the USGS seismogenic landslide database (start within 120 s, within 300 km) is listed apart.
+ Rate per network and year = false level 1 / live time.
+
+EARTHQUAKES  the 359 of notquake. Each belongs to a near station there; the network is that of the case with that near station (nearest in time if several), if three or more of its stations are ok 90 s
+ before the first wave. Raised = level 1 from 90 s before to 3600 s after the first wave (P) reaches the network. Near = epicentre within 300 km of the watched centre; then 300-1000, 1000-3000, > 3000 km.
+
+LIST CHECK (as frozen in notquake)  a level 1 is struck out if it comes from 90 s before to 60 min after the P arrival, at the network centre, of a listed quake of M >= 5.5. Also given for M >= 4.5.
+
+MARKS (TASK.md, unchanged)  pass: >= 50 % of the main cases AND <= 12 false level 1 per network and year. drop: < 30 % or > 50 a year. between: undecided. Judged on the plain numbers for network (a).
+ 95 % intervals: exact binomial and exact Poisson.
+
+CAUSE OF A MISS  first that fits:
+ 1 gap: fewer than three stations ok for more than half of the first 180 s;
+ 2 late or wrong start: a level 1 came within 880 s but too late or with a start too far off;
+ 3 too few stations hear it: at no tick from 0 to 300 s were there slow signals on three stations and fast ones on two (which of the two was short is noted);
+ otherwise the tick with the fewest objections of the software (earliest if equal) decides, first that applies:
+ 4 position step (stations do not agree in time, outside the region, too uncertain); 5 taken for passing waves or a distant quake; 6 taken for a near earthquake; 7 push too weak or too strong; 8 agreed but not for 10 s.
+ An earthquake listed at the same time (notquake column) is noted beside the cause.

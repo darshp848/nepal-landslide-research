@@ -1,0 +1,14 @@
+numpy
+pandas
+scipy
+scikit-learn
+scikit-image
+lightgbm
+numba
+opencv-python-headless
+rasterio
+pyproj
+shapely
+pyshp
+requests
+matplotlib

@@ -1,0 +1,12 @@
+event,place,kind,observed,status,fitted,left_out,log_err
+chamoli,Rishiganga HPP (Raini),"arrival, min",10.0,"inferred: satellite image at 05:01 UTC, start 04:51:17 (Shugar 2021)",9.478,11.063,0.101
+chamoli,Tapovan barrage,"arrival, min",15.0,"reported (Cook 2021, via Petley blog)",18.862,21.562,0.363
+chamoli,Joshimath (Vishnuprayag),"arrival, min",37.0,inferred: satellite image at 05:28 UTC (Shugar 2021),32.146,36.304,-0.019
+chamoli,Rishiganga HPP (Raini),"speed, m/s",25.0,reported (Shugar 2021),18.125,16.086,-0.441
+chamoli,Tapovan barrage,"speed, m/s",16.0,reported (Shugar 2021),10.993,9.858,-0.484
+chamoli,Rishiganga HPP (Raini),"peak flow, m3/s",11200.0,"reported 8,200-14,200 (Shugar 2021)",13731.798,34336.646,1.12
+chamoli,Tapovan barrage,"peak flow, m3/s",3900.0,"reported 2,900-4,900 (Shugar 2021)",10246.578,26418.285,1.913
+seti,Kharapani,"arrival, min",28.0,"reported 09:38, start 09:09:56 (SANDRP; Stark and Ekstrom)",25.165,23.303,-0.184
+seti,"Seti dam, Pokhara","arrival, min",85.0,reported 10:35 (SANDRP); place +/- 2 km,56.084,51.866,-0.494
+lhonak,Chungthang,"arrival, min",122.0,reported 22:30 at ITBP camp (7.1 km) to 00:30-00:35 (Sattar 2025); timed from the camp,111.312,117.831,-0.035
+lhonak,Chungthang,"peak flow, m3/s",5340.0,modelled (Sattar 2025),1653.911,571.422,-2.235

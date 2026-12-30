@@ -1,0 +1,75 @@
+group,measure,unit,n,mean_u,lo,hi,p_one_sided,n_ge_09,share_ge_09
+cold,T2M_7,every case,53,0.51,0.438,0.583,0.397,7,13.2
+cold,T2M_7,each place once (first),37,0.519,0.429,0.608,0.3447,5,13.5
+cold,T2M_7,each place once (mean of its cases),37,0.495,0.418,0.572,0.5396,2,5.4
+cold,T2M_30,every case,53,0.568,0.494,0.639,0.0423,6,11.3
+cold,T2M_30,each place once (first),37,0.562,0.473,0.646,0.0959,4,10.8
+cold,T2M_30,each place once (mean of its cases),37,0.549,0.47,0.628,0.1517,3,8.1
+cold,PRECTOTCORR_7,every case,53,0.585,0.519,0.648,0.015,3,5.7
+cold,PRECTOTCORR_7,each place once (first),37,0.591,0.514,0.663,0.0272,2,5.4
+cold,PRECTOTCORR_7,each place once (mean of its cases),37,0.579,0.508,0.648,0.0474,2,5.4
+cold,PRECTOTCORR_30,every case,53,0.588,0.504,0.669,0.0138,10,18.9
+cold,PRECTOTCORR_30,each place once (first),37,0.606,0.504,0.706,0.0128,9,24.3
+cold,PRECTOTCORR_30,each place once (mean of its cases),37,0.592,0.497,0.686,0.0262,7,18.9
+cold,T2M_7_raw_no_detrend,every case,53,0.527,0.453,0.599,0.2456,6,11.3
+cold,T2M_7_raw_no_detrend,each place once (first),37,0.535,0.444,0.624,0.2289,5,13.5
+cold,T2M_7_raw_no_detrend,each place once (mean of its cases),37,0.517,0.437,0.594,0.3642,2,5.4
+cold,T2M_7_same_week_only,every case,53,0.492,0.407,0.578,0.5772,9,17.0
+cold,T2M_7_same_week_only,each place once (first),37,0.492,0.384,0.601,0.565,7,18.9
+cold,T2M_7_same_week_only,each place once (mean of its cases),37,0.471,0.377,0.566,0.7298,3,8.1
+cold,T2M_7_wider_weeks,every case,53,0.532,0.466,0.598,0.2103,5,9.4
+cold,T2M_7_wider_weeks,each place once (first),37,0.54,0.456,0.623,0.2045,5,13.5
+cold,T2M_7_wider_weeks,each place once (mean of its cases),37,0.518,0.445,0.589,0.3506,2,5.4
+cold,T2M_7_all_years,every case,53,0.525,0.453,0.598,0.2643,5,9.4
+cold,T2M_7_all_years,each place once (first),37,0.529,0.438,0.619,0.2724,3,8.1
+cold,T2M_7_all_years,each place once (mean of its cases),37,0.512,0.434,0.589,0.4021,1,2.7
+cold,T2M_7_event_day_included,every case,53,0.504,0.431,0.577,0.4612,5,9.4
+cold,T2M_7_event_day_included,each place once (first),37,0.51,0.416,0.602,0.4142,5,13.5
+cold,T2M_7_event_day_included,each place once (mean of its cases),37,0.485,0.402,0.567,0.6302,2,5.4
+cold,T2M_3,every case,53,0.488,0.414,0.563,0.6195,3,5.7
+cold,T2M_3,each place once (first),37,0.494,0.401,0.586,0.5534,3,8.1
+cold,T2M_3,each place once (mean of its cases),37,0.478,0.392,0.564,0.6745,2,5.4
+cold,T2M_14,every case,53,0.532,0.454,0.611,0.207,4,7.5
+cold,T2M_14,each place once (first),37,0.533,0.433,0.63,0.2456,3,8.1
+cold,T2M_14,each place once (mean of its cases),37,0.507,0.422,0.591,0.4396,1,2.7
+cold,T2M_90,every case,53,0.566,0.494,0.639,0.0464,6,11.3
+cold,T2M_90,each place once (first),37,0.54,0.454,0.625,0.201,4,10.8
+cold,T2M_90,each place once (mean of its cases),37,0.542,0.461,0.621,0.1927,3,8.1
+cold,T2M_7,"May-October, north",42,0.506,0.423,0.589,0.4449,5,11.9
+all,T2M_7,every case,86,0.513,0.452,0.573,0.3332,12,14.0
+all,T2M_7,each place once (first),69,0.512,0.443,0.583,0.3595,9,13.0
+all,T2M_7,each place once (mean of its cases),69,0.502,0.436,0.566,0.4773,7,10.1
+all,T2M_30,every case,86,0.536,0.478,0.593,0.1252,10,11.6
+all,T2M_30,each place once (first),69,0.527,0.46,0.593,0.2162,8,11.6
+all,T2M_30,each place once (mean of its cases),69,0.515,0.455,0.576,0.3338,6,8.7
+all,PRECTOTCORR_7,every case,86,0.546,0.486,0.605,0.0688,8,9.3
+all,PRECTOTCORR_7,each place once (first),69,0.537,0.468,0.604,0.1473,7,10.1
+all,PRECTOTCORR_7,each place once (mean of its cases),69,0.535,0.47,0.6,0.1546,7,10.1
+all,PRECTOTCORR_30,every case,86,0.569,0.501,0.635,0.0143,17,19.8
+all,PRECTOTCORR_30,each place once (first),69,0.58,0.504,0.654,0.0109,16,23.2
+all,PRECTOTCORR_30,each place once (mean of its cases),69,0.571,0.496,0.645,0.0196,14,20.3
+all,T2M_7_raw_no_detrend,every case,86,0.53,0.47,0.589,0.1717,10,11.6
+all,T2M_7_raw_no_detrend,each place once (first),69,0.528,0.46,0.595,0.2081,8,11.6
+all,T2M_7_raw_no_detrend,each place once (mean of its cases),69,0.521,0.457,0.584,0.2777,6,8.7
+all,T2M_7_same_week_only,every case,86,0.507,0.438,0.576,0.4132,17,19.8
+all,T2M_7_same_week_only,each place once (first),69,0.504,0.425,0.584,0.4577,14,20.3
+all,T2M_7_same_week_only,each place once (mean of its cases),69,0.494,0.42,0.569,0.5673,10,14.5
+all,T2M_7_wider_weeks,every case,86,0.521,0.466,0.578,0.2455,10,11.6
+all,T2M_7_wider_weeks,each place once (first),69,0.517,0.453,0.582,0.3112,9,13.0
+all,T2M_7_wider_weeks,each place once (mean of its cases),69,0.508,0.448,0.569,0.4037,7,10.1
+all,T2M_7_all_years,every case,86,0.52,0.46,0.579,0.2681,9,10.5
+all,T2M_7_all_years,each place once (first),69,0.514,0.446,0.581,0.3431,6,8.7
+all,T2M_7_all_years,each place once (mean of its cases),69,0.507,0.444,0.57,0.4184,5,7.2
+all,T2M_7_event_day_included,every case,86,0.509,0.449,0.57,0.3827,9,10.5
+all,T2M_7_event_day_included,each place once (first),69,0.508,0.44,0.576,0.4121,8,11.6
+all,T2M_7_event_day_included,each place once (mean of its cases),69,0.498,0.431,0.564,0.5209,6,8.7
+all,T2M_3,every case,86,0.503,0.443,0.564,0.4643,7,8.1
+all,T2M_3,each place once (first),69,0.503,0.435,0.571,0.4635,6,8.7
+all,T2M_3,each place once (mean of its cases),69,0.499,0.433,0.564,0.5081,6,8.7
+all,T2M_14,every case,86,0.523,0.461,0.584,0.2313,8,9.3
+all,T2M_14,each place once (first),69,0.514,0.444,0.585,0.3473,6,8.7
+all,T2M_14,each place once (mean of its cases),69,0.503,0.438,0.569,0.467,5,7.2
+all,T2M_90,every case,86,0.541,0.484,0.597,0.095,8,9.3
+all,T2M_90,each place once (first),69,0.527,0.466,0.588,0.2203,6,8.7
+all,T2M_90,each place once (mean of its cases),69,0.52,0.461,0.58,0.2807,5,7.2
+all,T2M_7,"May-October, north",63,0.493,0.423,0.562,0.5777,7,11.1

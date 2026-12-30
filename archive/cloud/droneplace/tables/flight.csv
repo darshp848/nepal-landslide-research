@@ -1,0 +1,10 @@
+drone,height_m,air_density,payload_limit_kg,carries_wanted,wanted_kg,usable_minutes,wind_limit_maker_ms,air_speed_below_10m,air_speed_below_20m,air_speed_below_40m,air_speed_below_60m,basis
+small: DJI Matrice 350 (type used in Iceland),4000,0.819,0.93,False,2.0,20.2,12,6.6,3.3,1.6,1.1,"R: maker's limits 7.4 kg to 5,000 m, 7.2 kg to 7,000 m with mountain propellers"
+small: DJI Matrice 350 (type used in Iceland),5000,0.736,0.93,False,2.0,19.2,12,6.9,3.5,1.7,1.2,"R: maker's limits 7.4 kg to 5,000 m, 7.2 kg to 7,000 m with mountain propellers"
+small: DJI Matrice 350 (type used in Iceland),6000,0.66,0.73,False,2.0,18.9,12,7.2,3.6,1.8,1.2,"R: maker's limits 7.4 kg to 5,000 m, 7.2 kg to 7,000 m with mountain propellers"
+small: DJI Matrice 400,4000,0.819,3.18,True,2.0,25.0,12,8.3,4.1,2.1,1.4,"estimate: take-off weight falls with the square root of air density, as the Matrice 350 limits do"
+small: DJI Matrice 400,5000,0.736,2.51,True,2.0,23.7,12,8.8,4.4,2.2,1.5,"estimate: take-off weight falls with the square root of air density, as the Matrice 350 limits do"
+small: DJI Matrice 400,6000,0.66,1.85,False,2.0,22.8,12,9.2,4.6,2.3,1.5,"estimate: take-off weight falls with the square root of air density, as the Matrice 350 limits do"
+heavy: DJI FlyCart 30,4000,0.819,15.0,True,15.0,11.3,12,18.0,10.8,5.4,3.6,"R: 15 kg flown 5,300 to 6,000 m on Everest 2024; not tested for more here"
+heavy: DJI FlyCart 30,5000,0.736,15.0,True,15.0,10.7,12,18.9,11.4,5.7,3.8,"R: 15 kg flown 5,300 to 6,000 m on Everest 2024; not tested for more here"
+heavy: DJI FlyCart 30,6000,0.66,15.0,True,15.0,10.2,12,20.0,12.1,6.0,4.0,"R: 15 kg flown 5,300 to 6,000 m on Everest 2024; not tested for more here"

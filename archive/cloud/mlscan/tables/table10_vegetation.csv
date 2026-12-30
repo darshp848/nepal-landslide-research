@@ -1,0 +1,19 @@
+tree_cover_share,n,found,method,set
+under 0.1,1088,0.427,trees,development (left-out region)
+0.1-0.5,61,0.311,trees,development (left-out region)
+over 0.5,131,0.275,trees,development (left-out region)
+under 0.1,1088,0.392,"S4 frozen rule, loosened",development (left-out region)
+0.1-0.5,61,0.213,"S4 frozen rule, loosened",development (left-out region)
+over 0.5,131,0.107,"S4 frozen rule, loosened",development (left-out region)
+under 0.1,1088,0.314,S2 wrapped rate,development (left-out region)
+0.1-0.5,61,0.213,S2 wrapped rate,development (left-out region)
+over 0.5,131,0.198,S2 wrapped rate,development (left-out region)
+under 0.1,575,0.522,trees,locked
+0.1-0.5,61,0.443,trees,locked
+over 0.5,316,0.342,trees,locked
+under 0.1,575,0.464,"S4 frozen rule, loosened",locked
+0.1-0.5,61,0.262,"S4 frozen rule, loosened",locked
+over 0.5,316,0.082,"S4 frozen rule, loosened",locked
+under 0.1,575,0.403,S2 wrapped rate,locked
+0.1-0.5,61,0.377,S2 wrapped rate,locked
+over 0.5,316,0.278,S2 wrapped rate,locked

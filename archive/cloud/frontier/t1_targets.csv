@@ -1,0 +1,4 @@
+target,stations,slow_KKN_snr,slow_EVN_snr,fast_KKN_snr,R_at_slow_peak,T1_alarm_s,T1b_alarm_s
+26 Aug 2026 main,both,94.7,1760.6,311.3,0.28,missed,35
+26 Aug 2026 second,both,2.8,75.6,2.3,0.48,missed,missed
+10 Oct 2026,Kakani alone,109.0,,108.5,-0.04,missed,missed

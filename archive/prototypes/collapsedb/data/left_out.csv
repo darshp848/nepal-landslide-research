@@ -1,0 +1,148 @@
+source,row,name,reason
+glacier-failures,Asia 71,Bezengi Wall,no date in the source
+glacier-failures,Asia 72,Mt. Donguz-Orunbashi,no date in the source
+glacier-failures,Europe 207,Rinderhorn,no date in the source
+glacier-failures,Europe 237,Titlis,no date in the source
+glacier-failures,South America and New Zealand 48,Mt. Tasman,no date in the source
+glacier-failures,"sheet Asia, row 108, Guangxie Co",Guangxie Co,"same event as gf-as-60: 1988, 0.3 km apart, 5 deaths, 51 houses and 18 bridges in both"
+glacier-failures,"sheet Europe, row 167, Morteratsch-1983",Morteratsch-1983,"same event as gf-eu-250: 12 May 1983, three climbers killed in both"
+glacier-failures,"sheet Europe, row 236, Taconnaz-1905",Taconnaz-1905,"same event as gf-eu-71: 18 March 1905, ice from 3200 m in both"
+glacier-failures,"sheet Europe, row 261, The Whymper Serac-2017",The Whymper Serac-2017,"same event as gf-eu-193: 29 August 2017, 1.5 km apart, 55,000 and 60,000 m3"
+glacier-failures,"sheet South America and New Zealand, row 47, Lake B_026",Lake B_026,"same event as gf-sn-25: 19 December 1965, 40 m apart"
+hma-rock-ice,17,"Luanshibao, Litang County, Ganzi Prefecture, Sichuan",no usable date (Prehistoric)
+hma-rock-ice,25,"Nyixoi Chongco, Lhasa City, Tibet",no usable date (Prehistoric)
+hma-rock-ice,27,"Barpu glacier basin, Gilgit-Baltistan",no usable date (Prehistoric)
+hma-rock-ice,28,"Barpu glacier basin, Gilgit-Baltistan",no usable date (Prehistoric)
+hma-rock-ice,32,"Hunza Nagar Valley, Gilgit-Baltistan",no usable date (Historic)
+hma-rock-ice,39,"Tagarma, Tashkurgan Tajik Autonomous County, Kashgar Region, Xinjiang",no usable date (Historic)
+hma-rock-ice,44,"Komansu, Alai valley, Chong-Alay District, Osh Region",no usable date (Prehistoric)
+hma-rock-ice,45,"Iymek, Ucha County, Kizilsu Kirgiz Prefecture, Xinjiang",no usable date (Prehistoric)
+hma-rock-ice,47,"Shugnan, district of Gorno-Badakhshan Autonomous Oblast region",no usable date (Historic)
+hma-rock-ice,61,Toktogul,no usable date (Prehistoric)
+hma-rock-ice,62,Aktara,no usable date (Prehistoric)
+hma-rock-ice,"table row 12, ID 10, Oct 2001 ~ Feb 2002","Golmud City, Ximenggu Prefecture, Qinghai",one row for two events that another list holds singly (gf-as-38 and gf-as-39)
+hma-rock-ice,"table row 21, ID 19, Nov 2021/2016~2022","Hailuogou Glacier, Moxi Township, Luding County, Ganzi Prefecture, Sichuan",one row for repeated falls from 2016 to 2022; another list holds them singly (gf-as-47 and gf-as-48)
+project-cases,,not named here on purpose,a slope that has not fallen
+project-cases,,not named here on purpose,a slope that has not fallen
+project-cases,,not named here on purpose,a slope that has not fallen
+project-cases,,not named here on purpose,a slope that has not fallen
+project-cases,,not named here on purpose,a slope that has not fallen
+project-cases,,not named here on purpose,a slope that has not fallen
+project-cases,,not named here on purpose,a slope that has not fallen
+project-cases,,not named here on purpose,a slope that has not fallen
+project-cases,,not named here on purpose,a slope that has not fallen
+project-cases,,not named here on purpose,a slope that has not fallen
+project-cases,,not named here on purpose,a slope that has not fallen
+project-cases,,not named here on purpose,a slope that has not fallen
+project-cases,,not named here on purpose,a slope that has not fallen
+project-cases,,not named here on purpose,a slope that has not fallen
+project-cases,,not named here on purpose,a slope that has not fallen
+project-cases,,not named here on purpose,a slope that has not fallen
+project-cases,,not named here on purpose,a slope that has not fallen
+project-cases,,not named here on purpose,a slope that has not fallen
+project-cases,,not named here on purpose,a slope that has not fallen
+project-cases,,not named here on purpose,a slope that has not fallen
+project-cases,,not named here on purpose,a slope that has not fallen
+project-cases,,not named here on purpose,a slope that has not fallen
+project-cases,,not named here on purpose,a slope that has not fallen
+project-cases,,not named here on purpose,a slope that has not fallen
+project-cases,,not named here on purpose,a slope that has not fallen
+project-cases,,not named here on purpose,a slope that has not fallen
+project-cases,,not named here on purpose,a slope that has not fallen
+project-cases,achoma_2020,"Achoma landslide, Colca valley","its coordinates have no source, and no other list holds it"
+project-cases,carla2019_openpit_2016,Undisclosed copper open-pit mine slope failure (Carla et al. 2019),"its coordinates have no source, and no other list holds it"
+project-cases,jure_sunkoshi_2014,Jure (Sunkoshi) landslide,"its coordinates have no source, and no other list holds it"
+project-cases,mud_creek_2017,"Mud Creek landslide, Big Sur","its coordinates have no source, and no other list holds it"
+project-cases,piz_scerscen_2024,Piz Scerscen rock-ice avalanche,"its coordinates have no source, and no other list holds it"
+project-cases,randa_1991,Randa rockslides (18 April and 9 May 1991),"its coordinates have no source, and no other list holds it"
+project-cases,shuicheng_jichang_2019,Shuicheng (Jichang town) landslide,"its coordinates have no source, and no other list holds it"
+project-cases,vajont_1963,"Vajont (Vaiont), Monte Toc","its coordinates have no source, and no other list holds it"
+project-cases,val_pola_1987,"Val Pola (Monte Zandila), Valtellina","its coordinates have no source, and no other list holds it"
+usgs-seismogenic,1,Mount Spurr,flood
+usgs-seismogenic,103,Mount Spurr 1,flood
+usgs-seismogenic,104,Mount Spurr 2,flood
+usgs-seismogenic,137,USGS Debris-flow flume sand and gravel,debris flow without a named collapse
+usgs-seismogenic,138,USGS Debris-flow flume sand and gravel,debris flow without a named collapse
+usgs-seismogenic,139,USGS Debris-flow flume sand gravel and cobbles,debris flow without a named collapse
+usgs-seismogenic,14,Redoubt 2,volcanic mudflow
+usgs-seismogenic,140,USGS Debris-flow flume sand gravel and cobbles,debris flow without a named collapse
+usgs-seismogenic,141,USGS Debris-flow flume sand and gravel,debris flow without a named collapse
+usgs-seismogenic,142,USGS Debris-flow flume sand and gravel,debris flow without a named collapse
+usgs-seismogenic,143,"Chalk Cliffs, bedrock",debris flow without a named collapse
+usgs-seismogenic,144,"Chalk Cliffs, sediment-covered bed",debris flow without a named collapse
+usgs-seismogenic,146,NW Rota 1,under water
+usgs-seismogenic,15,Redoubt 3,volcanic mudflow
+usgs-seismogenic,155,Crandall Canyon Mine,mine collapse
+usgs-seismogenic,157,Montecito,debris flow without a named collapse
+usgs-seismogenic,158,Montecito subevent,debris flow without a named collapse
+usgs-seismogenic,16,Redoubt 20,volcanic mudflow
+usgs-seismogenic,162,Shishaldin,volcanic mudflow
+usgs-seismogenic,167,Mount St Helens 1,snow avalanche
+usgs-seismogenic,168,Mount St Helens 2,snow avalanche
+usgs-seismogenic,169,Solvay Mine,mine collapse
+usgs-seismogenic,17,Swift No 2 Dam,flood
+usgs-seismogenic,170,"White River, Mount Hood",snow avalanche
+usgs-seismogenic,171,"Newton-Clark, Mount Hood",snow avalanche
+usgs-seismogenic,172,"Crater Rock, Mount Hood",snow avalanche
+usgs-seismogenic,173,"Coe Glacier, Mount Hood",snow avalanche
+usgs-seismogenic,174,"Reid Glacier, Mount Hood",snow avalanche
+usgs-seismogenic,175,Mount Rainier,debris flow without a named collapse
+usgs-seismogenic,176,"Carbon Glacier, Mount Rainier",snow avalanche
+usgs-seismogenic,178,"Tahoma Creek, Mount Rainier",debris flow without a named collapse
+usgs-seismogenic,179,"Sunset Amphitheater, Mount Rainier",snow avalanche
+usgs-seismogenic,180,"Avalanche Gulch, Mount Shasta",snow avalanche
+usgs-seismogenic,182,Mount Hood Ski area,snow avalanche
+usgs-seismogenic,183,Gadria 1,debris flow without a named collapse
+usgs-seismogenic,184,Gadria 2,debris flow without a named collapse
+usgs-seismogenic,185,Gadria 3,debris flow without a named collapse
+usgs-seismogenic,2,Mount Spurr,flood
+usgs-seismogenic,263,Elliot Creek 2,flood
+usgs-seismogenic,276,"Museum Fire, Arizona",debris flow without a named collapse
+usgs-seismogenic,278,"Mud Creek, Mount Shasta",debris flow without a named collapse
+usgs-seismogenic,279,"Mud Creek, Mount Shasta",debris flow without a named collapse
+usgs-seismogenic,280,"Whitney and Bolam Creek, Mount Shasta",debris flow without a named collapse
+usgs-seismogenic,281,"Ash Creek, Mount Shasta",debris flow without a named collapse
+usgs-seismogenic,282,"Whitney Creek, Mount Shasta",debris flow without a named collapse
+usgs-seismogenic,292,"Muddy River, Mount St Helens",snow avalanche
+usgs-seismogenic,293,"Shoestring Notch, Mount St Helens",snow avalanche
+usgs-seismogenic,295,Mount St Helens,snow avalanche
+usgs-seismogenic,3,"Mud Creek, Mount Shasta",debris flow without a named collapse
+usgs-seismogenic,302,"Casamicciola, Italy",debris flow without a named collapse
+usgs-seismogenic,305,Crab Orchard Mine,mine collapse
+usgs-seismogenic,311,"Tbilisa Glacier-Shovi 2, Georgia",debris flow without a named collapse
+usgs-seismogenic,313,"Mud Creek, Mount Shasta",debris flow without a named collapse
+usgs-seismogenic,314,"Mud Creek, Mount Shasta",debris flow without a named collapse
+usgs-seismogenic,315,"Mud Creek, Mount Shasta",debris flow without a named collapse
+usgs-seismogenic,316,"Mud Creek, Mount Shasta",debris flow without a named collapse
+usgs-seismogenic,317,"Mud Creek, Mount Shasta",debris flow without a named collapse
+usgs-seismogenic,318,"Bolam Creek, Mount Shasta",debris flow without a named collapse
+usgs-seismogenic,319,"Mud Creek, Mount Shasta",debris flow without a named collapse
+usgs-seismogenic,32,Mount Rainier,debris flow without a named collapse
+usgs-seismogenic,320,"Tahoma Creek, Mount Rainier",debris flow without a named collapse
+usgs-seismogenic,328,"White Salmon Glacier, Mount Adams",snow avalanche
+usgs-seismogenic,329,"White River, Mount Hood",snow avalanche
+usgs-seismogenic,330,"White River, Mount Hood",debris flow without a named collapse
+usgs-seismogenic,331,"Avalanche Gulch, Mount Shasta",snow avalanche
+usgs-seismogenic,333,"Shoestring Notch, Mount St Helens",snow avalanche
+usgs-seismogenic,334,"NW Dome, Mount St Helens",snow avalanche
+usgs-seismogenic,335,"Emmons Glacier, Mount Rainier",snow avalanche
+usgs-seismogenic,342,"Columbia Glacier, Alaska",iceberg calving
+usgs-seismogenic,343,"Bering Glacier, Alaska",iceberg calving
+usgs-seismogenic,344,"Jakobshavn Isbræ, Greenland",iceberg calving
+usgs-seismogenic,345,"Thwaites Glacier 2, Antarctica",iceberg calving
+usgs-seismogenic,346,"Thwaites Glacier 1, Antarctica",iceberg calving
+usgs-seismogenic,35,Mount St Helens,debris flow without a named collapse
+usgs-seismogenic,354,"Bering Glacier, Alaska",iceberg calving
+usgs-seismogenic,355,"Sikkim 2, India",flood
+usgs-seismogenic,37,"White River, Mount Hood",debris flow without a named collapse
+usgs-seismogenic,38,"White River, Mount Hood",debris flow without a named collapse
+usgs-seismogenic,39,"White River, Mount Hood",debris flow without a named collapse
+usgs-seismogenic,5,Mount St Helens,debris flow without a named collapse
+usgs-seismogenic,52,Mount St Helens,debris flow without a named collapse
+usgs-seismogenic,62,Mount Rainier,snow avalanche
+usgs-seismogenic,63,Redoubt 5,volcanic mudflow
+usgs-seismogenic,64,Redoubt 6,volcanic mudflow
+usgs-seismogenic,78,Mount St Helens,snow avalanche
+usgs-seismogenic,79,Mount St Helens,snow avalanche
+usgs-seismogenic,80,Mount St Helens,snow avalanche
+usgs-seismogenic,event 337,"Çöpler Mine, Turkey","an ore heap at a mine, not a mountain slope"

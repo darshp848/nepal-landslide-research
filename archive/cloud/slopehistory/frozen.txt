@@ -1,0 +1,69 @@
+# PART A frozen 2026-12-24 11:11:40 UTC, before any picture was looked at. sha256
+25e293c261d8c198b82ecaf05f5b843502d6f3e8c283f1df65576e68c7b47089  scripts/lib.py
+c382ceae3a59314612d5a799b3770fba9bf4a5a843e71ef35ff00bf9b071b878  scripts/a1_draw.py
+082cbc841b60f70f4ebbcb410830db378c49e85710e44eb6b09d41bae6f130aa  scripts/a2_sheets.py
+ae80ea59a6f7f6c200b9a22d96a7f30fd8526db3a17cc6a84f4fd9674a70b50c  scripts/a3_score.py
+f1f307128e14c405407dffc8e84514e3053e1f33ef52f88be1e5cda34d6012b1  scripts/reading_rule_A.md
+e5ed193a204da03a0af524ca279aa84c856b423d840db591e967c579dbfcba05  scripts/scoring_A.md
+51bb87f231c344bd8e9c76975ce54f7265ae174e213e0f8fc40b789bfbad1c5b  key/partA_key.csv
+e5427ad5969dc77c8c06101bfe23130740076f136054b4d8866b61de867bbc16  key/examples_key.csv
+84ab359dc3ca01143a32a0142fcc5f0f7e106973424d81eba1e228437dc9bad9  packet/TASK.md
+44ed3ba94eb2b49740dc542fb43d7e22d6affd2bb22792a310550ba4ef6593ef  packet/cases.csv
+64ea6edfe442ef0b37b457a5231d987fdf9fd0a01deb3c03c14588ab4de4fab2  packet/nepalpast2_events.csv
+# PART A readings, hashed 2026-12-24 11:16:44 UTC before the answers were opened
+60674bbcbad3b30eb91b6131a8ddafae0206da2f77102a6e8ae3f6b6d3cc20f7  readings/A_r1.csv
+347d3d82102b503e8de1deff8b80ca230897ada8b30eeff761dc1013987b7c29  readings/A_r2.csv
+5b305265a8181098af0c85dce3b314f4b5c226fd8c49d582ec05fb50c27ab63c  key/partA_key.csv.enc
+# PARTS B AND C frozen 2026-12-24 11:53:31 UTC, before any Himalayan picture was looked at. sha256
+25e293c261d8c198b82ecaf05f5b843502d6f3e8c283f1df65576e68c7b47089  scripts/lib.py
+c382ceae3a59314612d5a799b3770fba9bf4a5a843e71ef35ff00bf9b071b878  scripts/a1_draw.py
+5b13680b9a28c6c4c8010e12d80e05be837de781c014c7b6e9a11b70753d8335  scripts/b1_draw.py
+beacc1e5b498cca3deb0aa0403920b1529a61bd5a4840045443622720cf3107a  scripts/b1b_keys.py
+c2c0ab7394ab204ff437115b624eacc13946935fcaaa9857832a84107477a7aa  scripts/b2_sheets.py
+a28ba6ac96ec4ae76d39db19a77d714ccb7cb1edaf50e33618a8671b45e3b3e7  scripts/b2b_debris.py
+3332298ab74831d4ea6822f5ab46b5067ef49495d4221cf4d69569b963e78189  scripts/b3_score.py
+85c9d51057565aa4d3a304b72a3eec05543db2145ef873a7975a0a4d1e354c23  scripts/reading_rule_B.md
+a11d9ddea1e911a29002c7b26dbc498f0ae478158920621143a7c90b3d248895  scripts/scoring_B.md
+84e6553a40e42086a3e72b05d814a11ee2119d9dc97a534152be38c03146287d  key/partB_key.csv
+4566143f85c2df3e7159302d04fadee2f009d196470ae72ccf49ac64a8f8dfdf  key/partC_key.csv
+3abbebfcc8b8abb541f44914f343cf626405fed34fd785b926b807f780a2cac7  key/examplesB_key.csv
+55d21859ef6887bbb77d3d13b88e54136e5b2e35b7ef3b74957f9164cfe3c3ad  tables/partB_cases.csv
+d906368ffc5b8bba07d061d698e7d128f3cdc3436aee8f15b75cf86badffbbb5  tables/partB_power.csv
+# AMENDMENT to parts B and C, 2026-12-24 12:11:57 UTC. No Himalayan picture had been looked at (sheets of the first layout were made and deleted unseen).
+# Reason: on a teaching sheet from Alaska a listed 0.78 km2 collapse could not be seen with two pictures a year.
+# Changed: yearly sheets (barest look of the year from all usable pictures, its change, four pictures), haze check, matching text in the reading rule; part C uses the same sheets plus Sentinel-2.
+# Added: blind test of this layout on 16 unused Chugach events and 16 empty slopes (b0_historytest.py); no pass mark of its own.
+# Not changed: draw of cases and like slopes, joint call, statistics, pass marks. No further change will be made, whatever the extra test shows. sha256
+40a63e6c8c5864dc4b903d1c3996c3f3fc358acf9ab00c1098f4b16d3d3cdd48  scripts/b0_historytest.py
+0b939188e6484946fdd3eb1f25d623817021a83d339fa0632d7fed01a2ef7546  scripts/b2_sheets.py
+eda861112d38564580181fe9bd5f21108083cc0ea4b1227f75ef5e7251bb944a  scripts/reading_rule_B.md
+3a92403ea0e52cc53e56c0a10700e0f1e5d8b1e3768c583a48139e9403455557  scripts/scoring_B.md
+3332298ab74831d4ea6822f5ab46b5067ef49495d4221cf4d69569b963e78189  scripts/b3_score.py
+84e6553a40e42086a3e72b05d814a11ee2119d9dc97a534152be38c03146287d  key/partB_key.csv
+4566143f85c2df3e7159302d04fadee2f009d196470ae72ccf49ac64a8f8dfdf  key/partC_key.csv
+99d0b67db3eb6a0fcad679dadb55fd3c5f7fa6c37371627f6dd741e0c3ad6fee  key/historytest_key.csv
+55d21859ef6887bbb77d3d13b88e54136e5b2e35b7ef3b74957f9164cfe3c3ad  tables/partB_cases.csv
+# Repair, 2026-12-24 12:34:44 UTC, before any sheet was read: a picture file that the archive returns broken is skipped instead of stopping the program. sha256
+42cd6597debc164edea8285a4c00d5390d5d8f47a96a9f7832065ccb3d6a19ee  scripts/b2_sheets.py
+# Readings of the extra test, part B and part C, hashed 2026-12-24 12:55:24 UTC before these answers were opened
+cfe4b2b6dc50fe14d845065fb1b053bf29ed3e92f38f5034e0518d1d03b8318b  readings/B_events_r1.csv
+8e64d1082cc7e977890943810cc9f17b8630bab55a170e853c5fcbaffa5f101b  readings/B_events_r2.csv
+2c37c6797f12fbebba4cfe384b5a62af81fb4a6bcd7385035cf1c91f21cb3d9f  readings/B_r1.csv
+08bf12b4f818e5afa72c4cb9003dce7a4defae827d9e1293a885213fb142fceb  readings/B_r2.csv
+f9cdfd609ad02dc3f5d1657f6e1dcaec467ba4e7427bb05a772ad94657f8f5f1  readings/C_events_r1.csv
+9791136ae6b3609957c0a854b269277ed36d2397b5cdd9478a1de8ef0b6a40e4  readings/C_events_r2.csv
+c704ff1a4e94e4ed40ea7123b18a135fd73b25e12bade29e359a7d640d37e161  readings/C_r1.csv
+732509903f0b0038a453338db930b5ce0dcf37ad00f1a99bc743e9cec7d8b9f7  readings/C_r2.csv
+173a81f13f82ce5737d1790e8358bb53e5a018dc4facc8ef91cf03edf92958ea  readings/T_events_r1.csv
+63497092f843aa32e920d237955a4c84b4d7e7e0d02b9a490107fc3870f44dbf  readings/T_events_r2.csv
+76fc912ff34ff0b69bdc7f9d4bd3280df0bcbbee6a8ec49a97381cc31eb8497a  readings/T_r1.csv
+aeae04091b8c9e5a6c1abc736a2463f557789d58e25fd2fe00ade44dc5369231  readings/T_r2.csv
+# EXPLORATORY ADDITION, 2026-12-24 12:56:17 UTC, AFTER part B was scored: do the readers see the listed Himalayan collapses themselves? Same layout, rule and joint call. sha256
+a095764268263b024b57bde6ee9911d380ddd6e8ea90dbd3b19b02ee6961a883  scripts/d1_himalayatest.py
+d566e9b3fa2a2b05f2adb93b030cbdad54392c2020743a7e4aba8b830634ce45  key/himalayatest_key.csv
+3a1b69e3d78b685a33dfd0b636db33e86239bce85b7374ae6133752fefe49671  scripts/c1_score.py (part C table, written after the readings, by the frozen rule in scoring_B.md)
+# Readings of the added sight test, hashed 2026-12-24 13:07:34 UTC before scoring
+4afe30fe6b119124c16560ef2b57966ebe0c7193266703393eb885108dd559fd  readings/K_events_r1.csv
+d613890bbad0a452ec4a8a5452d11a527009d46dbb134320bfee19f9cda03802  readings/K_events_r2.csv
+3d6f2820399e7b336dfdd4e1cfdddb79025304c7e1d6ed9c75dc02624562f5c2  readings/K_r1.csv
+8458f5c48beea6bacfd027182f1be79369fce28409e329b6d7cb6d4e587ae053  readings/K_r2.csv

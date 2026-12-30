@@ -1,0 +1,17 @@
+PROTOCOL PART 3: EXPLORATORY TEST A1 (idea of an independent adviser, passed on by the user). Runs after the main result, on the same grid-corrected maps, no new downloads.
+It changes no rule, pass mark or verdict of part 2.
+WHAT WAS KNOWN when this was written: the uncorrected results of 34 cases, including how much of each outline was measured, and that in several windows failed outlines were
+covered less than other steep ground. No set of like slopes matched without coverage had been made, no corrected map had been looked at, and this score had not been computed.
+SECOND SET OF LIKE SLOPES: same outline shape, same window. Matched on mean slope +-7 deg, aspect +-30 deg, height +-500 m, glacier share +-0.25. NOT on coverage or coherence.
+ Inside the outline of at least one frame used, above sea level, >= 1.5 km from the case, 500 m clear of known failures, no overlaps. Nearest 100 in scaled distance (100, not 30,
+ so that a top 5 percent exists); limits widened once by 1.5 if fewer; at least 20, else the case is not counted.
+CASES: every case whose radar data were read (failures passing S3-S5), measurable or not. Langtang/Nepal August 2026 is not among them.
+SCORE, one only: the mean of two ranks (0-100, ties share the middle rank) within the group made of the failed slope and its like slopes:
+ (a) mean downslope rate over the pixels with a map-A value; a slope without any such pixel gets 50, no information; (b) share of the outline WITHOUT a map-A value.
+ A failed slope is "in the top 5 percent" if the share of like slopes scoring higher, plus half of those scoring the same, is <= 0.05.
+PASS MARKS (given by the adviser): PASS if >= 30 percent of failed slopes are in the top 5 percent and the lower end of the exact 95 percent interval is above 5 percent.
+ DROP if 10 percent or fewer. Otherwise UNDECIDED. Judged on rock slopes, the main group; all materials shown beside it.
+THREE STATES, for failed and like slopes apart: seen and moving (measurable by map A, watch-listed by the frozen rule); seen and quiet (measurable, not watch-listed);
+ not measurable. Not measurable is never counted as quiet.
+ODDS RATIO: conditional on the matched sets (each case with its own controls), maximum-likelihood estimate and exact 95 percent interval; for the main comparison, and for
+ "not measurable" with the second set.

@@ -1,0 +1,113 @@
+distance_km,noise_from,calibrated_on,decay,rule,noise,lp_noise_nm_s,sp_noise_nm_s,min_volume_Mm3,limited_by,Ms_equiv
+25,"UT60 (25 km), 21 days 2023-26",KKN (off-axis),r^-0.5,sensitive,median,8.4,13.3,0.21,LP,2.5
+25,"UT60 (25 km), 21 days 2023-26",KKN (off-axis),r^-0.5,sensitive,95th pct,44.3,42.0,1.107,LP,3.2
+25,"UT60 (25 km), 21 days 2023-26",KKN (off-axis),r^-0.5,primary,median,8.4,13.3,0.841,LP,3.1
+25,"UT60 (25 km), 21 days 2023-26",KKN (off-axis),r^-0.5,primary,95th pct,44.3,42.0,4.426,LP,3.8
+25,"UT60 (25 km), 21 days 2023-26",KKN (off-axis),r^-1.0,sensitive,median,8.4,13.3,0.182,SP,2.5
+25,"UT60 (25 km), 21 days 2023-26",KKN (off-axis),r^-1.0,sensitive,95th pct,44.3,42.0,0.718,LP,3.1
+25,"UT60 (25 km), 21 days 2023-26",KKN (off-axis),r^-1.0,primary,median,8.4,13.3,0.546,LP,2.9
+25,"UT60 (25 km), 21 days 2023-26",KKN (off-axis),r^-1.0,primary,95th pct,44.3,42.0,2.874,LP,3.7
+25,"UT60 (25 km), 21 days 2023-26",EVN (on-axis),r^-0.5,sensitive,median,8.4,13.3,0.067,LP,2.0
+25,"UT60 (25 km), 21 days 2023-26",EVN (on-axis),r^-0.5,sensitive,95th pct,44.3,42.0,0.35,LP,2.7
+25,"UT60 (25 km), 21 days 2023-26",EVN (on-axis),r^-0.5,primary,median,8.4,13.3,0.266,LP,2.6
+25,"UT60 (25 km), 21 days 2023-26",EVN (on-axis),r^-0.5,primary,95th pct,44.3,42.0,1.401,LP,3.3
+25,"UT60 (25 km), 21 days 2023-26",EVN (on-axis),r^-1.0,sensitive,median,8.4,13.3,0.041,SP,1.8
+25,"UT60 (25 km), 21 days 2023-26",EVN (on-axis),r^-1.0,sensitive,95th pct,44.3,42.0,0.153,LP,2.4
+25,"UT60 (25 km), 21 days 2023-26",EVN (on-axis),r^-1.0,primary,median,8.4,13.3,0.116,LP,2.3
+25,"UT60 (25 km), 21 days 2023-26",EVN (on-axis),r^-1.0,primary,95th pct,44.3,42.0,0.611,LP,3.0
+50,"UT55 (48 km), 21 days 2023-26",KKN (off-axis),r^-0.5,sensitive,median,5.4,90.7,2.475,SP,3.6
+50,"UT55 (48 km), 21 days 2023-26",KKN (off-axis),r^-0.5,sensitive,95th pct,29.6,358.3,9.777,SP,4.2
+50,"UT55 (48 km), 21 days 2023-26",KKN (off-axis),r^-0.5,primary,median,5.4,90.7,2.475,SP,3.6
+50,"UT55 (48 km), 21 days 2023-26",KKN (off-axis),r^-0.5,primary,95th pct,29.6,358.3,9.777,SP,4.2
+50,"UT55 (48 km), 21 days 2023-26",KKN (off-axis),r^-1.0,sensitive,median,5.4,90.7,2.475,SP,3.6
+50,"UT55 (48 km), 21 days 2023-26",KKN (off-axis),r^-1.0,sensitive,95th pct,29.6,358.3,9.777,SP,4.2
+50,"UT55 (48 km), 21 days 2023-26",KKN (off-axis),r^-1.0,primary,median,5.4,90.7,2.475,SP,3.6
+50,"UT55 (48 km), 21 days 2023-26",KKN (off-axis),r^-1.0,primary,95th pct,29.6,358.3,9.777,SP,4.2
+50,"UT55 (48 km), 21 days 2023-26",EVN (on-axis),r^-0.5,sensitive,median,5.4,90.7,0.56,SP,2.9
+50,"UT55 (48 km), 21 days 2023-26",EVN (on-axis),r^-0.5,sensitive,95th pct,29.6,358.3,2.211,SP,3.5
+50,"UT55 (48 km), 21 days 2023-26",EVN (on-axis),r^-0.5,primary,median,5.4,90.7,0.56,SP,2.9
+50,"UT55 (48 km), 21 days 2023-26",EVN (on-axis),r^-0.5,primary,95th pct,29.6,358.3,2.211,SP,3.5
+50,"UT55 (48 km), 21 days 2023-26",EVN (on-axis),r^-1.0,sensitive,median,5.4,90.7,0.56,SP,2.9
+50,"UT55 (48 km), 21 days 2023-26",EVN (on-axis),r^-1.0,sensitive,95th pct,29.6,358.3,2.211,SP,3.5
+50,"UT55 (48 km), 21 days 2023-26",EVN (on-axis),r^-1.0,primary,median,5.4,90.7,0.56,SP,2.9
+50,"UT55 (48 km), 21 days 2023-26",EVN (on-axis),r^-1.0,primary,95th pct,29.6,358.3,2.211,SP,3.5
+50,"KKN (59 km), summer 2022",KKN (off-axis),r^-0.5,sensitive,median,5.6,18.5,0.506,SP,2.9
+50,"KKN (59 km), summer 2022",KKN (off-axis),r^-0.5,sensitive,95th pct,27.1,31.0,0.957,LP,3.2
+50,"KKN (59 km), summer 2022",KKN (off-axis),r^-0.5,primary,median,5.6,18.5,0.798,LP,3.1
+50,"KKN (59 km), summer 2022",KKN (off-axis),r^-0.5,primary,95th pct,27.1,31.0,3.828,LP,3.8
+50,"KKN (59 km), summer 2022",KKN (off-axis),r^-1.0,sensitive,median,5.6,18.5,0.506,SP,2.9
+50,"KKN (59 km), summer 2022",KKN (off-axis),r^-1.0,sensitive,95th pct,27.1,31.0,0.879,LP,3.1
+50,"KKN (59 km), summer 2022",KKN (off-axis),r^-1.0,primary,median,5.6,18.5,0.732,LP,3.1
+50,"KKN (59 km), summer 2022",KKN (off-axis),r^-1.0,primary,95th pct,27.1,31.0,3.515,LP,3.7
+50,"KKN (59 km), summer 2022",EVN (on-axis),r^-0.5,sensitive,median,5.6,18.5,0.114,SP,2.3
+50,"KKN (59 km), summer 2022",EVN (on-axis),r^-0.5,sensitive,95th pct,27.1,31.0,0.303,LP,2.7
+50,"KKN (59 km), summer 2022",EVN (on-axis),r^-0.5,primary,median,5.6,18.5,0.252,LP,2.6
+50,"KKN (59 km), summer 2022",EVN (on-axis),r^-0.5,primary,95th pct,27.1,31.0,1.211,LP,3.3
+50,"KKN (59 km), summer 2022",EVN (on-axis),r^-1.0,sensitive,median,5.6,18.5,0.114,SP,2.3
+50,"KKN (59 km), summer 2022",EVN (on-axis),r^-1.0,sensitive,95th pct,27.1,31.0,0.191,SP,2.5
+50,"KKN (59 km), summer 2022",EVN (on-axis),r^-1.0,primary,median,5.6,18.5,0.156,LP,2.4
+50,"KKN (59 km), summer 2022",EVN (on-axis),r^-1.0,primary,95th pct,27.1,31.0,0.747,LP,3.1
+50,"KKN (59 km), Jul-Aug 2026",KKN (off-axis),r^-0.5,sensitive,median,91.6,17.6,3.235,LP,3.7
+50,"KKN (59 km), Jul-Aug 2026",KKN (off-axis),r^-0.5,sensitive,95th pct,217.2,26.4,7.672,LP,4.1
+50,"KKN (59 km), Jul-Aug 2026",KKN (off-axis),r^-0.5,primary,median,91.6,17.6,12.939,LP,4.3
+50,"KKN (59 km), Jul-Aug 2026",KKN (off-axis),r^-0.5,primary,95th pct,217.2,26.4,30.689,LP,4.7
+50,"KKN (59 km), Jul-Aug 2026",KKN (off-axis),r^-1.0,sensitive,median,91.6,17.6,2.97,LP,3.7
+50,"KKN (59 km), Jul-Aug 2026",KKN (off-axis),r^-1.0,sensitive,95th pct,217.2,26.4,7.045,LP,4.0
+50,"KKN (59 km), Jul-Aug 2026",KKN (off-axis),r^-1.0,primary,median,91.6,17.6,11.881,LP,4.3
+50,"KKN (59 km), Jul-Aug 2026",KKN (off-axis),r^-1.0,primary,95th pct,217.2,26.4,28.18,LP,4.6
+50,"KKN (59 km), Jul-Aug 2026",EVN (on-axis),r^-0.5,sensitive,median,91.6,17.6,1.024,LP,3.2
+50,"KKN (59 km), Jul-Aug 2026",EVN (on-axis),r^-0.5,sensitive,95th pct,217.2,26.4,2.428,LP,3.6
+50,"KKN (59 km), Jul-Aug 2026",EVN (on-axis),r^-0.5,primary,median,91.6,17.6,4.094,LP,3.8
+50,"KKN (59 km), Jul-Aug 2026",EVN (on-axis),r^-0.5,primary,95th pct,217.2,26.4,9.711,LP,4.2
+50,"KKN (59 km), Jul-Aug 2026",EVN (on-axis),r^-1.0,sensitive,median,91.6,17.6,0.631,LP,3.0
+50,"KKN (59 km), Jul-Aug 2026",EVN (on-axis),r^-1.0,sensitive,95th pct,217.2,26.4,1.498,LP,3.4
+50,"KKN (59 km), Jul-Aug 2026",EVN (on-axis),r^-1.0,primary,median,91.6,17.6,2.526,LP,3.6
+50,"KKN (59 km), Jul-Aug 2026",EVN (on-axis),r^-1.0,primary,95th pct,217.2,26.4,5.99,LP,4.0
+100,"KKN (59 km), summer 2022",KKN (off-axis),r^-0.5,sensitive,median,5.6,18.5,1.011,SP,3.2
+100,"KKN (59 km), summer 2022",KKN (off-axis),r^-0.5,sensitive,95th pct,27.1,31.0,1.69,SP,3.4
+100,"KKN (59 km), summer 2022",KKN (off-axis),r^-0.5,primary,median,5.6,18.5,1.128,LP,3.3
+100,"KKN (59 km), summer 2022",KKN (off-axis),r^-0.5,primary,95th pct,27.1,31.0,5.414,LP,3.9
+100,"KKN (59 km), summer 2022",KKN (off-axis),r^-1.0,sensitive,median,5.6,18.5,1.011,SP,3.2
+100,"KKN (59 km), summer 2022",KKN (off-axis),r^-1.0,sensitive,95th pct,27.1,31.0,1.758,LP,3.4
+100,"KKN (59 km), summer 2022",KKN (off-axis),r^-1.0,primary,median,5.6,18.5,1.465,LP,3.4
+100,"KKN (59 km), summer 2022",KKN (off-axis),r^-1.0,primary,95th pct,27.1,31.0,7.031,LP,4.0
+100,"KKN (59 km), summer 2022",EVN (on-axis),r^-0.5,sensitive,median,5.6,18.5,0.229,SP,2.6
+100,"KKN (59 km), summer 2022",EVN (on-axis),r^-0.5,sensitive,95th pct,27.1,31.0,0.428,LP,2.8
+100,"KKN (59 km), summer 2022",EVN (on-axis),r^-0.5,primary,median,5.6,18.5,0.357,LP,2.8
+100,"KKN (59 km), summer 2022",EVN (on-axis),r^-0.5,primary,95th pct,27.1,31.0,1.713,LP,3.4
+100,"KKN (59 km), summer 2022",EVN (on-axis),r^-1.0,sensitive,median,5.6,18.5,0.229,SP,2.6
+100,"KKN (59 km), summer 2022",EVN (on-axis),r^-1.0,sensitive,95th pct,27.1,31.0,0.382,SP,2.8
+100,"KKN (59 km), summer 2022",EVN (on-axis),r^-1.0,primary,median,5.6,18.5,0.311,LP,2.7
+100,"KKN (59 km), summer 2022",EVN (on-axis),r^-1.0,primary,95th pct,27.1,31.0,1.495,LP,3.4
+100,"KKN (59 km), Jul-Aug 2026",KKN (off-axis),r^-0.5,sensitive,median,91.6,17.6,4.575,LP,3.9
+100,"KKN (59 km), Jul-Aug 2026",KKN (off-axis),r^-0.5,sensitive,95th pct,217.2,26.4,10.85,LP,4.2
+100,"KKN (59 km), Jul-Aug 2026",KKN (off-axis),r^-0.5,primary,median,91.6,17.6,18.299,LP,4.5
+100,"KKN (59 km), Jul-Aug 2026",KKN (off-axis),r^-0.5,primary,95th pct,217.2,26.4,43.401,LP,4.8
+100,"KKN (59 km), Jul-Aug 2026",KKN (off-axis),r^-1.0,sensitive,median,91.6,17.6,5.941,LP,4.0
+100,"KKN (59 km), Jul-Aug 2026",KKN (off-axis),r^-1.0,sensitive,95th pct,217.2,26.4,14.09,LP,4.3
+100,"KKN (59 km), Jul-Aug 2026",KKN (off-axis),r^-1.0,primary,median,91.6,17.6,23.763,LP,4.6
+100,"KKN (59 km), Jul-Aug 2026",KKN (off-axis),r^-1.0,primary,95th pct,217.2,26.4,56.361,LP,5.0
+100,"KKN (59 km), Jul-Aug 2026",EVN (on-axis),r^-0.5,sensitive,median,91.6,17.6,1.448,LP,3.4
+100,"KKN (59 km), Jul-Aug 2026",EVN (on-axis),r^-0.5,sensitive,95th pct,217.2,26.4,3.433,LP,3.7
+100,"KKN (59 km), Jul-Aug 2026",EVN (on-axis),r^-0.5,primary,median,91.6,17.6,5.79,LP,4.0
+100,"KKN (59 km), Jul-Aug 2026",EVN (on-axis),r^-0.5,primary,95th pct,217.2,26.4,13.733,LP,4.3
+100,"KKN (59 km), Jul-Aug 2026",EVN (on-axis),r^-1.0,sensitive,median,91.6,17.6,1.263,LP,3.3
+100,"KKN (59 km), Jul-Aug 2026",EVN (on-axis),r^-1.0,sensitive,95th pct,217.2,26.4,2.995,LP,3.7
+100,"KKN (59 km), Jul-Aug 2026",EVN (on-axis),r^-1.0,primary,median,91.6,17.6,5.051,LP,3.9
+100,"KKN (59 km), Jul-Aug 2026",EVN (on-axis),r^-1.0,primary,95th pct,217.2,26.4,11.98,LP,4.3
+100,"EVN (131 km), Jul-Aug 2026",KKN (off-axis),r^-0.5,sensitive,median,18.2,34.6,1.887,SP,3.5
+100,"EVN (131 km), Jul-Aug 2026",KKN (off-axis),r^-0.5,sensitive,95th pct,146.8,59.5,7.334,LP,4.1
+100,"EVN (131 km), Jul-Aug 2026",KKN (off-axis),r^-0.5,primary,median,18.2,34.6,3.632,LP,3.8
+100,"EVN (131 km), Jul-Aug 2026",KKN (off-axis),r^-0.5,primary,95th pct,146.8,59.5,29.337,LP,4.7
+100,"EVN (131 km), Jul-Aug 2026",KKN (off-axis),r^-1.0,sensitive,median,18.2,34.6,1.887,SP,3.5
+100,"EVN (131 km), Jul-Aug 2026",KKN (off-axis),r^-1.0,sensitive,95th pct,146.8,59.5,9.524,LP,4.2
+100,"EVN (131 km), Jul-Aug 2026",KKN (off-axis),r^-1.0,primary,median,18.2,34.6,4.717,LP,3.9
+100,"EVN (131 km), Jul-Aug 2026",KKN (off-axis),r^-1.0,primary,95th pct,146.8,59.5,38.097,LP,4.8
+100,"EVN (131 km), Jul-Aug 2026",EVN (on-axis),r^-0.5,sensitive,median,18.2,34.6,0.427,SP,2.8
+100,"EVN (131 km), Jul-Aug 2026",EVN (on-axis),r^-0.5,sensitive,95th pct,146.8,59.5,2.321,LP,3.6
+100,"EVN (131 km), Jul-Aug 2026",EVN (on-axis),r^-0.5,primary,median,18.2,34.6,1.149,LP,3.3
+100,"EVN (131 km), Jul-Aug 2026",EVN (on-axis),r^-0.5,primary,95th pct,146.8,59.5,9.283,LP,4.2
+100,"EVN (131 km), Jul-Aug 2026",EVN (on-axis),r^-1.0,sensitive,median,18.2,34.6,0.427,SP,2.8
+100,"EVN (131 km), Jul-Aug 2026",EVN (on-axis),r^-1.0,sensitive,95th pct,146.8,59.5,2.025,LP,3.5
+100,"EVN (131 km), Jul-Aug 2026",EVN (on-axis),r^-1.0,primary,median,18.2,34.6,1.003,LP,3.2
+100,"EVN (131 km), Jul-Aug 2026",EVN (on-axis),r^-1.0,primary,95th pct,146.8,59.5,8.098,LP,4.1

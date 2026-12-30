@@ -1,0 +1,8 @@
+(version 1)
+# Wires that can carry a surge, and the siren contact: more room than the 0.15 mm of the rest.
+(rule "surge wires"
+  (condition "A.Type != 'Pad' && (A.NetName == '/geophone/GEO_P' || A.NetName == '/geophone/GEO_N' || A.NetName == '/cable/CAB_A' || A.NetName == '/cable/CAB_B' || A.NetName == 'CAB_A_R' || A.NetName == 'CAB_B_R')")
+  (constraint clearance (min 0.45mm)))
+(rule "siren contact"
+  (condition "A.NetName == '/outside/SIREN_1' || A.NetName == '/outside/SIREN_2' || A.NetName == '/outside/SIREN_1F'")
+  (constraint clearance (min 0.4mm)))

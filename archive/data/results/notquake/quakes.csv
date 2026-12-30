@@ -1,0 +1,360 @@
+cell,pair,id,time,mag,km,place,second_rule,low_limit_variant,rival,rulec_noveto,rulec,sr,second_rule_flag,low_limit_variant_flag,rival_flag,rulec_noveto_flag,rulec_flag,dist,size
+3,CN.CBB+CN.NCSB,us7000mykj,2024-07-11T15:08:47.169Z,6.4,279,"209 km WSW of Tofino, Canada",14,6,3;1803,6,34,100.0,True,True,True,True,True,<300,6.0-7.0
+0,CN.PLBC+AK.S31K,us6000rt9d,2025-12-07T23:55:02.638Z,4.8,231,"108 km N of Yakutat, Alaska",,,-90,,,100.0,False,False,True,False,False,<300,4.5-4.9
+7,AT.YKU2+XZ.SAMH,usp000h44s,2009-11-17T15:30:47.440Z,6.6,969,"254 km SSW of Prince Rupert, Canada",,,18;1818,,,50.0,False,False,True,False,False,300-1000,6.0-7.0
+10,DK.NIAQ+DK.SAATT,us6000i3hy,2022-07-18T18:40:33.197Z,5.9,1846,"215 km W of Longyearbyen, Svalbard and Jan Mayen",270,245,7;1807,,,20.0,True,True,True,False,False,1000-3000,5.5-5.9
+6,TW.YULB+TW.SSLB,usp000brtt,2003-03-02T17:57:27.540Z,5.5,871,"44 km ESE of Suklayin, Philippines",156,156,156,,,20.0,True,True,True,False,False,300-1000,5.5-5.9
+1,AK.HOM+AK.BRLK,ak014437mao9,2014-03-30T01:32:54.497Z,5.0,286,"27 km NNE of Skwentna, Alaska",,,44,,,50.0,False,False,True,False,False,<300,5.0-5.4
+4,TW.YULB+TW.SSLB,usp000j8b3,2011-09-20T17:07:10.090Z,4.7,561,"30 km E of Santa Ana, Philippines",,,,,,20.0,False,False,False,False,False,300-1000,4.5-4.9
+2,II.KIV+IU.GNI,usp000gjy6,2008-10-11T09:06:10.770Z,5.8,294,"10 km WNW of Engel’-Yurt, Russia",549,525,19,,,20.0,True,True,True,False,False,<300,5.5-5.9
+15,DK.GDH,usp000a64f,2000-12-15T16:44:47.660Z,6.0,5857,"12 km NNW of Ak?ehir, Turkey",,,1178,,,20.0,False,False,True,False,False,>3000,6.0-7.0
+5,AK.SWD+AK.RC01,us7000ks64,2023-08-30T18:59:24.817Z,5.1,914,Alaska Peninsula,227,180,178,,,50.0,True,True,True,False,False,300-1000,5.0-5.4
+1,GE.BBJI,us6000h3ys,2022-03-12T05:31:11.226Z,5.3,175,"64 km SW of Pelabuhanratu, Indonesia",,367,1;1801,,,20.0,False,True,True,False,False,<300,5.0-5.4
+14,7B.SHA8+7B.ZOR9,usp000h89r,2010-02-28T19:48:35.390Z,5.9,17261,"41 km SW of Cañete, Chile",,,274,,,100.0,False,False,True,False,False,>3000,5.5-5.9
+0,CH.VDL+CH.FUORN,usc000hx22,2013-06-21T12:12:42.340Z,4.5,252,"2 km S of Comano, Italy",,,,,,40.0,False,False,False,False,False,<300,4.5-4.9
+8,AV.ILNE+AV.ILS,us7000tdbt,2026-09-01T13:47:19.538Z,4.6,1324,"81 km SSW of Nikolski, Alaska",,,,,,50.0,False,False,False,False,False,1000-3000,4.5-4.9
+9,AK.R32K+AK.S32K,us7000dec0,2021-02-28T10:44:50.457Z,5.4,2909,"185 km WSW of Adak, Alaska",,,482,,,50.0,False,False,True,False,False,1000-3000,5.0-5.4
+12,CN.CBB+CN.NCSB,us7000f5tv,2021-08-30T18:23:33.691Z,4.7,10298,"30 km S of Khanabad, Afghanistan",,,,,,100.0,False,False,False,False,False,>3000,4.5-4.9
+11,DK.NUUG+KP.UPNV,us10007s20,2017-01-08T23:47:14.420Z,6.0,1290,"Devon Island, Nunavut, Canada",205,173,7;1906,,,20.0,True,True,True,False,False,1000-3000,6.0-7.0
+13,II.BORG+1K.HEM4,us1000e993,2018-05-21T10:40:23.190Z,5.1,6517,"79 km N of Esso, Russia",,,,,,40.0,False,False,False,False,False,>3000,5.0-5.4
+4,CN.YUK3+AK.BARN,us2000cn4e,2018-01-23T15:43:10.230Z,4.5,840,"202 km SE of Chiniak, Alaska",,,,,,100.0,False,False,False,False,False,300-1000,4.5-4.9
+8,AK.DCPH+AK.BESE,usp000h4xz,2009-12-11T00:17:27.180Z,4.7,2988,"50 km NE of Tilichiki, Russia",,,,,,50.0,False,False,False,False,False,1000-3000,4.5-4.9
+6,AK.SWD+AK.BRSE,us6000b29h,2020-07-22T21:39:58.521Z,5.5,797,"73 km S of Ivanof Bay, Alaska",,,,,,50.0,False,False,False,False,False,300-1000,5.5-5.9
+7,AK.R32K+AK.S32K,us70006qt7,2019-12-25T03:36:01.626Z,6.3,901,"203 km W of Port McNeill, Canada",130,130,53,125,,50.0,True,True,True,True,False,300-1000,6.0-7.0
+9,TA.O20A+TA.S22A,usc000t9y1,2014-12-25T06:45:42.120Z,5.1,1750,"102 km NE of Los Barriles, Mexico",,,298,,,40.0,False,False,True,False,False,1000-3000,5.0-5.4
+13,CN.YUK2+CN.YUK3,usp000hsqq,2011-01-07T23:53:03.330Z,5.0,9733,"7 km ENE of N?r?b?d, Iran",,,,,,100.0,False,False,False,False,False,>3000,5.0-5.4
+10,UU.NOQ+UU.CTU,us6000pzam,2025-03-17T09:50:24.150Z,5.5,2376,Revilla Gigedo Islands region,,,12,,,100.0,False,False,True,False,False,1000-3000,5.5-5.9
+12,AV.ILNE+AV.ILS,us6000nwpm,2024-10-05T12:08:13.123Z,4.8,7896,"180 km SSW of Lajes das Flores, Portugal",,,2215,,,50.0,False,False,True,False,False,>3000,4.5-4.9
+0,II.KIV+IU.GNI,us7000cqmw,2020-12-12T21:29:48.858Z,4.7,246,"2 km NNW of Urus-Martan, Russia",,,31,,,20.0,False,False,True,False,False,<300,4.5-4.9
+2,NZ.JCZ+NZ.WKZ,us7000kwrq,2023-09-19T21:14:49.156Z,5.5,192,"Canterbury, New Zealand",,464,18,,,100.0,False,True,True,False,False,<300,5.5-5.9
+1,UU.NOQ+UU.CTU,us2000aj9i,2017-09-10T09:47:10.570Z,5.0,220,"9 km NNW of Georgetown, Idaho",,,49,,,100.0,False,False,True,False,False,<300,5.0-5.4
+3,GE.BBJI,us6000muc0,2024-04-27T16:29:50.643Z,6.1,73,"91 km S of Banjar, Indonesia",496,463,7;1807,,,20.0,True,True,True,False,False,<300,6.0-7.0
+15,CH.LKBD2+CH.FIESA,us6000ucij,2026-11-21T09:42:08.666Z,6.8,12898,"102 km NE of Lospalos, Timor Leste",174,167,-90;1710,,,40.0,True,True,True,False,False,>3000,6.0-7.0
+5,AK.SWD+AK.BRSE,ak018d04tq82,2018-10-10T06:27:58.424Z,5.0,746,"34 km SSE of Perryville, Alaska",,,131,,,50.0,False,False,True,False,False,300-1000,5.0-5.4
+11,AK.SWD+AK.BRSE,us7000ti1p,2026-09-17T14:19:52.234Z,6.5,1557,"170 km W of Nikolski, Alaska",192,47,1;1801,36,36,50.0,True,True,True,True,True,1000-3000,6.0-7.0
+4,CN.WSLR+CN.SHB,usc000nycn,2014-04-01T05:05:57.990Z,4.7,463,"215 km SW of Port McNeill, Canada",80,26,12,51,51,40.0,True,True,True,True,True,300-1000,4.5-4.9
+3,AK.SWD+AK.RC01,ak0216xu2rod,2021-05-31T06:59:55.581Z,6.1,269,"73 km N of Chickaloon, Alaska",451,420,1,,,50.0,True,True,True,False,False,<300,6.0-7.0
+7,TA.B05D+UW.MRBL,usb000px6r,2014-04-24T03:10:10.150Z,6.5,439,"107 km WSW of Vernon, Canada",5;1887,5;1887,5;1805,1,39,40.0,True,True,True,True,True,300-1000,6.0-7.0
+5,AV.ILSW+TA.O20K,ak019ddh6gwg,2019-10-18T13:08:59.853Z,5.2,737,"61 km S of Shungnak, Alaska",158,152,114,,,50.0,True,True,True,False,False,300-1000,5.0-5.4
+14,Z7.DNGA+Z7.LOKT,usb000skjd,2014-10-10T04:07:50.630Z,5.6,13408,southern East Pacific Rise,3052,2294,2279,3042,3062,100.0,True,True,True,True,True,>3000,5.5-5.9
+11,TA.O20A+TA.S22A,nc72282711,2014-08-24T10:20:44.070Z,6.02,1230,"The 2014 South Napa, California Earthquake",146,26,26;1826,,,40.0,True,True,True,False,False,1000-3000,6.0-7.0
+8,CN.YUK3+AK.BARN,us7000ikg1,2022-10-26T09:30:50.886Z,4.9,1379,"52 km SSE of Sand Point, Alaska",,,263,,,100.0,False,False,True,False,False,1000-3000,4.5-4.9
+6,AK.KTH+AK.CAST,ak017b65zkfy,2017-08-31T17:46:02.862Z,5.6,586,"61 km NW of Aleneva, Alaska",-6,-6,-90,,,50.0,True,True,True,False,False,300-1000,5.5-5.9
+9,AK.HOM+AK.BRLK,us6000aeln,2020-06-19T03:08:32.334Z,5.2,1951,"186 km WSW of Adak, Alaska",,,-90,,,50.0,False,False,True,False,False,1000-3000,5.0-5.4
+10,CH.VDL+CH.FUORN,us6000jlm9,2023-02-06T01:36:27.357Z,5.6,2477,Turkey-Syria border region,-90,-90,-90,,,40.0,True,True,True,False,False,1000-3000,5.5-5.9
+12,II.KIV+IU.GNI,us2000bq8b,2017-11-07T04:31:01.800Z,4.8,14506,"87 km E of Tadine, New Caledonia",,,,,,20.0,False,False,False,False,False,>3000,4.5-4.9
+15,IU.PET,usb000t08w,2014-11-26T14:33:43.640Z,6.8,6398,"157 km NW of Ternate, Indonesia",,,2;1802,7,41,20.0,False,False,True,True,True,>3000,6.0-7.0
+1,IC.ENH,usc000nw1j,2014-03-29T16:24:46.940Z,5.1,139,"49 km WNW of Yichang, China",,,11,,,20.0,False,False,True,False,False,<300,5.0-5.4
+14,AV.ILSW+TA.O20K,us1000atrw,2017-10-18T16:44:35.180Z,5.6,8936,"130 km N of Lae, Papua New Guinea",,,,,,50.0,False,False,False,False,False,>3000,5.5-5.9
+13,CN.CBB+CN.NCSB,us7000lhse,2023-12-09T18:34:36.251Z,5.1,5632,Reykjanes Ridge,,,,,,100.0,False,False,False,False,False,>3000,5.0-5.4
+2,AV.ILNE+AV.ILS,aka2026tuxgky,2026-10-06T18:34:31.760Z,5.5,143,"92 km NNW of Aleneva, Alaska",,,5,,,50.0,False,False,True,False,False,<300,5.5-5.9
+4,AV.ILNE+AV.ILS,us6000rixc,2025-10-23T16:27:54.855Z,4.6,742,"78 km S of Sand Point, Alaska",,,,,,50.0,False,False,False,False,False,300-1000,4.5-4.9
+6,IC.ENH,usp000aa5p,2001-02-23T00:09:23.690Z,5.6,811,"96 km SW of Kangding, China",,183,3;1955,,,20.0,False,True,True,False,False,300-1000,5.5-5.9
+3,AT.SKAG+AK.PNL,usb000rtp6,2014-07-17T11:49:33.930Z,6.0,295,"90 km NNW of Yakutat, Alaska",517,480,4;1804,,,50.0,True,True,True,False,False,<300,6.0-7.0
+10,DK.GDH,usp0009urj,2000-06-17T15:42:52.630Z,5.7,1543,"18 km E of Selfoss, Iceland",-90,-90,-90;1710,,,20.0,True,True,True,False,False,1000-3000,5.5-5.9
+11,AK.SWD+AK.RC01,usp000ef4h,2006-04-21T04:32:43.820Z,6.1,2416,"17 km NW of Tilichiki, Russia",,,415,,,50.0,False,False,True,False,False,1000-3000,6.0-7.0
+9,AK.DCPH+AK.BESE,usb000je3i,2013-08-30T21:55:42.210Z,5.0,2443,"96 km SW of Atka, Alaska",,,,,,50.0,False,False,False,False,False,1000-3000,5.0-5.4
+0,CN.CBB+CN.NCSB,us70009dld,2020-05-10T04:46:01.644Z,4.8,172,"106 km WSW of Vernon, Canada",,,13,,,100.0,False,False,True,False,False,<300,4.5-4.9
+5,MN.VAE+MN.CLTB,usp000b6ts,2002-06-24T01:20:36.670Z,5.2,437,"15 km SW of Sbikha, Tunisia",,,,53,53,20.0,False,False,False,True,True,300-1000,5.0-5.4
+8,C1.LL02+C1.LL07,us10002lgu,2015-06-24T22:18:22.540Z,4.5,1431,"38 km NW of Ovalle, Chile",,,,,,40.0,False,False,False,False,False,1000-3000,4.5-4.9
+14,UU.NOQ+UU.CTU,us6000swf4,2026-05-09T04:42:23.908Z,5.8,5235,"296 km WSW of Adak, Alaska",,,447,,,100.0,False,False,True,False,False,>3000,5.5-5.9
+12,AV.ILSW+TA.O20K,us2000hc5a,2018-09-10T21:55:19.750Z,4.5,10921,south of Timor,,,,,,50.0,False,False,False,False,False,>3000,4.5-4.9
+15,GE.BBJI,us6000jlrc,2023-02-06T12:02:11.275Z,6.0,8904,"4 km NNE of Göksun, Turkey",,,,,,20.0,False,False,False,False,False,>3000,6.0-7.0
+5,GE.BBJI,us60007m22,2020-02-01T09:09:31.500Z,5.0,888,"103 km SSW of Sungai Penuh, Indonesia",,,,,,20.0,False,False,False,False,False,300-1000,5.0-5.4
+7,7B.SHA8+7B.ZOR9,usp000h39a,2009-10-22T19:51:27.520Z,6.2,362,"39 km SSE of Jurm, Afghanistan",,,3;1803,,,100.0,False,False,True,False,False,300-1000,6.0-7.0
+0,7B.SHA8+7B.ZOR9,usp000he9g,2010-06-19T14:42:05.480Z,4.6,294,"33 km S of Khorugh, Tajikistan",,,52,,,100.0,False,False,True,False,False,<300,4.5-4.9
+4,7B.SHA8+7B.ZOR9,usp000h5mc,2010-01-02T15:22:46.990Z,4.8,547,"48 km SW of Aykol, China",,,,,,100.0,False,False,False,False,False,300-1000,4.5-4.9
+13,II.BORG+1K.HEM4,us2000isp1,2018-12-12T03:24:26.380Z,5.1,14668,"48 km SE of Pangai, Tonga",,,,,,40.0,False,False,False,False,False,>3000,5.0-5.4
+1,TW.YULB+TW.SSLB,us7000gita,2022-02-07T10:58:24.222Z,5.1,134,"50 km SE of Yilan, Taiwan",,,12,,,20.0,False,False,True,False,False,<300,5.0-5.4
+11,IU.PET,usp000hvpe,2011-03-11T06:21:32.700Z,6.2,2039,"128 km SE of ?funato, Japan",,,-90,,,20.0,False,False,True,False,False,1000-3000,6.0-7.0
+9,XZ.KHIT+XZ.GRIN,usp000ef1m,2006-04-20T23:38:46.460Z,5.4,2604,"127 km NE of Tilichiki, Russia",-56,-56,-90,,,50.0,True,True,True,False,False,1000-3000,5.0-5.4
+13,CH.LKBD2+CH.FIESA,us1000azg3,2017-10-31T23:06:02.770Z,5.1,16793,"104 km E of Tadine, New Caledonia",,,,,,40.0,False,False,False,False,False,>3000,5.0-5.4
+10,DK.NUUG+KP.UPNV,us10008dm9,2017-03-31T17:25:23.130Z,5.5,2333,Reykjanes Ridge,,,276,,,20.0,False,False,True,False,False,1000-3000,5.5-5.9
+12,21.UT56+21.UT60,us6000jm76,2023-02-06T11:51:22.063Z,4.5,4553,"15 km WSW of Do?an?ehir, Turkey",,,,,,200.0,False,False,False,False,False,>3000,4.5-4.9
+8,AK.RKAV+AK.SAMH,us2000a2um,2017-07-31T09:02:56.660Z,4.8,1593,"37 km ESE of Akutan, Alaska",,,311,,,50.0,False,False,True,False,False,1000-3000,4.5-4.9
+6,AT.YKU2+XZ.SAMH,usp000juj7,2012-10-28T03:52:20.480Z,5.5,906,"222 km SSW of Prince Rupert, Canada",,,,,,50.0,False,False,False,False,False,300-1000,5.5-5.9
+15,7B.SHA8+7B.ZOR9,usp000h3nu,2009-11-02T10:47:13.240Z,6.2,13318,south of Tonga,,,143;1943,,,100.0,False,False,True,False,False,>3000,6.0-7.0
+3,CN.WSLR+CN.SHB,usp000j7ur,2011-09-09T19:41:34.150Z,6.4,292,"66 km SW of Vernon, Canada",63;1863,6;1806,3;1803,68,68,40.0,True,True,True,True,True,<300,6.0-7.0
+1,AK.R32K+AK.S32K,ak023dtuk2yv,2023-10-28T03:01:49.191Z,5.1,139,"50 km SSW of Covenant Life, Alaska",,,21;2563,,,50.0,False,False,True,False,False,<300,5.0-5.4
+2,IU.PET,us6000qxgb,2025-08-01T18:53:10.397Z,5.5,189,"191 km E of Petropavlovsk-Kamchatsky, Russia",,,-4,,,40.0,False,False,True,False,False,<300,5.5-5.9
+14,AK.DCPH+AK.BESE,usp000dtrf,2005-06-23T12:44:38.880Z,5.5,10107,Easter Island region,,,,,,50.0,False,False,False,False,False,>3000,5.5-5.9
+3,AT.SKAG+AK.PNL,us10008mel,2017-05-01T12:31:55.590Z,6.2,87,"47 km NW of Mosquito Lake, Alaska",561,519,12;1812,,,50.0,True,True,True,False,False,<300,6.0-7.0
+4,UU.NOQ+UU.CTU,ci38457583,2019-07-06T03:29:32.080Z,4.51,719,"18km ESE of Little Lake, CA",-90,-90,-90,,,100.0,True,True,True,False,False,300-1000,4.5-4.9
+9,DK.GDH,usp000a86b,2001-01-23T04:12:48.750Z,5.0,1988,Reykjanes Ridge,,,385,,,20.0,False,False,True,False,False,1000-3000,5.0-5.4
+8,CN.PLBC+AK.S31K,us7000gawp,2022-01-11T12:37:51.659Z,4.7,2105,"81 km SE of Nikolski, Alaska",,,,,,100.0,False,False,False,False,False,1000-3000,4.5-4.9
+5,C8.HWKB+C8.GRNB,us10007rnp,2017-01-06T15:48:59.140Z,5.3,387,"217 km WSW of Port McNeill, Canada",,84,43,84,84,100.0,False,True,True,True,True,300-1000,5.0-5.4
+7,II.BORG+1K.HEM4,us1000hpim,2018-11-09T01:49:40.050Z,6.7,869,"120 km NW of Olonkinbyen, Svalbard and Jan Mayen",25,25,25;1825,15,42,40.0,True,True,True,True,True,300-1000,6.0-7.0
+13,DK.GDH,usp0009xhe,2000-07-31T13:58:13.330Z,5.2,3463,"201 km NE of Santa Cruz das Flores, Portugal",,,570,,,20.0,False,False,True,False,False,>3000,5.0-5.4
+0,TW.SSLB+TW.YULB,us7000dylu,2021-04-29T14:33:00.703Z,4.7,216,"100 km E of Hengchun, Taiwan",,,17,,,20.0,False,False,True,False,False,<300,4.5-4.9
+10,Z7.DNGA+Z7.LOKT,usb000sl82,2014-10-12T05:40:43.700Z,5.6,1234,Reykjanes Ridge,,,175,,,100.0,False,False,True,False,False,1000-3000,5.5-5.9
+6,MN.VAE+MN.CLTB,usp000btsh,2003-03-29T17:42:15.700Z,5.5,634,"51 km W of Komiža, Croatia",56,53,6,53,53,20.0,True,True,True,True,True,300-1000,5.5-5.9
+15,7B.SHA8+7B.ZOR9,usp000h7qu,2010-02-26T20:31:26.970Z,7.0,5160,"70 km SE of Katsuren-haebaru, Japan",153,27,11;1811,,,100.0,True,True,True,False,False,>3000,6.0-7.0
+3,NZ.JCZ+NZ.WKZ,usp000hk46,2010-09-03T16:35:47.770Z,7.0,252,"19 km NE of Methven, New Zealand",79;1879,69;1869,9;1809,79,79,100.0,True,True,True,True,True,<300,6.0-7.0
+12,UU.NOQ+UU.CTU,us7000lh0j,2023-12-02T20:30:43.814Z,4.7,11909,"34 km E of Hinatuan, Philippines",,,3642,,,100.0,False,False,True,False,False,>3000,4.5-4.9
+1,AV.ILNE+AV.ILS,ak0237rn9mb0,2023-06-18T09:14:31.656Z,5.0,235,"59 km N of Karluk, Alaska",,,9,,,50.0,False,False,True,False,False,<300,5.0-5.4
+0,AV.ILNE+AV.ILS,ak023640kxsy,2023-05-13T03:53:57.245Z,4.6,152,Southern Alaska,,,,,,50.0,False,False,False,False,False,<300,4.5-4.9
+11,AK.KTH+AK.CAST,usb000jgfh,2013-09-04T00:23:11.290Z,6.0,1836,"230 km WNW of Port McNeill, Canada",160,13,13,,,50.0,True,True,True,False,False,1000-3000,6.0-7.0
+14,CN.CBB+CN.NCSB,us60005ly5,2019-09-22T07:32:33.386Z,5.6,8654,"90 km ENE of Hihifo, Tonga",,,1638,,,100.0,False,False,True,False,False,>3000,5.5-5.9
+4,3J.BWLZ+3J.BTLG,us10007w3d,2017-01-29T21:36:08.190Z,4.5,864,"43 km SW of Sarupathar, India",,,,,,100.0,False,False,False,False,False,300-1000,4.5-4.9
+5,II.KIV+IU.GNI,usp000a78k,2001-01-07T06:49:00.630Z,5.2,745,"22 km SSW of Türkan, Azerbaijan",,249,61,,,20.0,False,True,True,False,False,300-1000,5.0-5.4
+13,NZ.JCZ+NZ.WKZ,us6000d6cy,2021-01-07T07:26:48.906Z,5.2,8034,West Chile Rise,,,,,,100.0,False,False,False,False,False,>3000,5.0-5.4
+8,CH.VDL+CH.FUORN,us10007u0v,2017-01-18T21:48:22.140Z,4.6,2991,"259 km WNW of Bilma, Niger",,,,,,40.0,False,False,False,False,False,1000-3000,4.5-4.9
+6,AV.ILNE+AV.ILS,ak025b7povrc,2025-09-01T11:02:09.766Z,5.6,428,"133 km SE of Old Harbor, Alaska",41,30,0,,,50.0,True,True,True,False,False,300-1000,5.5-5.9
+12,TW.SSLB+TW.YULB,us6000qhce,2025-06-02T03:52:49.738Z,4.7,5080,"255 km ENE of Samarai, Papua New Guinea",,,,,,20.0,False,False,False,False,False,>3000,4.5-4.9
+2,AK.HOM+AK.BRLK,aka2026powmkf,2026-08-08T04:50:34.985Z,5.6,293,"57 km WNW of Skwentna, Alaska",,,8,,,50.0,False,False,True,False,False,<300,5.5-5.9
+10,TW.YULB+TW.SSLB,usp000hw6s,2011-03-12T00:45:09.180Z,5.5,2421,"94 km ENE of Hasaki, Japan",,,3430,,,20.0,False,False,True,False,False,1000-3000,5.5-5.9
+11,TW.YULB+TW.SSLB,us6000b80p,2020-08-01T17:09:01.952Z,6.4,1816,"11 km SW of Polloc, Philippines",164;1964,154;1954,-17;1783,,,20.0,True,True,True,False,False,1000-3000,6.0-7.0
+14,XZ.KHIT+XZ.GRIN,usp000eva1,2006-10-16T01:33:35.540Z,5.5,11988,"32 km S of Coquimbo, Chile",,,,,,50.0,False,False,False,False,False,>3000,5.5-5.9
+15,AT.SKAG+AK.BESE,usp000ejr6,2006-06-05T06:27:07.960Z,6.0,10858,central Mid-Atlantic Ridge,,,1946,,,50.0,False,False,True,False,False,>3000,6.0-7.0
+0,AK.SWD+AK.RC01,ak010c3azkox,2010-09-20T21:24:24.977Z,4.9,120,"20 km SW of Anchorage, Alaska",,,18,,,50.0,False,False,True,False,False,<300,4.5-4.9
+9,AK.KTH+AK.CAST,us10007s51,2017-01-09T17:55:35.380Z,5.2,2490,"Devon Island, Nunavut, Canada",290,290,290,,,50.0,True,True,True,False,False,1000-3000,5.0-5.4
+1,II.BORG+1K.HEM4,us2000crfy,2018-01-30T19:24:20.500Z,5.0,192,"110 km WNW of Höfn, Iceland",,,39,,,40.0,False,False,True,False,False,<300,5.0-5.4
+8,DK.GDH,usp0009zjk,2000-09-02T08:04:19.840Z,4.5,2037,Norwegian Sea,,,,,,20.0,False,False,False,False,False,1000-3000,4.5-4.9
+4,XZ.KHIT+XZ.GRIN,ak0088jui86n,2008-07-04T14:35:49.270Z,4.6,491,"69 km ESE of Denali National Park, Alaska",,,,,,50.0,False,False,False,False,False,300-1000,4.5-4.9
+5,TW.YULB+TW.SSLB,usb000skdb,2014-10-09T19:20:05.710Z,5.1,366,"185 km W of Basco, Philippines",,178,92,,,20.0,False,True,True,False,False,300-1000,5.0-5.4
+7,TA.B05D+UW.MRBL,nc72182046,2014-03-10T05:18:13.430Z,6.8,861,"77 km WNW of Indianola, California",15,6,6;1806,5,38,40.0,True,True,True,True,True,300-1000,6.0-7.0
+6,TA.O20A+TA.S22A,nn00570710,2016-12-28T08:22:12.208Z,5.6,937,"28 km WSW of Hawthorne, Nevada",-85;3312,-90;3312,-90;1724,,,40.0,True,True,True,False,False,300-1000,5.5-5.9
+12,GE.BBJI,us7000k3te,2023-05-19T16:48:33.297Z,4.6,6958,southeast of the Loyalty Islands,,,,,,20.0,False,False,False,False,False,>3000,4.5-4.9
+9,AK.SWD+AK.BRSE,us70007u2w,2020-02-21T10:20:14.460Z,5.3,2117,"216 km WSW of Adak, Alaska",,,383,,,50.0,False,False,True,False,False,1000-3000,5.0-5.4
+10,CN.PLBC+AK.S31K,us6000hlxv,2022-05-18T06:27:54.837Z,5.7,2928,"Rat Islands, Aleutian Islands, Alaska",,,421,,,100.0,False,False,True,False,False,1000-3000,5.5-5.9
+11,7B.SHA8+7B.ZOR9,usp000h1ar,2009-09-07T22:41:37.360Z,6.0,2712,"8 km N of Oni, Georgia",275,256,5,,,100.0,True,True,True,False,False,1000-3000,6.0-7.0
+14,AK.SWD+AK.RC01,us70007lf3,2020-02-08T06:36:44.095Z,5.6,9767,"123 km ENE of Amahai, Indonesia",,,1962,,,50.0,False,False,True,False,False,>3000,5.5-5.9
+1,XZ.LOGN+XZ.BARN,usp000gvf4,2009-03-27T02:58:38.980Z,5.0,142,"56 km WNW of Haines Junction, Canada",,,32,,,50.0,False,False,True,False,False,<300,5.0-5.4
+2,CH.VDL+CH.FUORN,usp000jm2z,2012-05-29T10:55:57.000Z,5.5,215,"2 km NE of San Possidonio, Italy",,,8,,,40.0,False,False,True,False,False,<300,5.5-5.9
+13,TW.SSLB+TW.YULB,nc40216664,2008-04-30T03:03:06.900Z,5.4,10230,"3 km NNW of Burnt Ranch, California",,,,,,20.0,False,False,False,False,False,>3000,5.0-5.4
+3,AK.LOGN+AK.CTG,us10008mgu,2017-05-01T14:18:15.290Z,6.3,261,"48 km NW of Mosquito Lake, Alaska",,,15,,,50.0,False,False,True,False,False,<300,6.0-7.0
+5,UU.NOQ+UU.CTU,nc73887046,2023-05-12T10:18:41.310Z,5.16,761,"4km NW of Canyondam, CA",,146,65,,,100.0,False,True,True,False,False,300-1000,5.0-5.4
+7,CN.WSLR+CN.SHB,us200028ue,2015-04-24T13:56:15.180Z,6.2,575,"282 km WNW of Port McNeill, Canada",4,4,4;1804,6,,40.0,True,True,True,True,False,300-1000,6.0-7.0
+0,AK.SWD+AK.BRSE,ak018d8dv7u8,2018-10-15T05:19:12.809Z,4.5,144,"28 km S of Susitna, Alaska",,,,,,50.0,False,False,False,False,False,<300,4.5-4.9
+4,AK.LOGN+AK.CTG,us2000cn4e,2018-01-23T15:43:10.230Z,4.5,748,"202 km SE of Chiniak, Alaska",,,,,,50.0,False,False,False,False,False,300-1000,4.5-4.9
+8,Z7.DNGA+Z7.LOKT,usb000salr,2014-09-09T03:48:10.370Z,4.7,1744,northern Mid-Atlantic Ridge,,,,,,100.0,False,False,False,False,False,1000-3000,4.5-4.9
+6,21.UT56+21.UT60,us6000lcgj,2023-10-03T09:21:03.018Z,5.7,459,"39 km NE of Dipayal, Nepal",,,9,,,200.0,False,False,True,False,False,300-1000,5.5-5.9
+15,AT.SKAG+AK.BESE,us2000k8ri,2019-04-01T18:39:05.857Z,6.0,15134,"262 km NE of Port Mathurin, Mauritius",,,3000,,,50.0,False,False,True,False,False,>3000,6.0-7.0
+9,AT.SKAG+AK.BESE,nn00729332,2020-05-20T12:36:53.447Z,5.0,2673,"38 km ESE of Mina, Nevada",,,,,,50.0,False,False,False,False,False,1000-3000,5.0-5.4
+13,II.BORG+1K.HEM4,us2000jbcc,2019-01-31T18:17:13.400Z,5.1,10346,Mariana Islands region,,,,,,40.0,False,False,False,False,False,>3000,5.0-5.4
+15,II.KIV+IU.GNI,usp000a054,2000-09-12T16:27:24.580Z,6.0,8054,"187 km SSW of Bengkulu, Indonesia",,1642,4;1804,16,39,20.0,False,True,True,True,True,>3000,6.0-7.0
+14,DK.NUUG+KP.UPNV,usb000t0pj,2014-11-15T02:34:59.790Z,5.9,11874,"148 km E of Laikit, Laikit II (Dimembe), Indonesia",,,-7;1793,,,20.0,False,False,True,False,False,>3000,5.5-5.9
+10,DK.NIAQ+DK.SAATT,us6000ipdh,2022-09-29T15:32:29.909Z,5.8,2108,Reykjanes Ridge,,,5,,,20.0,False,False,True,False,False,1000-3000,5.5-5.9
+11,AV.ILNE+AV.ILS,nc73821036,2022-12-20T10:34:24.770Z,6.4,2931,"15km WSW of Ferndale, CA",34,34,34,,,50.0,True,True,True,False,False,1000-3000,6.0-7.0
+12,CN.PLBC+AK.S31K,us6000dcme,2021-01-28T10:38:44.260Z,4.9,6222,"42 km SSW of Champerico, Guatemala",,,,,,100.0,False,False,False,False,False,>3000,4.5-4.9
+7,NZ.JCZ+NZ.WKZ,us7000pvt7,2025-04-29T13:16:32.562Z,6.2,528,"285 km SW of Bluff, New Zealand",130,37,3;1803,46,46,100.0,True,True,True,True,True,300-1000,6.0-7.0
+1,AV.ILSW+TA.O20K,ak018fcpk9xi,2018-11-30T20:26:55.425Z,5.0,228,Southern Alaska,,,,,,50.0,False,False,False,False,False,<300,5.0-5.4
+2,AK.SWD+AK.FIB,ak012fko16th,2012-12-04T01:42:48.371Z,5.8,145,"20 km ENE of Beluga, Alaska",,,13,,,50.0,False,False,True,False,False,<300,5.5-5.9
+4,AK.SWD+AK.BRSE,ak0219nepm7d,2021-07-29T06:47:25.520Z,4.8,745,"135 km SE of Perryville, Alaska",-90,-90,-90,,,50.0,True,True,True,False,False,300-1000,4.5-4.9
+5,CN.CBB+CN.NCSB,us6000djrl,2021-02-20T21:15:53.971Z,5.1,734,"290 km W of Bandon, Oregon",,522,119,,,100.0,False,True,True,False,False,300-1000,5.0-5.4
+3,CN.PLBC+AK.S31K,us6000rsy1,2025-12-06T20:41:49.288Z,7.0,201,2025 Hubbard Glacier Earthquake,270;2070,200;2000,19;1819,,,100.0,True,True,True,False,False,<300,6.0-7.0
+8,IC.ENH,us1000hdwq,2018-10-13T05:56:13.370Z,4.6,1706,"51 km N of Claveria, Philippines",,,,,,20.0,False,False,False,False,False,1000-3000,4.5-4.9
+0,UU.NOQ+UU.CTU,us2000af5z,2017-09-03T16:49:17.380Z,4.7,226,"15 km ESE of Soda Springs, Idaho",,,45;3189,,,100.0,False,False,True,False,False,<300,4.5-4.9
+10,DK.NUUG+KP.UPNV,usb000scfz,2014-09-15T08:05:02.090Z,5.5,1643,"111 km WNW of Höfn, Iceland",,,237,,,20.0,False,False,True,False,False,1000-3000,5.5-5.9
+13,II.BORG+1K.HEM4,us2000d1rb,2018-02-14T00:05:30.180Z,5.2,13192,"123 km ESE of Tual, Indonesia",,,,,,40.0,False,False,False,False,False,>3000,5.0-5.4
+1,IU.PET,us7000qdyz,2025-07-20T07:06:22.946Z,5.2,127,"129 km ESE of Petropavlovsk-Kamchatsky, Russia",-90,-90,-90,,,40.0,True,True,True,False,False,<300,5.0-5.4
+11,GE.BBJI,us1000ayz8,2017-10-31T11:50:48.370Z,6.1,2262,"48 km W of Ambon, Indonesia",256,245,-90,,,20.0,True,True,True,False,False,1000-3000,6.0-7.0
+15,UU.NOQ+UU.CTU,us70008z89,2020-04-18T08:25:37.052Z,6.6,9425,"Bonin Islands, Japan region",,,-43;1757,,,100.0,False,False,True,False,False,>3000,6.0-7.0
+14,AK.SWD+AK.RC01,us7000lfus,2023-12-03T10:54:55.054Z,5.6,8833,"61 km ENE of Hinatuan, Philippines",,,-90,,,50.0,False,False,True,False,False,>3000,5.5-5.9
+6,II.KIV+IU.GNI,usp000dsbj,2005-06-06T07:41:28.700Z,5.6,543,"10 km SE of Karl?ova, Turkey",104,83,8;1808,89,89,20.0,True,True,True,True,True,300-1000,5.5-5.9
+4,AK.HOM+AK.BRLK,us1000d5r5,2018-03-17T19:31:39.570Z,4.6,983,"167 km S of False Pass, Alaska",,,,,,50.0,False,False,False,False,False,300-1000,4.5-4.9
+2,AV.ILSW+TA.O20K,ak017b65zkfy,2017-08-31T17:46:02.862Z,5.6,173,"61 km NW of Aleneva, Alaska",400,319,-90,,,50.0,True,True,True,False,False,<300,5.5-5.9
+5,XZ.LOGN+XZ.BARN,ak00967kets1,2009-05-15T18:24:13.451Z,5.2,813,"132 km SE of Old Harbor, Alaska",159;3698,158;3698,125;3698,,,50.0,True,True,True,False,False,300-1000,5.0-5.4
+8,NZ.JCZ+NZ.WKZ,usp000gmpd,2008-11-02T08:09:33.230Z,4.7,2838,Fiji region,,,,,,100.0,False,False,False,False,False,1000-3000,4.5-4.9
+6,TW.SSLB+TW.YULB,usp000gyzu,2009-07-06T22:35:04.530Z,5.7,727,"143 km SSE of Itoman, Japan",146,143,4;1804,,,20.0,True,True,True,False,False,300-1000,5.5-5.9
+3,AK.LOGN+AK.CTG,usb000rtp6,2014-07-17T11:49:33.930Z,6.0,69,"90 km NNW of Yakutat, Alaska",578,574,5;1805,,,50.0,True,True,True,False,False,<300,6.0-7.0
+7,IC.ENH,usb000rzmg,2014-08-03T08:30:13.570Z,6.2,685,"33 km WSW of Zhaotong, China",131,130,3;1803,,,20.0,True,True,True,False,False,300-1000,6.0-7.0
+9,IC.ENH,us10005fp7,2016-05-07T05:42:13.500Z,5.3,1893,"97 km W of Makurazaki, Japan",,,211,,,20.0,False,False,True,False,False,1000-3000,5.0-5.4
+9,7B.SHA8+7B.ZOR9,usp000h3am,2009-10-23T11:32:14.240Z,5.1,2223,"282 km SW of Xining, China",,,-29,,,100.0,False,False,True,False,False,1000-3000,5.0-5.4
+0,AV.ILNE+AV.ILS,ak0222putuv4,2022-02-28T17:00:06.533Z,4.6,34,"41 km W of Happy Valley, Alaska",,,,,,50.0,False,False,False,False,False,<300,4.5-4.9
+10,AK.SWD+AK.RC01,nc75382936,2026-06-24T15:10:40.760Z,5.59,2938,"11 km N of Redwood Valley, CA",,19,19,,,50.0,False,True,True,False,False,1000-3000,5.5-5.9
+0,TA.O20A+TA.S22A,uu50407595,2010-04-15T23:59:39.260Z,4.89,297,"9 km NE of Randolph, Utah",,,156,,,40.0,False,False,True,False,False,<300,4.5-4.9
+13,UU.NOQ+UU.CTU,us7000c79x,2020-10-28T22:00:23.095Z,5.4,12419,South Shetland Islands,,,,,,100.0,False,False,False,False,False,>3000,5.0-5.4
+12,TA.O20A+TA.S22A,us1000306y,2015-07-18T07:44:09.880Z,4.5,10447,"42 km NW of Lata, Solomon Islands",,,,,,40.0,False,False,False,False,False,>3000,4.5-4.9
+14,CH.VDL+CH.FUORN,us7000il35,2022-10-29T00:09:47.791Z,5.8,10848,"66 km WSW of Santiago, Peru",,,,,,40.0,False,False,False,False,False,>3000,5.5-5.9
+4,NZ.JCZ+NZ.WKZ,us1000779m,2016-11-13T12:20:44.330Z,4.9,431,"92 km SSW of Blenheim, New Zealand",,,,,,100.0,False,False,False,False,False,300-1000,4.5-4.9
+15,XZ.KHIT+XZ.GRIN,usp000fa44,2007-04-20T01:45:56.110Z,6.3,7630,"102 km N of Hirara, Japan",,,1759,,,50.0,False,False,True,False,False,>3000,6.0-7.0
+2,AK.KTH+AK.CAST,ak01581sc69w,2015-06-24T22:32:21.166Z,5.8,217,"46 km SW of Skwentna, Alaska",,,2,,,50.0,False,False,True,False,False,<300,5.5-5.9
+1,AK.SWD+AK.BRSE,ak018fe58vlz,2018-12-01T07:07:37.990Z,5.0,156,"4 km SSE of Big Lake, Alaska",,,31;2006,,,50.0,False,False,True,False,False,<300,5.0-5.4
+5,XZ.LOGN+XZ.BARN,usp000g37p,2008-04-06T14:12:00.580Z,5.0,984,south of Alaska,,249,155,,,50.0,False,True,True,False,False,300-1000,5.0-5.4
+3,AT.SKAG+AK.PNL,us10008mgu,2017-05-01T14:18:15.290Z,6.3,88,"48 km NW of Mosquito Lake, Alaska",,,16,,,50.0,False,False,True,False,False,<300,6.0-7.0
+9,II.KIV+IU.GNI,us700071qm,2020-01-17T16:05:48.854Z,5.3,2872,"103 km ENE of Kashgar, China",,,293,,,20.0,False,False,True,False,False,1000-3000,5.0-5.4
+6,AK.HOM+AK.BRLK,us6000c9lb,2020-10-19T21:06:20.397Z,5.7,751,"104 km SSE of Sand Point, Alaska",,,-90,,,50.0,False,False,True,False,False,300-1000,5.5-5.9
+12,7B.SHA8+7B.ZOR9,usp000h1u2,2009-09-24T11:22:09.570Z,4.5,5251,"95 km SSW of Sungai Penuh, Indonesia",,,,,,100.0,False,False,False,False,False,>3000,4.5-4.9
+8,CN.YUK2+CN.YUK3,usb000s2dq,2014-08-13T13:57:48.000Z,4.5,1973,"52 km WSW of Nikolski, Alaska",,,,,,100.0,False,False,False,False,False,1000-3000,4.5-4.9
+13,CH.LKBD2+CH.FIESA,us6000q6zb,2025-04-18T07:24:13.873Z,5.1,14371,"171 km ESE of Kimbe, Papua New Guinea",,,,,,40.0,False,False,False,False,False,>3000,5.0-5.4
+11,7B.SHA8+7B.ZOR9,usp000h1r4,2009-09-21T08:53:05.910Z,6.1,1924,"11 km W of Trashigang, Bhutan",,,-18,,,100.0,False,False,True,False,False,1000-3000,6.0-7.0
+7,7B.SHA8+7B.ZOR9,usp000h3j7,2009-10-29T17:44:32.060Z,6.2,386,"53 km S of Jurm, Afghanistan",,,4,,,100.0,False,False,True,False,False,300-1000,6.0-7.0
+12,IU.PET,us1000bui8,2017-12-15T16:23:31.820Z,4.5,4213,"264 km ENE of Saipan, Northern Mariana Islands",,,1715;3515,,,20.0,False,False,True,False,False,>3000,4.5-4.9
+11,AV.ILSW+TA.O20K,us600045mz,2019-06-25T09:05:40.478Z,6.4,2495,"108 km E of Ust’-Kamchatsk Staryy, Russia",28,16,8;1808,26,,50.0,True,True,True,True,False,1000-3000,6.0-7.0
+15,TA.B05D+UW.MRBL,us10004b2n,2016-01-03T23:05:22.270Z,6.7,11144,"29 km W of Imph?l, India",,,15;1815,,,40.0,False,False,True,False,False,>3000,6.0-7.0
+14,AK.LOGN+AK.CTG,us2000ckj1,2018-01-17T22:56:59.420Z,5.8,10637,"Kermadec Islands, New Zealand",,,1861,,,50.0,False,False,True,False,False,>3000,5.5-5.9
+1,AK.SWD+AK.RC01,ak0231itcv2l,2023-02-02T14:48:25.798Z,5.0,185,"58 km W of Tyonek, Alaska",,,13,,,50.0,False,False,True,False,False,<300,5.0-5.4
+2,AV.ILSW+TA.O20K,ak018fcntv5m,2018-11-30T17:35:37.222Z,5.8,226,"7 km NNW of Anchorage, Alaska",-20,-71;1729,-90;1710,,,50.0,True,True,True,False,False,<300,5.5-5.9
+3,CN.YUK3+AK.BARN,us10008mel,2017-05-01T12:31:55.590Z,6.2,298,"47 km NW of Mosquito Lake, Alaska",490,437,5;1805,,,100.0,True,True,True,False,False,<300,6.0-7.0
+6,UU.NOQ+UU.CTU,nn00888580,2024-12-09T23:08:31.577Z,5.71,611,"2024 Parker Butte, Nevada Earthquake",321,290,15;1851,,,100.0,True,True,True,False,False,300-1000,5.5-5.9
+7,C8.HWKB+C8.GRNB,us1000hfh3,2018-10-22T06:22:48.120Z,6.5,480,"237 km SW of Port McNeill, Canada",-90,-90,-90,,,100.0,True,True,True,False,False,300-1000,6.0-7.0
+8,XZ.LOGN+XZ.BARN,usp000gsr1,2009-01-17T08:03:51.210Z,4.5,2809,"34 km NNW of Tilichiki, Russia",,,,,,50.0,False,False,False,False,False,1000-3000,4.5-4.9
+0,7B.SHA8+7B.ZOR9,usp000hcmb,2010-05-11T07:17:09.340Z,4.5,250,"37 km E of Khorugh, Tajikistan",,,44,,,100.0,False,False,True,False,False,<300,4.5-4.9
+9,DK.GDH,usp000a86c,2001-01-23T04:13:57.430Z,5.3,1995,Reykjanes Ridge,,,316,,,20.0,False,False,True,False,False,1000-3000,5.0-5.4
+12,DK.GDH,usp000a73p,2001-01-03T12:27:58.910Z,4.6,11527,"57 km W of Cartagena, Chile",,,,,,20.0,False,False,False,False,False,>3000,4.5-4.9
+13,AT.YKU2+XZ.SAMH,usp000huj3,2011-02-15T09:21:37.390Z,5.1,13291,southern Mid-Atlantic Ridge,,,,,,50.0,False,False,False,False,False,>3000,5.0-5.4
+10,DK.NUUG+KP.UPNV,usb000sa3x,2014-09-07T07:07:59.750Z,5.5,1645,"110 km WNW of Höfn, Iceland",,,227,,,20.0,False,False,True,False,False,1000-3000,5.5-5.9
+4,DK.NIAQ+DK.SAATT,us7000iqz2,2022-11-19T10:24:27.674Z,4.5,743,"Baffin Island region, Nunavut, Canada",,,,,,20.0,False,False,False,False,False,300-1000,4.5-4.9
+15,TW.YULB+TW.SSLB,us60007gyx,2020-01-27T05:02:01.704Z,6.3,5706,"102 km WNW of Kirakira, Solomon Islands",,,11;1811,,,20.0,False,False,True,False,False,>3000,6.0-7.0
+5,MN.VAE+MN.CLTB,usp000bxt4,2003-05-22T03:14:03.850Z,5.1,949,"30 km NW of Dellys, Algeria",,,164,,,20.0,False,False,True,False,False,300-1000,5.0-5.4
+3,TW.SSLB+TW.YULB,usb000tp6y,2015-02-13T20:06:32.330Z,6.2,137,Taiwan region,,,12,,,20.0,False,False,True,False,False,<300,6.0-7.0
+5,CH.LKBD2+CH.FIESA,us6000pywp,2025-03-14T19:37:15.436Z,5.0,790,"14 km NNE of Lesina, Italy",237,224,56,,,40.0,True,True,True,False,False,300-1000,5.0-5.4
+14,DK.NIAQ+DK.SAATT,us7000j3xh,2023-01-12T16:28:51.520Z,5.5,13599,south of the Fiji Islands,,,,,,20.0,False,False,False,False,False,>3000,5.5-5.9
+4,AK.SWD+AK.BRSE,ak0219qv3rpn,2021-07-31T15:40:55.757Z,4.5,621,"162 km ESE of Chignik, Alaska",,138,126,,,50.0,False,True,True,False,False,300-1000,4.5-4.9
+6,IU.PET,us2000ddm5,2018-03-07T04:40:12.630Z,5.8,925,east of the Kuril Islands,178,164,8;1808,,,20.0,True,True,True,False,False,300-1000,5.5-5.9
+1,TW.SSLB+TW.YULB,us70004ile,2019-07-11T21:21:57.467Z,5.1,196,"62 km SSW of Yonakuni, Japan",,333,6;2331,,,20.0,False,True,True,False,False,<300,5.0-5.4
+2,AK.LOGN+AK.CTG,us10008rky,2017-05-01T14:20:24.380Z,5.6,268,"41 km NW of Mosquito Lake, Alaska",,,-90,,,50.0,False,False,True,False,False,<300,5.5-5.9
+0,CN.WSLR+CN.SHB,uw61114971,2015-12-30T07:39:29.310Z,4.79,173,"12 km SE of North Saanich, Canada",,,37,,,40.0,False,False,True,False,False,<300,4.5-4.9
+11,AK.HOM+AK.BRLK,us70008jr5,2020-03-31T23:52:30.781Z,6.5,2957,"Stanley, Idaho",,,12;1812,,,50.0,False,False,True,False,False,1000-3000,6.0-7.0
+9,AK.SWD+AK.RC01,us20005axl,2016-03-19T01:22:16.200Z,5.0,1811,"90 km S of Atka, Alaska",1075,1075,1075,,,50.0,True,True,True,False,False,1000-3000,5.0-5.4
+8,AK.R32K+AK.S32K,us7000iml4,2022-11-04T21:31:20.740Z,4.8,2274,"Bathurst Island region, Nunavut, Canada",,,448,,,50.0,False,False,True,False,False,1000-3000,4.5-4.9
+7,UU.NOQ+UU.CTU,ci38443183,2019-07-04T17:33:49.000Z,6.4,724,Ridgecrest Earthquake Sequence,121,25,25;1825,23,,100.0,True,True,True,True,False,300-1000,6.0-7.0
+13,IU.PET,usp000bcqf,2002-09-20T13:45:19.600Z,5.2,6493,"94 km SSE of Manokwari, Indonesia",,,-90,,,20.0,False,False,True,False,False,>3000,5.0-5.4
+12,AT.SKAG+AK.BESE,us60006lt6,2019-12-03T09:30:31.802Z,4.7,8172,"72 km ESE of Inarajan Village, Guam",,,,,,50.0,False,False,False,False,False,>3000,4.5-4.9
+10,TA.O20A+TA.S22A,usp000gwmq,2009-04-27T16:46:28.570Z,5.8,2705,"2 km WNW of Pochotillo, Mexico",,,0,,,40.0,False,False,True,False,False,1000-3000,5.5-5.9
+5,GE.BBJI,us7000bh8s,2020-09-03T16:02:55.155Z,5.3,651,"83 km SSE of Bengkulu, Indonesia",,,,,,20.0,False,False,False,False,False,300-1000,5.0-5.4
+0,UU.NOQ+UU.CTU,us2000afeu,2017-09-04T06:17:09.000Z,4.5,226,"13 km ESE of Soda Springs, Idaho",,,45,,,100.0,False,False,True,False,False,<300,4.5-4.9
+14,AK.SWD+AK.FIB,usp000jvjx,2012-11-14T05:21:42.470Z,5.7,8940,"1 km W of Kaliling, Philippines",,,,,,50.0,False,False,False,False,False,>3000,5.5-5.9
+1,CN.PLBC+AK.S31K,us6000rt1y,2025-12-07T04:20:37.162Z,5.2,237,"114 km N of Yakutat, Alaska",,,28,,,100.0,False,False,True,False,False,<300,5.0-5.4
+3,AK.LOGN+AK.CTG,us10008mel,2017-05-01T12:31:55.590Z,6.2,261,"47 km NW of Mosquito Lake, Alaska",507,327,7;1807,,,50.0,True,True,True,False,False,<300,6.0-7.0
+4,CN.CBB+CN.NCSB,us7000mx23,2024-07-04T13:18:03.620Z,4.7,315,"246 km WSW of Tofino, Canada",63,23,5,61,61,100.0,True,True,True,True,True,300-1000,4.5-4.9
+15,CN.PLBC+AK.S31K,us6000iika,2022-09-09T23:31:47.409Z,6.2,9965,"Papua, Indonesia",,,18;1818,,,100.0,False,False,True,False,False,>3000,6.0-7.0
+7,AK.SWD+AK.RC01,ak021d1u1nos,2021-10-11T09:10:25.147Z,6.9,594,"112 km E of Chignik, Alaska",132,128,4;1804,,,50.0,True,True,True,False,False,300-1000,6.0-7.0
+6,II.KIV+IU.GNI,us7000j56z,2023-01-18T10:08:14.166Z,5.7,642,"12 km S of Khowy, Iran",125,101,44,118,118,20.0,True,True,True,True,True,300-1000,5.5-5.9
+2,CN.PLBC+AK.S31K,us6000rt9w,2025-12-08T00:56:50.321Z,5.8,207,"89 km N of Yakutat, Alaska",,496,23,,,100.0,False,True,True,False,False,<300,5.5-5.9
+11,DK.NIAQ+DK.SAATT,us6000q3nw,2025-04-03T14:09:29.739Z,6.9,2306,Reykjanes Ridge,36,16,5;1805,36,39,20.0,True,True,True,True,True,1000-3000,6.0-7.0
+9,AK.LOGN+AK.CTG,us60007gae,2020-01-26T07:24:06.947Z,5.3,2597,"238 km WSW of Adak, Alaska",,,,,,50.0,False,False,False,False,False,1000-3000,5.0-5.4
+13,IU.PET,us6000nh8m,2024-08-01T00:09:23.851Z,5.0,11411,south of Panama,,,,,,40.0,False,False,False,False,False,>3000,5.0-5.4
+14,AV.ILNE+AV.ILS,us6000rl2n,2025-11-02T19:06:53.955Z,5.5,8751,"13 km WSW of Mabinay, Philippines",,,,,,50.0,False,False,False,False,False,>3000,5.5-5.9
+12,AK.SWD+AK.RC01,us1000ht4m,2018-11-17T08:56:39.320Z,4.5,8368,"21 km NE of Murindó, Colombia",,,,,,50.0,False,False,False,False,False,>3000,4.5-4.9
+8,CH.VDL+CH.FUORN,us70009ain,2020-05-05T17:20:32.349Z,4.9,1924,"87 km S of Néa Anatolí, Greece",,,454,,,40.0,False,False,True,False,False,1000-3000,4.5-4.9
+15,AK.SWD+AK.RC01,us6000rl31,2025-11-02T20:29:02.008Z,6.2,8752,"30 km SE of Mazār-e Sharīf, Afghanistan",,,608;2408,,,50.0,False,False,True,False,False,>3000,6.0-7.0
+0,Z7.DNGA+Z7.LOKT,usb000snq5,2014-10-18T00:11:20.540Z,4.6,67,"120 km S of Akureyri, Iceland",,,,,,100.0,False,False,False,False,False,<300,4.5-4.9
+5,AK.SWD+AK.BRSE,us7000rrfr,2026-01-22T19:38:50.090Z,5.2,897,"123 km SSE of Sand Point, Alaska",210,200,50,,,50.0,True,True,True,False,False,300-1000,5.0-5.4
+6,XZ.LOGN+XZ.BARN,ak009697xs3z,2009-05-16T18:22:29.910Z,5.9,815,"136 km SE of Old Harbor, Alaska",119,70,9;1809,,,50.0,True,True,True,False,False,300-1000,5.5-5.9
+1,GE.BBJI,us6000nq5j,2024-09-06T19:02:01.444Z,5.0,119,"126 km SSW of Banjar, Indonesia",,,18,,,20.0,False,False,True,False,False,<300,5.0-5.4
+8,II.KIV+IU.GNI,us6000ssiq,2026-04-24T09:26:45.507Z,4.7,1739,"16 km ENE of Kentrí, Greece",,,329,,,20.0,False,False,True,False,False,1000-3000,4.5-4.9
+11,NZ.JCZ+NZ.WKZ,usc000gpwn,2013-05-07T10:10:48.700Z,6.0,2780,south of the Fiji Islands,,,316,,,100.0,False,False,True,False,False,1000-3000,6.0-7.0
+7,TW.YULB+TW.SSLB,usp0009wkm,2000-07-16T03:21:45.530Z,6.4,357,"22 km SSE of Basco, Philippines",182,180,7;1807,,,20.0,True,True,True,False,False,300-1000,6.0-7.0
+4,AT.SKAG+AK.PNL,ak012a7f38y5,2012-08-09T16:43:23.973Z,4.8,687,"41 km NE of Chenega, Alaska",171,160,135,,,50.0,True,True,True,False,False,300-1000,4.5-4.9
+2,AK.LOGN+AK.CTG,us10008ptp,2017-05-01T14:21:13.010Z,5.7,265,"42 km NW of Mosquito Lake, Alaska",,,-90,,,50.0,False,False,True,False,False,<300,5.5-5.9
+9,II.BORG+1K.HEM4,us1000ce69,2018-02-02T06:23:56.090Z,5.3,1511,Reykjanes Ridge,,,,,,40.0,False,False,False,False,False,1000-3000,5.0-5.4
+13,CN.CBB+CN.NCSB,us7000amlk,2020-07-13T06:22:31.699Z,5.0,9296,"253 km N of Fais, Micronesia",,,1607,,,100.0,False,False,True,False,False,>3000,5.0-5.4
+14,C1.LL02+C1.LL07,us20005ydi,2016-05-27T03:46:51.150Z,5.5,17499,"116 km SW of Naze, Japan",,,971,,,40.0,False,False,True,False,False,>3000,5.5-5.9
+12,UU.NOQ+UU.CTU,us6000uehm,2026-11-30T10:36:40.926Z,4.5,6479,"68 km NNW of Yelizovo, Russia",,,,,,100.0,False,False,False,False,False,>3000,4.5-4.9
+3,IU.PET,us6000nnlx,2024-08-30T04:24:22.983Z,6.0,116,"117 km E of Petropavlovsk-Kamchatsky, Russia",315,281,4;1804,,,40.0,True,True,True,False,False,<300,6.0-7.0
+15,AK.RKAV+AK.SAMH,us2000b2sv,2017-10-08T14:04:38.500Z,6.1,9339,"156 km NW of Pangai, Tonga",,,1580,,,50.0,False,False,True,False,False,>3000,6.0-7.0
+4,IC.ENH,usp000gs9d,2009-01-06T17:31:14.790Z,4.5,488,"41 km NNE of Jiangyou, China",,,,,,20.0,False,False,False,False,False,300-1000,4.5-4.9
+6,CH.LKBD2+CH.FIESA,us7000ilkv,2022-10-31T21:42:50.853Z,5.5,970,"12 km WSW of Tortora Marina, Italy",,255,6,,,40.0,False,True,True,False,False,300-1000,5.5-5.9
+5,TW.YULB+TW.SSLB,us20008jpk,2017-02-14T16:26:19.710Z,5.1,388,"157 km SE of Ishigaki, Japan",,,85,,,20.0,False,False,True,False,False,300-1000,5.0-5.4
+0,C1.LL02+C1.LL07,us1000j8st,2019-02-28T18:17:06.550Z,4.8,198,"39 km WSW of Chonchi, Chile",,,19,,,40.0,False,False,True,False,False,<300,4.5-4.9
+2,TW.YULB+TW.SSLB,us6000mxpi,2024-05-10T07:45:18.196Z,5.8,108,"38 km NE of Hualien City, Taiwan",503,34;1908,5;1805,,,20.0,True,True,True,False,False,<300,5.5-5.9
+1,CN.CBB+CN.NCSB,us7000mym7,2024-07-11T16:17:21.077Z,5.2,259,"190 km W of Tofino, Canada",,,,,,100.0,False,False,False,False,False,<300,5.0-5.4
+12,CH.VDL+CH.FUORN,us20009l4e,2017-05-31T20:50:47.280Z,4.6,11170,Mariana Islands region,,,,,,40.0,False,False,False,False,False,>3000,4.5-4.9
+7,AK.HOM+AK.BRLK,usb000rtp6,2014-07-17T11:49:33.930Z,6.0,633,"90 km NNW of Yakutat, Alaska",134,124,0;1800,,,50.0,True,True,True,False,False,300-1000,6.0-7.0
+8,AK.SWD+AK.BRSE,us10008rx9,2017-05-08T15:36:47.390Z,4.9,1989,"106 km SSW of Adak, Alaska",642,642,-90;1710,,,50.0,True,True,True,False,False,1000-3000,4.5-4.9
+9,UU.NOQ+UU.CTU,us7000ngxr,2024-09-28T03:04:19.771Z,5.1,1197,"169 km WSW of Pistol River, Oregon",,,216,,,100.0,False,False,True,False,False,1000-3000,5.0-5.4
+14,TA.B05D+UW.MRBL,us10002kld,2015-06-20T23:39:09.510Z,5.9,9674,south of the Fiji Islands,,,,,,40.0,False,False,False,False,False,>3000,5.5-5.9
+13,AK.SWD+AK.BRSE,us1000e94w,2018-05-21T00:18:36.130Z,5.1,9334,"23 km SSW of Mezzouna, Tunisia",,,,,,50.0,False,False,False,False,False,>3000,5.0-5.4
+15,AK.SWD+AK.RC01,us7000qwch,2025-09-15T16:34:35.213Z,6.0,3095,"144 km ESE of Petropavlovsk-Kamchatsky, Russia",,,26;1826,,,50.0,False,False,True,False,False,>3000,6.0-7.0
+11,TA.O20A+TA.S22A,us2000atjv,2017-09-23T12:53:01.480Z,6.1,2906,"7 km NNE of Ixtepec, Mexico",8,8,8;1808,8,,40.0,True,True,True,True,False,1000-3000,6.0-7.0
+0,AK.HOM+AK.BRLK,ak018fe476ty,2018-12-01T05:31:54.143Z,4.6,212,"1 km N of Point MacKenzie, Alaska",,,52,,,50.0,False,False,True,False,False,<300,4.5-4.9
+2,21.UT56+21.UT60,us7000pyq7,2025-05-11T21:11:22.060Z,5.5,232,"126 km W of Rikaze, China",,,4,,,200.0,False,False,True,False,False,<300,5.5-5.9
+3,XZ.KHIT+XZ.GRIN,usp000jvfa,2012-11-12T20:42:14.620Z,6.3,296,"266 km SW of Yakutat, Alaska",305,74;1874,4;1804,,,50.0,True,True,True,False,False,<300,6.0-7.0
+1,XZ.KHIT+XZ.GRIN,usp000gvf4,2009-03-27T02:58:38.980Z,5.0,270,"56 km WNW of Haines Junction, Canada",,,64,,,50.0,False,False,True,False,False,<300,5.0-5.4
+4,AK.KTH+AK.CAST,us2000cndx,2018-01-23T21:27:12.500Z,4.5,889,"290 km SE of Chiniak, Alaska",,,,,,50.0,False,False,False,False,False,300-1000,4.5-4.9
+6,AK.SWD+AK.FIB,ak0123800l9g,2012-03-10T14:10:39.723Z,5.5,744,"160 km SE of Perryville, Alaska",178,154,55,,,50.0,True,True,True,False,False,300-1000,5.5-5.9
+5,II.KIV+IU.GNI,us6000jmat,2023-02-07T18:09:59.860Z,5.3,842,Central Turkey,149,137,135,,,20.0,True,True,True,False,False,300-1000,5.0-5.4
+9,XZ.LOGN+XZ.BARN,usp000fbav,2007-05-05T20:55:00.840Z,5.0,2466,"94 km WSW of Adak, Alaska",,,,,,50.0,False,False,False,False,False,1000-3000,5.0-5.4
+12,CN.YUK2+CN.YUK3,usb000s4gh,2014-08-20T01:11:40.820Z,4.8,9936,"240 km ESE of Nabire, Indonesia",,,,,,100.0,False,False,False,False,False,>3000,4.5-4.9
+8,AK.R32K+AK.S32K,us6000b389,2020-07-24T07:17:31.695Z,4.5,1536,"80 km S of Perryville, Alaska",,,,,,50.0,False,False,False,False,False,1000-3000,4.5-4.9
+11,TA.B05D+UW.MRBL,ak01649w95tp,2016-04-02T05:50:00.932Z,6.2,2570,"42 km E of Port Heiden, Alaska",12,12,12;1812,11,,40.0,True,True,True,True,False,1000-3000,6.0-7.0
+10,AK.R32K+AK.S32K,us6000bb4r,2020-08-08T14:42:54.082Z,5.5,1667,"79 km SSW of Sand Point, Alaska",,,257,,,50.0,False,False,True,False,False,1000-3000,5.5-5.9
+7,XZ.LOGN+XZ.BARN,ak0086prvtd2,2008-05-25T19:18:24.384Z,6.0,909,"122 km SSE of Akhiok, Alaska",88,71,10;1810,76,76,50.0,True,True,True,True,True,300-1000,6.0-7.0
+13,AT.SKAG+AK.BESE,usp000gf6w,2008-08-21T22:51:42.170Z,5.2,7485,south of Panama,,,,,,50.0,False,False,False,False,False,>3000,5.0-5.4
+4,CH.LKBD2+CH.FIESA,us7000tu46,2026-10-29T21:00:15.602Z,4.7,839,"2 km NE of Radwanice, Poland",,,,,,40.0,False,False,False,False,False,300-1000,4.5-4.9
+5,AK.HOM+AK.BRLK,us7000ghrq,2022-02-03T23:53:31.646Z,5.4,848,"99 km SSE of King Cove, Alaska",,,151,,,50.0,False,False,True,False,False,300-1000,5.0-5.4
+6,AV.ILNE+AV.ILS,aka2026ukynnb,2026-10-15T11:07:01.800Z,5.6,463,"43 km NNW of Lake Minchumina, Alaska",,,,,,50.0,False,False,False,False,False,300-1000,5.5-5.9
+15,C1.LL02+C1.LL07,us7000lali,2023-11-13T07:43:34.115Z,6.1,13243,"126 km WNW of Rabaul, Papua New Guinea",,,,,,40.0,False,False,False,False,False,>3000,6.0-7.0
+3,AK.HOM+AK.BRLK,ak0159nc9dk8,2015-07-29T02:35:59.449Z,6.4,90,"52 km ENE of Pedro Bay, Alaska",,,11,,,50.0,False,False,True,False,False,<300,6.0-7.0
+7,AV.ILSW+TA.O20K,us10008mel,2017-05-01T12:31:55.590Z,6.2,914,"47 km NW of Mosquito Lake, Alaska",78,63,11;1811,65,65,50.0,True,True,True,True,True,300-1000,6.0-7.0
+0,II.KIV+IU.GNI,usb000g5d0,2013-04-11T22:31:33.070Z,4.6,150,"45 km N of Stantsiya Novyy Afon, Georgia",,,99,,,20.0,False,False,True,False,False,<300,4.5-4.9
+8,AK.RKAV+AK.SAMH,us2000h5tp,2018-08-31T00:21:43.250Z,4.7,1895,"46 km W of Nikolski, Alaska",,,353,,,50.0,False,False,True,False,False,1000-3000,4.5-4.9
+9,AK.DCPH+AK.BESE,usb000jegu,2013-08-31T19:01:38.230Z,5.2,2450,"104 km SW of Atka, Alaska",,,,,,50.0,False,False,False,False,False,1000-3000,5.0-5.4
+10,TA.B05D+UW.MRBL,usb000s1qs,2014-08-10T18:46:17.970Z,5.5,2460,"65 km WSW of San Carlos, Mexico",,,289,,,40.0,False,False,True,False,False,1000-3000,5.5-5.9
+12,AK.SWD+AK.BRSE,us6000lgw8,2023-10-20T13:07:02.201Z,4.6,9401,"48 km NNW of Tobelo, Indonesia",,,,,,50.0,False,False,False,False,False,>3000,4.5-4.9
+11,AK.SWD+AK.BRSE,usb000px6r,2014-04-24T03:10:10.150Z,6.5,1798,"107 km WSW of Vernon, Canada",19,14,11;1811,18,,50.0,True,True,True,True,False,1000-3000,6.0-7.0
+14,CN.PLBC+AK.S31K,us7000laff,2023-11-12T04:51:41.931Z,5.9,9376,"110 km WNW of Rabaul, Papua New Guinea",,,1603,,,100.0,False,False,True,False,False,>3000,5.5-5.9
+4,IU.PET,usp000c6fe,2003-09-01T18:15:47.770Z,4.6,409,"101 km S of Severo-Kuril’sk, Russia",,,,,,20.0,False,False,False,False,False,300-1000,4.5-4.9
+13,TW.YULB+TW.SSLB,us7000fsxw,2021-11-10T11:02:11.479Z,5.1,12814,Azores Islands region,,,,,,20.0,False,False,False,False,False,>3000,5.0-5.4
+0,CH.LKBD2+CH.FIESA,us6000gdds,2021-12-18T10:34:47.765Z,4.5,170,"1 km WNW of Dalmine, Italy",,,,,,40.0,False,False,False,False,False,<300,4.5-4.9
+15,TA.O20A+TA.S22A,usp000jmz8,2012-06-19T15:56:32.530Z,6.0,5945,"119 km WNW of Attu Station, Alaska",,,37;1837,,,40.0,False,False,True,False,False,>3000,6.0-7.0
+9,GE.BBJI,us700035gd,2019-04-13T16:20:16.399Z,5.0,2204,"187 km NNW of Sabang, Indonesia",,,-90,,,20.0,False,False,True,False,False,1000-3000,5.0-5.4
+8,DK.NIAQ+DK.SAATT,us7000q0qy,2025-05-22T06:40:39.140Z,4.6,2024,"50 km WSW of Longyearbyen, Svalbard and Jan Mayen",,,,,,20.0,False,False,False,False,False,1000-3000,4.5-4.9
+5,NZ.JCZ+NZ.WKZ,usp000en4r,2006-07-08T11:27:18.000Z,5.3,865,"34 km N of Napier, New Zealand",208,208,208,,,100.0,True,True,True,False,False,300-1000,5.0-5.4
+14,TW.YULB+TW.SSLB,usp000jch0,2011-12-23T00:58:38.310Z,5.8,9105,"14 km ENE of Christchurch, New Zealand",,,968,,,20.0,False,False,True,False,False,>3000,5.5-5.9
+6,AT.SKAG+AK.BESE,usp000fw0t,2008-01-05T10:39:14.290Z,5.7,956,"246 km WNW of Port McNeill, Canada",1325,1314,45;1845,1357,1357,50.0,True,True,True,True,True,300-1000,5.5-5.9
+7,CN.CBB+CN.NCSB,us70008jr5,2020-03-31T23:52:30.781Z,6.5,989,"Stanley, Idaho",34,19,16;1816,23,,100.0,True,True,True,True,False,300-1000,6.0-7.0
+13,IC.ENH,us10008u05,2017-05-21T08:12:07.800Z,5.0,7537,Mid-Indian Ridge,,,,,,20.0,False,False,False,False,False,>3000,5.0-5.4
+15,CH.LKBD2+CH.FIESA,us60005kta,2019-09-19T07:06:33.291Z,6.1,11583,"81 km NNE of Lasem, Indonesia",,,676,,,40.0,False,False,True,False,False,>3000,6.0-7.0
+12,CN.CBB+CN.NCSB,us6000dwyx,2021-03-27T08:46:41.196Z,4.9,12810,"21 km SSE of Parapat, Indonesia",,,,,,100.0,False,False,False,False,False,>3000,4.5-4.9
+14,AT.SKAG+AK.PNL,usc000luwe,2013-12-31T20:01:06.530Z,5.7,8966,"78 km NNW of Davila, Philippines",,,,,,50.0,False,False,False,False,False,>3000,5.5-5.9
+3,IU.PET,us6000qu2r,2025-07-22T01:59:28.404Z,6.0,151,"154 km ESE of Petropavlovsk-Kamchatsky, Russia",283,278,-25;1775,,,40.0,True,True,True,False,False,<300,6.0-7.0
+11,CN.WSLR+CN.SHB,usp000j51f,2011-07-16T19:59:12.890Z,6.1,2616,"72 km ESE of King Cove, Alaska",160,17,16;1816,,,40.0,True,True,True,False,False,1000-3000,6.0-7.0
+0,CN.CBB+CN.NCSB,us7000myms,2024-07-11T17:34:26.968Z,4.7,279,"208 km WSW of Tofino, Canada",,,,,,100.0,False,False,False,False,False,<300,4.5-4.9
+1,CN.CBB+CN.NCSB,us1000hfn8,2018-10-22T16:27:00.900Z,5.2,283,"217 km SW of Port McNeill, Canada",,,12,,,100.0,False,False,True,False,False,<300,5.0-5.4
+2,AT.SKAG+AK.PNL,us10008rky,2017-05-01T14:20:24.380Z,5.6,81,"41 km NW of Mosquito Lake, Alaska",,,-90,,,50.0,False,False,True,False,False,<300,5.5-5.9
+5,GE.BBJI,us1000j8dg,2019-02-27T23:27:04.240Z,5.4,959,"83 km NNE of Sungai Penuh, Indonesia",162,148,4;1804,,,20.0,True,True,True,False,False,300-1000,5.0-5.4
+10,AK.SWD+AK.RC01,usp000bnmd,2003-01-16T02:25:05.070Z,5.7,2211,off the coast of Oregon,,,,,,50.0,False,False,False,False,False,1000-3000,5.5-5.9
+8,IU.PET,usp000jm1n,2012-05-28T14:39:08.790Z,4.7,1931,"255 km ESE of Kamaishi, Japan",,,318,,,20.0,False,False,True,False,False,1000-3000,4.5-4.9
+4,AK.DCPH+AK.BESE,usp000jup4,2012-10-28T21:38:20.920Z,4.7,802,"231 km SW of Prince Rupert, Canada",,,,,,50.0,False,False,False,False,False,300-1000,4.5-4.9
+11,NZ.JCZ+NZ.WKZ,usc000stig,2014-11-02T17:17:04.410Z,6.0,2132,Balleny Islands region,,,11,,,100.0,False,False,True,False,False,1000-3000,6.0-7.0
+7,AT.SKAG+AK.BESE,ak0216xu2rod,2021-05-31T06:59:55.581Z,6.1,771,"73 km N of Chickaloon, Alaska",145,127,7;1807,,,50.0,True,True,True,False,False,300-1000,6.0-7.0
+9,CN.YUK3+AK.BARN,us7000kve6,2023-09-12T23:17:37.363Z,5.0,2435,"44 km SSE of Adak, Alaska",,,480,,,100.0,False,False,True,False,False,1000-3000,5.0-5.4
+10,AT.SKAG+AK.BESE,nn00570744,2016-12-28T09:13:47.243Z,5.5,2617,"28 km SW of Hawthorne, Nevada",,,,,,50.0,False,False,False,False,False,1000-3000,5.5-5.9
+13,DK.NUUG+KP.UPNV,usb000t08j,2014-11-26T13:08:36.850Z,5.2,10231,Carlsberg Ridge,,,,,,20.0,False,False,False,False,False,>3000,5.0-5.4
+14,TA.B05D+UW.MRBL,usc000p20r,2014-04-02T23:22:47.720Z,5.5,7271,"12 km NE of ?funato, Japan",,,1253,,,40.0,False,False,True,False,False,>3000,5.5-5.9
+1,AV.ILSW+TA.O20K,ak0175dscmy7,2017-04-27T17:59:08.314Z,5.0,286,"39 km W of Karluk, Alaska",,,,,,50.0,False,False,False,False,False,<300,5.0-5.4
+15,TA.O20A+TA.S22A,us10006jbi,2016-09-01T16:37:57.300Z,7.0,11352,"175 km NE of Gisborne, New Zealand",,,-12;1788,,,40.0,False,False,True,False,False,>3000,6.0-7.0
+3,CN.YUK3+AK.BARN,usb000rtp6,2014-07-17T11:49:33.930Z,6.0,164,"90 km NNW of Yakutat, Alaska",474,472,5;1805,,,100.0,True,True,True,False,False,<300,6.0-7.0
+0,AV.ILNE+AV.ILS,ak02462bum3w,2024-05-11T01:53:05.660Z,4.8,28,"57 km W of Anchor Point, Alaska",,,13,,,50.0,False,False,True,False,False,<300,4.5-4.9
+12,DK.NUUG+KP.UPNV,usc000mcg2,2014-01-28T22:45:50.630Z,4.7,11995,"168 km NNE of Palu, Indonesia",,,,,,20.0,False,False,False,False,False,>3000,4.5-4.9
+10,II.BORG+1K.HEM4,us2000bvcw,2017-11-28T13:15:45.400Z,5.5,1307,Norwegian Sea,,,220,,,40.0,False,False,True,False,False,1000-3000,5.5-5.9
+7,TW.SSLB+TW.YULB,usp0009wkm,2000-07-16T03:21:45.530Z,6.4,409,"22 km SSE of Basco, Philippines",182,174,0;1800,,,20.0,True,True,True,False,False,300-1000,6.0-7.0
+5,AK.SWD+AK.BRSE,us6000rvd3,2025-12-16T23:35:25.281Z,5.0,417,"258 km ESE of Chiniak, Alaska",,,89,,,50.0,False,False,True,False,False,300-1000,5.0-5.4
+11,CH.LKBD2+CH.FIESA,us10004gy9,2016-01-25T04:22:02.730Z,6.3,1522,"49 km NNE of Al Hoceïma, Morocco",44,43,17;1817,45,,40.0,True,True,True,True,False,1000-3000,6.0-7.0
+6,GE.BBJI,us70005u76,2019-10-14T22:23:54.247Z,5.9,787,"140 km WSW of Bengkulu, Indonesia",159,143,-90;1710,,,20.0,True,True,True,False,False,300-1000,5.5-5.9
+9,DK.GDH,usp000a3jp,2000-11-13T21:24:09.810Z,5.1,2047,Arctic Ocean,,,,,,20.0,False,False,False,False,False,1000-3000,5.0-5.4
+12,AK.R32K+AK.S32K,us6000iri2,2022-09-30T09:20:17.957Z,4.6,16106,South Sandwich Islands region,,,,,,50.0,False,False,False,False,False,>3000,4.5-4.9
+15,TA.B05D+UW.MRBL,usb000qy82,2014-05-21T16:21:54.350Z,6.0,12041,"276 km SE of Kon?rka, India",,,2849,,,40.0,False,False,True,False,False,>3000,6.0-7.0
+13,CN.CBB+CN.NCSB,us6000u3j1,2026-10-20T00:38:27.904Z,5.0,9769,"193 km NW of Port-Olry, Vanuatu",,,,,,100.0,False,False,False,False,False,>3000,5.0-5.4
+4,TA.O20A+TA.S22A,usc000pi6d,2014-04-13T00:04:39.000Z,4.8,706,"15 km NNW of Challis, Idaho",,,,,,40.0,False,False,False,False,False,300-1000,4.5-4.9
+14,AV.ILNE+AV.ILS,us7000nzln,2024-12-17T18:17:23.998Z,5.5,9324,"18 km W of Port-Vila, Vanuatu",,,,,,50.0,False,False,False,False,False,>3000,5.5-5.9
+0,21.UT56+21.UT60,us6000pkq5,2025-01-07T01:18:30.934Z,4.6,191,"89 km NE of Lobuche, Nepal",527,-52,-90,,,200.0,True,True,True,False,False,<300,4.5-4.9
+3,AK.SWD+AK.BRSE,ak2025xjbvhj,2025-11-27T17:11:29.059Z,6.0,177,"12 km WNW of Susitna, Alaska",,451,5,,,50.0,False,True,True,False,False,<300,6.0-7.0
+4,CN.PLBC+AK.S31K,ak02422ry0ln,2024-02-14T21:43:36.838Z,4.7,856,"57 km N of Petersville, Alaska",,,,,,100.0,False,False,False,False,False,300-1000,4.5-4.9
+5,CN.PLBC+AK.S31K,us6000rvd3,2025-12-16T23:35:25.281Z,5.0,802,"258 km ESE of Chiniak, Alaska",,,,,,100.0,False,False,False,False,False,300-1000,5.0-5.4
+9,C8.HWKB+C8.GRNB,ak0176w3wvpo,2017-05-30T02:18:45.889Z,5.2,1572,"32 km WNW of Nikiski, Alaska",,,,,,100.0,False,False,False,False,False,1000-3000,5.0-5.4
+6,TA.O20A+TA.S22A,nn00570744,2016-12-28T09:13:47.243Z,5.5,937,"28 km SW of Hawthorne, Nevada",216,216,216,,,40.0,True,True,True,False,False,300-1000,5.5-5.9
+14,II.BORG+1K.HEM4,us1000hs5v,2018-11-15T16:49:41.630Z,5.5,13522,South Sandwich Islands region,,,,,,40.0,False,False,False,False,False,>3000,5.5-5.9
+13,DK.GDH,usp000aa6c,2001-02-23T10:15:17.490Z,5.2,6198,northern Mid-Atlantic Ridge,,,,,,20.0,False,False,False,False,False,>3000,5.0-5.4
+10,CH.LKBD2+CH.FIESA,us6000ii2v,2022-09-08T07:36:23.175Z,5.5,1391,"45 km SW of Lixoúri, Greece",287,273,174;1985,,,40.0,True,True,True,False,False,1000-3000,5.5-5.9
+11,AK.R32K+AK.S32K,us7000clnv,2020-12-01T16:22:39.923Z,6.4,2184,"46 km ESE of Nikolski, Alaska",,,236,,,50.0,False,False,True,False,False,1000-3000,6.0-7.0
+4,IU.PET,usp000frzz,2007-11-05T00:23:30.580Z,4.5,817,Kuril Islands,,,,,,20.0,False,False,False,False,False,300-1000,4.5-4.9
+8,7B.SHA8+7B.ZOR9,usp000h1r5,2009-09-21T09:16:54.340Z,4.5,1929,"6 km WSW of Trashigang, Bhutan",,,-90,,,100.0,False,False,True,False,False,1000-3000,4.5-4.9
+0,CN.CBB+CN.NCSB,us6000i90r,2022-08-08T07:38:56.410Z,4.6,265,"201 km W of Tofino, Canada",,,57,,,100.0,False,False,True,False,False,<300,4.5-4.9
+12,AK.RKAV+AK.SAMH,us2000bii1,2017-11-04T17:49:09.720Z,4.6,9648,"60 km E of Kainantu, Papua New Guinea",,,,,,50.0,False,False,False,False,False,>3000,4.5-4.9
+15,DK.NUUG+KP.UPNV,usc000pgsi,2014-04-11T20:29:12.970Z,6.6,7016,"15 km N of Belén, Nicaragua",115,13,13;1816,,,20.0,True,True,True,False,False,>3000,6.0-7.0
+5,II.BORG+1K.HEM4,us1000jd8e,2019-03-10T16:23:49.780Z,5.1,891,Reykjanes Ridge,,,,,,40.0,False,False,False,False,False,300-1000,5.0-5.4
+6,TW.SSLB+TW.YULB,us70003h71,2019-05-06T02:48:42.702Z,5.5,562,"21 km NNE of Pagudpud, Philippines",123,111,10;1810,114,114,20.0,True,True,True,True,True,300-1000,5.5-5.9
+9,II.BORG+1K.HEM4,us2000i5tm,2018-11-02T11:06:02.100Z,5.4,1037,Reykjanes Ridge,190,190,134,,,40.0,True,True,True,False,False,1000-3000,5.0-5.4
+7,XZ.KHIT+XZ.GRIN,ak0086prvtd2,2008-05-25T19:18:24.384Z,6.0,784,"122 km SSE of Akhiok, Alaska",69;2065,68;2065,18;1818,67,67,50.0,True,True,True,True,True,300-1000,6.0-7.0
+11,DK.GDH,usp0009urh,2000-06-17T15:40:41.730Z,6.5,1549,"25 km E of Selfoss, Iceland",6,6,4;1804,,,20.0,True,True,True,False,False,1000-3000,6.0-7.0
+14,NZ.JCZ+NZ.WKZ,usp000gwfd,2009-04-21T21:09:59.400Z,5.7,3710,"26 km ESE of Lata, Solomon Islands",,,606,,,100.0,False,False,True,False,False,>3000,5.5-5.9
+10,AT.SKAG+AK.PNL,us7000k782,2023-06-08T20:31:45.814Z,5.7,2971,"Rat Islands, Aleutian Islands, Alaska",,,299,,,50.0,False,False,True,False,False,1000-3000,5.5-5.9
+1,7B.SHA8+7B.ZOR9,usp000h9da,2010-03-14T19:09:05.600Z,5.2,250,"70 km SSE of Gilgit, Pakistan",,,10,,,100.0,False,False,True,False,False,<300,5.0-5.4
+12,XZ.KHIT+XZ.GRIN,usp000fk4t,2007-08-18T18:00:40.450Z,4.7,12522,Carlsberg Ridge,,,,,,50.0,False,False,False,False,False,>3000,4.5-4.9
+13,TA.O20A+TA.S22A,usp000gzqh,2009-07-27T15:54:52.360Z,5.0,10720,"24 km SE of Auki, Solomon Islands",,,,,,40.0,False,False,False,False,False,>3000,5.0-5.4
+15,AT.YKU2+XZ.SAMH,usp000j6nx,2011-08-19T05:36:33.040Z,6.2,5864,"61 km ENE of Namie, Japan",,,90;1975,,,50.0,False,False,True,False,False,>3000,6.0-7.0
+8,MN.VAE+MN.CLTB,usp000ahn1,2001-06-28T15:21:40.800Z,4.6,1915,"17 km SSE of Kenitra, Morocco",,,,,,20.0,False,False,False,False,False,1000-3000,4.5-4.9

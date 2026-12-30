@@ -1,0 +1,137 @@
+method,bin,n,found,split
+S1 stack rate,"(10, 20]",140,0.379,rate cm/yr
+S1 stack rate,"(2, 5]",215,0.047,rate cm/yr
+S1 stack rate,"(20, 40]",144,0.438,rate cm/yr
+S1 stack rate,"(40, 80]",153,0.359,rate cm/yr
+S1 stack rate,"(5, 10]",159,0.226,rate cm/yr
+S1 stack rate,"(80, 151]",141,0.333,rate cm/yr
+S1z stack,"(10, 20]",140,0.4,rate cm/yr
+S1z stack,"(2, 5]",215,0.144,rate cm/yr
+S1z stack,"(20, 40]",144,0.333,rate cm/yr
+S1z stack,"(40, 80]",153,0.19,rate cm/yr
+S1z stack,"(5, 10]",159,0.283,rate cm/yr
+S1z stack,"(80, 151]",141,0.142,rate cm/yr
+S2 wrapped rate,"(10, 20]",140,0.429,rate cm/yr
+S2 wrapped rate,"(2, 5]",215,0.195,rate cm/yr
+S2 wrapped rate,"(20, 40]",144,0.458,rate cm/yr
+S2 wrapped rate,"(40, 80]",153,0.392,rate cm/yr
+S2 wrapped rate,"(5, 10]",159,0.358,rate cm/yr
+S2 wrapped rate,"(80, 151]",141,0.411,rate cm/yr
+S3 phase gradient,"(10, 20]",140,0.279,rate cm/yr
+S3 phase gradient,"(2, 5]",215,0.014,rate cm/yr
+S3 phase gradient,"(20, 40]",144,0.257,rate cm/yr
+S3 phase gradient,"(40, 80]",153,0.261,rate cm/yr
+S3 phase gradient,"(5, 10]",159,0.082,rate cm/yr
+S3 phase gradient,"(80, 151]",141,0.234,rate cm/yr
+"S4 frozen rule, loosened","(10, 20]",140,0.364,rate cm/yr
+"S4 frozen rule, loosened","(2, 5]",215,0.228,rate cm/yr
+"S4 frozen rule, loosened","(20, 40]",144,0.306,rate cm/yr
+"S4 frozen rule, loosened","(40, 80]",153,0.379,rate cm/yr
+"S4 frozen rule, loosened","(5, 10]",159,0.358,rate cm/yr
+"S4 frozen rule, loosened","(80, 151]",141,0.355,rate cm/yr
+terrain alone,"(10, 20]",140,0.007,rate cm/yr
+terrain alone,"(2, 5]",215,0.009,rate cm/yr
+terrain alone,"(20, 40]",144,0.007,rate cm/yr
+terrain alone,"(40, 80]",153,0.02,rate cm/yr
+terrain alone,"(5, 10]",159,0.006,rate cm/yr
+terrain alone,"(80, 151]",141,0.007,rate cm/yr
+trees,"(10, 20]",140,0.55,rate cm/yr
+trees,"(2, 5]",215,0.163,rate cm/yr
+trees,"(20, 40]",144,0.639,rate cm/yr
+trees,"(40, 80]",153,0.595,rate cm/yr
+trees,"(5, 10]",159,0.358,rate cm/yr
+trees,"(80, 151]",141,0.589,rate cm/yr
+"trees, no terrain","(10, 20]",140,0.529,rate cm/yr
+"trees, no terrain","(2, 5]",215,0.172,rate cm/yr
+"trees, no terrain","(20, 40]",144,0.618,rate cm/yr
+"trees, no terrain","(40, 80]",153,0.608,rate cm/yr
+"trees, no terrain","(5, 10]",159,0.346,rate cm/yr
+"trees, no terrain","(80, 151]",141,0.652,rate cm/yr
+S1 stack rate,"(0.0, 0.1]",212,0.099,area km2
+S1 stack rate,"(0.1, 0.3]",240,0.196,area km2
+S1 stack rate,"(0.3, 1.0]",273,0.322,area km2
+S1 stack rate,"(1.0, 9.0]",227,0.476,area km2
+S1z stack,"(0.0, 0.1]",212,0.066,area km2
+S1z stack,"(0.1, 0.3]",240,0.146,area km2
+S1z stack,"(0.3, 1.0]",273,0.293,area km2
+S1z stack,"(1.0, 9.0]",227,0.441,area km2
+S2 wrapped rate,"(0.0, 0.1]",212,0.099,area km2
+S2 wrapped rate,"(0.1, 0.3]",240,0.288,area km2
+S2 wrapped rate,"(0.3, 1.0]",273,0.432,area km2
+S2 wrapped rate,"(1.0, 9.0]",227,0.595,area km2
+S3 phase gradient,"(0.0, 0.1]",212,0.033,area km2
+S3 phase gradient,"(0.1, 0.3]",240,0.1,area km2
+S3 phase gradient,"(0.3, 1.0]",273,0.209,area km2
+S3 phase gradient,"(1.0, 9.0]",227,0.339,area km2
+"S4 frozen rule, loosened","(0.0, 0.1]",212,0.146,area km2
+"S4 frozen rule, loosened","(0.1, 0.3]",240,0.229,area km2
+"S4 frozen rule, loosened","(0.3, 1.0]",273,0.388,area km2
+"S4 frozen rule, loosened","(1.0, 9.0]",227,0.515,area km2
+terrain alone,"(0.0, 0.1]",212,0.0,area km2
+terrain alone,"(0.1, 0.3]",240,0.008,area km2
+terrain alone,"(0.3, 1.0]",273,0.015,area km2
+terrain alone,"(1.0, 9.0]",227,0.013,area km2
+trees,"(0.0, 0.1]",212,0.175,area km2
+trees,"(0.1, 0.3]",240,0.421,area km2
+trees,"(0.3, 1.0]",273,0.546,area km2
+trees,"(1.0, 9.0]",227,0.652,area km2
+"trees, no terrain","(0.0, 0.1]",212,0.193,area km2
+"trees, no terrain","(0.1, 0.3]",240,0.421,area km2
+"trees, no terrain","(0.3, 1.0]",273,0.546,area km2
+"trees, no terrain","(1.0, 9.0]",227,0.656,area km2
+S1 stack rate,accel,188,0.41,time behaviour
+S1 stack rate,burst,183,0.027,time behaviour
+S1 stack rate,steady,381,0.37,time behaviour
+S1 stack rate,summer,200,0.205,time behaviour
+S1z stack,accel,188,0.293,time behaviour
+S1z stack,burst,183,0.005,time behaviour
+S1z stack,steady,381,0.354,time behaviour
+S1z stack,summer,200,0.19,time behaviour
+S2 wrapped rate,accel,188,0.484,time behaviour
+S2 wrapped rate,burst,183,0.022,time behaviour
+S2 wrapped rate,steady,381,0.509,time behaviour
+S2 wrapped rate,summer,200,0.27,time behaviour
+S3 phase gradient,accel,188,0.197,time behaviour
+S3 phase gradient,burst,183,0.005,time behaviour
+S3 phase gradient,steady,381,0.27,time behaviour
+S3 phase gradient,summer,200,0.12,time behaviour
+"S4 frozen rule, loosened",accel,188,0.356,time behaviour
+"S4 frozen rule, loosened",burst,183,0.169,time behaviour
+"S4 frozen rule, loosened",steady,381,0.341,time behaviour
+"S4 frozen rule, loosened",summer,200,0.405,time behaviour
+terrain alone,accel,188,0.011,time behaviour
+terrain alone,burst,183,0.005,time behaviour
+terrain alone,steady,381,0.016,time behaviour
+terrain alone,summer,200,0.0,time behaviour
+trees,accel,188,0.548,time behaviour
+trees,burst,183,0.038,time behaviour
+trees,steady,381,0.596,time behaviour
+trees,summer,200,0.49,time behaviour
+"trees, no terrain",accel,188,0.559,time behaviour
+"trees, no terrain",burst,183,0.038,time behaviour
+"trees, no terrain",steady,381,0.606,time behaviour
+"trees, no terrain",summer,200,0.485,time behaviour
+S1 stack rate,"(-0.01, 0.1]",575,0.313,tree cover share
+S1 stack rate,"(0.1, 0.5]",61,0.262,tree cover share
+S1 stack rate,"(0.5, 1.0]",316,0.215,tree cover share
+S1z stack,"(-0.01, 0.1]",575,0.282,tree cover share
+S1z stack,"(0.1, 0.5]",61,0.311,tree cover share
+S1z stack,"(0.5, 1.0]",316,0.152,tree cover share
+S2 wrapped rate,"(-0.01, 0.1]",575,0.403,tree cover share
+S2 wrapped rate,"(0.1, 0.5]",61,0.377,tree cover share
+S2 wrapped rate,"(0.5, 1.0]",316,0.278,tree cover share
+S3 phase gradient,"(-0.01, 0.1]",575,0.207,tree cover share
+S3 phase gradient,"(0.1, 0.5]",61,0.311,tree cover share
+S3 phase gradient,"(0.5, 1.0]",316,0.085,tree cover share
+"S4 frozen rule, loosened","(-0.01, 0.1]",575,0.464,tree cover share
+"S4 frozen rule, loosened","(0.1, 0.5]",61,0.262,tree cover share
+"S4 frozen rule, loosened","(0.5, 1.0]",316,0.082,tree cover share
+terrain alone,"(-0.01, 0.1]",575,0.007,tree cover share
+terrain alone,"(0.1, 0.5]",61,0.0,tree cover share
+terrain alone,"(0.5, 1.0]",316,0.016,tree cover share
+trees,"(-0.01, 0.1]",575,0.522,tree cover share
+trees,"(0.1, 0.5]",61,0.443,tree cover share
+trees,"(0.5, 1.0]",316,0.342,tree cover share
+"trees, no terrain","(-0.01, 0.1]",575,0.513,tree cover share
+"trees, no terrain","(0.1, 0.5]",61,0.475,tree cover share
+"trees, no terrain","(0.5, 1.0]",316,0.367,tree cover share

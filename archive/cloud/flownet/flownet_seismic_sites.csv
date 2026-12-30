@@ -1,0 +1,37 @@
+valley,people,range_factor,order,lat,lon,node,country
+A,all people,0.5,1,28.47,85.4,6535,China
+A,all people,0.5,2,28.29,85.57,7829,Nepal
+A,all people,0.5,3,28.45,85.22,5962,China
+A,all people,1.0,1,28.38,85.47,6432,China
+A,all people,1.0,2,28.54,85.3,8304,China
+A,all people,1.0,3,28.22,85.56,7109,Nepal
+A,all people,2.0,1,28.47,85.4,6535,China
+A,all people,2.0,2,28.77,85.31,7012,China
+A,all people,2.0,3,28.38,85.48,6445,China
+A,near people (60 min),0.5,1,28.32,85.55,6860,China
+A,near people (60 min),0.5,2,28.38,85.33,5397,China
+A,near people (60 min),0.5,3,28.3,85.25,6556,Nepal
+A,near people (60 min),1.0,1,28.37,85.34,5393,China
+A,near people (60 min),1.0,2,28.3,85.45,6085,Nepal
+A,near people (60 min),1.0,3,28.64,85.27,6601,China
+A,near people (60 min),2.0,1,28.32,85.55,6860,China
+A,near people (60 min),2.0,2,28.53,85.3,11690,China
+A,near people (60 min),2.0,3,28.7,85.29,6869,China
+B,all people,0.5,1,28.68,84.89,6426,China
+B,all people,0.5,2,28.48,85.01,5424,Nepal
+B,all people,0.5,3,28.62,84.64,6724,Nepal
+B,all people,1.0,1,28.52,84.84,5076,Nepal
+B,all people,1.0,2,28.71,84.72,6627,China
+B,all people,1.0,3,28.5,85.01,5688,Nepal
+B,all people,2.0,1,28.52,84.84,5076,Nepal
+B,all people,2.0,2,28.66,84.86,6245,China
+B,all people,2.0,3,28.53,84.81,5136,Nepal
+B,near people (60 min),0.5,1,28.47,84.84,5634,Nepal
+B,near people (60 min),0.5,2,28.55,85.02,6946,Nepal
+B,near people (60 min),0.5,3,28.78,84.79,7136,China
+B,near people (60 min),1.0,1,28.63,84.85,6078,China
+B,near people (60 min),1.0,2,28.47,84.95,5092,Nepal
+B,near people (60 min),1.0,3,28.69,84.72,7069,China
+B,near people (60 min),2.0,1,28.46,84.75,7672,Nepal
+B,near people (60 min),2.0,2,28.56,84.89,5851,Nepal
+B,near people (60 min),2.0,3,28.38,84.89,4256,Nepal

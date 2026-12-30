@@ -1,0 +1,25 @@
+new j2_1 exit 0 1012 s start 22:14:26
+new j2_0 exit 0 1033 s start 22:14:26
+new j2_2 exit 0 969 s start 22:31:18
+new j2_3 exit 0 1000 s start 22:31:39
+new j2_4 exit 0 1036 s start 22:47:27
+new j2_5 exit 0 1043 s start 22:48:19
+new j2_6 exit 0 981 s start 23:04:43
+orig j2_0 not run: dropped for lack of time
+orig j2_1 not run: dropped for lack of time
+orig j2_2 not run: dropped for lack of time
+orig j2_3 not run: dropped for lack of time
+orig j2_4 not run: dropped for lack of time
+orig j2_5 not run: dropped for lack of time
+orig j2_6 not run: dropped for lack of time
+orig j2_7 not run: dropped for lack of time
+new hard_creep1 not run: dropped for lack of time
+new hard_creep5 not run: dropped for lack of time
+new hard_jump not run: dropped for lack of time
+new hard_gap not run: dropped for lack of time
+new hard_knock not run: dropped for lack of time
+new hard_snowstart not run: dropped for lack of time
+new air_0.05 not run: dropped for lack of time
+new air_0.2 not run: dropped for lack of time
+new air_0.4 not run: dropped for lack of time
+new j2_7 exit 0 976 s start 23:05:42

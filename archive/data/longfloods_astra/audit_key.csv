@@ -1,0 +1,115 @@
+case,run,case_id,name,ours
+C001,first,U149,"Red Glacier, Iliamna 2019",no
+C002,first,U111,Mount Sulzer / Flat Creek 2015,no
+C003,first,S05,Bomi County 2017,no
+C004,first,L14,Mount St Helens 1980,yes
+C005,first,S08,Bualtar 1986,no
+C006,second,NL2,Vajont 1963,yes
+C007,first,U117,Mount Sulzer / Flat Creek 2013,no
+C008,first,L09,Villa Santa Lucia 2017,yes
+C009,second,NS18,Verney 2003,no
+C010,first,U207,Piz Cengalo 2011,no
+C011,first,S04,Yulong 2004,no
+C012,first,L02,Seti Khola,yes
+C013,first,U186,Wrangell Mountains 2013,no
+C014,second,NS40,Bawakaraeng 2004,no
+C015,second,NS33,Oya 1707,no
+C016,first,L08,Parraguirre 1987,yes
+C017,first,U043,Mount Steele 2015,no
+C018,first,U286,Lamplugh 2022,no
+C019,first,S20,Attabad 2010,no
+C020,first,U147,Joffre Peak 13 May 2019,no
+C021,second,NS06,Little Salmon Lake 2008,no
+C022,first,S18,Dzhuku Pass 2022,no
+C023,second,NS21,Brenva 1920,no
+C024,first,S10,Hunza Nagar 2009,no
+C025,first,L10,Mount Meager 2010,yes
+C026,second,NS12,Mosque Mountain 1990s,no
+C027,second,NS23,Val Pola 1987,no
+C028,first,S14,North Terong 2000,no
+C029,first,S01,Langtang 2015,no
+C030,second,NS01,Zymoetz 2002,no
+C031,second,NS34,Shiratani 1965,no
+C032,second,NS13,Turnoff Creek 1992,no
+C033,second,NS14,North Creek 1986,no
+C034,second,NS07,Hope 1965,no
+C035,second,NS10,Pandemonium Creek 1959,no
+C036,second,NS19,Madison Canyon 1959,no
+C037,second,NS38,Tsaoling 1999,no
+C038,first,U307,Brienz 2023,no
+C039,first,S09,Bualtar 1890,no
+C040,second,NS36,Laoyingyan 2008,no
+C041,first,L15,Cowee Creek 2016,yes
+C042,second,NS26,Mount Fletcher 1992,no
+C043,first,U325,Peters Dome 2023,no
+C044,second,NS03,Howson II 1999,no
+C045,first,U192,Piz Cengalo 2017,no
+C046,second,NL5,Pida Lake 2024,yes
+C047,first,U134,Takhinsha 2016,no
+C048,first,U294,Ellsworth 2022,no
+C049,first,U008,Mount Adams 2008,no
+C050,first,S16,Degilmoni Poyon 2019,no
+C051,second,NS28,Mount Thomson 1996,no
+C052,first,U150,Taku River 2020,no
+C053,first,U237,Thurwieser 2004,no
+C054,first,U188,Sheemahant 2010,no
+C055,second,NS02,Harold Price 2002,no
+C056,first,S19,Usoi 1911,no
+C057,second,NS39,Guinsaugon 2006,no
+C058,first,U075,"Red Glacier, Iliamna 2016",no
+C059,first,U013,West Salt Creek 2014,no
+C060,first,U065,Mount Baker 2016,no
+C061,first,U277,Mount Haast 2013,no
+C062,first,L03,"Upper Kameng, October 2021",yes
+C063,first,S13,Chillinji 1991,no
+C064,first,L13,Chehalis Lake 2007,yes
+C065,first,S11,Siachen 2010,no
+C066,second,NS41,Bairaman north-east headwaters 1985,no
+C067,second,NS16,Tetsa 1988,no
+C068,first,L11,Elliot Creek 2020,yes
+C069,first,U306,Antelao 2014,no
+C070,second,NS31,Ontake 1984,no
+C071,first,S06,Amney Machen 2004,no
+C072,first,S17,Miyar 2009,no
+C073,first,L06,Huascaran 1970,yes
+C074,second,NL1,Steinsholt (Innstihaus) 1967,yes
+C075,second,NS32,Garagara 1891,no
+C076,second,NS11,Rubble Creek 1855-56,no
+C077,first,L05,Shovi (Tbilisa Glacier),yes
+C078,second,NS29,Mount Thomson 2002-04,no
+C079,first,U148,Joffre Peak 16 May 2019,no
+C080,second,NS08,Frank 1903,no
+C081,first,S02,Upper Kameng 2020,no
+C082,first,U034,Nile Valley east 2009,no
+C083,first,U273,Xinmo 2017,no
+C084,first,S03,Azha 2014,no
+C085,second,NS30,Lake Rasac 2023,no
+C086,second,NL3,Salkantay 2020,yes
+C087,second,NS04,Pink Mountain 2002,no
+C088,second,NS09,McAuley Creek 2002,no
+C089,second,NS24,Goldau 1806,no
+C090,first,U324,Gwalpeten 2023,no
+C091,first,U057,"Lateral Glacier, Iliamna 2004",no
+C092,first,U023,Mount Steller 2005,no
+C093,second,NS17,Chisca 1990s,no
+C094,second,NS20,Little Tahoma 1963,no
+C095,first,S15,Shuraki Kapali 2017,no
+C096,first,L12,Ecstall River 2022,yes
+C097,first,S12,Naltar 2021,no
+C098,second,NS27,La Perouse 1994-95,no
+C099,second,NL4,Casita 1998,yes
+C100,first,L01,Chamoli (Ronti),yes
+C101,first,S07,Gayari 2012,no
+C102,second,NS35,Yubama 2008,no
+C103,second,NS22,Brenva 1997,no
+C104,second,NS15,Kshwan Glacier 1992-93,no
+C105,first,U022,Mount Steele July 2007,no
+C106,first,L04,Kolka-Karmadon 2002,yes
+C107,first,U007,Mount Adams 1997,no
+C108,first,U349,Blatten 2025,no
+C109,second,NS05,Mount Munday 1997,no
+C110,first,U352,"Red Glacier, Iliamna 2023",no
+C111,second,NS25,Mount Cook 1991,no
+C112,second,NS37,Tangjiawan 2008,no
+C113,first,U098,Redoubt 2015,no
+C114,first,L16,Hsiaolin 2009,yes

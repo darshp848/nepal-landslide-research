@@ -1,0 +1,32 @@
+2026-12-24 13:00:54 UTC | step 1: split and flow list, before any waveform was opened
+e0970a2ea3471358fd1e6c26bf0060239eaa6e0ce09fadb4d4c01d2ca4d42f33  channels.json
+1f6ebf9cf7e32b8a0a6c9211a7eaf20f56b1d3593526d2a55f7e6d44f63dd63f  flows_registered.csv
+2026-12-24 13:01:15 UTC | step 2: random quiet days (blocks of 1 reference + 3 scored days), drawn before any was opened. Blocks are used in order, wet and dry in turn, until a station has 60 measurable scored days with 33 in the wet season
+9f882f3cb72cf6188e9eb7511ed40e08d0e62c41aa96a7733dabab5119b4f572  quiet_plan.csv
+2026-12-24 13:04:10 UTC | step 2b, tuning part only: the Swiss centre (SED) refused station ILL12 (HTTP 403), so nothing more was asked of it. Illgraben is tuned on its 2019 days already received and on GEOFON's open network 9J, 2013-2014. Nothing in the sealed part changed
+b0166dae46b54420aca3a826d9fc0f772f3d744a4703b4d7db8b286d4b767153  flows_registered_v2.csv
+0986e7c9c7a2e8e8419bb9d7047ec6f09d8897cc07d61ca4e4e7c67fa12ef03f  quiet_plan_illgraben_9J.csv
+2026-12-24 13:40:32 UTC | step 3: rules, settings and scoring frozen; no sealed waveform opened so far
+4fcffaef81d1e8b4ac1a436913f4e845051a9f7e5e2a52615c96c25b4e49e943  rs_net.py
+acc8752a33eeab28a0d1fa69a524196bc1c26aef8df15ffe45848b8061ce8942  rs_data.py
+240c42bc84b9aa955ae4e8df4054789a85de2ed5afb7465b20f4ef308576488c  rs_rules.py
+a1fbd557c7d34e7013497ec0573c164c0fa8280d52f8184318a8b29f89423371  rs_score.py
+87441a0f03a740b57753775a17f7626624eb08a41377d9dce85e154777d2f9cf  rs_get.py
+162422826cc5f5b0f68b8e4cfbd0fd1ce2df79f817c65c5cc12be97909dc6ca3  params.json
+e72e4302838c94946127ede19cc4bc919e05096891f61f4c727c599518e77d2c  pairs.json
+c93052aee8f330b427340ec271b13157bccc5fb41b8fadc9afdd2a7c43e34300  near_quakes_plan.csv
+2026-12-24 17:55:58 UTC | step 4: results, written after the sealed part was opened (not frozen, hashes only for reference). All files frozen above were hashed again and are unchanged
+63a70bbce1f79496ae0c1b3d26df913e5fdb8393833baf3463081ed3d36e555f  analysis_cells.py
+bfa8c31bf269b5eac2783fb0054b1a52ffb2fdad193a2a5688ff0e043907a1a7  false_alarms.csv
+11155ccbe7a2adde7d0e4394c29af2597a1ad002686367756d2ffab74e2b0455  fig1_sealed_flows.png
+381722aa5aa08be76e3ddfb10b9e0c725af871f34b3d81a2ef3c22bc246a0fba  fig2_tradeoff.png
+334c57b3e4268b186a5690f4c8277bde346beec36556a30083fd54b13ccbb45c  fig3_false_alarms.png
+9e44db60c7dc65a7a4d6eba624b694a603cbc9ec6d9f17c9abeb93a199e02aa2  flows.csv
+b8cefb578b84bb413e37709553e928c61bfe1d688353676e3ae80d5ae20b25f6  leads.csv
+3500e906fc8f534c50235984ad3061782a6883b055b4fac398bce4fa028ad197  make_figures.py
+819f2a2d793e9584580ec792c8c92b88e67b796691b832b114842f62a7bc257b  near_quakes.csv
+e7c6a78f16ae6bef26605b7dc241e0ee4f1fcab82e61dbeb60d012a29cc40e3e  quiet_days.csv
+312f7fc031a3d57e97834fcb63b5eca4720f666cfe043345849b5f944d0c98fe  quiet_stations.csv
+9978bf4dd6463e427f7a0034c29903dec39f5dd4e4e8184539065e94cd880af0  riverside.md
+3d11b6d25ccf7b28d254c6fde1a855e7ca0aa5fdf28564dfcea77c73c6474a7e  rs_run.py
+d13c1896103b8a846c2c625b3b5e280bd1d007472840646c16d5b2d1936f94bc  tradeoff_hindsight.csv

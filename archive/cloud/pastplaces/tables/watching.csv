@@ -1,0 +1,4 @@
+region,collapses_per_year,searched_steep_km2,km2_for_one_a_year_unranked,best_model,best_caught,km2_for_one_a_year_best_model,frozen_model_caught,km2_for_one_a_year_frozen_model,slopes_of_quarter_km2_for_one_a_year_unranked,slopes_of_quarter_km2_for_one_a_year_best_model,slopes_of_quarter_km2_for_one_a_year_frozen_model
+STE,6.111,1124,183.9,forest iii,6,337.2,0,,735.8,1349,
+GLBA,1.865,1004,538.6,logistic iii,15,123.9,15,123.9,2155,495.5,495.5
+CHU,2.878,979.7,340.4,logistic ii,22,91.29,0,,1362,365.2,

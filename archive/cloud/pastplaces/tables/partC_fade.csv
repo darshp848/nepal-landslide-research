@@ -1,0 +1,10 @@
+events,days,n,rank_corr,p
+mountains (Italian Alps + large collapses),7,117,0.009326,0.9144
+mountains (Italian Alps + large collapses),30,117,0.2473,0.007399
+mountains (Italian Alps + large collapses),90,117,0.2104,0.0228
+Italian Alps only,7,89,-0.009229,0.933
+Italian Alps only,30,89,0.0919,0.3847
+Italian Alps only,90,89,0.1005,0.3575
+Yosemite,7,280,-0.0806,0.174
+Yosemite,30,280,-0.06507,0.2691
+Yosemite,90,280,0.01628,0.7884

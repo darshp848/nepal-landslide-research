@@ -1,0 +1,14 @@
+net,sta,loc,channel,centre,check,result (checked 2026-12-24T01:00 UTC)
+NK,KKN,,BHZ,IRIS,latency,NameError
+IO,EVN,,HHZ,IRIS,latency,NameError
+NQ,KTNP2,01,HNZ,IRIS,latency,NameError
+NQ,KNSET,01,HNZ,IRIS,latency,NameError
+IN,SHL,,HHZ,IRIS,latency,NameError
+IC,LSA,00,BHZ,IRIS,latency,NameError
+IC,LSA,10,BHZ,IRIS,latency,NameError
+21,UT60,00,HHZ,IRIS,latency,NameError
+K5,WANG,,HHZ,IRIS,latency,NameError
+AM,R3B1E,00,EHZ,RS,latency,NameError
+AM,RE497,00,EHZ,RS,latency,NameError
+AM,RA5AB,00,SHZ,RS,latency,NameError
+AM,R9445,00,EHZ,RS,latency,NameError

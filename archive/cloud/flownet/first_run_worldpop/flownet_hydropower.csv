@@ -1,0 +1,11 @@
+valley,kind,name,lat,lon,height_above_river_m,collapses_reaching_pct,arrival_median_min,useful_min_median_10_posts
+A,dam,,27.92,85.35,1,0.4,40.3,21.9
+A,plant,Upper Trishuli-3B Powerhouse,27.99,85.18,11,2.7,92.8,78.1
+A,weir,,27.94,85.16,2,33.4,239.5,203.1
+A,plant,,27.89,85.13,29,0.4,111.3,104.2
+A,dam,,27.86,84.64,2,41.4,933.1,864.3
+A,plant,Upper Trishuli 3A,28.03,85.19,1,21.6,157.3,131.0
+A,dam,,28.19,85.3,0,3.5,33.2,15.1
+A,dam,,28.44,85.25,0,13.5,97.8,5.2
+B,plant,आंखुखोला जलविद्युत परियोजना,28.01,84.92,2,1.4,105.6,99.7
+B,dam,,27.86,84.64,2,42.3,776.6,625.1

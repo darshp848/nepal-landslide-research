@@ -1,0 +1,39 @@
+storm,source,gauge,name,last_reading_utc,rise_m,rising,interval_min,alarm_a_utc,silent_hours,still_silent_at_end,next_gauge_down,min_from_alarm_to_crest_at_next_gauge
+"Irene, Vermont and New York",iem,GBRN6,SCHOHARIE CREEK AT GILBOA NY,2011-08-28 15:15:00,4.62,True,60.0,2011-08-28 17:39:00,49.0,False,BKBN6,171
+"Irene, Vermont and New York",iem,SFFN6,RAMAPO RIVER AT SUFFERN NY,2011-08-28 09:15:00,1.74,True,60.0,2011-08-28 11:40:00,6.0,False,,
+"Irene, Vermont and New York",iem,WEHV1,"WHITE RIVER AT WEST HARTFORD, VT",2011-08-29 00:00:00,5.08,True,60.0,2011-08-29 02:55:00,27.0,False,,
+Colorado Front Range,iem,BTLC2,"BIG THOMPSON RIVER AT LOVELAND, CO.",2013-09-13 01:00:00,2.5,False,60.0,2013-09-13 03:49:00,70.4,True,,
+Colorado Front Range,iem,FOMC2,"SOUTH PLATTE RIVER AT FORT MORGAN, CO",2013-09-15 03:30:00,4.53,False,60.0,2013-09-15 05:47:00,17.0,False,,
+Colorado Front Range,iem,PABC2,"CACHE LA POUDRE RIV AB BOXELDER CRK NR TIMNATH, CO",2013-09-14 18:00:00,2.34,False,60.0,2013-09-14 20:18:00,29.9,True,,
+Colorado Front Range,iem,SVLC2,ST VRAIN CR BLW BOULDER CR AT HWY 119 NR LONGMONT,2013-09-12 13:00:00,1.09,True,60.0,2013-09-12 15:26:00,82.7,True,,
+"Blanco River, Texas",iem,KYET2,"Blanco Rv nr Kyle, TX",2015-05-24 07:15:00,8.87,True,15.0,2015-05-24 08:00:00,35.5,False,BSMT2,165
+"Blanco River, Texas",iem,LULT2,"Plum Ck nr Luling, TX",2015-05-26 08:45:00,5.11,True,60.0,2015-05-26 11:16:00,14.9,True,,
+"Blanco River, Texas",iem,MTPT2,"Tres Palacios Rv nr Midfield, TX",2015-05-24 19:30:00,1.58,True,60.0,2015-05-24 21:53:00,6.0,False,,
+"Blanco River, Texas",iem,ULRT2,"Leona Rv nr Uvalde, TX",2015-05-24 08:30:00,2.5,True,60.0,2015-05-24 11:16:00,33.0,False,,
+"Blanco River, Texas",iem,WMBT2,"Blanco Rv at Wimberley, TX",2015-05-24 05:45:00,10.42,True,15.0,2015-05-24 06:30:00,41.2,False,KYET2,45
+West Virginia,iem,COGW2,"GAULEY RIVER AT CAMDEN ON GAULEY, WV",2016-06-24 02:00:00,7.4,True,60.0,2016-06-24 04:14:00,45.9,True,CRAW2,-104
+West Virginia,iem,ENTW2,"WEST FORK RIVER AT ENTERPRISE, WV",2016-06-23 20:15:00,2.26,True,60.0,2016-06-23 22:33:00,19.0,False,,
+"Harvey, Texas",iem,BIPT2,"Pine Island Bayou abv BI Pump Plant, Beaumont, TX",2017-08-30 12:30:00,4.21,False,60.0,2017-08-30 15:37:00,10.6,True,,
+"Harvey, Texas",iem,CCGT2,"Cypress Ck at Grant Rd nr Cypress, TX",2017-08-28 19:19:00,7.8,False,60.0,2017-08-28 21:59:00,52.2,True,,
+"Harvey, Texas",iem,GBLT2,"Greens Bayou at Ley Rd, Houston, TX",2017-08-30 01:15:00,4.65,False,60.0,2017-08-30 03:59:00,22.2,True,,
+"Harvey, Texas",iem,LCAT2,"Langham Ck nr Addicks, TX",2017-08-29 09:00:00,3.46,False,60.0,2017-08-29 11:48:00,38.4,True,,
+"Harvey, Texas",iem,LULT2,"Plum Ck nr Luling, TX",2017-08-27 16:00:00,6.19,True,60.0,2017-08-27 18:16:00,79.9,True,,
+"Harvey, Texas",iem,MCVT2,"Cow Bayou nr Mauriceville, TX",2017-08-30 12:45:00,3.7,False,60.0,2017-08-30 15:24:00,10.8,True,,
+"Harvey, Texas",iem,MSTT2,"Whiteoak Bayou at Main St, Houston, TX",2017-08-27 14:45:00,10.39,True,60.0,2017-08-27 17:19:00,9.0,False,,
+"Harvey, Texas",iem,NSBT2,"Neches Rv Saltwater Barrier at Beaumont, TX",2017-08-29 05:15:00,1.52,True,60.0,2017-08-29 07:41:00,39.0,False,,
+"Harvey, Texas",iem,SHLT2,"San Jacinto Rv nr Sheldon, TX",2017-08-30 01:20:00,7.01,False,60.0,2017-08-30 03:40:00,7.0,False,,
+Vermont,madis,ESSV1,"WINOOSKI RIVER NEAR ESSEX JUNCTION, VT",2023-07-12 13:30:00,5.36,False,60.0,2023-07-12 15:52:00,10.3,True,,
+"Helene, southern Appalachians",madis,BBGS1,"BROAD RIVER NEAR BLACKSBURG, SC",2024-09-26 23:30:00,2.18,True,15.0,2024-09-27 00:22:00,13.0,False,CHFS1,2858
+"Helene, southern Appalachians",madis,BETN7,"BEETREE CREEK NEAR SWANNANOA, NC",2024-09-27 13:00:00,2.29,True,60.0,2024-09-27 15:17:00,82.9,True,,
+"Helene, southern Appalachians",madis,BLTN7,"SWANNANOA RIVER AT BILTMORE, NC",2024-09-28 02:30:00,5.79,False,15.0,2024-09-28 03:17:00,69.4,True,,
+"Helene, southern Appalachians",madis,CHAG1,"CHATTAHOOCHEE RIVER AT GA 280, NEAR ATLANTA, GA",2024-09-27 13:15:00,7.94,True,60.0,2024-09-27 15:42:00,26.8,False,FBNG1,828
+"Helene, southern Appalachians",madis,CRNN7,"CATAWBA R AT RR BRIDGE AB NC 73 AT COWANS FORD, NC",2024-09-28 07:00:00,5.64,False,20.0,2024-09-28 08:07:00,64.7,True,RHIS1,1553
+"Helene, southern Appalachians",madis,DFYG1,"OCMULGEE RIVER AT GA 18, AT DAMES FERRY, GA",2024-09-28 07:00:00,3.1,True,60.0,2024-09-28 09:22:00,7.0,False,MACG1,1868
+"Helene, southern Appalachians",madis,IVYN7,"IVY RIVER NEAR MARSHALL, NC",2024-09-27 16:25:00,5.96,True,5.0,2024-09-27 16:47:00,69.3,False,,
+"Helene, southern Appalachians",madis,LOVG1,"FLINT RIVER NEAR LOVEJOY, GA",2024-09-27 21:45:00,4.82,False,60.0,2024-09-28 00:07:00,17.4,False,WSEG1,338
+"Helene, southern Appalachians",madis,NICG1,"NICKAJACK CREEK AT US 78/278, NEAR MABLETON, GA",2024-09-29 03:00:00,3.78,False,20.0,2024-09-29 04:07:00,14.0,False,,
+"Helene, southern Appalachians",madis,SGWN7,"WATAUGA RIVER NEAR SUGAR GROVE, NC",2024-09-27 16:30:00,7.68,True,60.0,2024-09-27 18:47:00,75.0,False,,
+"Helene, southern Appalachians",madis,SSRS1,"SOUTH SALUDA RIVER NEAR CLEVELAND, SC",2024-09-27 12:45:00,2.55,True,60.0,2024-09-27 15:12:00,56.0,False,,
+"Helene, southern Appalachians",madis,TORN7,"TORRENCE CR AT BRADFORD HILL LN NR HUNTERSVLLE, NC",2024-09-27 01:40:00,1.92,False,120.0,2024-09-27 05:57:00,11.7,False,,
+Kentucky and West Virginia,madis,GERT1,"WOLF RIVER AT GERMANTOWN, TN",2025-02-16 05:45:00,2.24,True,60.0,2025-02-16 08:12:00,42.0,True,,
+Central Texas,madis,HNTT2,"Guadalupe Rv at Hunt, TX",2025-07-04 09:35:00,6.65,True,15.0,2025-07-04 10:22:00,35.0,False,,

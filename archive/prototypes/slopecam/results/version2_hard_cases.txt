@@ -1,0 +1,117 @@
+Hard cases, one made-up scene each at 3 km, version 2, last freeze
+
+creep1 579134639 zones on the block: 2
+  day  0 clear  7/11  true    0.0 cm  measured    nan cm  CANNOT_SEE 6 LEARNING 5
+  day  1 clear 10/11  true    0.0 cm  measured    1.7 cm  CANNOT_SEE 1 LEARNING 10
+  day  2 clear  2/11  true    0.0 cm  measured   -1.1 cm  CANNOT_SEE 9 LEARNING 2
+  day  3 clear  5/11  true    0.0 cm  measured    0.2 cm  CANNOT_SEE 8 LEARNING 3
+  day  4 clear  9/11  true    0.0 cm  measured    1.2 cm  CANNOT_SEE 2 LEARNING 2 STILL 5 MOVED 2
+  day  5 clear  8/11  true    0.5 cm  measured    0.1 cm  CANNOT_SEE 3 STILL 8
+  day  6 clear 10/11  true    1.5 cm  measured    1.6 cm  CANNOT_SEE 2 STILL 9
+  day  7 clear  5/11  true    2.5 cm  measured    1.6 cm  CANNOT_SEE 6 STILL 5
+  day  8 clear 11/11  true    3.5 cm  measured    3.5 cm  STILL 9 MOVED 2 | right zone
+  day  9 clear  1/11  true    4.5 cm  measured    nan cm  CANNOT_SEE 10 LEARNING 1
+  day 10 clear  3/11  true    5.5 cm  measured    nan cm  CANNOT_SEE 10 LEARNING 1
+  day 11 clear  0/11  true    6.5 cm  measured    nan cm  CANNOT_SEE 11
+  day 12 clear  6/11  true    7.5 cm  measured    8.4 cm  CANNOT_SEE 5 LEARNING 2 MOVED 4 | right zone
+  day 13 clear  4/11  true    8.5 cm  measured   10.9 cm  CANNOT_SEE 7 MOVED 4 | right zone
+  day 14 clear  6/11  true    9.5 cm  measured    9.7 cm  CANNOT_SEE 5 MOVED 6 | right zone
+  day 15 clear 11/11  true   10.5 cm  measured   10.9 cm  MOVED 11 | right zone
+  day 16 clear  2/11  true   11.5 cm  measured   13.7 cm  CANNOT_SEE 9 STILL 1 MOVED 1 | right zone
+  day 17 clear  2/11  true   12.5 cm  measured   13.7 cm  CANNOT_SEE 9 LEARNING 2
+  day 18 clear  7/11  true   13.5 cm  measured   14.1 cm  CANNOT_SEE 5 STILL 1 MOVED 5 | right zone
+  day 19 clear  3/11  true   14.5 cm  measured   14.7 cm  CANNOT_SEE 8 STILL 1 MOVED 2 | right zone restarted
+
+creep5 511400733 zones on the block: 6
+  day  0 clear 10/11  true    0.0 cm  measured    nan cm  CANNOT_SEE 1 LEARNING 10
+  day  1 clear  3/11  true    0.0 cm  measured    0.4 cm  CANNOT_SEE 10 LEARNING 1
+  day  2 clear  1/11  true    0.0 cm  measured   -0.9 cm  CANNOT_SEE 10 LEARNING 1
+  day  3 clear  4/11  true    0.0 cm  measured   -0.7 cm  CANNOT_SEE 7 LEARNING 4
+  day  4 clear  6/11  true    0.0 cm  measured   -1.2 cm  CANNOT_SEE 5 LEARNING 4 STILL 2
+  day  5 clear  1/11  true    2.5 cm  measured    2.3 cm  CANNOT_SEE 11
+  day  6 clear  9/11  true    7.5 cm  measured    8.9 cm  CANNOT_SEE 2 MOVED 9 | right zone
+  day  7 clear  4/11  true   12.5 cm  measured   12.1 cm  CANNOT_SEE 7 MOVED 4 | right zone
+  day  8 clear 11/11  true   17.5 cm  measured   17.2 cm  MOVED 11 | right zone
+  day  9 clear  1/11  true   22.5 cm  measured   23.2 cm  CANNOT_SEE 11
+  day 10 clear  2/11  true   27.5 cm  measured   26.7 cm  CANNOT_SEE 11
+  day 11 clear  9/11  true   32.5 cm  measured   31.7 cm  CANNOT_SEE 3 MOVED 8 | right zone
+  day 12 clear  7/11  true   37.5 cm  measured   37.8 cm  CANNOT_SEE 5 MOVED 6 | right zone restarted
+  day 13 clear  7/11  true   42.5 cm  measured   42.8 cm  CANNOT_SEE 4 MOVED 7 | right zone
+  day 14 clear  5/11  true   47.5 cm  measured   46.1 cm  CANNOT_SEE 6 MOVED 5 | right zone
+  day 15 clear  8/11  true   52.5 cm  measured   51.3 cm  CANNOT_SEE 3 MOVED 8 | right zone
+  day 16 clear  9/11  true   57.5 cm  measured   56.8 cm  CANNOT_SEE 2 MOVED 9 | right zone
+  day 17 clear  2/11  true   62.5 cm  measured   61.6 cm  CANNOT_SEE 11
+  day 18 clear  9/11  true   67.5 cm  measured   68.8 cm  CANNOT_SEE 3 MOVED 8 | right zone
+  day 19 clear  1/11  true   72.5 cm  measured   73.7 cm  CANNOT_SEE 10 MOVED 1 | right zone
+
+jump 381213486 zones on the block: 4
+  day  0 clear  4/11  true    0.0 cm  measured    nan cm  CANNOT_SEE 8 LEARNING 3
+  day  1 clear  8/11  true    0.0 cm  measured   -0.4 cm  CANNOT_SEE 5 LEARNING 6
+  day  2 clear  5/11  true    0.0 cm  measured   -0.4 cm  CANNOT_SEE 7 LEARNING 4
+  day  3 clear 10/11  true    0.0 cm  measured   -0.8 cm  CANNOT_SEE 3 LEARNING 8
+  day  4 clear  3/11  true    0.0 cm  measured   -0.5 cm  CANNOT_SEE 8 LEARNING 2 STILL 1
+  day  5 clear  4/11  true    0.0 cm  measured    0.7 cm  CANNOT_SEE 8 STILL 3
+  day  6 clear  7/11  true    0.0 cm  measured   -0.3 cm  CANNOT_SEE 5 STILL 6
+  day  7 clear 11/11  true    0.0 cm  measured   -1.1 cm  CANNOT_SEE 1 STILL 8 MOVED 2
+  day  8 clear  5/11  true    0.0 cm  measured    0.2 cm  CANNOT_SEE 6 STILL 5
+  day  9 clear  3/11  true   75.0 cm  measured   69.8 cm  CANNOT_SEE 10 LEARNING 1
+  day 10 clear  9/11  true   75.0 cm  measured   72.7 cm  CANNOT_SEE 2 STILL 1 MOVED 8 | right zone
+  day 11 clear  2/11  true   75.0 cm  measured   73.7 cm  CANNOT_SEE 10 MOVED 1 | right zone
+  day 12 clear  5/11  true   75.0 cm  measured   71.1 cm  CANNOT_SEE 7 MOVED 4 | right zone
+  day 13 clear  8/11  true   75.0 cm  measured   71.7 cm  CANNOT_SEE 4 MOVED 7 | right zone
+
+gap 386734409 zones on the block: 3
+  day  0 clear 10/11  true    0.0 cm  measured    nan cm  CANNOT_SEE 2 LEARNING 9
+  day  1 clear 11/11  true    0.0 cm  measured   -1.0 cm  LEARNING 11
+  day  2 clear  5/11  true    0.0 cm  measured   -1.8 cm  CANNOT_SEE 6 LEARNING 5
+  day  3 clear  8/11  true    0.0 cm  measured   -0.7 cm  CANNOT_SEE 3 LEARNING 8
+  day  4 clear  9/11  true    0.0 cm  measured    0.8 cm  CANNOT_SEE 4 STILL 7
+  day  5 clear 10/11  true    0.0 cm  measured   -0.9 cm  CANNOT_SEE 3 STILL 8
+  day  6 clear  0/11  true    0.0 cm  measured    nan cm  CANNOT_SEE 11
+  day  7 clear  0/11  true    0.0 cm  measured    nan cm  CANNOT_SEE 11
+  day  8 clear  0/11  true    0.0 cm  measured    nan cm  CANNOT_SEE 11
+  day  9 clear  0/11  true    0.0 cm  measured    nan cm  CANNOT_SEE 11
+  day 10 clear  0/11  true    0.0 cm  measured    nan cm  CANNOT_SEE 11
+  day 11 clear  0/11  true    0.0 cm  measured    nan cm  CANNOT_SEE 11
+  day 12 clear  0/11  true   20.0 cm  measured    nan cm  CANNOT_SEE 11
+  day 13 clear  0/11  true   20.0 cm  measured    nan cm  CANNOT_SEE 11
+  day 14 clear  0/11  true   20.0 cm  measured    nan cm  CANNOT_SEE 11
+  day 15 clear  0/11  true   20.0 cm  measured    nan cm  CANNOT_SEE 11
+  day 16 clear  0/11  true   20.0 cm  measured    nan cm  CANNOT_SEE 11
+  day 17 clear  0/11  true   20.0 cm  measured    nan cm  CANNOT_SEE 11
+  day 18 clear  8/11  true   20.0 cm  measured   20.1 cm  CANNOT_SEE 3 LEARNING 2 MOVED 6 | right zone
+  day 19 clear  5/11  true   20.0 cm  measured   21.1 cm  CANNOT_SEE 6 MOVED 5 | right zone
+  day 20 clear  5/11  true   20.0 cm  measured   19.4 cm  CANNOT_SEE 6 MOVED 5 | right zone
+  day 21 clear  9/11  true   20.0 cm  measured   20.5 cm  CANNOT_SEE 2 MOVED 9 | right zone
+
+knock 347167725 zones on the block: 4
+  day  0 clear  5/11  true    0.0 cm  measured    nan cm  CANNOT_SEE 7 LEARNING 4
+  day  1 clear 11/11  true    0.0 cm  measured   -1.1 cm  LEARNING 11
+  day  2 clear  2/11  true    0.0 cm  measured    0.3 cm  CANNOT_SEE 9 LEARNING 2
+  day  3 clear  1/11  true    0.0 cm  measured   -0.8 cm  CANNOT_SEE 10 LEARNING 1
+  day  4 clear  3/11  true    0.0 cm  measured   -2.4 cm  CANNOT_SEE 10 LEARNING 1
+  day  5 clear 10/11  true    0.0 cm  measured   -1.2 cm  CANNOT_SEE 2 STILL 6 MOVED 3
+  day  6 clear  9/11  true    0.0 cm  measured   -0.2 cm  CANNOT_SEE 2 STILL 9
+  day  7 clear  8/11  true    0.0 cm  measured   -0.2 cm  CANNOT_SEE 4 STILL 7
+  day  8 clear  8/11  true    0.0 cm  measured   -1.2 cm  CANNOT_SEE 3 STILL 8
+  day  9 clear  6/11  true    0.0 cm  measured   -0.7 cm  CANNOT_SEE 5 STILL 6
+  day 10 clear  5/11  true    0.0 cm  measured   -2.1 cm  CANNOT_SEE 6 STILL 5
+  day 11 clear  6/11  true    0.0 cm  measured   -0.8 cm  CANNOT_SEE 6 STILL 5
+  day 12 clear  4/11  true    0.0 cm  measured   -1.1 cm  CANNOT_SEE 8 STILL 3
+  day 13 clear  8/11  true    0.0 cm  measured   -1.3 cm  CANNOT_SEE 6 STILL 5
+
+snowstart 655811288 zones on the block: 2
+  day  0 clear  4/11  true    0.0 cm  measured    nan cm  CANNOT_SEE 7 LEARNING 4
+  day  1 clear  8/11  true    0.0 cm  measured    0.9 cm  CANNOT_SEE 3 LEARNING 8
+  day  2 clear  8/11  true    0.0 cm  measured    1.5 cm  CANNOT_SEE 3 LEARNING 8
+  day  3 clear  2/11  true    0.0 cm  measured    5.5 cm  CANNOT_SEE 10 LEARNING 1
+  day  4 clear  8/11  true    0.0 cm  measured    1.7 cm  CANNOT_SEE 5 STILL 2 MOVED 4
+  day  5 clear  7/11  true    0.0 cm  measured    1.5 cm  CANNOT_SEE 4 STILL 6 MOVED 1
+  day  6 clear  9/11  true    0.0 cm  measured    0.7 cm  CANNOT_SEE 2 STILL 9
+  day  7 clear  8/11  true    0.0 cm  measured    3.7 cm  CANNOT_SEE 3 STILL 7 MOVED 1 | right zone
+  day  8 clear  6/11  true    0.0 cm  measured    1.4 cm  CANNOT_SEE 5 STILL 6
+  day  9 clear 10/11  true    0.0 cm  measured    1.8 cm  CANNOT_SEE 1 STILL 10
+  day 10 clear  5/11  true    0.0 cm  measured    2.4 cm  CANNOT_SEE 6 STILL 5
+  day 11 clear  7/11  true    0.0 cm  measured    1.4 cm  CANNOT_SEE 4 STILL 7
+  day 12 clear  5/11  true    0.0 cm  measured    3.0 cm  CANNOT_SEE 6 STILL 5
+  day 13 clear  8/11  true    0.0 cm  measured    2.1 cm  CANNOT_SEE 3 STILL 8

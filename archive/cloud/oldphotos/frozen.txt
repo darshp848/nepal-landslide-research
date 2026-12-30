@@ -1,0 +1,55 @@
+OLDPHOTOS: RULES FIXED BEFORE ANY MOTION WAS MEASURED ON A CASE OR LIKE SLOPE (24 December 2026)
+Development used only the Alps around Moosfluh (46.4 N 8.0 E), which is not a case. It set window size, TM band and the shift tolerances.
+
+CASES  Langtang (zone "scar") and every outline in cases.json with volume >= 5 million m3 and narrowest width > 150 m (10 panchromatic pixels). Outlines unchanged. Image cut-off: the day before failure.
+IMAGES Google Landsat Collection 1, L1TP only: TM band 5 (30 m), ETM+ and OLI band 8 (15 m); Sentinel-2 Collection 1 L2A band 8 (10 m, Element84 open bucket). One path/row per site, the one in which the slope lies farthest from the scene edge (Langtang 141/40), and one Sentinel-2 tile and relative orbit. An 80-day season is chosen per sensor for most clear, lit, snow-poor scenes (a slope never sunlit at overpass drops the light rule; cloud+shadow <= 0.35, empty <= 0.35 within 10 km). In each period the clearest n scenes of the first 45 % and of the last 45 % of dates are paired early x late (Langtang and Chamoli n=8, others n=6); pairs shorter than 0.9 yr or 30 % of the span are dropped. Never two different sensors in a pair. The chosen scenes are listed in the frozen_*.json files.
+PERIODS Langtang P1 Jan 1988-Jun 1999 (TM), P2 Jul 1999-Jun 2010 (TM, ETM+), P3 Jul 2010-Jun 2015 (ETM+, OLI), P4 Jul 2015-25 Aug 2026 (OLI to 2021, Sentinel-2). The four share no image. Other failures: W10 = the ten years before failure (ETM+, OLI, Sentinel-2) is THE scoring window; P1 and P2 are extra.
+TRACKING Local normalisation (Gaussian 8 px), light smoothing (0.8 px), masked correlation, search +-6 px, then symmetric least-squares sub-pixel fit. Window TM 16, ETM+/OLI 24, S2 32 px. Patches every 90 m or wider (about 100 per slope at most). A patch counts if correlation >= 0.4 and half its pixels are usable. A slope counts in a pair if >= 40 % and >= 5 patches count; its motion is the median patch.
+UNEVEN GROUND ERRORS From each slope's motion we take the median motion of ice-free ground under 30 degrees within 4 km (8 km if under 12 patches). Same path/row and same orbit only, so view angle is the same. Like slopes share aspect, so sun and shadow effects sit in the comparison too.
+ICE    RGI 6.0 outlines are cut out of the images and patches, so speeds are for ground outside mapped glaciers.
+SPEED  Downslope horizontal speed (mean fall line of the outline, GLO-30): median over pairs of motion/years, weighted by years/noise, noise = spread of like slopes in that pair. At least 4 pairs. Range = 5-95 % from resampling images.
+LIKE SLOPES The case outline moved without rotation; slope +-8 deg, aspect +-45 deg, height +-500 m, ice share +-0.15 (all widened x1.3, 1.6, 2, 2.5 until 200 for Langtang, 50 for others); within 60 km (25 km for others); not overlapping; seed 20261224. Listed in frozen_*.json.
+SMALLEST VISIBLE CREEP the larger of (95th percentile minus median of like slopes) and (95th percentile of absolute speed on 80 gentle ice-free patches of the same shape). Above 1 m/yr = "cannot tell".
+
+GATE (stop if either fails)
+(a) Shift the latest chosen image by 0.1, 0.2, 0.5, 1 px in x and y and match to the earliest: median recovered within 0.03 px (0.1, 0.2) and 0.05 px (0.5, 1), on every sensor, at Langtang.
+(b) Chamoli 2015 to 6 Feb 2021 from LANDSAT 8 ALONE, because old periods have only Landsat. Whole surface of the outline, ice not cut out: RGI maps 87 % of it as glacier and the paper tracked the whole block. Pass needs all of: downslope speed 2 to 8 m/yr (published 20-30 m in 2016-2021, about 4-6 m/yr; the task's floor is 10 m in five years); direction within 45 deg of the published NNE (22.5 deg); speed above the 95th percentile of 80 ice-free slopes of like steepness and of absolute speed on 80 gentle patches. Sentinel-2 is reported beside it but cannot rescue a Landsat failure.
+(c) Stable-ground spread and smallest visible creep per period: reported.
+
+SCORES (pass marks copied from TASK.md, unchanged)
+Langtang crept for decades: speed above the like slopes' 95th percentile in at least two of P1-P4. A period with smallest visible creep above 1 m/yr, or fewer than 100 like slopes measured, cannot count. Otherwise: not shown.
+Useful for choosing slopes: a failure is usable if its W10 speed exists, >= 30 like slopes are measured and smallest visible creep <= 1 m/yr. Needs >= 8 usable; >= 40 % above their own like slopes' 95th percentile = useful; < 20 % = drop; between = undecided. Langtang and Chamoli are not counted among these failures.
+SHAPE CHANGE For Langtang and each usable failure, plus 3 like slopes each (like000-like002), one early and one late 30 m colour picture of the same season (TM/ETM+ 5-4-3, OLI 6-5-4) with coded names in random order; scored 0 none, 1 possible, 2 clear for new scarp, growing bare patch, ice edge drawing back; codes opened only after scores are saved and hashed.
+Standing slopes are never named; result tables carry no positions for them.
+
+SHA-256 of everything fixed, made 2026-12-24T09:21:52Z, before any case or like slope was measured
+a7ccf3ba80c4a2168149700ea0572b08d3870d4fbeee3c76f4822347fe1b3461  frozen/frozen_baige_2018.json
+bdadf7338cfd8d0cd99106027edba207c0a6ac384feb3380982a72144ca600dc  frozen/frozen_blatten_2025.json
+bec885b8dce2ed74ffa4d8dc70bd6473f8c2adc5d02a9fe942f6c562da05a8d2  frozen/frozen_chamoli_2021.json
+9b49e6cb790ddff80c746477331e0e86ef2657837ed64b0d4552903cd34ccf7e  frozen/frozen_dickson_2023.json
+545bd4dd8aa87a056033066858b87e097cc591b481fcab1cd9ec3700083ac4b5  frozen/frozen_ecstall_2022.json
+6be8176dde69f2d3a053b7456eb53db791d1bfef54168c582bc0d1c419f884bd  frozen/frozen_elliot_2020.json
+31948796cea973eb3de7c840484b1373eb8887df81c76364164afa5a9a198426  frozen/frozen_hitardalur_2018.json
+aedf3db3e0230917b3814413fd5f3c521b1eb19cd97c3f8db711d3443e46534b  frozen/frozen_iliamna_2023.json
+fbf38336fc8ff400606a6b830c078f676f5dced72c861f8b8c8caca99ced0c49  frozen/frozen_karrat_2017.json
+b9796acc4144a34ce81fed0e77d4da2eaab9e0e9b7eca8a50171d718d7ffd980  frozen/frozen_lamplugh_2022.json
+130f01bd96a7d377048c7ef2a3a80867d0908990ba8c91b6978a8c9247bf4a79  frozen/frozen_langtang_2026.json
+b02a460e78800637eaba35354c6bafa1ac18b596ac69c54385711da0205cd22e  frozen/frozen_mataian_2025.json
+19b93cfcf39b3c6e6c85c873ffcd169d6030e5a9fa2a1b751342a9e1fe25d3cc  frozen/frozen_peters_2023.json
+0bd92459625d500b3f2b5bbcd73f58aad55b3e6057f8b69b0aef2bb8d8feac07  frozen/frozen_sedongpu_2021.json
+44e16977a7a3e4ce9390e857c01d23c3f7f88d426b016e50a601f99f4142b639  frozen/frozen_tracyarm_2025.json
+2e7ce2dda7ec3f188a911f709eeb9e2ba9a3ee274f93535ab9f9efa9459e5ea8  frozen/frozen_villa_2017.json
+7a8c20b6ca3ccd0f840c90dbbaded759cb12a53af8296b4fe15bef55eb6ac248  frozen/frozen_xinmo_2017.json
+8c6435970d9da15bce45d76aed62454a9ab99a287f47f6f39efa9d9fad1b6d9e  frozen/protocol.txt
+24e02a8ca26b5c6cf77d92de66ab4d7672ba256a8624d0e399d9b56b1cce410a  scripts/track.c
+eac953181819c61357f34e694a28e3364f426dd1f0e2bbbf43ea9065c18df32c  scripts/lib.py
+02ff348ff9ead4bb4578093ccb70ed07d06d8a872ef216cc67524e9e2d27f573  scripts/pipeline.py
+9dca62a7eebbcf25a12b92a7b793e5b11da1a9a617738eba0df60746c7155c03  scripts/sites.py
+17e9a5f9a8a5f1f7a4ef155934c08ab15ec3c0fd6468d459f1dc9e38d7b2daf6  scripts/freeze.py
+408bc7480e805571ee7d8c805a0648270d2d38b24a53e7546e95501c55585991  scripts/measure.py
+cc9807844f49efd5fa145914e68bdf713c46a6809d6c68b1bba63f23d7f319fd  scripts/test_a.py
+d67054711d8875c556080249566d5eb824888ca3e3d0b069a0b40eb0b5105a5a  scripts/gate.py
+e63a6f1ed230c7f1fec997a38f3801dbdcfa7ca5bc714a83b09536f555d74cd5  TASK.md
+dc0fce098470142422c2c7a8195bf4fa804c94500c5613afd227817c75ca96be  cases.json
+df3d39d517df030fcd5526945607a1f688ff9e29d2167e8da03e02f91d3fe372  catalogue.csv
+dbf4471338f5e717e5c86189ddf66f186c1686ec1e48beceedf6129b69ff61a3  optical_scar_outline.geojson

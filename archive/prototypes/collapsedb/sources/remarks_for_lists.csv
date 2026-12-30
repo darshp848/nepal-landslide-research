@@ -1,0 +1,14 @@
+list,their_row,event,what,remark
+glacier-failures,whole file,,volume,"the read-me says cubic metres, the numbers are millions of cubic metres (Aru-1: 68)"
+glacier-failures,"sheet Europe, row 247",Trift-2017,place,"the position is the Trift glacier in canton Bern; the references of the row describe the Trift glacier of the Weissmies above Saas-Grund, about 65 km away"
+glacier-failures,"sheet Asia, row 36",Kunlun Shan-B1,date,"year 2000, but the comment names the earthquake of November 2001 as the trigger; the inventory 10.5281/zenodo.10458200 has October 2001 to February 2002 at the same position"
+glacier-failures,"sheet North America, row 6",Mt. Baker Volcano-1983,date,"the name says 1983, the date columns say 1981"
+glacier-failures,"sheet South America and New Zealand, rows 25 and 47",Laguna Tumarina and Lake B_026,perhaps entered twice,"same day, 40 m apart"
+glacier-failures,"sheet Asia, rows 60 and 108",Mitui-Cho Lake and Guangxie Co,perhaps entered twice,"same year, 0.3 km apart, 5 deaths, 51 houses and 18 bridges in both"
+glacier-failures,"sheet Europe, rows 167 and 250",Morteratsch-1983 and Tschierva-1983,perhaps entered twice,"same day, three climbers killed in both"
+glacier-failures,"sheet Europe, rows 193 and 261",Planpincieux-29 August 2017 and The Whymper Serac-2017,perhaps entered twice,"same day, 1.5 km apart, similar volume"
+glacier-failures,"sheet Europe, rows 71 and 236",Bourgeat-1905 and Taconnaz-1905,perhaps entered twice,"same day, ice from 3200 m in both"
+glacier-failures,"sheet Europe, rows 200 and 226",Pleureur-1977 and Torrent de Merdenson-1977,perhaps entered twice,"same month, 0.2 km apart; kept as two here"
+glacier-failures,"sheet Europe, rows 87 and 130",Eiger-1982 and Moench-Sued-1982,perhaps entered twice,"same month, 1 km apart; kept as two here"
+usgs-seismogenic,event 321,"Fluechthorn, Austria",country,"coded CH, the name says Austria"
+usgs-seismogenic,events 345 and 346,"Thwaites Glacier, Antarctica",country,coded ID

@@ -1,0 +1,160 @@
+case,name,place,part,t,latitude,longitude,volume,type,continuous,stations_within_20km
+E256,"Aiguille Dru 1, France",Aiguille Dru 1,sealed,2005-06-30 01:23:05,45.93265,6.952383,265000.0,rock fall,True,CH.EMV:15.1 IV.MRGE:20.0
+E248,"Pilier Bonatti 1, France",Aiguille Dru 1,sealed,2011-09-11 08:15:01,45.932444,6.955725,,rock fall,True,CH.EMV:15.2 IV.MRGE:19.8
+E249,"Pilier Bonatti 2, France",Aiguille Dru 1,sealed,2011-09-11 11:25:13,45.932444,6.955725,,rock fall,True,CH.EMV:15.2 IV.MRGE:19.8
+E204,"Grand Darray, Switzerland",Aiguille Dru 1,sealed,2017-06-28 03:48:24,45.95,7.06,,landslide,True,4D.GDA03:6.7 4D.GDA01:6.8 4D.GDA02:6.9 GU.REMY:14.5
+E202,"Eperon Tournier, France",Aiguille Dru 1,sealed,2017-09-29 03:09:11,45.884872,6.893194,75000.0,rock fall,True,4D.GDA02:10.6 4D.GDA03:10.7 4D.GDA01:10.8 IV.MRGE:18.2
+E166,Barry Arm,Barry Arm,sealed,2020-10-05 05:02:51,61.1542,-148.166,650000.0,rock avalanche,True,AK.BAW:1.0 AK.BAE:3.4
+E283,Barry Arm,Barry Arm,sealed,2020-10-17 21:18:00,61.2411,-147.9429,370000.0,rock and ice avalanche,True,AK.BAW:15.0 AK.BAE:15.5
+E190,Barry Arm,Barry Arm,sealed,2021-08-09 07:45:40,61.2432,-147.9415,530000.0,rock and ice avalanche,True,AK.BAE:15.8 AK.BAT:16.9
+E20,Bingham Canyon Mine 1,Bingham Canyon Mine 1,sealed,2013-04-11 03:30:24,40.5319,-112.1488,30000000.0,rock avalanche,True,UU.CFS:6.0 UU.MID:9.1 UU.HER:10.1 UU.CWU:10.4 UU.OSS:10.8 UU.CHS:13.1 UU.NOQ:13.6 UU.TRS:13.8 UU.COY:16.1 UU.VEC:16.7 UU.SJF:17.9 UU.FTT:18.0 UU.RIV:18.2 UU.WTU:18.6 UU.SPS:19.2
+E21,Bingham Canyon Mine 2,Bingham Canyon Mine 1,sealed,2013-04-11 05:04:58,40.5319,-112.1488,22000000.0,rock avalanche,True,UU.CFS:6.0 UU.MID:9.1 UU.HER:10.1 UU.CWU:10.4 UU.OSS:10.8 UU.CHS:13.1 UU.NOQ:13.6 UU.TRS:13.8 UU.COY:16.1 UU.VEC:16.7 UU.SJF:17.9 UU.FTT:18.0 UU.RIV:18.2 UU.WTU:18.6 UU.SPS:19.2
+E153,Kennecott Mine,Bingham Canyon Mine 1,sealed,2021-05-31 14:40:56,40.5186,-112.1422,1300000.0,rock avalanche,True,UU.CFS:6.7 UU.CWU:8.8 UU.HER:9.4 UU.MID:9.5 UU.OSS:10.9 UU.TRS:14.2 UU.NOQ:15.0 UU.WTU:17.5 UU.VEC:17.6 UU.COY:17.7 UU.SJF:17.7 UU.FTT:19.3
+E307,"Brienz-Brinzauls, Switzerland",Brienz-Brinzauls,sealed,2023-06-15 21:37:42,46.6758,9.5936,2000000.0,rock slide,True,9S.BRIZ2:0.3 36.BRZ01:0.4 36.BRZ02:0.4 36.BRZ03:0.7 36.BRZ04:0.8 9S.BRIZ1:0.8 36.BRZ12:1.1 9S.HELU:18.5
+E224,"Eck, Austria",Eck,sealed,2018-05-07 04:18:44,47.5831,13.0847,,landslide,True,BW.BDGS:7.2 BW.BGLD:9.4 Z3.A033A:11.9
+E220,"Großes Wiesbachhorn 1, Austria",Großes Wiesbachhorn 1,sealed,2017-10-19 20:42:12,47.1673,12.764,,landslide,True,Z3.A035A:4.6 ZS.D135:13.2 ZS.D115:13.9 ZS.D114:17.1 ZS.D134:19.0
+E221,"Großes Wiesbachhorn 2, Austria",Großes Wiesbachhorn 1,sealed,2017-10-20 02:25:13,47.1673,12.764,,landslide,True,Z3.A035A:4.6 ZS.D135:13.2 ZS.D115:13.9 ZS.D114:17.1 ZS.D134:19.0
+E236,"Tavanasa, Switzerland",Gwalpeten,sealed,2002-06-06 08:36:58,46.749,9.0677,90000.0,rock slide,True,CH.LLS:11.8
+E243,"Kärpf 1, Switzerland",Gwalpeten,sealed,2007-09-29 13:02:42,46.917005,9.090499,3000.0,rock fall,True,CH.LLS:10.0
+E244,"Kärpf 2, Switzerland",Gwalpeten,sealed,2007-09-29 13:15:55,46.917005,9.090499,16000.0,rock fall,True,CH.LLS:10.0
+E250,"Kärpf 3, Switzerland",Gwalpeten,sealed,2008-08-16 12:11:32,46.916356,9.088073,3000.0,rock fall,True,CH.LLS:9.8
+E251,"Kärpf 4, Switzerland",Gwalpeten,sealed,2010-09-12 10:54:02,46.916356,9.088073,3000.0,rock fall,True,CH.LLS:9.8
+E324,"Gwalpeten, Switzerland",Gwalpeten,sealed,2023-07-30 13:58:27,46.8932,8.8619,480000.0,"rock slide, rock avalanche",True,CH.LLS:12.3 CH.MUO:19.0
+E54,"Red Glacier, Iliamna",Iliamna,sealed,2003-07-25 10:20:37,60.02825,-153.0787,16000000.0,ice avalanche,True,AV.IVS:2.2 AV.INE:3.6 AV.IVE:3.6 AV.ILW:4.8 AV.ILS:7.9 AV.ILI:8.8
+E55,"Umbrella Glacier, Iliamna",Iliamna,sealed,2004-02-09 21:47:54,60.0262,-153.0886,3500000.0,ice avalanche,True,AV.IVS:2.0 AV.INE:4.0 AV.IVE:4.0 AV.ILW:4.6 AV.ILS:7.8 AV.ILI:9.3
+E56,"Umbrella Glacier, Iliamna",Iliamna,sealed,2004-09-08 10:19:03,60.0272,-153.0867,130000.0,rock and ice avalanche,True,AV.IVS:2.1 AV.INE:3.8 AV.IVE:4.0 AV.ILW:4.6 AV.ILS:7.9 AV.ILI:9.2
+E57,"Lateral Glacier, Iliamna",Iliamna,sealed,2004-09-10 11:36:15,60.0359,-153.0789,5000000.0,rock and ice avalanche,True,AV.INE:2.8 AV.IVS:3.0 AV.IVE:4.0 AV.ILW:4.2 AV.ILI:8.2 AV.ILS:8.8
+E51,South Twin 1,Iliamna,sealed,2005-05-15 13:46:16,59.981,-153.06354,91000.0,rock avalanche,True,AV.ILS:2.7 AV.IVS:3.3 AV.IVE:4.7 AV.INE:8.8 AV.ILW:9.7 AV.ILI:12.5
+E66,South Twin 2,Iliamna,sealed,2005-05-15 14:19:33,59.981,-153.06354,130000.0,rock avalanche,True,AV.ILS:2.7 AV.IVS:3.3 AV.IVE:4.7 AV.INE:8.8 AV.ILW:9.7 AV.ILI:12.5
+E67,South Twin 3,Iliamna,sealed,2005-05-15 15:48:07,59.981,-153.06354,42000.0,rock avalanche,True,AV.ILS:2.7 AV.IVS:3.3 AV.IVE:4.7 AV.INE:8.8 AV.ILW:9.7 AV.ILI:12.5
+E68,South Twin 4,Iliamna,sealed,2005-05-15 15:51:48,59.981,-153.06354,37000.0,rock avalanche,True,AV.ILS:2.7 AV.IVS:3.3 AV.IVE:4.7 AV.INE:8.8 AV.ILW:9.7 AV.ILI:12.5
+E69,South Twin 5,Iliamna,sealed,2005-05-15 16:01:05,59.981,-153.06354,62000.0,rock avalanche,True,AV.ILS:2.7 AV.IVS:3.3 AV.IVE:4.7 AV.INE:8.8 AV.ILW:9.7 AV.ILI:12.5
+E70,South Twin 6,Iliamna,sealed,2005-05-15 17:07:14,59.981,-153.06354,52000.0,rock avalanche,True,AV.ILS:2.7 AV.IVS:3.3 AV.IVE:4.7 AV.INE:8.8 AV.ILW:9.7 AV.ILI:12.5
+E71,South Twin 7,Iliamna,sealed,2005-05-15 17:11:41,59.981,-153.06354,160000.0,rock avalanche,True,AV.ILS:2.7 AV.IVS:3.3 AV.IVE:4.7 AV.INE:8.8 AV.ILW:9.7 AV.ILI:12.5
+E72,South Twin 8,Iliamna,sealed,2005-05-15 18:15:25,59.981,-153.06354,44000.0,rock avalanche,True,AV.ILS:2.7 AV.IVS:3.3 AV.IVE:4.7 AV.INE:8.8 AV.ILW:9.7 AV.ILI:12.5
+E48,Iliamna,Iliamna,sealed,2012-10-13 04:16:16,60.03114,-153.0799,,rock and ice avalanche,True,AV.IVS:2.5 AV.INE:3.3 AV.IVE:3.8 AV.ILW:4.5 AV.ILS:8.3 AV.ILI:8.6
+E47,Iliamna,Iliamna,sealed,2013-02-02 13:55:50,60.023282,-153.031,5600000.0,ice avalanche,True,AV.IVE:1.0 AV.IVS:3.3 AV.INE:4.5 AV.ILW:7.2 AV.ILI:7.5 AV.ILS:7.7
+E45,Iliamna,Iliamna,sealed,2013-11-05 16:32:03,60.02716,-153.0767,,ice and rock avalanche,True,AV.IVS:2.1 AV.IVE:3.5 AV.INE:3.7 AV.ILW:5.0 AV.ILS:7.8 AV.ILI:8.8
+E46,Iliamna,Iliamna,sealed,2014-01-28 12:10:43,60.02716,-153.0767,,ice avalanche,True,AV.IVS:2.1 AV.IVE:3.5 AV.INE:3.7 AV.ILW:5.0 AV.ILS:7.8 AV.ILI:8.8
+E50,Iliamna,Iliamna,sealed,2014-07-20 15:58:16,60.026819,-153.062878,150000.0,ice and rock avalanche,True,AV.IVE:2.7 AV.INE:3.7 AV.ILW:5.6 AV.ILS:7.8 AV.ILI:8.3
+E49,Iliamna,Iliamna,sealed,2014-10-03 03:16:44,60.03175,-153.07788,,rock fall,True,AV.INE:3.2 AV.IVE:3.7 AV.ILW:4.6 AV.ILS:8.3 AV.ILI:8.5
+E75,"Red Glacier, Iliamna",Iliamna,sealed,2016-05-22 07:57:34,60.0277,-153.0749,16000000.0,rock and ice avalanche,True,AV.IVE:3.4 AV.INE:3.6 AV.ILW:5.0 AV.ILSW:6.2 AV.ILS:7.9 AV.ILI:8.7
+E159,Iliamna,Iliamna,sealed,2017-03-06 23:26:27,60.033,-153.0987,,ice avalanche,True,AV.ILNE:3.3 AV.ILW:3.7 AV.IVE:4.8 AV.ILSW:6.0 AV.ILS:8.6
+E160,"Red Glacier, Iliamna",Iliamna,sealed,2018-07-11 00:24:06,60.0336,-153.076,2460000.0,ice avalanche,True,AV.IVE:3.7 AV.ILW:4.5 AV.ILSW:6.7
+E161,"Umbrella Glacier, Iliamna",Iliamna,sealed,2019-03-26 18:00:44,60.0285,-153.0924,310000.0,rock avalanche,True,AV.IVE:4.3 AV.ILW:4.3 AV.ILSW:5.8 AV.ILS:8.0
+E149,"Red Glacier, Iliamna",Iliamna,sealed,2019-06-21 00:03:12,60.0287,-153.0738,11000000.0,rock and ice avalanche,True,AV.ILNE:3.2 AV.IVE:3.4 AV.ILW:5.0 AV.ILSW:6.3 AV.ILS:8.0
+E352,"Red Glacier, Iliamna",Iliamna,sealed,2023-06-06 01:13:02,60.0283,-153.0789,12000000.0,rock and ice avalanche,True,AV.ILNE:3.3 AV.IVE:3.6 AV.ILSW:6.1 AV.ILS:7.9
+E206,"Kalkkögel, Austria",Kalkkögel,sealed,2011-05-06 05:22:05,47.1494,11.2736,1000.0,rock fall,True,OE.SQTA:9.3
+E209,"Gamsgrube, Austria",Kalkkögel,sealed,2012-05-01 18:26:46,47.1179,11.7992,,rock slide,True,BW.SCE:11.1
+E231,"Trins, Austria",Kalkkögel,sealed,2014-11-24 16:27:20,47.089,11.3634,,rock slide,True,SI.ROSI:18.3 OE.SQTA:18.7
+E232,"Stubaital, Austria",Kalkkögel,sealed,2014-11-25 02:48:39,47.0809,11.3359,,rock slide,True,SI.ROSI:17.9 OE.SQTA:18.3
+E222,"Vals, Austria",Kalkkögel,sealed,2017-12-24 17:12:07,47.04884,11.535536,,rock slide,True,ZS.D129:11.2 BW.SCE:13.2 SI.ROSI:16.4
+E229,"Dorn, Austria",Kalkkögel,sealed,2020-08-08 00:39:46,47.2122,11.7886,,rock fall,True,OE.WTTA:12.9
+E205,"Einserkofel, Italy",Kleine Gaisl,sealed,2007-10-12 07:39:24,46.639,12.3483,60000.0,rock slide,True,IV.SEST:15.9 OE.ABTA:17.4
+E230,"Lienzer Dolomiten, Austria",Kleine Gaisl,sealed,2014-07-13 09:34:22,46.7714,12.7426,,rock slide,True,OE.ABTA:17.7 IV.FVI:19.7
+E215,"Kleine Gaisl, Italy",Kleine Gaisl,sealed,2016-08-19 21:56:55,46.6425,12.1388,650000.0,rock slide,True,Z3.A291A:19.8
+E216,"Zwölferkofel, Italy",Kleine Gaisl,sealed,2017-02-21 09:36:36,46.6149,12.3749,,rock slide,True,OE.ABTA:18.1
+E339,Lake Roosevelt 1,Lake Roosevelt 2,sealed,2024-11-17 15:42:54,48.57337,-118.142,350000.0,landslide,True,UW.CVILL:19.9
+E340,Lake Roosevelt 2,Lake Roosevelt 2,sealed,2024-11-18 00:12:45,48.57337,-118.142,750000.0,landslide,True,UW.CVILL:19.9
+E266,Lowell Point,Lowell Point,sealed,2022-05-08 03:39:08,60.093,-149.4461,76500.0,rock slide,True,NP.8052:1.2 AK.SWD:1.3
+E303,"Mel de la Niva, Switzerland",Mel de la Niva,sealed,2015-10-19 07:23:51,46.1012,7.4657,1750.0,rock fall,True,CH.DIX:5.0 CH.VANNI:15.8 S.ESION:16.7
+E234,"Medji, Switzerland",Monte Rosa,sealed,2002-11-21 14:20:49,46.1674,7.7871,70000.0,rock slide,True,CH.MMK:18.8
+E304,"Monte Rosa, Italy",Monte Rosa,sealed,2005-08-25 02:36:11,45.9356,7.88,1400000.0,ice avalanche,True,CH.MMK:14.4
+E235,"Monte Rosa, Italy",Monte Rosa,sealed,2007-04-21 07:24:09,45.932838,7.87915,300000.0,rock avalanche,True,CH.MMK:14.7
+E60,Mount Shasta,Mount Shasta,sealed,2015-03-31 01:20:14,41.374987,-122.154568,27000.0,landslide,True,NC.LGB:5.3 NC.LMC:11.5 NC.LMP:12.6 NC.LMP:12.6 NC.LBO:15.0 NC.LBO:15.0
+E6,Mount St Helens,Mount St Helens,sealed,1980-05-18 15:32:11,46.1905,-122.1896,2500000000.0,rock slide-debris avalanche,False,UW.DOG:2.0 UW.SHW:3.6 UW.JUN:5.6 UW.SOS:7.1 UW.APE:10.2 UW.MUD:11.5 UW.CDF:11.5 UW.ELK:17.4 UW.MTM:18.5
+E10,Mount St Helens,Mount St Helens,sealed,2006-05-29 16:08:08,46.1957,-122.188,75000.0,rock fall,True,CC.RAFT:0.1 CC.NED:0.5 CC.SEP:0.5 UW.HSR:2.4 UW.EDM:2.8 UW.SHW:3.7 CC.STD:5.4 UW.STD:5.4 UW.JUN:6.1 UW.SOS:6.6 CC.JRO:9.1 UW.FL2:12.6 UW.CDF:14.0 UW.ELK:17.0 UW.TDL:17.4 UW.MTM:19.0
+E296,Mount St Helens 1,Mount St Helens,sealed,2022-09-01 20:45:53,46.1985,-122.1759,,rock fall,True,CC.REM:0.8 CC.SEP:1.2 CC.SUG:1.9 UW.EDM:1.9 CC.VALT:2.0 UW.HSR:2.7 CC.LOO:2.9 CC.SWF2:3.9 UW.SHW:4.6 CC.USFR:4.8 CC.HOA:5.0 CC.STD:5.6 UW.SOS:5.8 PB.B202:6.0 CC.JRO:9.1 CC.NFT:10.0 CC.UNFR:12.1 PB.B203:12.6 CC.MAR:13.4 PB.B201:13.5 UW.CDF:13.5 UW.FL2:13.5 UW.TDL:17.2 UW.ELK:17.5 UW.MTM:19.5
+E297,Mount St Helens 2,Mount St Helens,sealed,2022-09-01 20:54:21,46.2049,-122.1742,,rock fall,True,CC.REM:1.0 CC.SUG:1.2 CC.SEP:1.4 CC.VALT:1.6 UW.EDM:2.0 CC.LOO:2.2 UW.HSR:3.4 CC.HOA:4.3 CC.SWF2:4.4 CC.USFR:4.6 UW.SHW:4.8 CC.STD:5.2 UW.SOS:5.2 PB.B202:5.3 CC.JRO:8.5 CC.NFT:9.5 CC.UNFR:11.8 PB.B203:12.9 PB.B201:13.0 CC.MAR:13.0 UW.FL2:13.7 UW.CDF:13.9 UW.TDL:16.5 UW.ELK:17.1
+E298,Mount St Helens,Mount St Helens,sealed,2022-09-03 20:52:15,46.2014,-122.1753,,rock fall,True,CC.REM:0.8 CC.SEP:1.2 CC.SUG:1.6 CC.VALT:1.8 UW.EDM:1.9 CC.LOO:2.6 UW.HSR:3.0 CC.SWF2:4.1 CC.USFR:4.7 UW.SHW:4.7 CC.HOA:4.7 CC.STD:5.4 UW.SOS:5.5 PB.B202:5.7 CC.JRO:8.9 CC.NFT:9.7 CC.UNFR:12.0 PB.B203:12.7 CC.MAR:13.2 PB.B201:13.3 UW.FL2:13.6 UW.CDF:13.7 UW.TDL:16.9 UW.ELK:17.3 UW.MTM:19.8
+E323,"South Coldwater, Mount St Helens",Mount St Helens,sealed,2023-05-15 03:29:10,46.28,-122.1895,234000.0,"debris slide, debris flow",True,CC.JRO:2.3 CC.HOA:4.3 CC.NFT:5.2 CC.STD:5.5 UW.SOS:5.6 CC.LOO:6.3 PB.B201:6.3 CC.VALT:7.3 CC.SUG:7.3 CC.USFR:7.9 CC.UNFR:7.9 UW.TDL:8.1 CC.MAR:8.3 CC.SEP:8.9 UW.EDM:9.7 UW.SHW:10.2 CC.SWF2:11.5 UW.HSR:11.8 UW.ELK:12.0 UW.FL2:15.6 PB.B204:16.1
+X_Scerscen2024,"Piz Scerscen, Switzerland",Piz Scerscen,sealed,2024-04-14 04:56:00,46.372,9.9,3500000.0,rock avalanche,True,CH.BERNI:10.5
+E210,"Preonzo, Switzerland",Preonzo,sealed,2012-05-15 02:45:29,46.2516,8.9846,210000.0,rock slide,True,S.EBELL:6.5
+E98,Redoubt,Redoubt,sealed,2015-06-29 02:51:55,60.4904,-152.7627,1130000.0,rock and ice avalanche,True,AV.RSO:3.2 AV.RDN:3.8 AV.REF:3.8 AV.RDSO:4.2 AV.RED:7.9 AV.DFR:11.9 AV.RDDF:11.9 AV.NCT:12.1
+E59,Taan Fjord,"Saint Elias (Taan, Lucia, Hubbard, Pinnacle)",sealed,2015-10-18 05:18:36,60.173741,-141.182179,76000000.0,rock avalanche,True,AK.RKAV:16.7
+E127,Lucia Glacier,"Saint Elias (Taan, Lucia, Hubbard, Pinnacle)",sealed,2017-07-22 20:56:30,60.073848,-139.845315,3000000.0,rock avalanche,True,AK.BCP:17.7
+E308,"San Leo 1, Italy",San Leo 2,sealed,2014-02-27 16:56:34,43.8991,12.3444,110000.0,rock fall,True,IV.RSM2:9.1 IV.CPGN:11.1 VM.SSCV:18.1
+E309,"San Leo 2, Italy",San Leo 2,sealed,2014-02-27 16:58:06,43.8991,12.3444,190000.0,"rock fall, rock and debris avalanche",True,IV.RSM2:9.1 IV.CPGN:11.1 VM.SSCV:18.1
+E213,"Sölden, Austria",Sölden,sealed,2015-10-02 15:59:00,47.0051,10.9728,150000.0,rock slide,True,OE.FETA:18.6
+E237,"Thurwieser, Italy",Thurwieser,sealed,2004-09-18 11:43:24,46.49321,10.52494,2000000.0,rock avalanche,True,IV.BRMO:11.8 ST.CARE:15.0
+E257,"Formazza 1, Italy",Val Canaria,sealed,2009-04-19 09:05:31,46.380004,8.439971,175000.0,rock slide,True,CH.FUSIO:19.0
+E261,"Formazza 2, Italy",Val Canaria,sealed,2009-04-19 21:36:02,46.380004,8.439971,90000.0,rock slide,True,CH.FUSIO:19.0
+E258,"Formazza 3, Italy",Val Canaria,sealed,2009-04-19 21:43:55,46.380004,8.439971,180000.0,rock slide,True,CH.FUSIO:19.0
+E254,"Val Canaria, Switzerland",Val Canaria,sealed,2009-10-27 06:29:41,46.5367,8.6418,398000.0,rock slide,True,CH.FUSIO:9.2
+E233,"Val Strem, Switzerland",Val Strem,sealed,2016-03-14 19:02:53,46.701618,8.767872,200000.0,rock avalanche,True,CH.NALPS:11.9
+E194,"Vange, France",Vange,sealed,2020-02-02 11:31:13,45.972278,6.652572,,rock slide,True,8C.CI18:12.1 FR.OGSI:12.4 8C.CI19:19.3
+E265,"Black Dyke, Stawamus Chief",Black Dyke,tuning,2021-07-27 07:30:09,49.6813,-123.1482,3300.0,rock fall,True,CN.WPB:5.8
+E264,"Zodiac Wall, Stawamus Chief",Black Dyke,tuning,2021-09-20 08:28:56,49.6888,-123.1348,2500.0,rock fall,True,CN.WPB:7.0
+E301,"Kandersteg, Switzerland",Blatten,tuning,2023-02-23 15:29:32,46.491,7.658,18000.0,rock fall,True,9S.SPZ02:4.0 9S.SPZ01:5.2 9S.SPZ03:5.2 CH.LAUCH:12.1 CH.LKBD2:13.0 CH.WIMIS:19.5
+E349,"Blatten, Switzerland",Blatten,tuning,2025-05-28 13:23:58,46.3968,7.842,9570000.0,rock and ice avalanche,True,CH.LAUCH:5.8 9S.SPZ03:12.8 9S.SPZ01:13.4 AM.R0A73:13.8 9S.SPZ02:14.2 S.KSBRG:14.8 CH.LKBD2:15.4 9S.ILG1:19.4
+E262,"Cable Mountain, Zion National Park",Cable Mountain,tuning,2019-08-24 23:48:20,37.26797,-112.93424,12000.0,rock avalanche,True,UU.ZNPU:19.5
+E353,"Weeping Rock, Zion National Park",Cable Mountain,tuning,2023-11-14 22:38:37,37.2679,-112.9343,1596.0,rock fall,True,UU.ZNPU:19.5
+E145,Cowee Creek,Cowee Creek,tuning,2016-12-30 18:27:12,58.6611,-134.7677,542000.0,rock fall,True,AK.BESE:10.4
+E212,"Dobratsch, Austria",Dobratsch,tuning,2015-01-16 19:22:51,46.5914,13.7326,6000.0,rock slide,True,OE.MYKA:8.2 NI.ACOM:17.3
+E238,"Eiger 1, Switzerland",Eiger 1,tuning,2006-07-13 17:25:55,46.59721,8.053796,85000.0,rock fall,True,CH.HASLI:19.2
+E239,"Eiger 2, Switzerland",Eiger 1,tuning,2006-07-13 17:39:30,46.59721,8.053796,20000.0,rock fall,True,CH.HASLI:19.2
+E240,"Eiger 3, Switzerland",Eiger 1,tuning,2006-07-26 19:04:22,46.59721,8.053796,1000.0,rock fall,True,CH.HASLI:19.2
+E242,"Eiger 4, Switzerland",Eiger 1,tuning,2008-08-18 10:14:57,46.59721,8.053796,46000.0,rock fall,True,CH.HASLI:19.2
+E241,"Eiger 5, Switzerland",Eiger 1,tuning,2008-08-18 12:18:58,46.59721,8.053796,4000.0,rock fall,True,CH.HASLI:19.2
+E225,"Fluela Wisshorn, Switzerland",Fluela Wisshorn,tuning,2019-03-18 23:00:33,46.761105,9.964772,,rock avalanche,True,CH.DAVOX:6.8
+E203,"Pas du Rif, France",Grand Tabuc,tuning,2017-08-08 02:58:56,44.84,6.6,,landslide,True,FR.OGAG:7.5 GU.RRL:17.5
+E200,"Dent du Ratier, France",Grand Tabuc,tuning,2017-12-02 12:05:07,44.75,6.72,,landslide,True,1N.AIGB:13.1 1N.AIGH:13.1 FR.OGAG:14.8 GU.RRL:19.8
+E199,"Saint Sauveur, France",Grand Tabuc,tuning,2018-02-17 21:06:34,44.54,6.51,,landslide,True,FR.CREF:8.9 Z3.A194A:16.3
+E198,"Maitz, France",Grand Tabuc,tuning,2018-03-13 05:49:38,44.65,6.46,,landslide,True,FR.OGAG:16.6 FR.CREF:17.0
+E197,"Heuvieres, France",Grand Tabuc,tuning,2018-06-01 05:57:25,44.61,6.76,,landslide,True,FR.OGCE:7.4 FR.CREF:12.8 FR.SURF:14.9
+E193,"Glacier Carre, France",Grand Tabuc,tuning,2018-08-07 04:08:48,45.004121,6.304484,,landslide,True,1N.LAUR:7.6 FR.OGSA:8.4
+E196,"Le Sert, France",Grand Tabuc,tuning,2019-09-25 19:33:14,45.09,6.2,,landslide,True,FR.OGGM:14.4 FR.OGSA:16.9 1N.VALL:17.3 1N.LAUR:17.6
+E191,"Grand Tabuc, France",Grand Tabuc,tuning,2020-12-20 06:55:48,44.940678,6.461153,,rock fall,True,1N.LAUR:9.9 FR.OGSA:11.7 FR.OGAG:18.1 FR.OGJA:19.9
+E208,"Hochwand, Austria",Hochwand,tuning,2012-03-22 22:53:25,47.3535,11.0041,150000.0,rock slide,True,BW.ZUGS:7.2 OE.MOTA:7.6 BW.PART:18.0
+E259,Isanotski,Isanotski,tuning,2019-09-27 03:10:52,54.7576,-163.7315,,landslide,True,AV.ISNN:8.8 AV.SSLS:17.9 AV.SSLN:18.1
+E226,"Karteis 1, Austria",Karteis 1,tuning,2019-10-24 18:14:04,47.167075,13.272169,,rock fall,True,ZS.D117:4.3 ZS.D118:11.3 ZS.D137:12.7 ZS.D116:15.2 ZS.D136:17.5 ZS.D096:18.2 ZS.D138:19.8
+E227,"Karteis 2, Austria",Karteis 1,tuning,2019-10-24 19:41:14,47.167075,13.272169,,rock fall,True,ZS.D117:4.3 ZS.D118:11.3 ZS.D137:12.7 ZS.D116:15.2 ZS.D136:17.5 ZS.D096:18.2 ZS.D138:19.8
+E245,"Mont Granier 1, France",Mont Granier 4,tuning,2016-04-28 01:03:43,45.468008,5.931353,10000.0,rock fall,True,RA.OGCH:13.4 RA.OGBL:18.9
+E246,"Mont Granier 2, France",Mont Granier 4,tuning,2016-04-29 19:40:07,45.468008,5.931353,10000.0,rock fall,True,RA.OGCH:13.4 RA.OGBL:18.9
+E247,"Mont Granier 3, France",Mont Granier 4,tuning,2016-04-30 05:47:14,45.468008,5.931353,10000.0,rock fall,True,RA.OGCH:13.4 RA.OGBL:18.9
+E260,"Mont Granier 4, France",Mont Granier 4,tuning,2016-05-07 06:32:26,45.468008,5.931353,50000.0,rock fall,True,RA.OGCH:13.4 RA.OGBL:18.9
+E195,"Montfort Isere, France",Mont Granier 4,tuning,2021-04-06 23:41:24,45.3059,5.8889,,rock fall,True,RA.OGIM:8.9 MT.RES:11.6 RA.OGFO:12.0 FR.GRN:13.4 RA.OGCU:14.7 RA.OGSR:17.1 RA.OGMU:17.7 RA.OGH1:17.9 RA.OGH5:17.9 RA.OGH4:17.9 RA.OGH7:17.9 RA.OGH3:17.9 RA.OGH6:17.9 RA.OGH2:17.9 RA.OGDH:18.3 MT.GRA1:18.3 RA.OGPS:18.6 1N.GRA:19.3
+E7,Mount Adams,Mount Adams,tuning,1997-10-20 07:31:22,46.20171,-121.48164,3600000.0,rock and ice avalanche,False,UW.ASR:10.7
+E9,Mount Adams,Mount Adams,tuning,1997-10-24 14:29:03,46.20171,-121.48164,,rock fall,False,UW.ASR:10.7
+E8,Mount Adams,Mount Adams,tuning,2008-08-01 14:42:38,46.200424,-121.499309,1700000.0,rock and ice avalanche,True,UW.ASR:9.5
+E108,Mount Adams,Mount Adams,tuning,2012-07-25 04:29:56,46.20175,-121.498624,370000.0,debris avalanche,True,UW.ASR:9.6
+E156,"White Salmon Glacier, Mount Adams",Mount Adams,tuning,2018-08-28 16:00:49,46.1999,-121.511,20000.0,ice avalanche,True,UW.ASR:8.7
+E77,Mount Baker,Mount Baker,tuning,2006-07-25 22:13:20,48.7683,-121.8131,,ice and debris avalanche,True,UW.MBW:6.7
+E53,Mount Baker,Mount Baker,tuning,2013-05-31 09:54:26,48.746682,-121.862559,60000.0,"debris slide, debris flow",True,UW.MBW:5.0
+E65,Mount Baker,Mount Baker,tuning,2016-05-25 21:00:13,48.768802,-121.81419,810000.0,ice and debris avalanche,True,UW.MBW:6.6 UW.SHUK:13.7
+E181,Mount Spurr,Mount Spurr,tuning,2019-07-15 16:32:09,61.297391,-152.242125,835000.0,ice avalanche,True,AV.SPCP:5.8 AV.SPBG:8.2 AV.SPCN:8.8 AV.SPCR:10.9 TA.N20K:11.0 AV.SPCG:11.7 AV.SPU:16.3 AV.SPWE:17.1
+E163,Mount Spurr,Mount Spurr,tuning,2020-12-10 20:52:26,61.2992,-152.2542,,landslide,True,AV.SPCP:6.5 AV.SPBG:7.7 AV.SPCN:9.2 AV.N20K:11.3 AV.SPCR:11.3 AV.SPCG:12.4 AV.SPCL:12.4 AV.SPU:16.9
+E164,Mount Spurr,Mount Spurr,tuning,2021-04-07 13:22:06,61.2992,-152.2542,,landslide,True,AV.SPCP:6.5 AV.SPBG:7.7 AV.SPCN:9.2 AV.N20K:11.3 AV.SPCR:11.3 AV.SPCG:12.4 AV.SPWE:16.5 AV.SPU:16.9
+E165,Mount Spurr,Mount Spurr,tuning,2021-06-14 14:12:43,61.2992,-152.2542,,landslide,True,AV.SPCP:6.5 AV.SPBG:7.7 AV.SPCN:9.2 AV.N20K:11.3 AV.SPCR:11.3 AV.SPCG:12.4 AV.SPWE:16.5 AV.SPU:16.9
+E33,Nile Valley western failure,Nile Valley eastern failure,tuning,2009-10-11 14:36:42,46.816768,-120.920453,130000.0,rock slide,True,UW.NAC:11.8
+E34,Nile Valley eastern failure,Nile Valley eastern failure,tuning,2009-10-11 16:44:27,46.816657,-120.915277,960000.0,rock slide,True,UW.NAC:11.6
+E12,Oso main,Oso main,tuning,2014-03-22 17:37:25,48.286314,-121.85259,8300000.0,debris avalanche-flow,True,UW.JCW:11.5 TA.B05D:18.2
+E58,Oso secondary,Oso main,tuning,2014-03-22 17:41:51,48.2866,-121.85026,50000.0,debris fall,True,UW.JCW:11.6 TA.B05D:18.4
+E107,Oso scarp failure,Oso main,tuning,2014-04-25 22:41:01,48.286633,-121.850263,800.0,debris fall,True,CC.OSO2:0.2 CC.OSO3:0.2 CC.OSO1:0.4 UW.JCW:11.7 TA.B05D:18.4
+E219,"Piz Piot, Switzerland",Piz Piot,tuning,2017-09-15 20:04:22,46.3971,9.6319,,landslide,True,CH.VDL:16.9
+E288,Redoubt Lake,Redoubt Lake,tuning,2013-05-12 19:04:43,56.9267,-135.1338,160000.0,landslide,True,AT.SIT:18.5
+E211,"Regitzer Spitz, Switzerland",Regitzer Spitz,tuning,2012-11-25 11:29:00,47.0405,9.5012,180.0,rock fall,True,CH.PLONS:9.2
+E121,"Russell Cliff 1, Mount Rainier",Russell Cliff main,tuning,1989-08-16 17:06:19,46.8746,-121.7537,,rock fall,False,UW.RCS:1.7 UW.RER:9.1 UW.FMW:9.7 UW.LO2:14.4 UW.RVC:18.4
+E122,"Russell Cliff 2, Mount Rainier",Russell Cliff main,tuning,1989-08-16 17:14:09,46.8746,-121.7537,,rock fall,False,UW.RCS:1.7 UW.RER:9.1 UW.FMW:9.7 UW.LO2:14.4 UW.RVC:18.4
+E123,"Russell Cliff 3, Mount Rainier",Russell Cliff main,tuning,1989-08-16 17:15:23,46.8746,-121.7537,,rock fall,False,UW.RCS:1.7 UW.RER:9.1 UW.FMW:9.7 UW.LO2:14.4 UW.RVC:18.4
+E106,"Russell Cliff main, Mount Rainier",Russell Cliff main,tuning,1989-08-16 17:21:12,46.8746,-121.7537,300000.0,"rock fall, debris avalanche",False,UW.RCS:1.7 UW.RER:9.1 UW.FMW:9.7 UW.LO2:14.4 UW.RVC:18.4
+E126,"Russell Cliff, Mount Rainier",Russell Cliff main,tuning,1992-10-23 15:58:36,46.8746,-121.7537,75000.0,"rock fall, debris avalanche",False,UW.RCS:1.7 UW.RER:9.1 UW.FMW:9.7 UW.LO2:14.4 UW.RVC:18.4
+E83,Nisqually 1,Russell Cliff main,tuning,2011-06-24 16:40:54,46.844618,-121.752262,68000.0,"rock fall, rock and ice avalanche",True,UW.RCM:1.8 UW.STAR:3.2 UW.RCS:3.3 UW.RER:7.4 CC.OBSR:7.8 CC.PANH:8.5 UW.LON:11.3 UW.LO2:11.3 UW.FMW:12.4
+E25,Nisqually 2,Russell Cliff main,tuning,2011-06-25 15:20:42,46.843,-121.75,37000.0,"rock fall, rock and ice avalanche",True,UW.RCM:1.5 UW.RCS:3.4 UW.STAR:3.4 UW.RER:7.5 CC.OBSR:8.0 CC.PANH:8.4 UW.LON:11.2 UW.LO2:11.2 UW.FMW:12.5
+E26,Nisqually 3,Russell Cliff main,tuning,2011-06-25 23:04:05,46.843,-121.75,110000.0,"rock fall, rock and ice avalanche",True,UW.RCM:1.5 UW.RCS:3.4 UW.STAR:3.4 UW.RER:7.5 CC.OBSR:8.0 CC.PANH:8.4 UW.LON:11.2 UW.LO2:11.2 UW.FMW:12.5
+E27,Nisqually 4,Russell Cliff main,tuning,2011-06-26 01:28:51,46.843,-121.75,37000.0,"rock fall, rock and ice avalanche",True,UW.RCM:1.5 UW.RCS:3.4 UW.STAR:3.4 UW.RER:7.5 CC.OBSR:8.0 CC.PANH:8.4 UW.LON:11.2 UW.LO2:11.2 UW.FMW:12.5
+E28,Nisqually 5,Russell Cliff main,tuning,2011-06-27 18:56:46,46.843,-121.75,160000.0,"rock fall, rock and ice avalanche",True,UW.RCM:1.5 UW.RCS:3.4 UW.STAR:3.4 UW.RER:7.5 CC.OBSR:8.0 CC.PANH:8.4 UW.LON:11.2 UW.LO2:11.2 UW.FMW:12.5
+E118,Nisqually 6,Russell Cliff main,tuning,2011-06-29 03:42:04,46.843,-121.75,12000.0,"rock fall, rock and ice avalanche",True,UW.RCM:1.5 UW.RCS:3.4 UW.STAR:3.4 UW.RER:7.5 CC.OBSR:8.0 CC.PANH:8.4 UW.LON:11.2 UW.LO2:11.2 UW.FMW:12.5
+E29,Nisqually 7,Russell Cliff main,tuning,2011-07-01 23:30:05,46.843,-121.75,160000.0,"rock fall, rock and ice avalanche",True,UW.RCM:1.5 UW.RCS:3.4 UW.STAR:3.4 UW.RER:7.5 CC.OBSR:8.0 CC.PANH:8.4 UW.LON:11.2 UW.LO2:11.2 UW.FMW:12.5
+E119,Nisqually 8,Russell Cliff main,tuning,2011-07-02 16:25:36,46.843,-121.75,16000.0,"rock fall, rock and ice avalanche",True,UW.RCM:1.5 UW.RCS:3.4 UW.STAR:3.4 UW.RER:7.5 CC.OBSR:8.0 CC.PANH:8.4 UW.LON:11.2 UW.LO2:11.2 UW.FMW:12.5
+E30,Nisqually 9,Russell Cliff main,tuning,2011-07-03 00:07:31,46.843,-121.75,15000.0,"rock fall, rock and ice avalanche",True,UW.RCM:1.5 UW.RCS:3.4 UW.STAR:3.4 UW.RER:7.5 CC.OBSR:8.0 CC.PANH:8.4 UW.LON:11.2 UW.LO2:11.2 UW.FMW:12.5
+E120,Nisqually 10,Russell Cliff main,tuning,2011-07-06 22:23:27,46.843,-121.75,71000.0,"rock fall, rock and ice avalanche",True,UW.RCM:1.5 UW.RCS:3.4 UW.STAR:3.4 UW.RER:7.5 CC.OBSR:8.0 CC.PANH:8.4 UW.LON:11.2 UW.LO2:11.2 UW.FMW:12.5
+E82,Mount Rainier,Russell Cliff main,tuning,2014-02-25 13:39:24,46.8372,-121.7507,,ice avalanche,True,UW.RCM:1.4 UW.STAR:3.6 UW.RCS:4.0 UW.RER:7.2 CC.OBSR:8.5 CC.PANH:8.6 UW.LON:10.6 UW.LO2:10.6 UW.FMW:13.1
+E36,Mount Rainier,Russell Cliff main,tuning,2015-08-19 18:49:50,46.838867,-121.768746,,rock fall,True,UW.STAR:2.3 UW.RCM:2.7 UW.RCS:4.5 UW.RER:6.0 CC.OBSR:7.6 CC.PANH:9.9 UW.LON:10.3 UW.LO2:10.3 UW.FMW:13.6 UW.RVC:19.5
+E128,"Ingraham Glacier, Mount Rainier",Russell Cliff main,tuning,2018-07-07 05:38:14,46.8481,-121.7458,80000.0,ice fall,True,UW.RCM:1.7 UW.RCS:2.7 UW.STAR:3.6 CC.OBSR:7.8 UW.RER:8.0 UW.FMW:11.8 UW.LON:11.9 UW.LO2:11.9 CC.PR05:15.5
+E177,"Liberty Cap Glacier, Mount Rainier",Russell Cliff main,tuning,2020-07-16 04:26:03,46.8717,-121.7765,100000.0,rock and ice fall,True,UW.STAR:2.6 UW.RCS:3.4 CC.OBSR:4.3 UW.RCM:5.2 UW.RER:7.7 CC.PANH:10.3 UW.FMW:11.2 CC.RUSH:13.2 CC.SIFT:13.5 CC.PR05:13.5 UW.LO2:13.7 UW.LON:13.7 UW.RVC:17.0 CC.PR04:17.4 CC.PR03:19.8
+E290,"Nisqually, Mount Rainier 1",Russell Cliff main,tuning,2021-09-13 17:16:07,46.8435,-121.7478,,ice fall,True,UW.RCM:1.4 UW.RCS:3.3 UW.STAR:3.5 CC.PARA:6.4 CC.OBSR:8.1 UW.LO2:11.4 UW.LON:11.4 UW.FMW:12.4 CC.KAUT:15.1 CC.PR05:15.3 CC.SIFT:15.8 CC.RUSH:16.3 CC.GTWY:17.2 CC.OPCH:18.3
+E291,"Nisqually, Mount Rainier 2",Russell Cliff main,tuning,2021-09-13 17:46:36,46.8435,-121.7478,,ice fall,True,UW.RCM:1.4 UW.RCS:3.3 UW.STAR:3.5 CC.PARA:6.4 CC.OBSR:8.1 UW.LO2:11.4 UW.LON:11.4 UW.FMW:12.4 CC.KAUT:15.1 CC.PR05:15.3 CC.SIFT:15.8 CC.RUSH:16.3 CC.GTWY:17.2 CC.OPCH:18.3
+E332,"Willis Wall, Mount Rainier",Russell Cliff main,tuning,2023-05-28 17:18:38,46.8668,-121.7702,,ice fall,True,UW.STAR:2.5 UW.RCS:2.9 UW.RCM:4.5 CC.OBSR:5.0 CC.MILD:6.5 UW.RER:7.6 CC.COPP:8.9 CC.PARA:9.2 CC.TABR:9.2 CC.PANH:9.7 CC.ARAT:10.7 UW.FMW:11.2 CC.TAVI:11.7 CC.WOW:13.0 UW.LO2:13.3 UW.LON:13.3 CC.GNOB:13.6 CC.RUSH:13.8 CC.PR05:13.9 CC.SIFT:13.9 CC.KAUT:16.6 CC.GTWY:18.0 CC.PR04:18.0 CC.VOIT:19.6 CC.CRBN:19.8
+E289,"Steel Cliffs, Mount Hood",Steel Cliffs,tuning,2022-10-11 21:44:50,45.3663,-121.6975,,rock fall,True,CC.PALM:1.1 CC.TIMB:3.5 CC.YOCR:3.9 CC.BRSP:4.0 CC.LSON:4.0 UW.VLL:10.9 UW.TDH:11.3 CC.HIYU:11.5 CC.SHRK:17.1 UW.VFP:18.9
+E337,"Çöpler Mine, Turkey",Çöpler Mine,tuning,2024-02-13 11:30:10,39.41923,38.54062,1200000.0,landslide,True,TU.KEMA:17.2

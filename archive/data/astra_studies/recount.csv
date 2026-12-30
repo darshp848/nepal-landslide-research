@@ -1,0 +1,666 @@
+study,statement,reported,recomputed,verdict
+packet,"Actual order of first measurements, all 24 Dec 2026",rules frozen before measuring,"Manifest times are assertions. 240 ZIP entries share 09:35:20 local metadata and three landform control exports show 09:35:48. Claims use 07:36 and 09:08 to 09:17 without UTC offsets. Neither time system independently dates execution. No immutable timestamps, earlier copies or launch logs.",cannot be told
+packet,Claim 74,12 faults and six patches,Unrelated build review and prototypes absent. No code or evidence for this claim.,cannot be told
+oldphotos2,Chronology per frozen.txt,"rules and cases 11:33:59 UTC, images, controls and scoring 12:06:01 UTC","Both stages consistent for supplied bytes. Zero motion files asserted at stage 2. Stage 3 undated, results only. Missing original protocol, tracker and run logs prevent proof of continuity or order.",cannot be told
+oldphotos2,"Departures from first run, protocol2 and README",same main score,"New cases, rolling P2, no P1, corrected southern grid, per-site caches and expanded avoidance polygons disclosed. Two repair checks cannot establish universal equivalence. Post-score release cases and figures are outside stages 1 and 2.",cannot be told
+oldphotos2,"Selection and order, make_cases, new_cases and pool",narrowest width and random order,"Uses short side of bounding rectangle and rounded size/ice. Only nonseismic rows shuffled, then sorted seismic cases. Multiple workers, order list rewritten on each launch. Frozen order matches this implementation.",differs
+oldphotos2,"W10 and P2 imagery, new_cases",separate decades,Both date windows specified with shared endpoint. No inference of independence. Missing imagery and unchosen controls prevent changing sensors or seasons from scratch.,cannot be told
+oldphotos2,"Case labels and evidence, cases.csv",motion known before,"South Lhonak tagged yes though papers found later. Butangbunasi growth read from images. Prior indicator also picks up instability and old-slide wording. Labels retained, alternatives shown.",differs
+oldphotos2,Rounded speed reconstruction,exact equality,"Two control exceedance counts off by one in a P2 and an unusable W10, no main case switch. Reported repair maxima .0005 are compatible with rounding. Profile cutoff 3.841 versus full precision shifts upper OR by .001.",cannot be told
+oldphotos2,Watch list corrected claim 71,about 245 (138 to 538),Conditional on one actual fall per 1000 and exactly 5% false alarms. Bounds invert sensitivity limits. This is scenario arithmetic.,matches
+slopehistory,"A chronology, frozen.txt and README","11:11:40 UTC rules and key, 11:16:44 answers","Hashes consistent with account. Plain keys elsewhere on same machine, no access logs. Two readers skipped some teaching sheets. Teams shared pictures. Reader independence cannot be verified.",cannot be told
+slopehistory,"B/C chronology, frozen.txt","11:53:31 UTC rules, cases, power and keys","12:11:57 amendment after missed teaching example replaced layout, haze filter and rule texts and added T. Earlier sheets reportedly discarded unseen. 12:34:44 repair skips bad pictures. Latest files match. Original and amended scripts and original rule versions cannot all be compared. C reportedly used the missing intermediate script.",cannot be told
+slopehistory,Scoring chronology,"12:55:24 T/B/C answers, 12:56:17 K added, 13:07:34 K answers","B was scored before K was added. C code hashed after readings, although C criteria in amended rules. B control and case keys unchanged. No per-session access records or scene manifests fixed by the listed hashes.",cannot be told
+slopehistory,"Implementation details, b2_sheets and scoring_B",all usable pictures and change from previous year,At most two pictures per month at >=35% clear for composite. Carries earlier pixels across gaps. Count can include skipped files. Program accepts composite coverage as well as a single picture. Landsat Level 1 omitted.,differs
+slopehistory,A date gaps and extra tests,"image gaps, detections in correct year",a3_score uses inventory brackets. T tests right year without requiring joint hit. K permits first sighting a year late. 2026 forced into last column by start cap. Neither extra test guards the main verdict.,differs
+slopehistory,"B design limitations, b1_draw and README","one per slope, matched and blind","Hand-listed cases, month-start dates and 365-day cut. Some footprints assumed. Two points at lake or debris cone. Four overlapping circles, no joint positives among affected slopes. Volume range uses upper end. Full eligible pool missing.",cannot be told
+slopehistory,B power statement,reliably show about OR 4,"No single minimum. Assumed control prevalence 10% gives 75% at four, below planned 80%. Observed 4/96 is below every planned prevalence. New scenarios in choices.csv.",differs
+slopehistory,Claim 73 qualified,no earlier collapse seen at 2026 points,"No qualifying event in C. One control listing p=42, below threshold. Chamar B has two p=30 listings. Different 2015 slope explicitly excluded from this wording. The images and external history cannot be checked.",matches
+landform,"Chronology, notes 1-2 and rules",no list scores before 14:44:08 UTC,Dry run printed real B lists 1 and 3. Case and gap info and center slopes known. Matching retuned after 1.2 degree imbalance. Copernicus exception for 2026 added after dry run. No supplied evidence dates first excess-score measurement.,differs
+landform,Original control pools and extra code,frozen sets,"Only CSV replacements for three hashed parquet files. Canadian tile fetch added later according to notes. Check and figure code outside freeze. Missing ground, height files and measurement parquet tables.",cannot be told
+landform,"Eligibility sequence, l2_freeze and l2b","date, gaps, repeats, shaking, controls",Code consumes a site before quake and control screens and assigns too-few before shaking. No Alaska conflict affects counts. 2026 held out with repeat bypass and Jan 1–2 shaking window instead of full year.,differs
+landform,"Measurement, lib.primary and l3_measure",patch area and 20 nearest walls,Denominator counts finite patch cells. Cut uses valid values among 20 with minimum five. Ice at foot uses whole-glacier rates. Frozen area field also used where the linked survey treats area as total. No source-only reconstruction.,differs
+landform,Height gaps and other checks,pre-event heights,"Fill provenance and source gaps unverified. Exploratory before/after uses 50% joint patch coverage. Ice masking zeroes ice excess after computing the surface. Slope-only, other angles, simulated scaling and decoy rank comparison do not change primary rules.",cannot be told
+landform,"Test B weighting, l4_tests",regional gain interval,Prediction uses fixed .1 km2. Old list lacks permafrost and thinning. Ties at cutoff included. Gain draws score model 2 on up to 6000 weighted centers but reuse full-ground list 1. Refit and full interval unavailable.,cannot be told
+landform,Claim 76 denominator,25/83 vs 3/83,Consistent with regional table sums only. Different region counts and held-out ground targets do not imply a single threshold on all land.,matches
+farflow,"Chronology, protocol and frozen.txt",14:32:14 UTC before heights,"Lists known when drafting. Addendum knew 16 long outcomes. Only combined protocol and completed cases hashed, no separate evidence of pre-label timing. Directions saved after freeze. Path code repaired after height trials L01/L05. Scoring code hashed with results.",cannot be told
+farflow,"Corrections, A1 vs 04_score",exclude weak L07/L09 as sensitivity,"After results L07 removed for list eligibility and L15 downgraded B to C. Weak pair changed to L09/L15. L09 source replacement mentioned but code changes note only. L11 also exactly 10 km, better grade. Frozen and revised counts shown separately.",differs
+farflow,"Scoring marks, A6-A10",gate and modeling specified,"Gate specified. Study protocol lacks final 85% and gain/drop decision text. Original task unavailable. Used 04_score criteria. Reported weak-case fit below gate is diagnostic only. Feature scoring weights classes equally, falls back to size, and fills one missing slope from pooled data before splitting.",cannot be told
+farflow,"Measurement and inclusion, 01_cases and 03_paths","river, entry and full lengths","First drainage cell may be icy. Short reaches truncate angle or gradient windows. Missing slope in STE188. Survey date substitutes used for season. Duplicates use year, distance under 4 km and area comparison. Generic survey place IDs are event-specific. Inventory completeness and whether water ran farther are unknown.",cannot be told
+farflow,Case evidence,lists as specified,"Kharismalatri missing and Schneider replaced by Christen. L04, L13 and L16 disputed. Estimated volumes use different formulas for source and total areas. Some short labels rest only on debris. Flow onset, 2026 outcomes and hazard-model assumptions not independently verifiable.",cannot be told
+farflow,Corrected claim 77,equal 40% false vs training threshold,"13 vs 11 is an interpolated pooled comparison. 63% training false overall, 87% on outside rows with same fit, 62% outside with refitting. Place bootstrap treats held-out scores as fixed. Width was explored afterwards.",matches
+farflow,Corrected claim 78,0/339 at most 1.1%,Exact upper bound conditional on mapped outcomes and independent draws. One doubtful survey event omitted. No conversion rate for Nepal follows.,matches
+farflow,"claim 77 equal false long hits model, size+fall, long n, operating false n, total short",13 11 15 247 392,13 11 15 247 392,matches
+oldphotos2,"corrected claim 71 flagged per catch, lower, upper rounded",245 138 538,245 138 538,matches
+slopehistory,"B years, cases, 2026 cases, Nepal",2000 2026 33 2 5,2000 2026 33 2 5,matches
+landform,Test A primary disposition from supplied ranks,drop,drop,matches
+oldphotos2,main verdict,undecided,undecided,matches
+slopehistory,main verdict,undecided,undecided,matches
+slopehistory,B Chamar reader 2 listed first-with years below threshold,2016 2025,2016 2025,matches
+landform,Asia first-set n and exposure excluding quake and 2026,17 1,17 1,matches
+farflow,survey by region numerators and denominators STE GLBA CHU,0 218 0 23 0 98,0 218 0 23 0 98,matches
+oldphotos2,tried disposition IDs vs frozen order,0,0,matches
+oldphotos2,non-LE07 sensors among pre-2013 W10 with sensor recorded,0,0,matches
+oldphotos2,Tbilisi reason,no open heights,"frozen image list exists, no result, cause unrecorded",cannot be told
+oldphotos2,size class disagreements,0,0,matches
+oldphotos2,speed case flags vs release table on usable rows,0,0,matches
+slopehistory,B reader 1 p and verdict contradictions,0,0,matches
+slopehistory,B reader 1 blank years missing from bad_years among 77,0,0,matches
+slopehistory,B reader 1 event rows outside 2km or below .1 km2 or p<30,0,0,matches
+slopehistory,B reader 2 p and verdict contradictions,0,0,matches
+slopehistory,B reader 2 blank years missing from bad_years among 77,0,0,matches
+slopehistory,B reader 2 event rows outside 2km or below .1 km2 or p<30,0,0,matches
+slopehistory,T reader 1 p and verdict contradictions,0,0,matches
+slopehistory,T reader 1 blank years missing from bad_years among 45,0,0,matches
+slopehistory,T reader 1 event rows outside 2km or below .1 km2 or p<30,0,0,matches
+slopehistory,T reader 2 p and verdict contradictions,0,0,matches
+slopehistory,T reader 2 blank years missing from bad_years among 45,0,0,matches
+slopehistory,T reader 2 event rows outside 2km or below .1 km2 or p<30,0,0,matches
+slopehistory,C reader 1 p and verdict contradictions,0,0,matches
+slopehistory,C reader 1 blank years missing from bad_years among 0,0,0,matches
+slopehistory,C reader 1 event rows outside 2km or below .1 km2 or p<30,0,0,matches
+slopehistory,C reader 2 p and verdict contradictions,0,0,matches
+slopehistory,C reader 2 blank years missing from bad_years among 0,0,0,matches
+slopehistory,C reader 2 event rows outside 2km or below .1 km2 or p<30,0,0,matches
+slopehistory,K reader 1 p and verdict contradictions,0,0,matches
+slopehistory,K reader 1 blank years missing from bad_years among 1,0,0,matches
+slopehistory,K reader 1 event rows outside 2km or below .1 km2 or p<30,0,0,matches
+slopehistory,K reader 2 p and verdict contradictions,0,0,matches
+slopehistory,K reader 2 blank years missing from bad_years among 1,0,0,matches
+slopehistory,K reader 2 event rows outside 2km or below .1 km2 or p<30,0,0,matches
+landform,CHU repeat IDs from raw x/y dates vs frozen,0,0,matches
+landform,GLBA repeat IDs from raw x/y dates vs frozen,0,0,matches
+landform,STE repeat IDs from raw x/y dates vs frozen,0,0,matches
+landform,ten km block IDs from x y,0,0,matches
+landform,B split held-out regions,CHU GLBA STE,CHU GLBA STE,matches
+farflow,frozen to final columns changed,L07.outcome L07.outcome_wide L07.reason_left_out L15.grade L15.note,L07.outcome L07.outcome_wide L07.reason_left_out L15.grade L15.note,matches
+farflow,path IDs missing or extra,0,0,matches
+farflow,main size floor failures,0,0,matches
+farflow,path geometry fall/entry water inconsistencies,0 0,0 0,matches
+farflow,height labels different from date/latitude rule,0,0,matches
+farflow,main cases with less than 500m before entry or 5km below,0,8,differs
+farflow,survey directions STE and CHU absent,0,0,matches
+farflow,"weak, old and corrected long counts",2 16 15,2 16 15,matches
+farflow,prior eligible long/short with pre-event heights,12 116,12 116,matches
+farflow,same Glacier Bay coverage?,24 survey rows before river test,"50 landform rows >=0.1 through 2016. Different editions possible, cannot assume complete or add missing outcomes.",cannot be told
+farflow,Repeated place codes in survey,0,0,matches
+farflow,published long cases below nominal flow distance,0,0,matches
+oldphotos2,protocol order all 57 shuffled,0,57,differs
+oldphotos2,script order differences (shuffle nonseismic then sorted earthquakes),0,0,matches
+oldphotos2,size date width ice screen disagrees with inclusions,0,0,matches
+oldphotos2,"drawn here, tried incl earthquake",35 57,35 57,matches
+oldphotos2,out of window among 2067 frozen sensor-dates,0,0,matches
+oldphotos2,image counts/limits or selected control counts disagree,0,0,matches
+oldphotos2,like_n discrepancies from rounded rows (tolerance 0),none,none,matches
+oldphotos2,like_p95_m_yr discrepancies from rounded rows (tolerance 0.00101),none,none,matches
+oldphotos2,smallest_visible_creep_m_yr discrepancies from rounded rows (tolerance 0.00151),none,none,matches
+oldphotos2,above95 discrepancies from rounded rows (tolerance 0),none,none,matches
+oldphotos2,above95_and_visible discrepancies from rounded rows (tolerance 0),none,none,matches
+oldphotos2,like_above95 discrepancies from rounded rows (tolerance 0),none,"akatanieast_2011 P2,alausi_2023 W10",differs
+oldphotos2,usable mismatches both periods,0,0,matches
+oldphotos2,paired n recent earlier both,19 6 2 0,19 6 2 0,matches
+oldphotos2,tried unmeasured highLimit noSpeed_noTrack tooFew noResult,52 13 9 2 1 1,52 13 9 2 1 1,matches
+oldphotos2,5 clear speeds in report order,2.7 1.5 1.3 1.1 0.7,2.7 1.5 1.3 1.1 0.7,matches
+oldphotos2,hit IDs,assapaat_2021 brienz_2023 bureya_2018 butangbunasi_2009 chaos_2022 jure_2014 sikkim_2023 taan_2015,assapaat_2021 brienz_2023 bureya_2018 butangbunasi_2009 chaos_2022 jure_2014 sikkim_2023 taan_2015,matches
+oldphotos2,strict IDs,brienz_2023 butangbunasi_2009 chaos_2022 sikkim_2023 taan_2015,brienz_2023 butangbunasi_2009 chaos_2022 sikkim_2023 taan_2015,matches
+oldphotos2,"main: new failures, W10, above own like slopes 95th percentile hits n share CP95",8 39 0.2051 0.093 0.3646,8 39 0.2051 0.093 0.3646,matches
+oldphotos2,stricter: also above the smallest visible creep hits n share CP95,5 39 0.1282 0.043 0.2743,5 39 0.1282 0.043 0.2743,matches
+oldphotos2,both runs pooled,11 48 0.2292 0.1203 0.3731,first-run rows absent,cannot be told
+oldphotos2,conditional arithmetic both runs pooled,0.2292 0.1203 0.3731,0.2292 0.1203 0.3731,matches
+oldphotos2,"both runs pooled, stricter",7 48 0.1458 0.0607 0.2776,first-run rows absent,cannot be told
+oldphotos2,"conditional arithmetic both runs pooled, stricter",0.1458 0.0607 0.2776,0.1458 0.0607 0.2776,matches
+oldphotos2,kind: rock hits n share CP95,4 25 0.16 0.0454 0.3608,4 25 0.16 0.0454 0.3608,matches
+oldphotos2,kind: soil and debris hits n share CP95,4 14 0.2857 0.0839 0.581,4 14 0.2857 0.0839 0.581,matches
+oldphotos2,size_class: 5 million m3 or more hits n share CP95,6 23 0.2609 0.1023 0.4841,6 23 0.2609 0.1023 0.4841,matches
+oldphotos2,size_class: under 5 million m3 hits n share CP95,2 16 0.125 0.0155 0.3835,2 16 0.125 0.0155 0.3835,matches
+oldphotos2,ground: bare rock hits n share CP95,1 9 0.1111 0.0028 0.4825,1 9 0.1111 0.0028 0.4825,matches
+oldphotos2,ground: debris hits n share CP95,4 5 0.8 0.2836 0.9949,4 5 0.8 0.2836 0.9949,matches
+oldphotos2,ground: vegetation hits n share CP95,3 25 0.12 0.0255 0.3122,3 25 0.12 0.0255 0.3122,matches
+oldphotos2,one storm cluster in Japan counted once hits n share CP95,8 35 0.2286 0.1042 0.4014,8 35 0.2286 0.1042 0.4014,matches
+oldphotos2,only failures with 50 or more like slopes measured hits n share CP95,8 39 0.2051 0.093 0.3646,8 39 0.2051 0.093 0.3646,matches
+oldphotos2,only published or packet outlines hits n share CP95,3 16 0.1875 0.0405 0.4565,3 16 0.1875 0.0405 0.4565,matches
+oldphotos2,motion or an old slide known before hits n share CP95,4 12 0.3333 0.0992 0.6511,4 12 0.3333 0.0992 0.6511,matches
+oldphotos2,no motion known before (as far as found) hits n share CP95,4 27 0.1481 0.0419 0.3373,4 27 0.1481 0.0419 0.3373,matches
+oldphotos2,"earthquake failures, apart hits n share CP95",1 5 0.2 0.0051 0.7164,1 5 0.2 0.0051 0.7164,matches
+oldphotos2,5% binomial tail,0.00059512312,0.0005951231201522215,matches
+oldphotos2,matched OR profile95 cases controls,4.586 1.962 9.507 39 3031,4.586 1.962 9.508 39 3031,differs
+oldphotos2,pooled OR and 3/9 first run,"5.257 [2.553,9.966]","first run missing, scoring also adds .001 to first-run control thresholds",cannot be told
+oldphotos2,assume 1/1000 and 5% false main best estimate,0.205 50.155 244.506,0.205 50.155 244.506,matches
+oldphotos2,assume 1/1000 and 5% false main low end,0.093 50.043 538.305,0.093 50.043 538.305,matches
+oldphotos2,assume 1/1000 and 5% false main high end,0.365 50.315 137.983,0.365 50.315 137.983,matches
+oldphotos2,assume 1/1000 and 5% false stricter best estimate,0.128 50.078 390.61,0.128 50.078 390.61,matches
+oldphotos2,assume 1/1000 and 5% false stricter low end,0.043 49.993 1163.48,0.043 49.993 1163.48,matches
+oldphotos2,assume 1/1000 and 5% false stricter high end,0.274 50.224 183.1,0.274 50.224 183.1,matches
+oldphotos2,assume 1/1000 and 5% false both runs best estimate,0.229 50.179 218.964,0.229 50.179 218.964,matches
+oldphotos2,assume 1/1000 and 5% false both runs low end,0.12 50.07 416.108,0.12 50.07 416.108,matches
+oldphotos2,assume 1/1000 and 5% false both runs high end,0.373 50.323 134.871,0.373 50.323 134.871,matches
+oldphotos2,repair comparison unequal saved cells excluding largest-difference rows,0,0,matches
+oldphotos2,repair literal zero control difference (saved precision may explain),0,0.0005,differs
+oldphotos2,"pre-repair files, outlines, registration, raw stable noise and pair resampling",as described,"rasters, pair results and first-run protocol absent",cannot be told
+slopehistory,large flags disagree,0,0,matches
+slopehistory,"partA joint: events found, of all drawn | count n share Wilson95",33 40 0.825 0.681 0.913,33 40 0.825 0.6805 0.912546,matches
+slopehistory,partA joint: events >= 0.5 km2 found | count n share Wilson95,4 5 0.8 0.376 0.964,4 5 0.8 0.375535 0.963776,matches
+slopehistory,"partA joint: false events, of judged empty intervals | count n share Wilson95",1 36 0.028 0.005 0.142,1 36 0.0277778 0.00492041 0.141697,matches
+slopehistory,"partA joint: false events, of all empty intervals | count n share Wilson95",1 40 0.025 0.004 0.129,1 40 0.025 0.00442683 0.128814,matches
+slopehistory,partA joint: events not judged | count n share Wilson95,0 40 0 0 0.088,0 40 0 0 0.0876216,matches
+slopehistory,partA joint: empty intervals not judged | count n share Wilson95,4 40 0.1 0.04 0.231,4 40 0.1 0.0395795 0.230518,matches
+slopehistory,"partA joint: events found, of those judged | count n share Wilson95",33 40 0.825 0.681 0.913,33 40 0.825 0.6805 0.912546,matches
+slopehistory,"partA reader 1: events found, of all drawn | count n share Wilson95",33 40 0.825 0.681 0.913,33 40 0.825 0.6805 0.912546,matches
+slopehistory,partA reader 1: events >= 0.5 km2 found | count n share Wilson95,4 5 0.8 0.376 0.964,4 5 0.8 0.375535 0.963776,matches
+slopehistory,"partA reader 1: false events, of judged empty intervals | count n share Wilson95",3 36 0.083 0.029 0.218,3 36 0.0833333 0.0287486 0.218267,matches
+slopehistory,"partA reader 1: false events, of all empty intervals | count n share Wilson95",3 40 0.075 0.026 0.199,3 40 0.075 0.025836 0.198642,matches
+slopehistory,partA reader 1: events not judged | count n share Wilson95,0 40 0 0 0.088,0 40 0 0 0.0876216,matches
+slopehistory,partA reader 1: empty intervals not judged | count n share Wilson95,4 40 0.1 0.04 0.231,4 40 0.1 0.0395795 0.230518,matches
+slopehistory,"partA reader 1: events found, of those judged | count n share Wilson95",33 40 0.825 0.681 0.913,33 40 0.825 0.6805 0.912546,matches
+slopehistory,"partA reader 2: events found, of all drawn | count n share Wilson95",34 40 0.85 0.709 0.929,34 40 0.85 0.709277 0.929388,matches
+slopehistory,partA reader 2: events >= 0.5 km2 found | count n share Wilson95,4 5 0.8 0.376 0.964,4 5 0.8 0.375535 0.963776,matches
+slopehistory,"partA reader 2: false events, of judged empty intervals | count n share Wilson95",3 36 0.083 0.029 0.218,3 36 0.0833333 0.0287486 0.218267,matches
+slopehistory,"partA reader 2: false events, of all empty intervals | count n share Wilson95",3 40 0.075 0.026 0.199,3 40 0.075 0.025836 0.198642,matches
+slopehistory,partA reader 2: events not judged | count n share Wilson95,0 40 0 0 0.088,0 40 0 0 0.0876216,matches
+slopehistory,partA reader 2: empty intervals not judged | count n share Wilson95,4 40 0.1 0.04 0.231,4 40 0.1 0.0395795 0.230518,matches
+slopehistory,"partA reader 2: events found, of those judged | count n share Wilson95",34 40 0.85 0.709 0.929,34 40 0.85 0.709277 0.929388,matches
+slopehistory,"partA joint: events found, 0.1-0.25 km2 | count n share Wilson95",19 24 0.792 0.595 0.908,19 24 0.791667 0.595295 0.907552,matches
+slopehistory,"partA joint: events found, 0.25-0.5 km2 | count n share Wilson95",10 11 0.909 0.623 0.984,10 11 0.909091 0.622642 0.983768,matches
+slopehistory,"partA joint: events found, 0.5+ km2 | count n share Wilson95",4 5 0.8 0.376 0.964,4 5 0.8 0.375535 0.963776,matches
+slopehistory,"partA joint: events found, gap up to 60 days | count n share Wilson95",31 37 0.838 0.689 0.923,31 37 0.837838 0.688635 0.923488,matches
+slopehistory,"partA joint: events found, gap over 60 days | count n share Wilson95",2 3 0.667 0.208 0.939,2 3 0.666667 0.20766 0.938508,matches
+slopehistory,partA readers agree (event / none / cannot) | count n share Wilson95,75 80 0.938 0.862 0.973,75 80 0.9375 0.861899 0.973011,matches
+slopehistory,A gaps >60 from actual B1/A1 vs listed brackets,3,7,differs
+slopehistory,T right bracket regardless of joint call,10,10,matches
+slopehistory,historytest events found (slope called event) | count n share Wilson95,10 16 0.625 0.386 0.815,10 16 0.625 0.38641 0.815188,matches
+slopehistory,historytest events found with the right year by at least one reader | count n share Wilson95,10 16 0.625 0.386 0.815,9 16 0.5625 0.331786 0.769013,differs
+slopehistory,"historytest false calls, of judged empty slopes | count n share Wilson95",0 12 0 0 0.242,0 12 0 0 0.242494,matches
+slopehistory,historytest readers agree | count n share Wilson95,29 32 0.906 0.758 0.968,29 32 0.90625 0.757818 0.967598,matches
+slopehistory,literal first_with in the right year (at least one reader p>=50),15,14,differs
+slopehistory,event outside stated columns 2 to 5,0,2,differs
+slopehistory,himalayatest listed collapses seen (slope called event) | count n share Wilson95,15 33 0.455 0.298 0.62,15 33 0.454545 0.298429 0.620141,matches
+slopehistory,himalayatest ... and in the right year | count n share Wilson95,15 33 0.455 0.298 0.62,15 33 0.454545 0.298429 0.620141,matches
+slopehistory,"himalayatest ... large ones, right year | count n share Wilson95",8 13 0.615 0.355 0.823,8 13 0.615385 0.355229 0.822903,matches
+slopehistory,"himalayatest ... Nepal, right year | count n share Wilson95",4 5 0.8 0.376 0.964,4 5 0.8 0.375535 0.963776,matches
+slopehistory,"himalayatest like slopes called event, of judged | count n share Wilson95",0 33 0 0 0.104,0 33 0 0 0.10427,matches
+slopehistory,himalayatest case slopes not judged | count n share Wilson95,0 33 0 0 0.104,0 33 0 0 0.10427,matches
+slopehistory,B joint differences 2km 500m,0 0,0 0,matches
+slopehistory,B date cut != 365 days,0,0,matches
+slopehistory,B chosen single image dates beyond cut,0,0,matches
+slopehistory,B readable years by single clear picture vs program (allows composites),3219,3077,differs
+slopehistory,MAIN: within 2 km sets k n controls+ controls rates OR profile95 informative,33 2 33 4 96 0.061 0.042 1.22 0.16 6.48 6,33 2 33 4 96 0.0606061 0.0416667 1.22474 0.164732 6.47713 6,matches
+slopehistory,within 500 m sets k n controls+ controls rates OR profile95 informative,33 1 33 0 96 0.03 0 inf 0.17 inf 1,33 1 33 0 96 0.030303 0 inf 0.171646 inf 1,matches
+slopehistory,"largest cases only, 2 km sets k n controls+ controls rates OR profile95 informative",13 0 13 0 38 0 0 nan nan nan 0,13 0 13 0 38 0 0 nan nan nan 0,matches
+slopehistory,"without debris-covered ice, 2 km sets k n controls+ controls rates OR profile95 informative",30 2 30 4 87 0.067 0.046 1.22 0.16 6.48 6,30 2 30 4 87 0.0666667 0.045977 1.22474 0.164732 6.47713 6,matches
+slopehistory,"Nepal only, 2 km sets k n controls+ controls rates OR profile95 informative",5 0 5 0 15 0 0 nan nan nan 0,5 0 5 0 15 0 0 nan nan nan 0,matches
+slopehistory,"reader 1 alone, 2 km sets k n controls+ controls rates OR profile95 informative",33 2 33 5 96 0.061 0.052 1 0.13 5.4 6,33 2 33 5 96 0.0606061 0.0520833 1 0.133026 5.39875 6,matches
+slopehistory,"reader 2 alone, 2 km sets k n controls+ controls rates OR profile95 informative",33 4 33 4 96 0.121 0.042 2.64 0.61 11.33 8,33 4 33 4 96 0.121212 0.0416667 2.63746 0.610147 11.3304 8,matches
+slopehistory,"cannot counted as history, 2 km sets k n controls+ controls rates OR profile95 informative",33 2 33 7 99 0.061 0.071 0.82 0.1 4.23 7,33 2 33 7 99 0.0606061 0.0707071 0.820714 0.103603 4.22775 7,matches
+slopehistory,"cannot counted as none, 2 km sets k n controls+ controls rates OR profile95 informative",33 2 33 4 99 0.061 0.04 1.51 0.21 7.68 6,33 2 33 4 99 0.0606061 0.040404 1.5 0.208007 7.6842 6,matches
+slopehistory,overlaps <4km pairs and positive slopes,4 0,4 0,matches
+slopehistory,named region assignments,10/7/5/5/4/1/1,"no region key, plausible grouping in choices only",cannot be told
+slopehistory,C Langtang Lirung missing,1991 1995 1999 2002,1991 1995 1999 2002,matches
+slopehistory,C C292 missing years,3 to 6,1989 1995 1997 1999,matches
+slopehistory,C C755 missing years,3 to 6,1988 1990 1991 1995 1999 2022,matches
+slopehistory,C C564 missing years,3 to 6,1989 1995 1997 1999,matches
+slopehistory,C Chamar missing,1989 1991 1995,1989 1991 1995,matches
+slopehistory,C C974 missing years,3 to 6,1989 1991 1995,matches
+slopehistory,C C459 missing years,3 to 6,1995 1997 2002,matches
+slopehistory,C C149 missing years,3 to 6,1991 1995 1999 2002,matches
+slopehistory,C codes years event calls 2km 500m and listings >=50,8 304 0 0 0,8 304 0 0 0,matches
+slopehistory,"blindness, missed historical events, matching pool and footprint sizes",as described,"no access logs, images or original inventories",cannot be told
+landform,surveyed early gaps repeats too few quake used,407 267 25 31 1 0 83,407 267 25 31 1 0 83,matches
+landform,Glacier Bay candidates gaps,51 25,51 25,matches
+landform,A compared IDs missing or extra,0,0,matches
+landform,"ak magnitude >=5 acceleration mismatch, full year Asia",none,none,matches
+landform,"hma magnitude >=5 acceleration mismatch, full year Asia",none,"CHAMAR_2026,LANGTANG_LIRUNG_2026",differs
+landform,Alaska control violations count/radius/spacing/rock/tolerances,0 0 0 0 0,0 0 0 0 0,matches
+landform,Alaska mean slope excess degrees,0.5,0.5,matches
+landform,decoy draw IDs centers and parents mismatches,0,0,matches
+landform,slope-only on second match,11,11,matches
+landform,decoy control violations count/radius/spacing/rock/tolerances,0 0 0 0 0,0 0 0 0 0,matches
+landform,decoy mean slope excess degrees,0.3,0.3,matches
+landform,Asia control violations count/radius/spacing/rock/tolerances,0 0 0 0 0,0 0 0 0 0,matches
+landform,"A all, fully matched E40 | n hits rate block95 exact95 median block95 bottom5",83 2 0.0240964 0 0.0543478 0.00293162 0.0843474 0.44 0.34 0.53 0.060241,83 2 0.0240964 0 0.0543478 0.00293162 0.0843474 0.44 0.34 0.53 0.060241,matches
+landform,"A all, fully matched E30 | n hits rate block95 exact95 median block95 bottom5",83 2 0.0240964 0 0.0571429 0.00293162 0.0843474 0.48 0.38 0.58 0.0963855,83 2 0.0240964 0 0.0571429 0.00293162 0.0843474 0.48 0.38 0.58 0.0963855,matches
+landform,"A all, fully matched E35 | n hits rate block95 exact95 median block95 bottom5",83 2 0.0240964 0 0.0543478 0.00293162 0.0843474 0.44 0.36 0.54 0.0843373,83 2 0.0240964 0 0.0543478 0.00293162 0.0843474 0.44 0.36 0.54 0.0843373,matches
+landform,"A all, fully matched E45 | n hits rate block95 exact95 median block95 bottom5",83 2 0.0240964 0 0.0579752 0.00293162 0.0843474 0.34 0.26 0.52 0.0481928,83 2 0.0240964 0 0.0579752 0.00293162 0.0843474 0.34 0.26 0.52 0.0481928,matches
+landform,"A all, fully matched cut | n hits rate block95 exact95 median block95 bottom5",81 3 0.037037 0 0.0813953 0.00770404 0.104444 0.4 0.34 0.58 0.111111,81 3 0.037037 0 0.0813953 0.00770404 0.104444 0.4 0.34 0.58 0.111111,matches
+landform,"A all, fully matched low | n hits rate block95 exact95 median block95 bottom5",73 0 0 0 0 0 0.0492771 0.56 0.429982 0.691489 0,73 0 0 0 0 0 0.0492771 0.56 0.429982 0.691489 0,matches
+landform,A first failures E40 | n hits rate block95 exact95 median block95 bottom5,51 1 0.0196078 0 0.0566038 0.000496304 0.104475 0.46 0.32 0.54 0.0588235,51 1 0.0196078 0 0.0566038 0.000496304 0.104475 0.46 0.32 0.54 0.0588235,matches
+landform,A repeat failures E40 | n hits rate block95 exact95 median block95 bottom5,32 1 0.03125 0 0.0810811 0.000790869 0.162171 0.36 0.32 0.56 0.0625,32 1 0.03125 0 0.0810811 0.000790869 0.162171 0.36 0.32 0.56 0.0625,matches
+landform,A matched on rock and ice only E40 | n hits rate block95 exact95 median block95 bottom5,83 3 0.0361446 0 0.0697674 0.00751682 0.102015 0.54 0.45 0.57 0.0240964,83 3 0.0361446 0 0.0697674 0.00751682 0.102015 0.54 0.45 0.57 0.0240964,matches
+landform,A STE E40 | n hits rate block95 exact95 median block95 bottom5,31 0 0 0 0 0 0.112189 0.36 0.29 0.56 0.0645161,31 0 0 0 0 0 0.112189 0.36 0.29 0.56 0.0645161,matches
+landform,A GLBA E40 | n hits rate block95 exact95 median block95 bottom5,22 1 0.0454545 0 0.103448 0.00115015 0.228444 0.46 0.24 0.54 0.0454545,22 1 0.0454545 0 0.103448 0.00115015 0.228444 0.46 0.24 0.54 0.0454545,matches
+landform,A CHU E40 | n hits rate block95 exact95 median block95 bottom5,30 1 0.0333333 0 0.0909091 0.000843571 0.172169 0.49 0.34 0.66 0.0666667,30 1 0.0333333 0 0.0909091 0.000843571 0.172169 0.49 0.34 0.66 0.0666667,matches
+landform,decoy E40 n hits share median,200 14 0.07 0.58,200 14 0.07 0.58,matches
+landform,decoy E30 n hits share median,200 14 0.07 0.56,200 14 0.07 0.56,matches
+landform,decoy E35 n hits share median,200 18 0.09 0.6,200 18 0.09 0.6,matches
+landform,decoy E45 n hits share median,200 13 0.065 0.57,200 13 0.065 0.57,matches
+landform,decoy cut n hits share median,198 8 0.040404 0.5,198 8 0.040404 0.5,matches
+landform,decoy low n hits share median,165 1 0.00606061 0.48,165 1 0.00606061 0.48,matches
+landform,post hoc Mann-Whitney p two-sided,0.0005,0.0005,matches
+landform,luck with 50 controls,0.059,0.059,matches
+landform,one-sided and Holm cut,0.862078 1,0.862078 1,matches
+landform,one-sided and Holm low,1 1,1 1,matches
+landform,B STE list 1 arithmetic n share exact95 only,31 0.483871 0.301546 0.669394,31 0.483871 0.301546 0.669394,matches
+landform,B STE list 1 raw membership + block95,15 0.291667 0.627907,no case hits or ground scores,cannot be told
+landform,B STE list 2 arithmetic n share exact95 only,31 0.451613 0.273165 0.639658,31 0.451613 0.273165 0.639658,matches
+landform,B STE list 2 raw membership + block95,14 0.259259 0.6,no case hits or ground scores,cannot be told
+landform,B STE list 3 arithmetic n share exact95 only,31 0 0 0.112189,31 0 0 0.112189,matches
+landform,B STE list 3 raw membership + block95,0 0 0,no case hits or ground scores,cannot be told
+landform,B GLBA list 1 arithmetic n share exact95 only,22 0.181818 0.0518673 0.402846,22 0.181818 0.0518673 0.402846,matches
+landform,B GLBA list 1 raw membership + block95,4 0 0.290323,no case hits or ground scores,cannot be told
+landform,B GLBA list 2 arithmetic n share exact95 only,22 0.136364 0.0290559 0.349122,22 0.136364 0.0290559 0.349122,matches
+landform,B GLBA list 2 raw membership + block95,3 0 0.241379,no case hits or ground scores,cannot be told
+landform,B GLBA list 3 arithmetic n share exact95 only,22 0.0909091 0.0112056 0.291613,22 0.0909091 0.0112056 0.291613,matches
+landform,B GLBA list 3 raw membership + block95,2 0 0.222222,no case hits or ground scores,cannot be told
+landform,B CHU list 1 arithmetic n share exact95 only,30 0.2 0.0771355 0.385667,30 0.2 0.0771355 0.385667,matches
+landform,B CHU list 1 raw membership + block95,6 0.0434783 0.354896,no case hits or ground scores,cannot be told
+landform,B CHU list 2 arithmetic n share exact95 only,30 0.2 0.0771355 0.385667,30 0.2 0.0771355 0.385667,matches
+landform,B CHU list 2 raw membership + block95,6 0.0434783 0.354896,no case hits or ground scores,cannot be told
+landform,B CHU list 3 arithmetic n share exact95 only,30 0.0333333 0.000843571 0.172169,30 0.0333333 0.000843571 0.172169,matches
+landform,B CHU list 3 raw membership + block95,1 0 0.103448,no case hits or ground scores,cannot be told
+landform,B summed hits lists 1/2/3 from regional counts,25 23 3,25 23 3,matches
+landform,B equal-region gain arithmetic,-0.0259042,-0.025904203323558195,matches
+landform,"B refit, vary 5% limit or bootstrap gain",-8.3 to 1.7 points,"ground, training and prediction rows absent",cannot be told
+landform,Asia eligible years gaps used hits,29 10 17 1,29 10 17 1,matches
+landform,CHAMAR_2026 full and loose,0.76 0.94,0.76 0.94,matches
+landform,LANGTANG_LIRUNG_2026 full and loose,0.66 0.96,0.66 0.96,matches
+landform,before/after measured,3,3,matches
+landform,"excess from pixels, control ranks and decoy ranks",2/83 and 14/200,raw measurement inputs or control scores missing,cannot be told
+landform,twice and triple,"18%, 41%",raw measurement inputs or control scores missing,cannot be told
+landform,ice mask,4/83,raw measurement inputs or control scores missing,cannot be told
+landform,TanDEM only,9/61,raw measurement inputs or control scores missing,cannot be told
+landform,glaciers per set,8,raw measurement inputs or control scores missing,cannot be told
+landform,independent check,18 within .001 m,raw measurement inputs or control scores missing,cannot be told
+farflow,"main, any distance | long places regions short non-surveyShort shortRegions pass",15 15 6 392 53 7 1,15 15 6 392 53 7 1,matches
+farflow,river within 20 km | long places regions short non-surveyShort shortRegions pass,15 15 6 246 49 7 1,15 15 6 246 49 7 1,matches
+farflow,river within 10 km | long places regions short non-surveyShort shortRegions pass,15 15 6 126 43 6 1,15 15 6 126 43 6 1,matches
+farflow,without the 2 weak long cases | long places regions short non-surveyShort shortRegions pass,13 13 5 392 53 7 0,13 13 5 392 53 7 0,matches
+farflow,as frozen (with Huascaran 1962) | long places regions short non-surveyShort shortRegions pass,16 15 6 392 53 7 1,16 15 6 392 53 7 1,matches
+farflow,heights from before the event only | long places regions short non-surveyShort shortRegions pass,12 12 6 116 40 7 0,12 12 6 116 40 7 0,matches
+farflow,wide count (late dam breaks too) | long places regions short non-surveyShort shortRegions pass,21 21 8 392 53 7 1,21 21 8 392 53 7 1,matches
+farflow,survey path reaches a river | long n fraction exact95,0 339 0 0 0.0108227,0 339 0 0 0.0108227,matches
+farflow,survey river within 10 km | long n fraction exact95,0 83 0 0 0.0434712,0 83 0 0 0.0434712,matches
+farflow,survey river within 20 km | long n fraction exact95,0 197 0 0 0.018551,0 197 0 0 0.018551,matches
+farflow,survey 0.1-0.5 km2 | long n fraction exact95,0 219 0 0 0.0167031,0 219 0 0 0.0167031,matches
+farflow,survey 0.5-2 km2 | long n fraction exact95,0 105 0 0 0.0345222,0 105 0 0 0.0345222,matches
+farflow,survey over 2 km2 | long n fraction exact95,0 15 0 0 0.218019,0 15 0 0 0.218019,matches
+farflow,survey enters the valley on a glacier | long n fraction exact95,0 320 0 0 0.0114616,0 320 0 0 0.0114616,matches
+farflow,survey enters an ice-free valley | long n fraction exact95,0 19 0 0 0.176467,0 19 0 0 0.176467,matches
+farflow,survey StElias | long n fraction exact95,0 218 0 0 0.0167791,0 218 0 0 0.0167791,matches
+farflow,survey Chugach | long n fraction exact95,0 98 0 0 0.036942,0 98 0 0 0.036942,matches
+farflow,survey GlacierBay | long n fraction exact95,0 23 0 0 0.148185,0 23 0 0 0.148185,matches
+farflow,St Elias n median m within500 within1000,220 125 0.895 0.945,220 125 0.895 0.945,matches
+farflow,Zhong 34 long short unknown,3 19 12,3 19 12,matches
+farflow,late/undated and remaining unclear,6 14,6 14,matches
+farflow,claim 78 whole Zhong table (wider outcome),29/60 and 14/60,"original rows missing, cannot verify >400 or literature search",cannot be told
+farflow,"verified outcomes, river tracing, times of height acquisition",as reported,"no independent imagery, source papers or rasters",cannot be told
+farflow,"all cases, angle over 500 m both say flow (angle <60 and slope >10) | caught n rate CP95 then false",0 15 0 0 0.218019 4 392 0.0102041 0.00278707 0.0259191,0 15 0 0 0.218019 4 392 0.0102041 0.00278707 0.0259191,matches
+farflow,"all cases, angle over 500 m not a clear dam (all but angle >60 and slope <10) | caught n rate CP95 then false",13 15 0.866667 0.595397 0.983424 317 392 0.808673 0.766182 0.84643,13 15 0.866667 0.595397 0.983424 317 392 0.808673 0.766182 0.84643,matches
+farflow,"all cases, angle over 500 m angle <60 alone | caught n rate CP95 then false",13 15 0.866667 0.595397 0.983424 317 392 0.808673 0.766182 0.84643,13 15 0.866667 0.595397 0.983424 317 392 0.808673 0.766182 0.84643,matches
+farflow,"all cases, angle over 500 m slope >10 alone | caught n rate CP95 then false",0 15 0 0 0.218019 4 392 0.0102041 0.00278707 0.0259191,0 15 0 0 0.218019 4 392 0.0102041 0.00278707 0.0259191,matches
+farflow,"all cases, angle over 1000 m both say flow (angle <60 and slope >10) | caught n rate CP95 then false",0 15 0 0 0.218019 4 392 0.0102041 0.00278707 0.0259191,0 15 0 0 0.218019 4 392 0.0102041 0.00278707 0.0259191,matches
+farflow,"all cases, angle over 1000 m not a clear dam (all but angle >60 and slope <10) | caught n rate CP95 then false",12 15 0.8 0.519109 0.956688 304 392 0.77551 0.730929 0.815875,12 15 0.8 0.519109 0.956688 304 392 0.77551 0.730929 0.815875,matches
+farflow,"all cases, angle over 1000 m angle <60 alone | caught n rate CP95 then false",12 15 0.8 0.519109 0.956688 304 392 0.77551 0.730929 0.815875,12 15 0.8 0.519109 0.956688 304 392 0.77551 0.730929 0.815875,matches
+farflow,"all cases, angle over 1000 m slope >10 alone | caught n rate CP95 then false",0 15 0 0 0.218019 4 392 0.0102041 0.00278707 0.0259191,0 15 0 0 0.218019 4 392 0.0102041 0.00278707 0.0259191,matches
+farflow,"without Alaskan surveys, 500 m both say flow (angle <60 and slope >10) | caught n rate CP95 then false",0 15 0 0 0.218019 0 53 0 0 0.0672345,0 15 0 0 0.218019 0 53 0 0 0.0672345,matches
+farflow,"without Alaskan surveys, 500 m not a clear dam (all but angle >60 and slope <10) | caught n rate CP95 then false",13 15 0.866667 0.595397 0.983424 34 53 0.641509 0.498033 0.768569,13 15 0.866667 0.595397 0.983424 34 53 0.641509 0.498033 0.768569,matches
+farflow,"without Alaskan surveys, 500 m angle <60 alone | caught n rate CP95 then false",13 15 0.866667 0.595397 0.983424 34 53 0.641509 0.498033 0.768569,13 15 0.866667 0.595397 0.983424 34 53 0.641509 0.498033 0.768569,matches
+farflow,"without Alaskan surveys, 500 m slope >10 alone | caught n rate CP95 then false",0 15 0 0 0.218019 0 53 0 0 0.0672345,0 15 0 0 0.218019 0 53 0 0 0.0672345,matches
+farflow,"without Alaskan surveys, 1000 m both say flow (angle <60 and slope >10) | caught n rate CP95 then false",0 15 0 0 0.218019 0 53 0 0 0.0672345,0 15 0 0 0.218019 0 53 0 0 0.0672345,matches
+farflow,"without Alaskan surveys, 1000 m not a clear dam (all but angle >60 and slope <10) | caught n rate CP95 then false",12 15 0.8 0.519109 0.956688 32 53 0.603774 0.460043 0.735484,12 15 0.8 0.519109 0.956688 32 53 0.603774 0.460043 0.735484,matches
+farflow,"without Alaskan surveys, 1000 m angle <60 alone | caught n rate CP95 then false",12 15 0.8 0.519109 0.956688 32 53 0.603774 0.460043 0.735484,12 15 0.8 0.519109 0.956688 32 53 0.603774 0.460043 0.735484,matches
+farflow,"without Alaskan surveys, 1000 m slope >10 alone | caught n rate CP95 then false",0 15 0 0 0.218019 0 53 0 0 0.0672345,0 15 0 0 0.218019 0 53 0 0 0.0672345,matches
+farflow,full model coefficients narrow size ice,-1.59095 0.755487 -1.40311,-1.59095 0.755487 -1.40311,matches
+farflow,2026 ranks in event order,0.997449 0.982143,0.997449 0.982143,matches
+farflow,2026 published flow calls,0 1,0 1,matches
+farflow,main fold choices and rounded weights (unequal regions),0,0,matches
+farflow,"main model | equal catch, training catch/false, AUC, equal 95",0.866667 0.933333 0.630102 0.833418 0.666667 1,0.866667 0.933333 0.630102 0.833418 0.666667 1,matches
+farflow,"main base1 | equal catch, training catch/false, AUC, equal 95",0.733333 0.733333 0.380102 0.746684 0.466667 0.933333,0.733333 0.733333 0.380102 0.746684 0.466667 0.933333,matches
+farflow,"main base2 | equal catch, training catch/false, AUC, equal 95",0.123343 0.8 0.992347 0.18733 0.0304873 0.241863,0.123343 0.8 0.992347 0.18733 0.0304873 0.241863,matches
+farflow,main gain vs base1 place95 region95,0.133333 -0.133333 0.4 -0.666667 0.285924,0.133333 -0.133333 0.4 -0.666667 0.285924,matches
+farflow,main gain vs base2 place95 region95,0.743324 0.48717 0.937674 -0.262604 0.858224,0.743324 0.48717 0.937674 -0.262604 0.858224,matches
+farflow,main verdict,undecided,undecided,matches
+farflow,unseen rank cells different,0,0,matches
+farflow,outside survey false % with main fit,87,87,matches
+farflow,Himalaya and Alps outside false (main fit),1,1.0,matches
+farflow,without Alaskan surveys fold choices and rounded weights (unequal regions),0,0,matches
+farflow,"without Alaskan surveys model | equal catch, training catch/false, AUC, equal 95",0.36 0.733333 0.622642 0.532075 0.133333 0.8,0.36 0.733333 0.622642 0.532075 0.133333 0.8,matches
+farflow,"without Alaskan surveys base1 | equal catch, training catch/false, AUC, equal 95",0.4 0.666667 0.471698 0.555346 0.133333 0.8,0.4 0.666667 0.471698 0.555346 0.133333 0.8,matches
+farflow,"without Alaskan surveys base2 | equal catch, training catch/false, AUC, equal 95",0.371667 0.6 0.698113 0.501258 0.133333 0.621356,0.371667 0.6 0.698113 0.501258 0.133333 0.621356,matches
+farflow,without Alaskan surveys gain vs base1 place95 region95,-0.04 -0.466667 0.481342 -0.500119 0.41925,-0.04 -0.466667 0.481342 -0.500119 0.41925,matches
+farflow,without Alaskan surveys gain vs base2 place95 region95,-0.0116667 -0.333333 0.533333 -0.354863 0.461562,-0.0116667 -0.333333 0.533333 -0.354863 0.461562,matches
+farflow,without Alaskan surveys verdict,undecided,undecided,matches
+farflow,outside false % if retrained without surveys,87,62,differs
+farflow,without 2 weak long cases fold choices and rounded weights (unequal regions),0,0,matches
+farflow,"without 2 weak long cases model | equal catch, training catch/false, AUC, equal 95",1 1 0.153061 0.946134 1 1,1 1 0.153061 0.946134 1 1,matches
+farflow,"without 2 weak long cases base1 | equal catch, training catch/false, AUC, equal 95",0.769231 0.769231 0.385204 0.822017 0.538462 1,0.769231 0.769231 0.385204 0.822017 0.538462 1,matches
+farflow,"without 2 weak long cases base2 | equal catch, training catch/false, AUC, equal 95",0.142319 0.769231 0.992347 0.200844 0.0353071 0.255442,0.142319 0.769231 0.992347 0.200844 0.0353071 0.255442,matches
+farflow,without 2 weak long cases gain vs base1 place95 region95,0.230769 0 0.461538 -0.738158 0.5,0.230769 0 0.461538 -0.738158 0.5,matches
+farflow,without 2 weak long cases gain vs base2 place95 region95,0.857681 0.744558 0.964693 -0.2 1,0.857681 0.744558 0.964693 -0.2 1,matches
+farflow,without 2 weak long cases verdict,undecided,undecided,matches
+farflow,as frozen (with Huascaran 1962) fold choices and rounded weights (unequal regions),0,0,matches
+farflow,"as frozen (with Huascaran 1962) model | equal catch, training catch/false, AUC, equal 95",0.875 0.875 0.47449 0.815529 0.666667 1,0.875 0.875 0.47449 0.815529 0.666667 1,matches
+farflow,"as frozen (with Huascaran 1962) base1 | equal catch, training catch/false, AUC, equal 95",0.8125 0.75 0.321429 0.757812 0.588235 1,0.8125 0.75 0.321429 0.757812 0.588235 1,matches
+farflow,"as frozen (with Huascaran 1962) base2 | equal catch, training catch/false, AUC, equal 95",0.115634 0.8125 0.992347 0.178651 0.0299901 0.214804,0.115634 0.8125 0.992347 0.178651 0.0299901 0.214804,matches
+farflow,as frozen (with Huascaran 1962) gain vs base1 place95 region95,0.0625 -0.133333 0.3125 -0.5 0.272727,0.0625 -0.133333 0.3125 -0.5 0.272727,matches
+farflow,as frozen (with Huascaran 1962) gain vs base2 place95 region95,0.759366 0.516226 0.938305 -0.225897 0.868161,0.759366 0.516226 0.938305 -0.225897 0.868161,matches
+farflow,as frozen (with Huascaran 1962) verdict,undecided,undecided,matches
+farflow,"as frozen, without Alaskan surveys fold choices and rounded weights (unequal regions)",0,0,matches
+farflow,"as frozen, without Alaskan surveys model | equal catch, training catch/false, AUC, equal 95",0.325 0.5 0.603774 0.463443 0.0588235 0.6875,0.325 0.5 0.603774 0.463443 0.0588235 0.6875,matches
+farflow,"as frozen, without Alaskan surveys base1 | equal catch, training catch/false, AUC, equal 95",0.25 0.5 0.509434 0.478774 0.0625 0.6875,0.25 0.5 0.509434 0.478774 0.0625 0.6875,matches
+farflow,"as frozen, without Alaskan surveys base2 | equal catch, training catch/false, AUC, equal 95",0.410938 0.625 0.698113 0.532429 0.153932 0.666667,0.410938 0.625 0.698113 0.532429 0.153932 0.666667,matches
+farflow,"as frozen, without Alaskan surveys gain vs base1 place95 region95",0.075 -0.3125 0.4 -0.421241 0.333333,0.075 -0.3125 0.4 -0.421241 0.333333,matches
+farflow,"as frozen, without Alaskan surveys gain vs base2 place95 region95",-0.0859375 -0.444542 0.4 -0.411828 0.35,-0.0859375 -0.444542 0.4 -0.411828 0.35,matches
+farflow,"as frozen, without Alaskan surveys verdict",undecided,undecided,matches
+farflow,river within 20 km fold choices and rounded weights (unequal regions),0,0,matches
+farflow,"river within 20 km model | equal catch, training catch/false, AUC, equal 95",0.8 0.933333 0.654472 0.761924 0.6 1,0.8 0.933333 0.654472 0.761924 0.6 1,matches
+farflow,"river within 20 km base1 | equal catch, training catch/false, AUC, equal 95",0.733333 0.733333 0.382114 0.729404 0.466667 0.933333,0.733333 0.733333 0.382114 0.729404 0.466667 0.933333,matches
+farflow,"river within 20 km base2 | equal catch, training catch/false, AUC, equal 95",0.133198 0.8 0.987805 0.210705 0.0325628 0.248556,0.133198 0.8 0.987805 0.210705 0.0325628 0.248556,matches
+farflow,river within 20 km gain vs base1 place95 region95,0.0666667 -0.2 0.333333 -0.714286 0.272727,0.0666667 -0.2 0.333333 -0.714286 0.272727,matches
+farflow,river within 20 km gain vs base2 place95 region95,0.666802 0.428464 0.898969 -0.368817 0.822408,0.666802 0.428464 0.898969 -0.368817 0.822408,matches
+farflow,river within 20 km verdict,undecided,undecided,matches
+farflow,width outside survey n long/short median long/short gap m,15 53 660 1140 480,15 53 660 1140 480,matches
+slopehistory,planned P(lower>1) 33 sets p0=0.1 OR=2 (300 draws),0.21,0.21,matches
+slopehistory,planned P(lower>1) 33 sets p0=0.1 OR=3 (300 draws),0.5,0.5,matches
+slopehistory,planned P(lower>1) 33 sets p0=0.1 OR=4 (300 draws),0.75,0.75,matches
+slopehistory,planned P(lower>1) 33 sets p0=0.1 OR=5 (300 draws),0.9,0.9,matches
+slopehistory,planned P(lower>1) 33 sets p0=0.1 OR=6 (300 draws),0.97,0.97,matches
+slopehistory,planned P(lower>1) 33 sets p0=0.1 OR=8 (300 draws),0.99,0.99,matches
+slopehistory,planned P(lower>1) 33 sets p0=0.1 OR=10 (300 draws),1.0,1.0,matches
+slopehistory,planned P(lower>1) 33 sets p0=0.2 OR=2 (300 draws),0.32,0.32,matches
+slopehistory,planned P(lower>1) 33 sets p0=0.2 OR=3 (300 draws),0.73,0.73,matches
+slopehistory,planned P(lower>1) 33 sets p0=0.2 OR=4 (300 draws),0.91,0.91,matches
+slopehistory,planned P(lower>1) 33 sets p0=0.2 OR=5 (300 draws),0.97,0.97,matches
+slopehistory,planned P(lower>1) 33 sets p0=0.2 OR=6 (300 draws),0.99,0.99,matches
+slopehistory,planned P(lower>1) 33 sets p0=0.2 OR=8 (300 draws),1.0,1.0,matches
+slopehistory,planned P(lower>1) 33 sets p0=0.2 OR=10 (300 draws),1.0,1.0,matches
+slopehistory,planned P(lower>1) 33 sets p0=0.3 OR=2 (300 draws),0.43,0.43,matches
+slopehistory,planned P(lower>1) 33 sets p0=0.3 OR=3 (300 draws),0.75,0.75,matches
+slopehistory,planned P(lower>1) 33 sets p0=0.3 OR=4 (300 draws),0.93,0.93,matches
+slopehistory,planned P(lower>1) 33 sets p0=0.3 OR=5 (300 draws),0.98,0.98,matches
+slopehistory,planned P(lower>1) 33 sets p0=0.3 OR=6 (300 draws),0.99,0.99,matches
+slopehistory,planned P(lower>1) 33 sets p0=0.3 OR=8 (300 draws),1.0,1.0,matches
+slopehistory,planned P(lower>1) 33 sets p0=0.3 OR=10 (300 draws),1.0,1.0,matches
+slopehistory,planned P(lower>1) 33 sets p0=0.5 OR=2 (300 draws),0.43,0.43,matches
+slopehistory,planned P(lower>1) 33 sets p0=0.5 OR=3 (300 draws),0.72,0.72,matches
+slopehistory,planned P(lower>1) 33 sets p0=0.5 OR=4 (300 draws),0.89,0.89,matches
+slopehistory,planned P(lower>1) 33 sets p0=0.5 OR=5 (300 draws),0.95,0.95,matches
+slopehistory,planned P(lower>1) 33 sets p0=0.5 OR=6 (300 draws),0.99,0.99,matches
+slopehistory,planned P(lower>1) 33 sets p0=0.5 OR=8 (300 draws),0.99,0.99,matches
+slopehistory,planned P(lower>1) 33 sets p0=0.5 OR=10 (300 draws),1.0,1.0,matches
+slopehistory,planned P(lower>1) 26 sets p0=0.1 OR=2 (300 draws),0.13,0.13,matches
+slopehistory,planned P(lower>1) 26 sets p0=0.1 OR=3 (300 draws),0.41,0.41,matches
+slopehistory,planned P(lower>1) 26 sets p0=0.1 OR=4 (300 draws),0.7,0.7,matches
+slopehistory,planned P(lower>1) 26 sets p0=0.1 OR=5 (300 draws),0.82,0.82,matches
+slopehistory,planned P(lower>1) 26 sets p0=0.1 OR=6 (300 draws),0.91,0.91,matches
+slopehistory,planned P(lower>1) 26 sets p0=0.1 OR=8 (300 draws),0.99,0.99,matches
+slopehistory,planned P(lower>1) 26 sets p0=0.1 OR=10 (300 draws),1.0,1.0,matches
+slopehistory,planned P(lower>1) 26 sets p0=0.2 OR=2 (300 draws),0.26,0.26,matches
+slopehistory,planned P(lower>1) 26 sets p0=0.2 OR=3 (300 draws),0.63,0.63,matches
+slopehistory,planned P(lower>1) 26 sets p0=0.2 OR=4 (300 draws),0.8,0.8,matches
+slopehistory,planned P(lower>1) 26 sets p0=0.2 OR=5 (300 draws),0.9,0.9,matches
+slopehistory,planned P(lower>1) 26 sets p0=0.2 OR=6 (300 draws),0.96,0.96,matches
+slopehistory,planned P(lower>1) 26 sets p0=0.2 OR=8 (300 draws),0.99,0.99,matches
+slopehistory,planned P(lower>1) 26 sets p0=0.2 OR=10 (300 draws),1.0,1.0,matches
+slopehistory,planned P(lower>1) 26 sets p0=0.3 OR=2 (300 draws),0.3,0.3,matches
+slopehistory,planned P(lower>1) 26 sets p0=0.3 OR=3 (300 draws),0.67,0.67,matches
+slopehistory,planned P(lower>1) 26 sets p0=0.3 OR=4 (300 draws),0.83,0.83,matches
+slopehistory,planned P(lower>1) 26 sets p0=0.3 OR=5 (300 draws),0.92,0.92,matches
+slopehistory,planned P(lower>1) 26 sets p0=0.3 OR=6 (300 draws),0.98,0.98,matches
+slopehistory,planned P(lower>1) 26 sets p0=0.3 OR=8 (300 draws),1.0,1.0,matches
+slopehistory,planned P(lower>1) 26 sets p0=0.3 OR=10 (300 draws),1.0,1.0,matches
+slopehistory,planned P(lower>1) 26 sets p0=0.5 OR=2 (300 draws),0.31,0.31,matches
+slopehistory,planned P(lower>1) 26 sets p0=0.5 OR=3 (300 draws),0.69,0.69,matches
+slopehistory,planned P(lower>1) 26 sets p0=0.5 OR=4 (300 draws),0.8,0.8,matches
+slopehistory,planned P(lower>1) 26 sets p0=0.5 OR=5 (300 draws),0.88,0.88,matches
+slopehistory,planned P(lower>1) 26 sets p0=0.5 OR=6 (300 draws),0.95,0.95,matches
+slopehistory,planned P(lower>1) 26 sets p0=0.5 OR=8 (300 draws),0.98,0.98,matches
+slopehistory,planned P(lower>1) 26 sets p0=0.5 OR=10 (300 draws),0.98,0.98,matches
+oldphotos2,"SHA256 frozen.txt L4 Stage 1, before images and like slopes were chosen: 2026-12-24T11:33:59Z | protocol2.txt",e5a57fce017af5808f1d3bf035c9e39b5fed5320cbf1afbd7ae79752035af00c,e5a57fce017af5808f1d3bf035c9e39b5fed5320cbf1afbd7ae79752035af00c,matches
+oldphotos2,"SHA256 frozen.txt L5 Stage 1, before images and like slopes were chosen: 2026-12-24T11:33:59Z | packet_new/cases_all.json -> frozen/cases_all.json",2da5608f24955a0ab7ae2e2560e5bf277be9c95fb80171358ded0a712ff61e1e,2da5608f24955a0ab7ae2e2560e5bf277be9c95fb80171358ded0a712ff61e1e,matches
+oldphotos2,"SHA256 frozen.txt L6 Stage 1, before images and like slopes were chosen: 2026-12-24T11:33:59Z | scripts/track.c",24e02a8ca26b5c6cf77d92de66ab4d7672ba256a8624d0e399d9b56b1cce410a,original bytes absent,cannot be told
+oldphotos2,"SHA256 frozen.txt L7 Stage 1, before images and like slopes were chosen: 2026-12-24T11:33:59Z | scripts/lib.py",02e0249cbaacb413e48065b499969c4a8da3c9cb691e543e90dfd679c8d514cd,02e0249cbaacb413e48065b499969c4a8da3c9cb691e543e90dfd679c8d514cd,matches
+oldphotos2,"SHA256 frozen.txt L8 Stage 1, before images and like slopes were chosen: 2026-12-24T11:33:59Z | scripts/pipeline.py",02ff348ff9ead4bb4578093ccb70ed07d06d8a872ef216cc67524e9e2d27f573,02ff348ff9ead4bb4578093ccb70ed07d06d8a872ef216cc67524e9e2d27f573,matches
+oldphotos2,"SHA256 frozen.txt L9 Stage 1, before images and like slopes were chosen: 2026-12-24T11:33:59Z | scripts/sites.py",9dca62a7eebbcf25a12b92a7b793e5b11da1a9a617738eba0df60746c7155c03,9dca62a7eebbcf25a12b92a7b793e5b11da1a9a617738eba0df60746c7155c03,matches
+oldphotos2,"SHA256 frozen.txt L10 Stage 1, before images and like slopes were chosen: 2026-12-24T11:33:59Z | scripts/freeze.py",17e9a5f9a8a5f1f7a4ef155934c08ab15ec3c0fd6468d459f1dc9e38d7b2daf6,17e9a5f9a8a5f1f7a4ef155934c08ab15ec3c0fd6468d459f1dc9e38d7b2daf6,matches
+oldphotos2,"SHA256 frozen.txt L11 Stage 1, before images and like slopes were chosen: 2026-12-24T11:33:59Z | scripts/measure.py",408bc7480e805571ee7d8c805a0648270d2d38b24a53e7546e95501c55585991,408bc7480e805571ee7d8c805a0648270d2d38b24a53e7546e95501c55585991,matches
+oldphotos2,"SHA256 frozen.txt L12 Stage 1, before images and like slopes were chosen: 2026-12-24T11:33:59Z | scripts/outlines2.py",37a2894287d7a3b0882df9e81a90441f791f7b24229a1fb1d2124486bfad800c,37a2894287d7a3b0882df9e81a90441f791f7b24229a1fb1d2124486bfad800c,matches
+oldphotos2,"SHA256 frozen.txt L13 Stage 1, before images and like slopes were chosen: 2026-12-24T11:33:59Z | scripts/make_cases.py",f58354bf808cc7d3c6f7be946bd3707ce198ad87849a453c99c1af91bdaa51e9,f58354bf808cc7d3c6f7be946bd3707ce198ad87849a453c99c1af91bdaa51e9,matches
+oldphotos2,"SHA256 frozen.txt L14 Stage 1, before images and like slopes were chosen: 2026-12-24T11:33:59Z | scripts/new_cases.py",d6b26f87008363f4a44c842cd01a846f5d8728b9e85b63d0700a55b6cc2e68b1,d6b26f87008363f4a44c842cd01a846f5d8728b9e85b63d0700a55b6cc2e68b1,matches
+oldphotos2,"SHA256 frozen.txt L15 Stage 1, before images and like slopes were chosen: 2026-12-24T11:33:59Z | scripts/freeze_new.py",84c7a9ccc2c8da143b4a24c41c3e806eada38cec9467eadba77132cd5679144d,84c7a9ccc2c8da143b4a24c41c3e806eada38cec9467eadba77132cd5679144d,matches
+oldphotos2,"SHA256 frozen.txt L16 Stage 1, before images and like slopes were chosen: 2026-12-24T11:33:59Z | scripts/measure_new.py",85f2a2688b5a5506712532c75e434a71ee04f676675dc24885ab9cea478492f3,85f2a2688b5a5506712532c75e434a71ee04f676675dc24885ab9cea478492f3,matches
+oldphotos2,"SHA256 frozen.txt L17 Stage 1, before images and like slopes were chosen: 2026-12-24T11:33:59Z | scripts/pool.py",09841227cffea8f565db66c66f4ab6ef140a9016358a4aace92988f19c8a671d,09841227cffea8f565db66c66f4ab6ef140a9016358a4aace92988f19c8a671d,matches
+oldphotos2,"SHA256 frozen.txt L18 Stage 1, before images and like slopes were chosen: 2026-12-24T11:33:59Z | scripts/chips.py",708af1d4d9ee6723cb8f2e2bfc9db5eef1ec83ec14fb5924a8e3218b1b304656,708af1d4d9ee6723cb8f2e2bfc9db5eef1ec83ec14fb5924a8e3218b1b304656,matches
+oldphotos2,"SHA256 frozen.txt L22 Stage 2, images and like slopes chosen, scoring script written, no motion m | order.txt -> frozen/order.txt",caf36021913b84098ac57a4c09ada3e81af62754bfcc4a98dfb4a0f37e72cacc,caf36021913b84098ac57a4c09ada3e81af62754bfcc4a98dfb4a0f37e72cacc,matches
+oldphotos2,"SHA256 frozen.txt L23 Stage 2, images and like slopes chosen, scoring script written, no motion m | scripts/scores2.py",a22c5ab717114567b70615eb92d3e5cc2f15785f72e77e83a950a94378683828,a22c5ab717114567b70615eb92d3e5cc2f15785f72e77e83a950a94378683828,matches
+oldphotos2,"SHA256 frozen.txt L24 Stage 2, images and like slopes chosen, scoring script written, no motion m | scripts/dispositions.py",b1d28115703ead31bf43765cf65314d043a7d2882cdfd3bb055643e7edd8979e,b1d28115703ead31bf43765cf65314d043a7d2882cdfd3bb055643e7edd8979e,matches
+oldphotos2,"SHA256 frozen.txt L25 Stage 2, images and like slopes chosen, scoring script written, no motion m | dispositions.csv -> tables/dispositions.csv",ec9ca5cfc6ac2c638084a2512eaaecb0e32a3435f67b311b186d61444ef2af2e,ec9ca5cfc6ac2c638084a2512eaaecb0e32a3435f67b311b186d61444ef2af2e,matches
+oldphotos2,"SHA256 frozen.txt L26 Stage 2, images and like slopes chosen, scoring script written, no motion m | protocol2.txt",e5a57fce017af5808f1d3bf035c9e39b5fed5320cbf1afbd7ae79752035af00c,e5a57fce017af5808f1d3bf035c9e39b5fed5320cbf1afbd7ae79752035af00c,matches
+oldphotos2,"SHA256 frozen.txt L27 Stage 2, images and like slopes chosen, scoring script written, no motion m | packet_new/cases_all.json -> frozen/cases_all.json",2da5608f24955a0ab7ae2e2560e5bf277be9c95fb80171358ded0a712ff61e1e,2da5608f24955a0ab7ae2e2560e5bf277be9c95fb80171358ded0a712ff61e1e,matches
+oldphotos2,"SHA256 frozen.txt L28 Stage 2, images and like slopes chosen, scoring script written, no motion m | frozen/frozen_achoma_2020.json",097cd02216b58731144a856041337fdea56424927eb1a393762967e8892b7247,097cd02216b58731144a856041337fdea56424927eb1a393762967e8892b7247,matches
+oldphotos2,"SHA256 frozen.txt L29 Stage 2, images and like slopes chosen, scoring script written, no motion m | frozen/frozen_akatani_2011.json",ad2282183172f9b0fb7f4d6de02f37ab4acd70ff929f2c604a22f23c58516c88,ad2282183172f9b0fb7f4d6de02f37ab4acd70ff929f2c604a22f23c58516c88,matches
+oldphotos2,"SHA256 frozen.txt L30 Stage 2, images and like slopes chosen, scoring script written, no motion m | frozen/frozen_akatanieast_2011.json",49d57c25aa931e4774797175698b4736037164da943ae4e5c038a984489621a1,49d57c25aa931e4774797175698b4736037164da943ae4e5c038a984489621a1,matches
+oldphotos2,"SHA256 frozen.txt L31 Stage 2, images and like slopes chosen, scoring script written, no motion m | frozen/frozen_alausi_2023.json",e4ac34b39b0d402d0eab3f8818f0b2a695c27b4e409dd5062f0d101fef7bb98d,e4ac34b39b0d402d0eab3f8818f0b2a695c27b4e409dd5062f0d101fef7bb98d,matches
+oldphotos2,"SHA256 frozen.txt L32 Stage 2, images and like slopes chosen, scoring script written, no motion m | frozen/frozen_aratozawa_2008.json",93507af4889fd174ed30d87ed277341ff554471116e911797968bbe3d7e01964,93507af4889fd174ed30d87ed277341ff554471116e911797968bbe3d7e01964,matches
+oldphotos2,"SHA256 frozen.txt L33 Stage 2, images and like slopes chosen, scoring script written, no motion m | frozen/frozen_askja_2014.json",33fbbc62a6ee168d291ef41fc178ec50e7a441f676a714bb02be78cd18e915c1,33fbbc62a6ee168d291ef41fc178ec50e7a441f676a714bb02be78cd18e915c1,matches
+oldphotos2,"SHA256 frozen.txt L34 Stage 2, images and like slopes chosen, scoring script written, no motion m | frozen/frozen_assapaat_2021.json",040a460c4c4ae1205fe0a299933103766fd45001a1345274316180b4d3150b61,040a460c4c4ae1205fe0a299933103766fd45001a1345274316180b4d3150b61,matches
+oldphotos2,"SHA256 frozen.txt L35 Stage 2, images and like slopes chosen, scoring script written, no motion m | frozen/frozen_attabad_2010.json",97fa2f2aa2150b8b557d278a9aac23198e73474eba932f2c4e1bdecea84f11a0,97fa2f2aa2150b8b557d278a9aac23198e73474eba932f2c4e1bdecea84f11a0,matches
+oldphotos2,"SHA256 frozen.txt L36 Stage 2, images and like slopes chosen, scoring script written, no motion m | frozen/frozen_brienz_2023.json",8462179e2610633b8490f63d1166b7a1ef786efb8ccb207217a82bbf4514d2b2,8462179e2610633b8490f63d1166b7a1ef786efb8ccb207217a82bbf4514d2b2,matches
+oldphotos2,"SHA256 frozen.txt L37 Stage 2, images and like slopes chosen, scoring script written, no motion m | frozen/frozen_bureya_2018.json",d1606e636da41b3876170e2692d41eeb4bbf23e1938846d0e0626474011c749c,d1606e636da41b3876170e2692d41eeb4bbf23e1938846d0e0626474011c749c,matches
+oldphotos2,"SHA256 frozen.txt L38 Stage 2, images and like slopes chosen, scoring script written, no motion m | frozen/frozen_butangbunasi_2009.json",ef5505adb1105ae0d7dd0204bf51b6ae46129ec479fe888e9172555cbe15820b,ef5505adb1105ae0d7dd0204bf51b6ae46129ec479fe888e9172555cbe15820b,matches
+oldphotos2,"SHA256 frozen.txt L39 Stage 2, images and like slopes chosen, scoring script written, no motion m | frozen/frozen_cengalo_2017.json",dfecd3b1027c234e5ec68467cf73775f2cfe02baa484e57dbf61c03c0e972c76,dfecd3b1027c234e5ec68467cf73775f2cfe02baa484e57dbf61c03c0e972c76,matches
+oldphotos2,"SHA256 frozen.txt L40 Stage 2, images and like slopes chosen, scoring script written, no motion m | frozen/frozen_chamar_2026.json",20c8d9a8571dbf1b28f337738808c34fb1a1b935008dbff8a8452509d4edb8ab,20c8d9a8571dbf1b28f337738808c34fb1a1b935008dbff8a8452509d4edb8ab,matches
+oldphotos2,"SHA256 frozen.txt L41 Stage 2, images and like slopes chosen, scoring script written, no motion m | frozen/frozen_chaos_2022.json",6a1de89640f1341c6f19927207c304b81b9410ea7fc6ba20887b5f9213d7dd1b,6a1de89640f1341c6f19927207c304b81b9410ea7fc6ba20887b5f9213d7dd1b,matches
+oldphotos2,"SHA256 frozen.txt L42 Stage 2, images and like slopes chosen, scoring script written, no motion m | frozen/frozen_chilcotin_2024.json",f0d3fa52bcde10946aed04033fac3ac7b12ca30f057172227e4b0e7e8e77243c,f0d3fa52bcde10946aed04033fac3ac7b12ca30f057172227e4b0e7e8e77243c,matches
+oldphotos2,"SHA256 frozen.txt L43 Stage 2, images and like slopes chosen, scoring script written, no motion m | frozen/frozen_chunchi_2021.json",983f8850321b9ce771101aeee30f1f9d0994e76c4cc8aeafc494abae202c308a,983f8850321b9ce771101aeee30f1f9d0994e76c4cc8aeafc494abae202c308a,matches
+oldphotos2,"SHA256 frozen.txt L44 Stage 2, images and like slopes chosen, scoring script written, no motion m | frozen/frozen_crillon_2010.json",c4cd72571ba9655af5ed9ce9b6824445e282bb19f2018fe6ab2ba5fcefdef228,c4cd72571ba9655af5ed9ce9b6824445e282bb19f2018fe6ab2ba5fcefdef228,matches
+oldphotos2,"SHA256 frozen.txt L45 Stage 2, images and like slopes chosen, scoring script written, no motion m | frozen/frozen_daguangbao_2008.json",a1a6ad446c2746b32970bc52f3eae36ebecb98188eceaefcfacaee523458c5ea,a1a6ad446c2746b32970bc52f3eae36ebecb98188eceaefcfacaee523458c5ea,matches
+oldphotos2,"SHA256 frozen.txt L46 Stage 2, images and like slopes chosen, scoring script written, no motion m | frozen/frozen_ellsworth_2022.json",ced4dd58ca10f48d265ad9c3ab9d5ce07bf47c8be9a80140122ae568c5675b9f,ced4dd58ca10f48d265ad9c3ab9d5ce07bf47c8be9a80140122ae568c5675b9f,matches
+oldphotos2,"SHA256 frozen.txt L47 Stage 2, images and like slopes chosen, scoring script written, no motion m | frozen/frozen_fluchthorn_2023.json",839518cd93013aeef46e7f8544c68f935a1a42978b4bb4e8e125e0cdf1149106,839518cd93013aeef46e7f8544c68f935a1a42978b4bb4e8e125e0cdf1149106,matches
+oldphotos2,"SHA256 frozen.txt L48 Stage 2, images and like slopes chosen, scoring script written, no motion m | frozen/frozen_geysers_2007.json",8f63451be5a3883adf4bc6a098ff3a044f7c9bbc3d5d32fae2c661f078a46d14,8f63451be5a3883adf4bc6a098ff3a044f7c9bbc3d5d32fae2c661f078a46d14,matches
+oldphotos2,"SHA256 frozen.txt L49 Stage 2, images and like slopes chosen, scoring script written, no motion m | frozen/frozen_gjerdrum_2020.json",e7d9d06817f5c3edb73c905bafb57f5db67c037fdf57f0e433b8a046637431c5,e7d9d06817f5c3edb73c905bafb57f5db67c037fdf57f0e433b8a046637431c5,matches
+oldphotos2,"SHA256 frozen.txt L50 Stage 2, images and like slopes chosen, scoring script written, no motion m | frozen/frozen_grijalva_2007.json",e3dbe5a360c498c84ae0379e0d64fbf990095db88f5a63136ccc3bc22d5823a7,e3dbe5a360c498c84ae0379e0d64fbf990095db88f5a63136ccc3bc22d5823a7,matches
+oldphotos2,"SHA256 frozen.txt L51 Stage 2, images and like slopes chosen, scoring script written, no motion m | frozen/frozen_guinsaugon_2006.json",1ca4b22a4fd29a98189d852bd95ed5ea79c896793b5c877baf601ea4d6ed2e56,1ca4b22a4fd29a98189d852bd95ed5ea79c896793b5c877baf601ea4d6ed2e56,matches
+oldphotos2,"SHA256 frozen.txt L52 Stage 2, images and like slopes chosen, scoring script written, no motion m | frozen/frozen_hapuku_2016.json",efb39574d79c07c8b5c6d4f187461cea83978d6a60310e0b59266a41323b33e2,efb39574d79c07c8b5c6d4f187461cea83978d6a60310e0b59266a41323b33e2,matches
+oldphotos2,"SHA256 frozen.txt L53 Stage 2, images and like slopes chosen, scoring script written, no motion m | frozen/frozen_hattian_2005.json",afe59d5541b6d8f2e99e60d476801a353ecc98f58c4e183fb2084e28ed0f3e25,afe59d5541b6d8f2e99e60d476801a353ecc98f58c4e183fb2084e28ed0f3e25,matches
+oldphotos2,"SHA256 frozen.txt L54 Stage 2, images and like slopes chosen, scoring script written, no motion m | frozen/frozen_hongshiyan_2014.json",ae39dcf6bf9a3d2433ac14151674ffe76b8426d4bf86c5cb8ccc95d9990070e8,ae39dcf6bf9a3d2433ac14151674ffe76b8426d4bf86c5cb8ccc95d9990070e8,matches
+oldphotos2,"SHA256 frozen.txt L55 Stage 2, images and like slopes chosen, scoring script written, no motion m | frozen/frozen_hsiaolin_2009.json",d8823b5cc746dd7dbf75852e18a258a849c774792d6f55463a00d85ca771b97a,d8823b5cc746dd7dbf75852e18a258a849c774792d6f55463a00d85ca771b97a,matches
+oldphotos2,"SHA256 frozen.txt L56 Stage 2, images and like slopes chosen, scoring script written, no motion m | frozen/frozen_hubbard_2012.json",d3aa2f7d24af05e424405e91ff93bea26cde3222872167f02ea3f9fb4c044531,d3aa2f7d24af05e424405e91ff93bea26cde3222872167f02ea3f9fb4c044531,matches
+oldphotos2,"SHA256 frozen.txt L57 Stage 2, images and like slopes chosen, scoring script written, no motion m | frozen/frozen_jure_2014.json",28fc813b9790260663b5a666ecef94691d7a7bff380a5fb3f9097a7c61b6fab6,28fc813b9790260663b5a666ecef94691d7a7bff380a5fb3f9097a7c61b6fab6,matches
+oldphotos2,"SHA256 frozen.txt L58 Stage 2, images and like slopes chosen, scoring script written, no motion m | frozen/frozen_kameng_2021.json",4f4631bb03afe0783db81a9c0c8f204970858274ec1efeeeadef4b06ee596cf2,4f4631bb03afe0783db81a9c0c8f204970858274ec1efeeeadef4b06ee596cf2,matches
+oldphotos2,"SHA256 frozen.txt L59 Stage 2, images and like slopes chosen, scoring script written, no motion m | frozen/frozen_kotropi_2017.json",264357060d36a94fa6a9ba110168949f9ae60f86628c4bc6c8382ee9a2289fda,264357060d36a94fa6a9ba110168949f9ae60f86628c4bc6c8382ee9a2289fda,matches
+oldphotos2,"SHA256 frozen.txt L60 Stage 2, images and like slopes chosen, scoring script written, no motion m | frozen/frozen_kuridaira_2011.json",ec7ae26dffb3d8336b96a0c5676339d82d767111d18d898e36a63de603a99a5e,ec7ae26dffb3d8336b96a0c5676339d82d767111d18d898e36a63de603a99a5e,matches
+oldphotos2,"SHA256 frozen.txt L61 Stage 2, images and like slopes chosen, scoring script written, no motion m | frozen/frozen_loschorros_2009.json",22489c8a72ae8d7e16e5805598da3090ddb58fc1cfc0a11fde4282d349d8e9f5,22489c8a72ae8d7e16e5805598da3090ddb58fc1cfc0a11fde4282d349d8e9f5,matches
+oldphotos2,"SHA256 frozen.txt L62 Stage 2, images and like slopes chosen, scoring script written, no motion m | frozen/frozen_maierato_2010.json",43556d96daa5bff0eab73fe8a17bf9a185fb87e31076a09eb48f5dafdfe7615a,43556d96daa5bff0eab73fe8a17bf9a185fb87e31076a09eb48f5dafdfe7615a,matches
+oldphotos2,"SHA256 frozen.txt L63 Stage 2, images and like slopes chosen, scoring script written, no motion m | frozen/frozen_mantam_2016.json",2262db25a9559217c7a5dfb0671f615267792797a13a70cbaa822d8b851b36fe,2262db25a9559217c7a5dfb0671f615267792797a13a70cbaa822d8b851b36fe,matches
+oldphotos2,"SHA256 frozen.txt L64 Stage 2, images and like slopes chosen, scoring script written, no motion m | frozen/frozen_meager_2010.json",eacc9dc0931ef18972a6c764689e1ac43bc28e3630754ea229ee8611bf60d048,eacc9dc0931ef18972a6c764689e1ac43bc28e3630754ea229ee8611bf60d048,matches
+oldphotos2,"SHA256 frozen.txt L65 Stage 2, images and like slopes chosen, scoring script written, no motion m | frozen/frozen_mudcreek_2017.json",c3df71383ea654599199dcc527d5f839af7ee20442980ba1c22e2ba295d90e4f,c3df71383ea654599199dcc527d5f839af7ee20442980ba1c22e2ba295d90e4f,matches
+oldphotos2,"SHA256 frozen.txt L66 Stage 2, images and like slopes chosen, scoring script written, no motion m | frozen/frozen_nagatono_2011.json",883a87474e7755eaf6e6c4b664e9cfff29a99e5d23cd13437fc4ae323ae321f8,883a87474e7755eaf6e6c4b664e9cfff29a99e5d23cd13437fc4ae323ae321f8,matches
+oldphotos2,"SHA256 frozen.txt L67 Stage 2, images and like slopes chosen, scoring script written, no motion m | frozen/frozen_naltar_2021.json",ff9ebf2c02903f90575fdff674c15c04eaa23bc642a271325822ca9327a2284a,ff9ebf2c02903f90575fdff674c15c04eaa23bc642a271325822ca9327a2284a,matches
+oldphotos2,"SHA256 frozen.txt L68 Stage 2, images and like slopes chosen, scoring script written, no motion m | frozen/frozen_oso_2014.json",cf5935f1daa8d14d5d8720c6a771e3f79d54f5be8602c55f486a5ea9f82ad053,cf5935f1daa8d14d5d8720c6a771e3f79d54f5be8602c55f486a5ea9f82ad053,matches
+oldphotos2,"SHA256 frozen.txt L69 Stage 2, images and like slopes chosen, scoring script written, no motion m | frozen/frozen_pedersen_2024.json",2f7f2f0b72d995cd5580b981c56cc1dc241655f47bc1066aa462b6c7de5c5a15,2f7f2f0b72d995cd5580b981c56cc1dc241655f47bc1066aa462b6c7de5c5a15,matches
+oldphotos2,"SHA256 frozen.txt L70 Stage 2, images and like slopes chosen, scoring script written, no motion m | frozen/frozen_shaziba_2020.json",39469304ba64a51b1a7395f54bc6599de246f99b2db805d93dfade780d308eb2,39469304ba64a51b1a7395f54bc6599de246f99b2db805d93dfade780d308eb2,matches
+oldphotos2,"SHA256 frozen.txt L71 Stage 2, images and like slopes chosen, scoring script written, no motion m | frozen/frozen_sheemahant_2010.json",fc0b3ccc1cf77eacd07754b03262924187025641a28c1006eccd295fda5615b7,fc0b3ccc1cf77eacd07754b03262924187025641a28c1006eccd295fda5615b7,matches
+oldphotos2,"SHA256 frozen.txt L72 Stage 2, images and like slopes chosen, scoring script written, no motion m | frozen/frozen_shovi_2023.json",4c2bfe6b862cf74fc1fec7bcc90ea85306161f029615db9cc0fd4abbc7cce476,4c2bfe6b862cf74fc1fec7bcc90ea85306161f029615db9cc0fd4abbc7cce476,matches
+oldphotos2,"SHA256 frozen.txt L73 Stage 2, images and like slopes chosen, scoring script written, no motion m | frozen/frozen_shuicheng_2019.json",939a9d5d1542b41eb7235e0e901989f2ad87566761d8b659188679ea23ced387,939a9d5d1542b41eb7235e0e901989f2ad87566761d8b659188679ea23ced387,matches
+oldphotos2,"SHA256 frozen.txt L74 Stage 2, images and like slopes chosen, scoring script written, no motion m | frozen/frozen_siachen_2010.json",219e3842c54c90d6907efcc05ab3c726a881aa2a9627ae1d99d3bbb5db19feb7,219e3842c54c90d6907efcc05ab3c726a881aa2a9627ae1d99d3bbb5db19feb7,matches
+oldphotos2,"SHA256 frozen.txt L75 Stage 2, images and like slopes chosen, scoring script written, no motion m | frozen/frozen_sikkim_2023.json",35c0038f2d5ffed971ae065fccdb1670bc17d0bc77701896c73387d9ea5d0a0f,35c0038f2d5ffed971ae065fccdb1670bc17d0bc77701896c73387d9ea5d0a0f,matches
+oldphotos2,"SHA256 frozen.txt L76 Stage 2, images and like slopes chosen, scoring script written, no motion m | frozen/frozen_taan_2015.json",3d75a37d4363a24fba2c59ee2d317c7993e596f59a5dcc43955ad5ab8608979a,3d75a37d4363a24fba2c59ee2d317c7993e596f59a5dcc43955ad5ab8608979a,matches
+oldphotos2,"SHA256 frozen.txt L77 Stage 2, images and like slopes chosen, scoring script written, no motion m | frozen/frozen_tbilisi_2015.json",51d0cf33095b4b971efa39537f402aae1204fc4ffe15d562c1cee6508b548ecd,51d0cf33095b4b971efa39537f402aae1204fc4ffe15d562c1cee6508b548ecd,matches
+oldphotos2,"SHA256 frozen.txt L78 Stage 2, images and like slopes chosen, scoring script written, no motion m | frozen/frozen_todagin_2006.json",95b2c23b860b1475973b818059c83a03a398c11e722f61a6478a8d27d23ae528,95b2c23b860b1475973b818059c83a03a398c11e722f61a6478a8d27d23ae528,matches
+oldphotos2,"SHA256 frozen.txt L79 Stage 2, images and like slopes chosen, scoring script written, no motion m | frozen/frozen_ui_2011.json",e77f1bbf4897eb6c39a2a9eb1946f1b8ddc54d623ca8b64e7c51dd1dd0e0be27,e77f1bbf4897eb6c39a2a9eb1946f1b8ddc54d623ca8b64e7c51dd1dd0e0be27,matches
+oldphotos2,"SHA256 frozen.txt L80 Stage 2, images and like slopes chosen, scoring script written, no motion m | frozen/frozen_wayanad_2024.json",dadfd0b206903ff16f4d5e2b7d420a59793a45efb88cedab3792302c982828a6,dadfd0b206903ff16f4d5e2b7d420a59793a45efb88cedab3792302c982828a6,matches
+oldphotos2,"SHA256 frozen.txt L81 Stage 2, images and like slopes chosen, scoring script written, no motion m | frozen/frozen_westsalt_2014.json",9aa5cde4587a94c32bceaa379631c8fcbec336861bad82ba751e66faeaed3f2f,9aa5cde4587a94c32bceaa379631c8fcbec336861bad82ba751e66faeaed3f2f,matches
+oldphotos2,"SHA256 frozen.txt L82 Stage 2, images and like slopes chosen, scoring script written, no motion m | frozen/frozen_wrangell_2013.json",8de0a0871fc0ba672b9145fefaab3eedd5862847a016af6242ddb1d13123fcbe,8de0a0871fc0ba672b9145fefaab3eedd5862847a016af6242ddb1d13123fcbe,matches
+oldphotos2,"SHA256 frozen.txt L83 Stage 2, images and like slopes chosen, scoring script written, no motion m | frozen/frozen_yambali_2024.json",8e69bd4239990f1c932750d391635386b3d43fa1b66495983886b0ee2b094f33,8e69bd4239990f1c932750d391635386b3d43fa1b66495983886b0ee2b094f33,matches
+oldphotos2,"SHA256 frozen.txt L84 Stage 2, images and like slopes chosen, scoring script written, no motion m | frozen/frozen_young_2007.json",2272a697ad90ab90bfe2ca5eef13ec070bb8493465cb74e762e14bacd82e7912,2272a697ad90ab90bfe2ca5eef13ec070bb8493465cb74e762e14bacd82e7912,matches
+oldphotos2,"SHA256 frozen.txt L87 Stage 3, results (hashed after scoring) | fig1_new_failures.png",6177c9c957b33b83bff0f10935b8a8557ef1203b60a706cb5aa69077cb584644,original bytes absent,cannot be told
+oldphotos2,"SHA256 frozen.txt L88 Stage 3, results (hashed after scoring) | fig2_scores.png",4e278c8d83bc204480304a8e9e23112c47e3c2a014968f24d078dc6863a06bed,original bytes absent,cannot be told
+oldphotos2,"SHA256 frozen.txt L89 Stage 3, results (hashed after scoring) | fig3_how_long_before.png",76ae0c27e9c52e94adc2ad06c80b37c5c6a01081c31b186e87686e081173eef6,original bytes absent,cannot be told
+oldphotos2,"SHA256 frozen.txt L90 Stage 3, results (hashed after scoring) | frozen/cases_all.json",2da5608f24955a0ab7ae2e2560e5bf277be9c95fb80171358ded0a712ff61e1e,2da5608f24955a0ab7ae2e2560e5bf277be9c95fb80171358ded0a712ff61e1e,matches
+oldphotos2,"SHA256 frozen.txt L91 Stage 3, results (hashed after scoring) | frozen/chips.log",53b4508d4e35abd2b6391d9d3ce072367d61ff5d2d20d3d693d38e6bced8d5ac,original bytes absent,cannot be told
+oldphotos2,"SHA256 frozen.txt L92 Stage 3, results (hashed after scoring) | frozen/order.txt",caf36021913b84098ac57a4c09ada3e81af62754bfcc4a98dfb4a0f37e72cacc,caf36021913b84098ac57a4c09ada3e81af62754bfcc4a98dfb4a0f37e72cacc,matches
+oldphotos2,"SHA256 frozen.txt L93 Stage 3, results (hashed after scoring) | frozen/outline_checks/check_0.jpg",78fce262a71c641d1e88461a23ea6f09ba1101fd6264c011a7e63c5077bae74e,original bytes absent,cannot be told
+oldphotos2,"SHA256 frozen.txt L94 Stage 3, results (hashed after scoring) | frozen/outline_checks/check_1.jpg",a0e51518f67fa8032df3d55610d4f4e3ce0c3b50328984cb83bc28ec0747c6f2,original bytes absent,cannot be told
+oldphotos2,"SHA256 frozen.txt L95 Stage 3, results (hashed after scoring) | frozen/outline_checks/check_2.jpg",310ce15e69ee14e2f1f2f135b1ae650e59cf54e00b2460a27741abcf7886c704,original bytes absent,cannot be told
+oldphotos2,"SHA256 frozen.txt L96 Stage 3, results (hashed after scoring) | frozen/outline_checks/check_3.jpg",927eab5b36fc875adfc106d6fb8fbec5eb228dc86c847e246fe67f960816554e,original bytes absent,cannot be told
+oldphotos2,"SHA256 frozen.txt L97 Stage 3, results (hashed after scoring) | oldphotos2.md",a376c07a16346f7a5cd72b9687bb3ef5df3614d296f7f76774857554cd717d48,a376c07a16346f7a5cd72b9687bb3ef5df3614d296f7f76774857554cd717d48,matches
+oldphotos2,"SHA256 frozen.txt L98 Stage 3, results (hashed after scoring) | protocol2.txt",e5a57fce017af5808f1d3bf035c9e39b5fed5320cbf1afbd7ae79752035af00c,e5a57fce017af5808f1d3bf035c9e39b5fed5320cbf1afbd7ae79752035af00c,matches
+oldphotos2,"SHA256 frozen.txt L99 Stage 3, results (hashed after scoring) | scripts/README_first_run.txt",c581a799328ebfbed40329943e6fe33a13ab63140f73409a019581efe1c884f7,c581a799328ebfbed40329943e6fe33a13ab63140f73409a019581efe1c884f7,matches
+oldphotos2,"SHA256 frozen.txt L100 Stage 3, results (hashed after scoring) | scripts/README_oldphotos2.txt",a273f32b24b8906f4cb70dfc6757b84ca651c71cb75dfebcf0409804e48c5f38,a273f32b24b8906f4cb70dfc6757b84ca651c71cb75dfebcf0409804e48c5f38,matches
+oldphotos2,"SHA256 frozen.txt L101 Stage 3, results (hashed after scoring) | scripts/check_outlines.py",64b202af77df9114c894618cf66de9603bc11ddea01aaa7096319eaffc8d80a6,64b202af77df9114c894618cf66de9603bc11ddea01aaa7096319eaffc8d80a6,matches
+oldphotos2,"SHA256 frozen.txt L102 Stage 3, results (hashed after scoring) | scripts/chips.py",708af1d4d9ee6723cb8f2e2bfc9db5eef1ec83ec14fb5924a8e3218b1b304656,708af1d4d9ee6723cb8f2e2bfc9db5eef1ec83ec14fb5924a8e3218b1b304656,matches
+oldphotos2,"SHA256 frozen.txt L103 Stage 3, results (hashed after scoring) | scripts/dev_eval.py",2ac45bcc874fdbad310b78518abbf62dc1ae823f75552ebe331d29762c2a8282,2ac45bcc874fdbad310b78518abbf62dc1ae823f75552ebe331d29762c2a8282,matches
+oldphotos2,"SHA256 frozen.txt L104 Stage 3, results (hashed after scoring) | scripts/dev_field.py",2f9fcd26abdeb10664c04fad595df38af91f726456258747b5a3e1591df51f9b,2f9fcd26abdeb10664c04fad595df38af91f726456258747b5a3e1591df51f9b,matches
+oldphotos2,"SHA256 frozen.txt L105 Stage 3, results (hashed after scoring) | scripts/dev_moosfluh.py",e4b25134a6d3a512f88c4ca38b31bb9ecc64dfe88d055327d7e0254f9164aeb5,e4b25134a6d3a512f88c4ca38b31bb9ecc64dfe88d055327d7e0254f9164aeb5,matches
+oldphotos2,"SHA256 frozen.txt L106 Stage 3, results (hashed after scoring) | scripts/dispositions.py",b1d28115703ead31bf43765cf65314d043a7d2882cdfd3bb055643e7edd8979e,b1d28115703ead31bf43765cf65314d043a7d2882cdfd3bb055643e7edd8979e,matches
+oldphotos2,"SHA256 frozen.txt L107 Stage 3, results (hashed after scoring) | scripts/extras.py",736c5e6e163dff8623fec311276504e3b8b4f6553535bcb84af24d4268fbf465,736c5e6e163dff8623fec311276504e3b8b4f6553535bcb84af24d4268fbf465,matches
+oldphotos2,"SHA256 frozen.txt L108 Stage 3, results (hashed after scoring) | scripts/extras_spring.py",1cf53540219bce1a034466749fc5ef51d5b21479f1ba2d057b70a05aa6686ea8,1cf53540219bce1a034466749fc5ef51d5b21479f1ba2d057b70a05aa6686ea8,matches
+oldphotos2,"SHA256 frozen.txt L109 Stage 3, results (hashed after scoring) | scripts/figures2.py",b01b3bf1dbee3bd1f1ca3a8632816bcc33a427986c14f9d203e7fc2b39aaeb6c,b01b3bf1dbee3bd1f1ca3a8632816bcc33a427986c14f9d203e7fc2b39aaeb6c,matches
+oldphotos2,"SHA256 frozen.txt L110 Stage 3, results (hashed after scoring) | scripts/freeze.py",17e9a5f9a8a5f1f7a4ef155934c08ab15ec3c0fd6468d459f1dc9e38d7b2daf6,17e9a5f9a8a5f1f7a4ef155934c08ab15ec3c0fd6468d459f1dc9e38d7b2daf6,matches
+oldphotos2,"SHA256 frozen.txt L111 Stage 3, results (hashed after scoring) | scripts/freeze_new.py",84c7a9ccc2c8da143b4a24c41c3e806eada38cec9467eadba77132cd5679144d,84c7a9ccc2c8da143b4a24c41c3e806eada38cec9467eadba77132cd5679144d,matches
+oldphotos2,"SHA256 frozen.txt L112 Stage 3, results (hashed after scoring) | scripts/gate.py",d67054711d8875c556080249566d5eb824888ca3e3d0b069a0b40eb0b5105a5a,d67054711d8875c556080249566d5eb824888ca3e3d0b069a0b40eb0b5105a5a,matches
+oldphotos2,"SHA256 frozen.txt L113 Stage 3, results (hashed after scoring) | scripts/lib.py",02e0249cbaacb413e48065b499969c4a8da3c9cb691e543e90dfd679c8d514cd,02e0249cbaacb413e48065b499969c4a8da3c9cb691e543e90dfd679c8d514cd,matches
+oldphotos2,"SHA256 frozen.txt L114 Stage 3, results (hashed after scoring) | scripts/make_cases.py",f58354bf808cc7d3c6f7be946bd3707ce198ad87849a453c99c1af91bdaa51e9,f58354bf808cc7d3c6f7be946bd3707ce198ad87849a453c99c1af91bdaa51e9,matches
+oldphotos2,"SHA256 frozen.txt L115 Stage 3, results (hashed after scoring) | scripts/make_tables_figures.py",9efbe73e9def804d205a83f7eb4a88b092d5bb8ec7a1bff7503c78833a25d95c,9efbe73e9def804d205a83f7eb4a88b092d5bb8ec7a1bff7503c78833a25d95c,matches
+oldphotos2,"SHA256 frozen.txt L116 Stage 3, results (hashed after scoring) | scripts/measure.py",408bc7480e805571ee7d8c805a0648270d2d38b24a53e7546e95501c55585991,408bc7480e805571ee7d8c805a0648270d2d38b24a53e7546e95501c55585991,matches
+oldphotos2,"SHA256 frozen.txt L117 Stage 3, results (hashed after scoring) | scripts/measure_new.py",85f2a2688b5a5506712532c75e434a71ee04f676675dc24885ab9cea478492f3,85f2a2688b5a5506712532c75e434a71ee04f676675dc24885ab9cea478492f3,matches
+oldphotos2,"SHA256 frozen.txt L118 Stage 3, results (hashed after scoring) | scripts/new_cases.py",d6b26f87008363f4a44c842cd01a846f5d8728b9e85b63d0700a55b6cc2e68b1,d6b26f87008363f4a44c842cd01a846f5d8728b9e85b63d0700a55b6cc2e68b1,matches
+oldphotos2,"SHA256 frozen.txt L119 Stage 3, results (hashed after scoring) | scripts/outlines2.py",37a2894287d7a3b0882df9e81a90441f791f7b24229a1fb1d2124486bfad800c,37a2894287d7a3b0882df9e81a90441f791f7b24229a1fb1d2124486bfad800c,matches
+oldphotos2,"SHA256 frozen.txt L120 Stage 3, results (hashed after scoring) | scripts/pipeline.py",02ff348ff9ead4bb4578093ccb70ed07d06d8a872ef216cc67524e9e2d27f573,02ff348ff9ead4bb4578093ccb70ed07d06d8a872ef216cc67524e9e2d27f573,matches
+oldphotos2,"SHA256 frozen.txt L121 Stage 3, results (hashed after scoring) | scripts/pool.py",09841227cffea8f565db66c66f4ab6ef140a9016358a4aace92988f19c8a671d,09841227cffea8f565db66c66f4ab6ef140a9016358a4aace92988f19c8a671d,matches
+oldphotos2,"SHA256 frozen.txt L122 Stage 3, results (hashed after scoring) | scripts/repro.py",1d63875dcd543f2d65f7c055500eaea6977b8274a6910807f7d8f962f97cf22e,1d63875dcd543f2d65f7c055500eaea6977b8274a6910807f7d8f962f97cf22e,matches
+oldphotos2,"SHA256 frozen.txt L123 Stage 3, results (hashed after scoring) | scripts/run_all.py",e196d6594565d35cf029bb0e9f4144d8dbb01e6e5a2e5c398544ec73a62b6c23,e196d6594565d35cf029bb0e9f4144d8dbb01e6e5a2e5c398544ec73a62b6c23,matches
+oldphotos2,"SHA256 frozen.txt L124 Stage 3, results (hashed after scoring) | scripts/scores2.py",a22c5ab717114567b70615eb92d3e5cc2f15785f72e77e83a950a94378683828,a22c5ab717114567b70615eb92d3e5cc2f15785f72e77e83a950a94378683828,matches
+oldphotos2,"SHA256 frozen.txt L125 Stage 3, results (hashed after scoring) | scripts/shape_make.py",5adf8559df4696bed51ab261dace056edfdf2b821a4484641a6e8dcf4573ba43,5adf8559df4696bed51ab261dace056edfdf2b821a4484641a6e8dcf4573ba43,matches
+oldphotos2,"SHA256 frozen.txt L126 Stage 3, results (hashed after scoring) | scripts/sites.py",9dca62a7eebbcf25a12b92a7b793e5b11da1a9a617738eba0df60746c7155c03,9dca62a7eebbcf25a12b92a7b793e5b11da1a9a617738eba0df60746c7155c03,matches
+oldphotos2,"SHA256 frozen.txt L127 Stage 3, results (hashed after scoring) | scripts/test_a.py",cc9807844f49efd5fa145914e68bdf713c46a6809d6c68b1bba63f23d7f319fd,cc9807844f49efd5fa145914e68bdf713c46a6809d6c68b1bba63f23d7f319fd,matches
+oldphotos2,"SHA256 frozen.txt L128 Stage 3, results (hashed after scoring) | scripts/track.c",24e02a8ca26b5c6cf77d92de66ab4d7672ba256a8624d0e399d9b56b1cce410a,original bytes absent,cannot be told
+oldphotos2,"SHA256 frozen.txt L129 Stage 3, results (hashed after scoring) | tables/cases.csv",9a6089d80461bc169982d515dce4d781ca0d6a4ab01cfe1469bc120a1a5a312b,9a6089d80461bc169982d515dce4d781ca0d6a4ab01cfe1469bc120a1a5a312b,matches
+oldphotos2,"SHA256 frozen.txt L130 Stage 3, results (hashed after scoring) | tables/dispositions.csv",ec9ca5cfc6ac2c638084a2512eaaecb0e32a3435f67b311b186d61444ef2af2e,ec9ca5cfc6ac2c638084a2512eaaecb0e32a3435f67b311b186d61444ef2af2e,matches
+oldphotos2,"SHA256 frozen.txt L131 Stage 3, results (hashed after scoring) | tables/doi_check.csv",fabc24c91a2b52af9c4cdf912952fcec23704a30b0eca7feb2b40057fcf210c5,fabc24c91a2b52af9c4cdf912952fcec23704a30b0eca7feb2b40057fcf210c5,matches
+oldphotos2,"SHA256 frozen.txt L132 Stage 3, results (hashed after scoring) | tables/like_slope_speeds.csv",532f65a48557c75e9e72de1aead603fe27dabacdeb6e6ff3252a83b2193ba50b,532f65a48557c75e9e72de1aead603fe27dabacdeb6e6ff3252a83b2193ba50b,matches
+oldphotos2,"SHA256 frozen.txt L133 Stage 3, results (hashed after scoring) | tables/odds_ratio.csv",9076262fca5ab09b8e58c48573e23e957b879e245d32292e70a06e10d7b134dc,9076262fca5ab09b8e58c48573e23e957b879e245d32292e70a06e10d7b134dc,matches
+oldphotos2,"SHA256 frozen.txt L134 Stage 3, results (hashed after scoring) | tables/repro_two_cases.csv",6f39d7a71e27c07e78775494ba16a2339b7af638011428244e9f8064120b7ee0,6f39d7a71e27c07e78775494ba16a2339b7af638011428244e9f8064120b7ee0,matches
+oldphotos2,"SHA256 frozen.txt L135 Stage 3, results (hashed after scoring) | tables/scores.csv",3a2319dc8a74c053dfeafc5ac2643d80e51f046ac156969c1071d5d9a44687f5,3a2319dc8a74c053dfeafc5ac2643d80e51f046ac156969c1071d5d9a44687f5,matches
+oldphotos2,"SHA256 frozen.txt L136 Stage 3, results (hashed after scoring) | tables/speeds.csv",f1070435b9204c5c92a90fdf4db932f4527b6defd1fa23f4cb9c7a885130f16f,f1070435b9204c5c92a90fdf4db932f4527b6defd1fa23f4cb9c7a885130f16f,matches
+oldphotos2,"SHA256 frozen.txt L137 Stage 3, results (hashed after scoring) | tables/summary.json",78943ad0004cfcc4f6ee2488cc52d4e7cab90f4c9af0d4bf5088e93ade330264,78943ad0004cfcc4f6ee2488cc52d4e7cab90f4c9af0d4bf5088e93ade330264,matches
+oldphotos2,"SHA256 frozen.txt L138 Stage 3, results (hashed after scoring) | tables/w10_against_p2.csv",26892aca1b76e9269a546ae2cb547b7aac0f68c0cb9c5726053992165b056af7,26892aca1b76e9269a546ae2cb547b7aac0f68c0cb9c5726053992165b056af7,matches
+oldphotos2,"SHA256 frozen.txt L139 Stage 3, results (hashed after scoring) | tables/watch_list.csv",123d7fd21f0ffcbb7448bdfbc37bd9449ef58744d33f4ca298e5891933c73139,123d7fd21f0ffcbb7448bdfbc37bd9449ef58744d33f4ca298e5891933c73139,matches
+slopehistory,"SHA256 frozen.txt L2 # PART A frozen 2026-12-24 11:11:40 UTC, before any picture was looked at.  | scripts/lib.py",25e293c261d8c198b82ecaf05f5b843502d6f3e8c283f1df65576e68c7b47089,25e293c261d8c198b82ecaf05f5b843502d6f3e8c283f1df65576e68c7b47089,matches
+slopehistory,"SHA256 frozen.txt L3 # PART A frozen 2026-12-24 11:11:40 UTC, before any picture was looked at.  | scripts/a1_draw.py",c382ceae3a59314612d5a799b3770fba9bf4a5a843e71ef35ff00bf9b071b878,c382ceae3a59314612d5a799b3770fba9bf4a5a843e71ef35ff00bf9b071b878,matches
+slopehistory,"SHA256 frozen.txt L4 # PART A frozen 2026-12-24 11:11:40 UTC, before any picture was looked at.  | scripts/a2_sheets.py",082cbc841b60f70f4ebbcb410830db378c49e85710e44eb6b09d41bae6f130aa,082cbc841b60f70f4ebbcb410830db378c49e85710e44eb6b09d41bae6f130aa,matches
+slopehistory,"SHA256 frozen.txt L5 # PART A frozen 2026-12-24 11:11:40 UTC, before any picture was looked at.  | scripts/a3_score.py",ae80ea59a6f7f6c200b9a22d96a7f30fd8526db3a17cc6a84f4fd9674a70b50c,ae80ea59a6f7f6c200b9a22d96a7f30fd8526db3a17cc6a84f4fd9674a70b50c,matches
+slopehistory,"SHA256 frozen.txt L6 # PART A frozen 2026-12-24 11:11:40 UTC, before any picture was looked at.  | scripts/reading_rule_A.md",f1f307128e14c405407dffc8e84514e3053e1f33ef52f88be1e5cda34d6012b1,f1f307128e14c405407dffc8e84514e3053e1f33ef52f88be1e5cda34d6012b1,matches
+slopehistory,"SHA256 frozen.txt L7 # PART A frozen 2026-12-24 11:11:40 UTC, before any picture was looked at.  | scripts/scoring_A.md",e5ed193a204da03a0af524ca279aa84c856b423d840db591e967c579dbfcba05,e5ed193a204da03a0af524ca279aa84c856b423d840db591e967c579dbfcba05,matches
+slopehistory,"SHA256 frozen.txt L8 # PART A frozen 2026-12-24 11:11:40 UTC, before any picture was looked at.  | key/partA_key.csv",51bb87f231c344bd8e9c76975ce54f7265ae174e213e0f8fc40b789bfbad1c5b,51bb87f231c344bd8e9c76975ce54f7265ae174e213e0f8fc40b789bfbad1c5b,matches
+slopehistory,"SHA256 frozen.txt L9 # PART A frozen 2026-12-24 11:11:40 UTC, before any picture was looked at.  | key/examples_key.csv",e5427ad5969dc77c8c06101bfe23130740076f136054b4d8866b61de867bbc16,e5427ad5969dc77c8c06101bfe23130740076f136054b4d8866b61de867bbc16,matches
+slopehistory,"SHA256 frozen.txt L10 # PART A frozen 2026-12-24 11:11:40 UTC, before any picture was looked at.  | packet/TASK.md",84ab359dc3ca01143a32a0142fcc5f0f7e106973424d81eba1e228437dc9bad9,original bytes absent,cannot be told
+slopehistory,"SHA256 frozen.txt L11 # PART A frozen 2026-12-24 11:11:40 UTC, before any picture was looked at.  | packet/cases.csv",44ed3ba94eb2b49740dc542fb43d7e22d6affd2bb22792a310550ba4ef6593ef,original bytes absent,cannot be told
+slopehistory,"SHA256 frozen.txt L12 # PART A frozen 2026-12-24 11:11:40 UTC, before any picture was looked at.  | packet/nepalpast2_events.csv",64ea6edfe442ef0b37b457a5231d987fdf9fd0a01deb3c03c14588ab4de4fab2,original bytes absent,cannot be told
+slopehistory,"SHA256 frozen.txt L14 # PART A readings, hashed 2026-12-24 11:16:44 UTC before the answers were o | readings/A_r1.csv",60674bbcbad3b30eb91b6131a8ddafae0206da2f77102a6e8ae3f6b6d3cc20f7,60674bbcbad3b30eb91b6131a8ddafae0206da2f77102a6e8ae3f6b6d3cc20f7,matches
+slopehistory,"SHA256 frozen.txt L15 # PART A readings, hashed 2026-12-24 11:16:44 UTC before the answers were o | readings/A_r2.csv",347d3d82102b503e8de1deff8b80ca230897ada8b30eeff761dc1013987b7c29,347d3d82102b503e8de1deff8b80ca230897ada8b30eeff761dc1013987b7c29,matches
+slopehistory,"SHA256 frozen.txt L16 # PART A readings, hashed 2026-12-24 11:16:44 UTC before the answers were o | key/partA_key.csv.enc",5b305265a8181098af0c85dce3b314f4b5c226fd8c49d582ec05fb50c27ab63c,original bytes absent,cannot be told
+slopehistory,"SHA256 frozen.txt L18 # PARTS B AND C frozen 2026-12-24 11:53:31 UTC, before any Himalayan pictur | scripts/lib.py",25e293c261d8c198b82ecaf05f5b843502d6f3e8c283f1df65576e68c7b47089,25e293c261d8c198b82ecaf05f5b843502d6f3e8c283f1df65576e68c7b47089,matches
+slopehistory,"SHA256 frozen.txt L19 # PARTS B AND C frozen 2026-12-24 11:53:31 UTC, before any Himalayan pictur | scripts/a1_draw.py",c382ceae3a59314612d5a799b3770fba9bf4a5a843e71ef35ff00bf9b071b878,c382ceae3a59314612d5a799b3770fba9bf4a5a843e71ef35ff00bf9b071b878,matches
+slopehistory,"SHA256 frozen.txt L20 # PARTS B AND C frozen 2026-12-24 11:53:31 UTC, before any Himalayan pictur | scripts/b1_draw.py",5b13680b9a28c6c4c8010e12d80e05be837de781c014c7b6e9a11b70753d8335,5b13680b9a28c6c4c8010e12d80e05be837de781c014c7b6e9a11b70753d8335,matches
+slopehistory,"SHA256 frozen.txt L21 # PARTS B AND C frozen 2026-12-24 11:53:31 UTC, before any Himalayan pictur | scripts/b1b_keys.py",beacc1e5b498cca3deb0aa0403920b1529a61bd5a4840045443622720cf3107a,beacc1e5b498cca3deb0aa0403920b1529a61bd5a4840045443622720cf3107a,matches
+slopehistory,"SHA256 frozen.txt L22 # PARTS B AND C frozen 2026-12-24 11:53:31 UTC, before any Himalayan pictur | scripts/b2_sheets.py",c2c0ab7394ab204ff437115b624eacc13946935fcaaa9857832a84107477a7aa,42cd6597debc164edea8285a4c00d5390d5d8f47a96a9f7832065ccb3d6a19ee,differs
+slopehistory,"SHA256 frozen.txt L23 # PARTS B AND C frozen 2026-12-24 11:53:31 UTC, before any Himalayan pictur | scripts/b2b_debris.py",a28ba6ac96ec4ae76d39db19a77d714ccb7cb1edaf50e33618a8671b45e3b3e7,a28ba6ac96ec4ae76d39db19a77d714ccb7cb1edaf50e33618a8671b45e3b3e7,matches
+slopehistory,"SHA256 frozen.txt L24 # PARTS B AND C frozen 2026-12-24 11:53:31 UTC, before any Himalayan pictur | scripts/b3_score.py",3332298ab74831d4ea6822f5ab46b5067ef49495d4221cf4d69569b963e78189,3332298ab74831d4ea6822f5ab46b5067ef49495d4221cf4d69569b963e78189,matches
+slopehistory,"SHA256 frozen.txt L25 # PARTS B AND C frozen 2026-12-24 11:53:31 UTC, before any Himalayan pictur | scripts/reading_rule_B.md",85c9d51057565aa4d3a304b72a3eec05543db2145ef873a7975a0a4d1e354c23,eda861112d38564580181fe9bd5f21108083cc0ea4b1227f75ef5e7251bb944a,differs
+slopehistory,"SHA256 frozen.txt L26 # PARTS B AND C frozen 2026-12-24 11:53:31 UTC, before any Himalayan pictur | scripts/scoring_B.md",a11d9ddea1e911a29002c7b26dbc498f0ae478158920621143a7c90b3d248895,3a92403ea0e52cc53e56c0a10700e0f1e5d8b1e3768c583a48139e9403455557,differs
+slopehistory,"SHA256 frozen.txt L27 # PARTS B AND C frozen 2026-12-24 11:53:31 UTC, before any Himalayan pictur | key/partB_key.csv",84e6553a40e42086a3e72b05d814a11ee2119d9dc97a534152be38c03146287d,84e6553a40e42086a3e72b05d814a11ee2119d9dc97a534152be38c03146287d,matches
+slopehistory,"SHA256 frozen.txt L28 # PARTS B AND C frozen 2026-12-24 11:53:31 UTC, before any Himalayan pictur | key/partC_key.csv",4566143f85c2df3e7159302d04fadee2f009d196470ae72ccf49ac64a8f8dfdf,4566143f85c2df3e7159302d04fadee2f009d196470ae72ccf49ac64a8f8dfdf,matches
+slopehistory,"SHA256 frozen.txt L29 # PARTS B AND C frozen 2026-12-24 11:53:31 UTC, before any Himalayan pictur | key/examplesB_key.csv",3abbebfcc8b8abb541f44914f343cf626405fed34fd785b926b807f780a2cac7,3abbebfcc8b8abb541f44914f343cf626405fed34fd785b926b807f780a2cac7,matches
+slopehistory,"SHA256 frozen.txt L30 # PARTS B AND C frozen 2026-12-24 11:53:31 UTC, before any Himalayan pictur | tables/partB_cases.csv",55d21859ef6887bbb77d3d13b88e54136e5b2e35b7ef3b74957f9164cfe3c3ad,55d21859ef6887bbb77d3d13b88e54136e5b2e35b7ef3b74957f9164cfe3c3ad,matches
+slopehistory,"SHA256 frozen.txt L31 # PARTS B AND C frozen 2026-12-24 11:53:31 UTC, before any Himalayan pictur | tables/partB_power.csv",d906368ffc5b8bba07d061d698e7d128f3cdc3436aee8f15b75cf86badffbbb5,d906368ffc5b8bba07d061d698e7d128f3cdc3436aee8f15b75cf86badffbbb5,matches
+slopehistory,"SHA256 frozen.txt L37 # AMENDMENT to parts B and C, 2026-12-24 12:11:57 UTC. No Himalayan picture | scripts/b0_historytest.py",40a63e6c8c5864dc4b903d1c3996c3f3fc358acf9ab00c1098f4b16d3d3cdd48,40a63e6c8c5864dc4b903d1c3996c3f3fc358acf9ab00c1098f4b16d3d3cdd48,matches
+slopehistory,"SHA256 frozen.txt L38 # AMENDMENT to parts B and C, 2026-12-24 12:11:57 UTC. No Himalayan picture | scripts/b2_sheets.py",0b939188e6484946fdd3eb1f25d623817021a83d339fa0632d7fed01a2ef7546,42cd6597debc164edea8285a4c00d5390d5d8f47a96a9f7832065ccb3d6a19ee,differs
+slopehistory,"SHA256 frozen.txt L39 # AMENDMENT to parts B and C, 2026-12-24 12:11:57 UTC. No Himalayan picture | scripts/reading_rule_B.md",eda861112d38564580181fe9bd5f21108083cc0ea4b1227f75ef5e7251bb944a,eda861112d38564580181fe9bd5f21108083cc0ea4b1227f75ef5e7251bb944a,matches
+slopehistory,"SHA256 frozen.txt L40 # AMENDMENT to parts B and C, 2026-12-24 12:11:57 UTC. No Himalayan picture | scripts/scoring_B.md",3a92403ea0e52cc53e56c0a10700e0f1e5d8b1e3768c583a48139e9403455557,3a92403ea0e52cc53e56c0a10700e0f1e5d8b1e3768c583a48139e9403455557,matches
+slopehistory,"SHA256 frozen.txt L41 # AMENDMENT to parts B and C, 2026-12-24 12:11:57 UTC. No Himalayan picture | scripts/b3_score.py",3332298ab74831d4ea6822f5ab46b5067ef49495d4221cf4d69569b963e78189,3332298ab74831d4ea6822f5ab46b5067ef49495d4221cf4d69569b963e78189,matches
+slopehistory,"SHA256 frozen.txt L42 # AMENDMENT to parts B and C, 2026-12-24 12:11:57 UTC. No Himalayan picture | key/partB_key.csv",84e6553a40e42086a3e72b05d814a11ee2119d9dc97a534152be38c03146287d,84e6553a40e42086a3e72b05d814a11ee2119d9dc97a534152be38c03146287d,matches
+slopehistory,"SHA256 frozen.txt L43 # AMENDMENT to parts B and C, 2026-12-24 12:11:57 UTC. No Himalayan picture | key/partC_key.csv",4566143f85c2df3e7159302d04fadee2f009d196470ae72ccf49ac64a8f8dfdf,4566143f85c2df3e7159302d04fadee2f009d196470ae72ccf49ac64a8f8dfdf,matches
+slopehistory,"SHA256 frozen.txt L44 # AMENDMENT to parts B and C, 2026-12-24 12:11:57 UTC. No Himalayan picture | key/historytest_key.csv",99d0b67db3eb6a0fcad679dadb55fd3c5f7fa6c37371627f6dd741e0c3ad6fee,99d0b67db3eb6a0fcad679dadb55fd3c5f7fa6c37371627f6dd741e0c3ad6fee,matches
+slopehistory,"SHA256 frozen.txt L45 # AMENDMENT to parts B and C, 2026-12-24 12:11:57 UTC. No Himalayan picture | tables/partB_cases.csv",55d21859ef6887bbb77d3d13b88e54136e5b2e35b7ef3b74957f9164cfe3c3ad,55d21859ef6887bbb77d3d13b88e54136e5b2e35b7ef3b74957f9164cfe3c3ad,matches
+slopehistory,"SHA256 frozen.txt L47 # Repair, 2026-12-24 12:34:44 UTC, before any sheet was read: a picture fil | scripts/b2_sheets.py",42cd6597debc164edea8285a4c00d5390d5d8f47a96a9f7832065ccb3d6a19ee,42cd6597debc164edea8285a4c00d5390d5d8f47a96a9f7832065ccb3d6a19ee,matches
+slopehistory,"SHA256 frozen.txt L49 # Readings of the extra test, part B and part C, hashed 2026-12-24 12:55:24 | readings/B_events_r1.csv",cfe4b2b6dc50fe14d845065fb1b053bf29ed3e92f38f5034e0518d1d03b8318b,cfe4b2b6dc50fe14d845065fb1b053bf29ed3e92f38f5034e0518d1d03b8318b,matches
+slopehistory,"SHA256 frozen.txt L50 # Readings of the extra test, part B and part C, hashed 2026-12-24 12:55:24 | readings/B_events_r2.csv",8e64d1082cc7e977890943810cc9f17b8630bab55a170e853c5fcbaffa5f101b,8e64d1082cc7e977890943810cc9f17b8630bab55a170e853c5fcbaffa5f101b,matches
+slopehistory,"SHA256 frozen.txt L51 # Readings of the extra test, part B and part C, hashed 2026-12-24 12:55:24 | readings/B_r1.csv",2c37c6797f12fbebba4cfe384b5a62af81fb4a6bcd7385035cf1c91f21cb3d9f,2c37c6797f12fbebba4cfe384b5a62af81fb4a6bcd7385035cf1c91f21cb3d9f,matches
+slopehistory,"SHA256 frozen.txt L52 # Readings of the extra test, part B and part C, hashed 2026-12-24 12:55:24 | readings/B_r2.csv",08bf12b4f818e5afa72c4cb9003dce7a4defae827d9e1293a885213fb142fceb,08bf12b4f818e5afa72c4cb9003dce7a4defae827d9e1293a885213fb142fceb,matches
+slopehistory,"SHA256 frozen.txt L53 # Readings of the extra test, part B and part C, hashed 2026-12-24 12:55:24 | readings/C_events_r1.csv",f9cdfd609ad02dc3f5d1657f6e1dcaec467ba4e7427bb05a772ad94657f8f5f1,f9cdfd609ad02dc3f5d1657f6e1dcaec467ba4e7427bb05a772ad94657f8f5f1,matches
+slopehistory,"SHA256 frozen.txt L54 # Readings of the extra test, part B and part C, hashed 2026-12-24 12:55:24 | readings/C_events_r2.csv",9791136ae6b3609957c0a854b269277ed36d2397b5cdd9478a1de8ef0b6a40e4,9791136ae6b3609957c0a854b269277ed36d2397b5cdd9478a1de8ef0b6a40e4,matches
+slopehistory,"SHA256 frozen.txt L55 # Readings of the extra test, part B and part C, hashed 2026-12-24 12:55:24 | readings/C_r1.csv",c704ff1a4e94e4ed40ea7123b18a135fd73b25e12bade29e359a7d640d37e161,c704ff1a4e94e4ed40ea7123b18a135fd73b25e12bade29e359a7d640d37e161,matches
+slopehistory,"SHA256 frozen.txt L56 # Readings of the extra test, part B and part C, hashed 2026-12-24 12:55:24 | readings/C_r2.csv",732509903f0b0038a453338db930b5ce0dcf37ad00f1a99bc743e9cec7d8b9f7,732509903f0b0038a453338db930b5ce0dcf37ad00f1a99bc743e9cec7d8b9f7,matches
+slopehistory,"SHA256 frozen.txt L57 # Readings of the extra test, part B and part C, hashed 2026-12-24 12:55:24 | readings/T_events_r1.csv",173a81f13f82ce5737d1790e8358bb53e5a018dc4facc8ef91cf03edf92958ea,173a81f13f82ce5737d1790e8358bb53e5a018dc4facc8ef91cf03edf92958ea,matches
+slopehistory,"SHA256 frozen.txt L58 # Readings of the extra test, part B and part C, hashed 2026-12-24 12:55:24 | readings/T_events_r2.csv",63497092f843aa32e920d237955a4c84b4d7e7e0d02b9a490107fc3870f44dbf,63497092f843aa32e920d237955a4c84b4d7e7e0d02b9a490107fc3870f44dbf,matches
+slopehistory,"SHA256 frozen.txt L59 # Readings of the extra test, part B and part C, hashed 2026-12-24 12:55:24 | readings/T_r1.csv",76fc912ff34ff0b69bdc7f9d4bd3280df0bcbbee6a8ec49a97381cc31eb8497a,76fc912ff34ff0b69bdc7f9d4bd3280df0bcbbee6a8ec49a97381cc31eb8497a,matches
+slopehistory,"SHA256 frozen.txt L60 # Readings of the extra test, part B and part C, hashed 2026-12-24 12:55:24 | readings/T_r2.csv",aeae04091b8c9e5a6c1abc736a2463f557789d58e25fd2fe00ade44dc5369231,aeae04091b8c9e5a6c1abc736a2463f557789d58e25fd2fe00ade44dc5369231,matches
+slopehistory,"SHA256 frozen.txt L62 # EXPLORATORY ADDITION, 2026-12-24 12:56:17 UTC, AFTER part B was scored: d | scripts/d1_himalayatest.py",a095764268263b024b57bde6ee9911d380ddd6e8ea90dbd3b19b02ee6961a883,a095764268263b024b57bde6ee9911d380ddd6e8ea90dbd3b19b02ee6961a883,matches
+slopehistory,"SHA256 frozen.txt L63 # EXPLORATORY ADDITION, 2026-12-24 12:56:17 UTC, AFTER part B was scored: d | key/himalayatest_key.csv",d566e9b3fa2a2b05f2adb93b030cbdad54392c2020743a7e4aba8b830634ce45,d566e9b3fa2a2b05f2adb93b030cbdad54392c2020743a7e4aba8b830634ce45,matches
+slopehistory,"SHA256 frozen.txt L64 # EXPLORATORY ADDITION, 2026-12-24 12:56:17 UTC, AFTER part B was scored: d | scripts/c1_score.py",3a1b69e3d78b685a33dfd0b636db33e86239bce85b7374ae6133752fefe49671,3a1b69e3d78b685a33dfd0b636db33e86239bce85b7374ae6133752fefe49671,matches
+slopehistory,"SHA256 frozen.txt L66 # Readings of the added sight test, hashed 2026-12-24 13:07:34 UTC before s | readings/K_events_r1.csv",4afe30fe6b119124c16560ef2b57966ebe0c7193266703393eb885108dd559fd,4afe30fe6b119124c16560ef2b57966ebe0c7193266703393eb885108dd559fd,matches
+slopehistory,"SHA256 frozen.txt L67 # Readings of the added sight test, hashed 2026-12-24 13:07:34 UTC before s | readings/K_events_r2.csv",d613890bbad0a452ec4a8a5452d11a527009d46dbb134320bfee19f9cda03802,d613890bbad0a452ec4a8a5452d11a527009d46dbb134320bfee19f9cda03802,matches
+slopehistory,"SHA256 frozen.txt L68 # Readings of the added sight test, hashed 2026-12-24 13:07:34 UTC before s | readings/K_r1.csv",3d6f2820399e7b336dfdd4e1cfdddb79025304c7e1d6ed9c75dc02624562f5c2,3d6f2820399e7b336dfdd4e1cfdddb79025304c7e1d6ed9c75dc02624562f5c2,matches
+slopehistory,"SHA256 frozen.txt L69 # Readings of the added sight test, hashed 2026-12-24 13:07:34 UTC before s | readings/K_r2.csv",8458f5c48beea6bacfd027182f1be79369fce28409e329b6d7cb6d4e587ae053,8458f5c48beea6bacfd027182f1be79369fce28409e329b6d7cb6d4e587ae053,matches
+landform,"SHA256 frozen.txt L3 Frozen 2026-12-24 14:44:08 UTC, before any landform measure was computed on | packet/METHOD_AB.md",d32bdd5a507c728eb65b23006bfe807f1905d70a01ebd8d4cc64b73f8513f43d,original bytes absent,cannot be told
+landform,"SHA256 frozen.txt L4 Frozen 2026-12-24 14:44:08 UTC, before any landform measure was computed on | packet/TASK.md",1e1dead0ae1575d4f941309b8445c86938bf82baa36e828ccbc017d3c1898ca5,original bytes absent,cannot be told
+landform,"SHA256 frozen.txt L5 Frozen 2026-12-24 14:44:08 UTC, before any landform measure was computed on | packet/cases.csv",44ed3ba94eb2b49740dc542fb43d7e22d6affd2bb22792a310550ba4ef6593ef,original bytes absent,cannot be told
+landform,"SHA256 frozen.txt L6 Frozen 2026-12-24 14:44:08 UTC, before any landform measure was computed on | packet/ground.parquet",43606c807540a9af19730072c26da80a1d605ed4752c346afd46337cdcdb305a,original bytes absent,cannot be told
+landform,"SHA256 frozen.txt L7 Frozen 2026-12-24 14:44:08 UTC, before any landform measure was computed on | packet/pastplaces.md",317c0ac428347af4f9efab67a0f96cc0bd650d9f576d35552d8b4a93945a5f7a,original bytes absent,cannot be told
+landform,"SHA256 frozen.txt L8 Frozen 2026-12-24 14:44:08 UTC, before any landform measure was computed on | packet/regions.json",669304c0cb4a2c84469008fb2157139a864bac65ce96faea4ec51c6541b25393,original bytes absent,cannot be told
+landform,"SHA256 frozen.txt L9 Frozen 2026-12-24 14:44:08 UTC, before any landform measure was computed on | packet/whichslope.md",562ba4a817c77f6a54b60cede89d17b39ab74ab5252e08587f9ca4017160ba9d,original bytes absent,cannot be told
+landform,"SHA256 frozen.txt L10 Frozen 2026-12-24 14:44:08 UTC, before any landform measure was computed on | frozen/asia_frozen.csv",627f6902a53664490b9d522e29560e7e0650879a6d7e03ccd5fec2dd98267c3a,627f6902a53664490b9d522e29560e7e0650879a6d7e03ccd5fec2dd98267c3a,matches
+landform,"SHA256 frozen.txt L11 Frozen 2026-12-24 14:44:08 UTC, before any landform measure was computed on | frozen/asia_like_slopes.parquet",172f46699f66e234d36a9550b68407de93d0291d5a6692f2fb3c224b83006e9d,original bytes absent (CSV export only),cannot be told
+landform,"SHA256 frozen.txt L12 Frozen 2026-12-24 14:44:08 UTC, before any landform measure was computed on | frozen/cases_frozen.csv",8b0b6b9b26a41cb7203e0f9d516fc2201f7468b79de8184ace3eebee114b8944,8b0b6b9b26a41cb7203e0f9d516fc2201f7468b79de8184ace3eebee114b8944,matches
+landform,"SHA256 frozen.txt L13 Frozen 2026-12-24 14:44:08 UTC, before any landform measure was computed on | frozen/decoy_like_slopes.parquet",1d5e79e5835981d6b8c7de049fd518346667e0d0c5639d3a44d887cf0ab714eb,original bytes absent (CSV export only),cannot be told
+landform,"SHA256 frozen.txt L14 Frozen 2026-12-24 14:44:08 UTC, before any landform measure was computed on | frozen/decoys.csv",f9d63136acfa0809779bd8610de71f1fb33c871174ad66faf0d8e1351ce78149,f9d63136acfa0809779bd8610de71f1fb33c871174ad66faf0d8e1351ce78149,matches
+landform,"SHA256 frozen.txt L15 Frozen 2026-12-24 14:44:08 UTC, before any landform measure was computed on | frozen/like_slopes.parquet",1d77a0eb94bf87691addd2a2a6fab459907dcac57f16f444d05b2c8f236fe4af,original bytes absent (CSV export only),cannot be told
+landform,"SHA256 frozen.txt L16 Frozen 2026-12-24 14:44:08 UTC, before any landform measure was computed on | frozen/split.json",30f03ac21dcbf08e78743161e879a8e0ee6768a8913552659fb5c4e90cf458ed,30f03ac21dcbf08e78743161e879a8e0ee6768a8913552659fb5c4e90cf458ed,matches
+landform,"SHA256 frozen.txt L17 Frozen 2026-12-24 14:44:08 UTC, before any landform measure was computed on | code/rules.md",09d40a8845a594cd84144406dae5f7483ccec0c6f942e434d8e7e213d27d7d7c,09d40a8845a594cd84144406dae5f7483ccec0c6f942e434d8e7e213d27d7d7c,matches
+landform,"SHA256 frozen.txt L18 Frozen 2026-12-24 14:44:08 UTC, before any landform measure was computed on | code/lib.py",e41c25559a9132cab92dae1f1a6c948823976426d28c8a1cf39676f428465543,e41c25559a9132cab92dae1f1a6c948823976426d28c8a1cf39676f428465543,matches
+landform,"SHA256 frozen.txt L19 Frozen 2026-12-24 14:44:08 UTC, before any landform measure was computed on | code/l0_fetch.py",b852d741d3adf8bd1d89044cabe0307144b0496e3d51364812c7b1058939d086,b852d741d3adf8bd1d89044cabe0307144b0496e3d51364812c7b1058939d086,matches
+landform,"SHA256 frozen.txt L20 Frozen 2026-12-24 14:44:08 UTC, before any landform measure was computed on | code/l1_prep.py",36ebfa5c755606fc77f03a06596625eca4906ce09c02f710958d741028d47941,36ebfa5c755606fc77f03a06596625eca4906ce09c02f710958d741028d47941,matches
+landform,"SHA256 frozen.txt L21 Frozen 2026-12-24 14:44:08 UTC, before any landform measure was computed on | code/l2_freeze.py",0870d6c3eccf17f7352d43895eca3e19ebbfe119bc4d7f90e3b387385eee1e3d,0870d6c3eccf17f7352d43895eca3e19ebbfe119bc4d7f90e3b387385eee1e3d,matches
+landform,"SHA256 frozen.txt L22 Frozen 2026-12-24 14:44:08 UTC, before any landform measure was computed on | code/l2b_freeze_asia.py",d1e7ac4fdbdfcd15d867558b05584f86d16762d2fcde71ad45e8b9764901211c,d1e7ac4fdbdfcd15d867558b05584f86d16762d2fcde71ad45e8b9764901211c,matches
+landform,"SHA256 frozen.txt L23 Frozen 2026-12-24 14:44:08 UTC, before any landform measure was computed on | code/l3_measure.py",7c041f7f389bd81d73832d1f18ab30302e04cb13d55be89257652dcca28004f4,7c041f7f389bd81d73832d1f18ab30302e04cb13d55be89257652dcca28004f4,matches
+landform,"SHA256 frozen.txt L24 Frozen 2026-12-24 14:44:08 UTC, before any landform measure was computed on | code/l4_tests.py",f3240ad0e88d7ad0aee79fc48cc30089172fea8e8560bcbad373f6ef48128cf7,f3240ad0e88d7ad0aee79fc48cc30089172fea8e8560bcbad373f6ef48128cf7,matches
+landform,"SHA256 frozen.txt L25 Frozen 2026-12-24 14:44:08 UTC, before any landform measure was computed on | code/l5_asia.py",1178da2d70cbd62b5f5b2ed8cf0876aaaf47b8e2b0799b5e6171c192d6c81a56,1178da2d70cbd62b5f5b2ed8cf0876aaaf47b8e2b0799b5e6171c192d6c81a56,matches
+landform,"SHA256 frozen.txt L26 Frozen 2026-12-24 14:44:08 UTC, before any landform measure was computed on | code/l6_explore.py",336a2cd41f570ac79088953289da5b7fb99664b940b0e842e02fa0f562184135,336a2cd41f570ac79088953289da5b7fb99664b940b0e842e02fa0f562184135,matches
+farflow,SHA256 frozen.txt L3 2026-12-24 14:32:14 UTC | protocol.md,2deccc1beda0f8e2ebbe047edc4e168cf56223ab7be4baaa3a8a3acd170cd3b7,2deccc1beda0f8e2ebbe047edc4e168cf56223ab7be4baaa3a8a3acd170cd3b7,matches
+farflow,SHA256 frozen.txt L4 2026-12-24 14:32:14 UTC | out/cases_frozen.csv -> tables/cases_frozen.csv,b0b5096a216616a7fda0ea357cfc0e2c55ac9a08d822966711390d7128fb385a,b0b5096a216616a7fda0ea357cfc0e2c55ac9a08d822966711390d7128fb385a,matches
+farflow,SHA256 frozen.txt L5 2026-12-24 14:32:14 UTC | out/left_out.csv -> tables/left_out.csv,029590adafe9462bcda7ddb50efc6c7245f8b041e111f38dfaf1656467cce05c,029590adafe9462bcda7ddb50efc6c7245f8b041e111f38dfaf1656467cce05c,matches
+farflow,SHA256 frozen.txt L6 2026-12-24 14:32:14 UTC | scripts/01_cases.py,df7af97cc459b1f7bdb7044f75b94988ae84540eee9094099a7f8481e48f32e9,df7af97cc459b1f7bdb7044f75b94988ae84540eee9094099a7f8481e48f32e9,matches
+farflow,SHA256 frozen.txt L7 2026-12-24 14:32:14 UTC | scripts/02_left_out.py,d3a23c7fd67fbc6f55f72b79e57005e63e509a9aaf475a30f8a348afb2df06e7,d3a23c7fd67fbc6f55f72b79e57005e63e509a9aaf475a30f8a348afb2df06e7,matches
+farflow,SHA256 frozen.txt L8 2026-12-24 14:32:14 UTC | packet/TASK.md,22654de2663e068e774928f327a2300e7e799440429d801b7810bfb9eddafc4b,original bytes absent,cannot be told
+farflow,SHA256 frozen.txt L9 2026-12-24 14:32:14 UTC | packet/cases_alaska.csv,44ed3ba94eb2b49740dc542fb43d7e22d6affd2bb22792a310550ba4ef6593ef,original bytes absent,cannot be told
+farflow,SHA256 frozen.txt L10 2026-12-24 14:32:14 UTC | packet/collapses.csv,ff61137dc54136c3ffb3e121bef1982fe06e9a19c35986d320dcd6d9e04ea347,original bytes absent,cannot be told
+farflow,SHA256 frozen.txt L11 2026-12-24 14:32:14 UTC | packet/flownet.md,b388c5cdfaa33bc26f4e6a99deffdf29df60e2debed90429ef7317cb8c6c4d0b,original bytes absent,cannot be told
+farflow,SHA256 frozen.txt L15 NOT frozen before heights were opened: the source directions (saved just af | out/aspect.csv -> tables/survey_slope_directions.csv,4550e7e9376f801e8e2e96378e1580a7cc45b1c5acf10ded6837ece5b5cbf49d,4550e7e9376f801e8e2e96378e1580a7cc45b1c5acf10ded6837ece5b5cbf49d,matches
+farflow,SHA256 frozen.txt L16 NOT frozen before heights were opened: the source directions (saved just af | scripts/03_paths.py,8b9d5986842875bde896c488d6ad07ef9a3b00e47cde93f75ab0ec1a45e73227,8b9d5986842875bde896c488d6ad07ef9a3b00e47cde93f75ab0ec1a45e73227,matches
+farflow,"SHA256 frozen.txt L23 hashes of the results, for the record | cases.csv",8fa3aea5fb0a3a9ea55d3ae4f1daa34d007745a303a06fdcd784033499bb5e49,8fa3aea5fb0a3a9ea55d3ae4f1daa34d007745a303a06fdcd784033499bb5e49,matches
+farflow,"SHA256 frozen.txt L24 hashes of the results, for the record | farflow.md",734cf511ef5d9f40f749a946c30a0ab1a0d5772e02e72592af1d03dfcb3d6a36,734cf511ef5d9f40f749a946c30a0ab1a0d5772e02e72592af1d03dfcb3d6a36,matches
+farflow,"SHA256 frozen.txt L25 hashes of the results, for the record | tables/cases_frozen.csv",b0b5096a216616a7fda0ea357cfc0e2c55ac9a08d822966711390d7128fb385a,b0b5096a216616a7fda0ea357cfc0e2c55ac9a08d822966711390d7128fb385a,matches
+farflow,"SHA256 frozen.txt L26 hashes of the results, for the record | tables/checks_log.txt",739848553624c1cd988be24a9c4e4228c70962a8d23c13e50f380b3c7994c8de,739848553624c1cd988be24a9c4e4228c70962a8d23c13e50f380b3c7994c8de,matches
+farflow,"SHA256 frozen.txt L27 hashes of the results, for the record | tables/events_2026.csv",4fc642544a7ec7db723530742db6b1796bbbcc5709c82e127e6bb646a87525a4,4fc642544a7ec7db723530742db6b1796bbbcc5709c82e127e6bb646a87525a4,matches
+farflow,"SHA256 frozen.txt L28 hashes of the results, for the record | tables/final_model.json",8302eb1ae901dc9a87e1b9ffeab629631148107a78432c58fcbcf12ee181b580,8302eb1ae901dc9a87e1b9ffeab629631148107a78432c58fcbcf12ee181b580,matches
+farflow,"SHA256 frozen.txt L29 hashes of the results, for the record | tables/gate.csv",ab32b28d5996015c9a1ece69956c4e57b3d38ab00888b30414c23315326c1db0,ab32b28d5996015c9a1ece69956c4e57b3d38ab00888b30414c23315326c1db0,matches
+farflow,"SHA256 frozen.txt L30 hashes of the results, for the record | tables/left_out.csv",029590adafe9462bcda7ddb50efc6c7245f8b041e111f38dfaf1656467cce05c,029590adafe9462bcda7ddb50efc6c7245f8b041e111f38dfaf1656467cce05c,matches
+farflow,"SHA256 frozen.txt L31 hashes of the results, for the record | tables/lines_2026.json",a95a175e5693ee8c443def277d6a5bb8a14c991624910e6650cd88507044ab4b,a95a175e5693ee8c443def277d6a5bb8a14c991624910e6650cd88507044ab4b,matches
+farflow,"SHA256 frozen.txt L32 hashes of the results, for the record | tables/measures_chosen.json",8143cb31b04a88cb0e66c9cf986aa5c83854466a71760c40f13db6f49b05ae4b,8143cb31b04a88cb0e66c9cf986aa5c83854466a71760c40f13db6f49b05ae4b,matches
+farflow,"SHA256 frozen.txt L33 hashes of the results, for the record | tables/model_gains.csv",a9a1e999fb10b4033bca0613c0369be15f0a9cc6c30a04892bbdae43bc0566ae,a9a1e999fb10b4033bca0613c0369be15f0a9cc6c30a04892bbdae43bc0566ae,matches
+farflow,"SHA256 frozen.txt L34 hashes of the results, for the record | tables/model_scores.csv",0a03b014e9884831d2bb68b5cb41e81957e0ff3cd7dcc93ed79e47e6fc811a3b,0a03b014e9884831d2bb68b5cb41e81957e0ff3cd7dcc93ed79e47e6fc811a3b,matches
+farflow,"SHA256 frozen.txt L35 hashes of the results, for the record | tables/path_check_st_elias.csv",3efe902ee201bb323e90e107f9bf584836db6d9c0be57ac6845296eaef77493c,3efe902ee201bb323e90e107f9bf584836db6d9c0be57ac6845296eaef77493c,matches
+farflow,"SHA256 frozen.txt L36 hashes of the results, for the record | tables/path_lines.json",7aae82753ac2474f1578349d8f7218d27ae4a3f997d8d607059e1e77fc13e285,original bytes absent,cannot be told
+farflow,"SHA256 frozen.txt L37 hashes of the results, for the record | tables/paths.csv",325323f076a28c0ee1b5baf401835481cb58f33a1cf0dc04101c5d4ed39f0225,325323f076a28c0ee1b5baf401835481cb58f33a1cf0dc04101c5d4ed39f0225,matches
+farflow,"SHA256 frozen.txt L38 hashes of the results, for the record | tables/published_thresholds.csv",7ca808eae8307b3334edeb45ee39568744fbc99fe2ddcae1b52df8a83968ba6e,7ca808eae8307b3334edeb45ee39568744fbc99fe2ddcae1b52df8a83968ba6e,matches
+farflow,"SHA256 frozen.txt L39 hashes of the results, for the record | tables/score_log.txt",e87556a10cfad68a8693c28b0ba3c7a8a297228f6fdbeec2be80e90de11d62c2,e87556a10cfad68a8693c28b0ba3c7a8a297228f6fdbeec2be80e90de11d62c2,matches
+farflow,"SHA256 frozen.txt L40 hashes of the results, for the record | tables/scores_unseen_region.csv",4c2c7bc6c08d5ff3e21d53f6f5b28505ceba7f39be9db6cd6aaa09b1647ce38e,4c2c7bc6c08d5ff3e21d53f6f5b28505ceba7f39be9db6cd6aaa09b1647ce38e,matches
+farflow,"SHA256 frozen.txt L41 hashes of the results, for the record | tables/survey_shares.csv",2e9d413c8727056d8bea2d39f7f6e29124b470d319531d017b0c181338cdadb3,2e9d413c8727056d8bea2d39f7f6e29124b470d319531d017b0c181338cdadb3,matches
+farflow,"SHA256 frozen.txt L42 hashes of the results, for the record | tables/survey_slope_directions.csv",4550e7e9376f801e8e2e96378e1580a7cc45b1c5acf10ded6837ece5b5cbf49d,4550e7e9376f801e8e2e96378e1580a7cc45b1c5acf10ded6837ece5b5cbf49d,matches
+farflow,"SHA256 frozen.txt L43 hashes of the results, for the record | tables/verdicts.csv",65d6cb07182e34a36b86a1b2f7d3fbce734c343d467493ef9971a74cd63b8890,65d6cb07182e34a36b86a1b2f7d3fbce734c343d467493ef9971a74cd63b8890,matches
+farflow,"SHA256 frozen.txt L44 hashes of the results, for the record | scripts/04_score.py",f3d99ebd6195f00c5447c8ec28b8dbc2d67c14b0911685150ba8aa79b4f422b4,f3d99ebd6195f00c5447c8ec28b8dbc2d67c14b0911685150ba8aa79b4f422b4,matches
+farflow,"SHA256 frozen.txt L45 hashes of the results, for the record | scripts/05_checks_2026.py",4cfee91e198b2beeb542f635198339dc1507a7921d6c7b838ea154accb485baa,4cfee91e198b2beeb542f635198339dc1507a7921d6c7b838ea154accb485baa,matches
+farflow,"SHA256 frozen.txt L46 hashes of the results, for the record | scripts/06_figures.py",94f0cd792066fed6a2e7b1eacaf600919bac65891559b0edd2e3db5051cd02eb,94f0cd792066fed6a2e7b1eacaf600919bac65891559b0edd2e3db5051cd02eb,matches
+farflow,"SHA256 frozen.txt L47 hashes of the results, for the record | fig1_cases.png",31aaf269a387720dd03eb73941a0c5fa574dd1254094e303c3572aef3edd0ac0,original bytes absent,cannot be told
+farflow,"SHA256 frozen.txt L48 hashes of the results, for the record | fig2_scores.png",c975c0f5dc3244b82f97046f816e4544ef9a7760c5cab3a904bde7563c3da971,original bytes absent,cannot be told
+farflow,"SHA256 frozen.txt L49 hashes of the results, for the record | fig3_thresholds.png",8816ac8efc5bd35f675959617ce5db22ecdfe85c274cb3903056482a144627de,original bytes absent,cannot be told

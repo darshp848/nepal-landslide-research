@@ -1,0 +1,4 @@
+images,speed_m_yr,range5,range95,east,north,steep_icefree_n,steep_icefree_median,steep_icefree_p95,steep_icefree_p5,percentile,stable_n,stable_sd,stable_absp95,smallest_visible,pairs,case_pairs,mean_years,case_chip_share,above95,direction_deg,off_from_NNE,total_speed,passed
+LC08,3.869,2.597,7.043,1.084,3.847,78,0.112,0.573,-0.495,100.0,80,0.201,0.54,0.54,42,33,3.42,0.683,True,15.733,6.767,3.997,True
+S2,0.189,-3.11,4.528,1.853,0.358,80,-0.111,0.48,-0.784,82.5,79,0.319,0.979,0.979,40,34,1.827,0.777,False,79.051,56.551,1.887,False
+both,3.434,0.186,4.869,1.411,3.511,80,0.027,0.435,-0.451,100.0,80,0.131,0.416,0.416,82,67,2.643,0.729,True,21.889,0.611,3.784,True

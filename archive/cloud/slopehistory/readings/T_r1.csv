@@ -1,0 +1,33 @@
+code,verdict,p2km,p500m,bad_years,why,group
+T191,none,8,4,Y02 Y03 Y04,Rock faces and shadows repeat each year; red in Y08 and Y10 follows snow line; no new tongue.,1
+T440,none,6,3,,"Same rock ribs each year, only snow cover changes; no new deposit on glacier.",1
+T695,none,5,2,,Ridges and shadows unchanged; red follows rock edges in low-snow years.,1
+T603,none,9,6,,Rock spur and moraine present from the start; changes are patchwork of snow and bare ice.,1
+T917,event,74,68,,"Y10 barest look and newly bare show compact tongue running down glacier just south of centre, absent before and after.",1
+T973,none,12,8,Y01 Y02 Y05 Y06 Y07,Same rock face each time; pale patch at centre in Y04 looks like small cloud; five years without pictures.,1
+T739,none,20,14,,Thin dark streaks on glacier north of centre recur every summer from Y01; no clear new large deposit.,1
+T951,none,9,6,Y01 Y02 Y03 Y06,Rock buttress at centre unchanged; dark bands on glacier are old flow bands.,1
+T252,event,52,42,,Small dark patch on glacier southeast of centre in Y06 barest look and newly bare; similar darker patch in Y04 summer.,1
+T710,event,80,74,,Y07 summer shows new brown patch at centre with long lobe outlined down to the glacier; patch remains visible afterwards.,1
+T337,none,32,12,Y01 Y02 Y03,"Y09 summer dark streak on glacier northeast below north face, but mostly low-snow year; otherwise same rock.",1
+T339,cannot,,,Y01 Y03 Y04 Y05 Y06 Y09 Y10 Y11,Only four years have pictures; nothing new seen in them.,1
+T762,cannot,,,Y02 Y04 Y05 Y07 Y10 Y11 Y12,"Six years without pictures, Y12 mostly shadow and masked; rock band otherwise unchanged.",1
+T276,cannot,,,Y02 Y03 Y04 Y05 Y08 Y09 Y10,Six years without pictures and Y04 cloudy; rock spurs otherwise unchanged.,1
+T589,event,51,33,,Y03 summer shows dark rounded lobe on glacier at slope foot northeast of centre; cloud shadow possible.,1
+T190,none,18,9,,"Red in Y03, Y07, Y10 is broad snow loss on known rock; small dark blots on glacier in Y07 only.",1
+T460,event,97,45,Y01,"Large dark tongue on glacier west of ridge in Y04 autumn, second star-shaped deposit in Y09 summer, both absent in years between.",2
+T720,cannot,,,Y02 Y03 Y04 Y05 Y08 Y09 Y10,Seven of twelve years without usable pictures; nothing new seen in the clear years.,2
+T509,none,8,5,,"Same rock ribs each year; Y06 and Y09 only broad snow-poor summers, no compact new tongue.",2
+T942,event,62,50,Y01 Y02 Y03,"Dark brown tongue north-west of centre in Y04 spring and summer, largely gone in Y05; no earlier pictures to compare.",2
+T359,event,96,93,,"Sharp dark curved tongue from the central cirque running east onto the glacier in Y11, gone in Y12.",2
+T685,none,20,8,,"North faces in deep shadow; summer pictures look the same each year, only faint smears far north-east.",2
+T519,none,5,3,,"Rock areas keep their shape; changes follow snow cover, broad red in Y11 is a snow-poor year.",2
+T264,event,96,95,,Compact dark tongue from ridge at centre running south-east over the glacier in Y04; small lobe north in Y02.,2
+T458,event,97,95,,"Sharp dark tongue from ridge at centre running north-west onto the glacier in Y07 summer, gone in Y08.",2
+T789,event,75,55,Y01,Dark lobe on the glacier north-west of the central rock face in Y08 summer; fainter smear in Y09.,2
+T757,none,10,5,Y03,"Rock ridges unchanged; red only along ridge crest with snow changes, no new tongue.",2
+T910,none,5,3,Y01,"Same rock ribs every year, changes follow snow cover and stripes.",2
+T167,event,60,57,,"Compact dark elongated patch in the snow bowl just north-west of centre in Y09 rows 1 and 2 only, gone in Y10.",2
+T696,none,5,3,,Valley-side rock and plants unchanged; red and blue bands follow the snow line.,2
+T805,none,12,6,,Rock and plant slope unchanged; small dark patches follow snow patches melting out.,2
+T271,none,42,30,Y05 Y10,"Dark fan at foot of central couloir in Y07 summer, but weaker similar dirty fans in Y02 and Y06; probably dirty snow.",2

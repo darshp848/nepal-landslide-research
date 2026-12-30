@@ -1,0 +1,71 @@
+fillcat: rules fixed before the first result
+===========================================
+This search says where ground looks as if it moves. It never says that a slope will fail, and no slope is named.
+
+DATA
+- COMET LiCSAR, open, no login. Frames: 085A_06253 + 085A_06053, 012A_06241 + 012A_06041 (ascending); 019D_06217, 121D_06267 + 121D_06067 (descending). 019D_06017 adds no unit ground and is left out. A second frame of a track is used only where the first is empty.
+- Unfiltered wrapped phase and coherence. Pairs up to 96 days. Period 1: begins and ends 2015-01-01..2019-12-31. Period 2: begins 2020-01-01 or later, to the end of each frame's archive. A pair that crosses the two is not used. About 180 pairs per period and frame: all pairs of the fast detector's windows, then evenly thinned to about 110 (<=24 days) and 70 (25-96 days).
+- At most 3 readers at once. Any 403 or 429 stops all downloads.
+- Grid fault: windows are cut by array index from the frame's own geometry; then every pair is checked and shifted by the method of align.py.
+- Land cover ESA WorldCover 2021; glacier outlines GLIMS/ICIMOD/CAS, images of 2009-2010 (the newest open outlines found that cover the whole window without a login); rock glaciers TPRoGI v1 (extended footprint) and the Himalaya set of Zenodo 11237094.
+
+SEARCHED GROUND
+- Unit pixels, slope >= 10 deg, snow/ice/water <= 30 % (WorldCover), |view of downslope motion| >= 0.3, no layover or shadow, usable pairs. (mlcore's own mask plus the view limits.)
+
+DETECTORS (code unchanged)
+- S1 smoothed stack (mlcore S1z, smoothing 1), S2 wrapped-phase rate search (mlcore S2), F fast detector (fm_lib F_D6; 120-day windows ending 15 Nov 2018, 2019, 2022, 2023; year-earlier coherence from the same season).
+- The trained trees are NOT in the packet, so the optional third column is left out. The frozen numeric threshold of the fast detector is not in the packet either; it is not needed because thresholds are set per block.
+- S1 and S2 thresholds have a floor of 0.001 (downslope preferred at all); F has a floor of 1.
+
+BLOCKS AND THRESHOLDS
+- 10 blocks, 5 x 2, each 0.41 x 0.45 deg, processed with a 4 km margin.
+- One search = all looks x detectors together. In the sign-reversed data the UNION of all clusters (>= 4 touching pixels) must be <= 1 per 100 km2 of searched ground: 0.8 for S1+S2 over all looks, 0.2 for F. One common per-map rate is lowered until that holds. F has no sign of its own, so its finds whose best speed points uphill count as reversed.
+- Three searches per block: all years (gives the state), up to 2019, from 2020. Each has its own thresholds.
+- Over 5 % of a block's searched ground flagged: the block is "not trustworthy"; its flagged units become "searched, not measurable", not "moving".
+
+PLANTED TESTS
+- Per block and look 240 places x 0.1, 0.5, 1 km2 x 3, 5, 10, 20, 50 cm/yr downslope, steady, put into the reversed data with mlcore's shape, noise and hit rule, judged with the thresholds above (S1 or S2).
+- X of a unit in one look: at the largest planted size that is not larger than the unit's measured part (0.08 km2 counts as 0.1), take the 40 planted places closest in view and coherence; X = smallest speed found in >= 80 %. The look must measure >= half of the unit. The unit gets the best look. The fastest speed up to which this still holds is recorded too.
+
+STATE OF A UNIT
+1 moving: >= 4 flagged pixels in one look (or it holds most of a cluster that no unit has 4 pixels of), block trustworthy.
+2 no motion above X: not flagged and X exists.
+3 not observable: no look measures half, and layover, shadow or a view across the motion is the largest cause.
+4 searched, not measurable: the rest, with cause.
+- The 9,073 units without a search get the new state. The 2,328 others keep the old state; what this search says stands beside it.
+- Ground of "moving", from the flagged pixels: >= half inside glacier outline: "glacier or ice" if ice by land cover, else "debris on ice or rock glacier"; >= 30 % on a mapped rock glacier: the latter; under 10 % of each and under 10 % ice in the unit: "rock or soil slope"; else "cannot tell".
+
+REPEAT TEST
+- Ice-free unit: < 10 % glacier outline and < 10 % snow/ice cover.
+- Of ice-free units flagged up to 2019, with an X in both periods, in blocks trustworthy in both periods: share flagged again from 2020. Direction is downslope both times by construction.
+- Matched: 5 nearest unflagged units of the same block by slope, height, facing, view, coherence, measured area. Reversed-sign finds get the same test. The result over all blocks is given beside it.
+- Intervals: 2,000 draws of 0.1 deg cells.
+- "Useful as a catalogue" / "Not usable" / "Partly usable": marks exactly as in TASK.md. Tested answer = moving, or no motion above X with X <= 10 cm/yr, as a share of the ground of the 9,073 units. All blocks count for the share; the share from trustworthy blocks alone is also given.
+
+CHANGE OF SPEED
+- Summed phase of the unit's flagged pixels, best steady speed per period, spread from resampling dates (100 draws), plus the extra scatter seen in unflagged ice-free units. Faster/slower = change > 2 sigma. Luck: 2.28 % each way, and the share among unflagged units.
+
+THE SLOPE OF 26 AUGUST 2026
+- Not looked at until everything else is written. Nothing is tuned on it.
+
+CHECKS MADE BEFORE FREEZING (no real result can appear in them)
+- Made-up data: the new plumbing equals mlcore's own functions to 1e-6; local planting equals full recomputation to 0.3 %.
+- Real data with the sign drawn at random per pair (tag null_): runs end to end.
+
+FROZEN 2026-12-24 16:48:47 UTC. No score of a real, correctly signed stack had been computed at this moment.
+mlcore.py, fm_lib_frozen_copy.py, align_earlier.py identical to the packet: True
+
+SHA-256
+bad8349a69985d231b63c31f0bdb6cf0d9911b4d364314c5140ece56f397c25a  fc_download.py
+45d545a990e830b6326d2dd6f01efbf5ed924aec3cb295ce622418f03cbe3177  fc_align.py
+fd669e0f704cb88d1d1ee2164ae47e54edde459929826a2b78873e7c7f500624  fc_core.py
+1d1d4423e159cbc25a25d39772b8e57381b6784e9fdef5248dd00b26b05ae129  fc_run.py
+da5709c48916d2c10f6eeb964cc6830040607e31aa8b3d9a96430983083e50b2  fc_states.py
+b2f775e6766c973c8f2df66a1e35f625e182585f91c375de57d52a1eab7be88b  mlcore.py
+dc3ff222b4fbf50ae16cd4f1d6159a8af2fe348b0935a74437ec0cd07a4a87ed  fm_lib_frozen_copy.py
+a38d6384713c99e2d2c2ec7a47b41cfb99070aa21efaf6a421dfaf6be6131cd0  align_earlier.py
+e5f1a92a094afcaf5b547dba2d691b8dd2e15b3a2f58e1c9d59a6c66958f687f  test_synthetic.py
+e3dcebe90e31f746cec5fe6f0feec69508c679b3682e321c990dcb398445a06a  packet/units.csv
+9cd5d74f111bcf447822650120cbfebdea9ae4d5118e4701db4069eb3153a6d7  packet/unit_grid.npz
+f540fd74d89f519651a4ec365722e74c2dd249da250fd7d2ca1aa722e77fe6cb  packet/TASK.md
+0468ac2d6d4e57ebda8d72520bc08ae56e2533be82a24aa5bbd2bd10f7128dc7  wc.npz (land cover, glacier and rock glacier layers)

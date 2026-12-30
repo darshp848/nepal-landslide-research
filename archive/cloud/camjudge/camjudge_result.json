@@ -1,0 +1,482 @@
+{
+ "commit": "64e44fd4bc087f4613c787b9c6505e0a31ffc3a2",
+ "changed_version": {
+  "runs": {
+   "j2_0": {
+    "seed": 231425060,
+    "km": 2.0,
+    "verdict": 0.4090909090909091,
+    "moved_pictures": 0,
+    "wrong": 0,
+    "scatter_med": 0.7468713123511328,
+    "scatter_max": 0.9522727846319136,
+    "hidden": 118,
+    "hidden_said": 118,
+    "clear": 190,
+    "clear_wrong": 32,
+    "false": 0,
+    "trials": 5,
+    "found": 5,
+    "all_trials": 5,
+    "all_found": 5
+   },
+   "j2_1": {
+    "seed": 169661653,
+    "km": 3.0,
+    "verdict": 0.3515151515151515,
+    "moved_pictures": 0,
+    "wrong": 0,
+    "scatter_med": 1.2808213328550604,
+    "scatter_max": 1.4693811035896056,
+    "hidden": 163,
+    "hidden_said": 163,
+    "clear": 122,
+    "clear_wrong": 3,
+    "false": 0,
+    "trials": 4,
+    "found": 4,
+    "all_trials": 5,
+    "all_found": 4
+   },
+   "j2_2": {
+    "seed": 670800576,
+    "km": 2.0,
+    "verdict": 0.3787878787878788,
+    "moved_pictures": 0,
+    "wrong": 0,
+    "scatter_med": 0.670931930585029,
+    "scatter_max": 0.7363504967814596,
+    "hidden": 134,
+    "hidden_said": 134,
+    "clear": 169,
+    "clear_wrong": 27,
+    "false": 0,
+    "trials": 5,
+    "found": 4,
+    "all_trials": 5,
+    "all_found": 4
+   },
+   "j2_3": {
+    "seed": 858865741,
+    "km": 3.0,
+    "verdict": 0.4484848484848485,
+    "moved_pictures": 1,
+    "wrong": 0,
+    "scatter_med": 1.3922745110176562,
+    "scatter_max": 1.6184571938363967,
+    "hidden": 131,
+    "hidden_said": 131,
+    "clear": 163,
+    "clear_wrong": 10,
+    "false": 1,
+    "trials": 5,
+    "found": 4,
+    "all_trials": 5,
+    "all_found": 4
+   },
+   "j2_4": {
+    "seed": 70593412,
+    "km": 2.0,
+    "verdict": 0.40606060606060607,
+    "moved_pictures": 0,
+    "wrong": 0,
+    "scatter_med": 0.6346095419745854,
+    "scatter_max": 0.7473114689261856,
+    "hidden": 145,
+    "hidden_said": 145,
+    "clear": 156,
+    "clear_wrong": 1,
+    "false": 0,
+    "trials": 4,
+    "found": 4,
+    "all_trials": 5,
+    "all_found": 4
+   },
+   "j2_5": {
+    "seed": 181679419,
+    "km": 3.0,
+    "verdict": 0.42727272727272725,
+    "moved_pictures": 2,
+    "wrong": 0,
+    "scatter_med": 1.4418808702130932,
+    "scatter_max": 1.6635057914158726,
+    "hidden": 137,
+    "hidden_said": 137,
+    "clear": 153,
+    "clear_wrong": 5,
+    "false": 1,
+    "trials": 5,
+    "found": 4,
+    "all_trials": 5,
+    "all_found": 4
+   },
+   "j2_6": {
+    "seed": 320259425,
+    "km": 2.0,
+    "verdict": 0.3575757575757576,
+    "moved_pictures": 0,
+    "wrong": 0,
+    "scatter_med": 0.667423671341216,
+    "scatter_max": 0.7758475426824811,
+    "hidden": 157,
+    "hidden_said": 157,
+    "clear": 133,
+    "clear_wrong": 7,
+    "false": 0,
+    "trials": 4,
+    "found": 4,
+    "all_trials": 5,
+    "all_found": 5
+   },
+   "j2_7": {
+    "seed": 213255385,
+    "km": 3.0,
+    "verdict": 0.4090909090909091,
+    "moved_pictures": 3,
+    "wrong": 0,
+    "scatter_med": 1.447243706337554,
+    "scatter_max": 1.6809932061408839,
+    "hidden": 150,
+    "hidden_said": 150,
+    "clear": 143,
+    "clear_wrong": 5,
+    "false": 1,
+    "trials": 5,
+    "found": 4,
+    "all_trials": 5,
+    "all_found": 4
+   }
+  },
+  "false_episodes": [
+   {
+    "scene": "j2_3",
+    "km": 3.0,
+    "first_day": 10,
+    "last_day": 10,
+    "first_hour": 10.0,
+    "pictures": 1,
+    "zones_reported": [
+     15
+    ],
+    "zones_called_moved": [
+     15
+    ],
+    "largest_move_cm": 3.316036791110738
+   },
+   {
+    "scene": "j2_5",
+    "km": 3.0,
+    "first_day": 12,
+    "last_day": 12,
+    "first_hour": 7.0,
+    "pictures": 2,
+    "zones_reported": [
+     1
+    ],
+    "zones_called_moved": [
+     1
+    ],
+    "largest_move_cm": 3.9328615536273333
+   },
+   {
+    "scene": "j2_7",
+    "km": 3.0,
+    "first_day": 20,
+    "last_day": 20,
+    "first_hour": 14.0,
+    "pictures": 3,
+    "zones_reported": [
+     23
+    ],
+    "zones_called_moved": [
+     23
+    ],
+    "largest_move_cm": 3.103626910567699
+   }
+  ],
+  "missed": [
+   {
+    "scene": "j2_1",
+    "km": 3.0,
+    "day": 12,
+    "usable_pictures": 2,
+    "counts": false,
+    "truly_moving_zones": [
+     8,
+     9,
+     10,
+     15,
+     16
+    ],
+    "states": [
+     "CANNOT_SEE",
+     "CANNOT_SEE",
+     "CANNOT_SEE",
+     "CANNOT_SEE",
+     "CANNOT_SEE",
+     "CANNOT_SEE",
+     "CANNOT_SEE",
+     "CANNOT_SEE",
+     "CANNOT_SEE",
+     "LEARNING",
+     "CANNOT_SEE"
+    ],
+    "right_zone_in_moved_list": false
+   },
+   {
+    "scene": "j2_2",
+    "km": 2.0,
+    "day": 12,
+    "usable_pictures": 3,
+    "counts": true,
+    "truly_moving_zones": [
+     4,
+     9,
+     10,
+     11,
+     15,
+     16,
+     17
+    ],
+    "states": [
+     "STILL",
+     "STILL",
+     "CANNOT_SEE",
+     "CANNOT_SEE",
+     "CANNOT_SEE",
+     "CANNOT_SEE",
+     "CANNOT_SEE",
+     "CANNOT_SEE",
+     "CANNOT_SEE",
+     "CANNOT_SEE",
+     "CANNOT_SEE"
+    ],
+    "right_zone_in_moved_list": false
+   },
+   {
+    "scene": "j2_3",
+    "km": 3.0,
+    "day": 12,
+    "usable_pictures": 4,
+    "counts": true,
+    "truly_moving_zones": [
+     1,
+     2,
+     6,
+     7,
+     8,
+     13,
+     14
+    ],
+    "states": [
+     "STILL",
+     "STILL",
+     "STILL",
+     "STILL",
+     "CANNOT_SEE",
+     "CANNOT_SEE",
+     "CANNOT_SEE",
+     "CANNOT_SEE",
+     "CANNOT_SEE",
+     "CANNOT_SEE",
+     "CANNOT_SEE"
+    ],
+    "right_zone_in_moved_list": false
+   },
+   {
+    "scene": "j2_4",
+    "km": 2.0,
+    "day": 24,
+    "usable_pictures": 0,
+    "counts": false,
+    "truly_moving_zones": [
+     13,
+     14,
+     18,
+     19,
+     20,
+     21,
+     25,
+     26
+    ],
+    "states": [
+     "CANNOT_SEE",
+     "CANNOT_SEE",
+     "CANNOT_SEE",
+     "CANNOT_SEE",
+     "CANNOT_SEE",
+     "CANNOT_SEE",
+     "CANNOT_SEE",
+     "CANNOT_SEE",
+     "CANNOT_SEE",
+     "CANNOT_SEE",
+     "CANNOT_SEE"
+    ],
+    "right_zone_in_moved_list": false
+   },
+   {
+    "scene": "j2_5",
+    "km": 3.0,
+    "day": 16,
+    "usable_pictures": 3,
+    "counts": true,
+    "truly_moving_zones": [
+     7,
+     8,
+     9,
+     13,
+     14,
+     15
+    ],
+    "states": [
+     "STILL",
+     "CANNOT_SEE",
+     "STILL",
+     "CANNOT_SEE",
+     "STILL",
+     "CANNOT_SEE",
+     "CANNOT_SEE",
+     "CANNOT_SEE",
+     "CANNOT_SEE",
+     "CANNOT_SEE",
+     "CANNOT_SEE"
+    ],
+    "right_zone_in_moved_list": false
+   },
+   {
+    "scene": "j2_7",
+    "km": 3.0,
+    "day": 16,
+    "usable_pictures": 3,
+    "counts": true,
+    "truly_moving_zones": [
+     14,
+     15,
+     19,
+     20,
+     21,
+     26,
+     27
+    ],
+    "states": [
+     "STILL",
+     "STILL",
+     "STILL",
+     "CANNOT_SEE",
+     "CANNOT_SEE",
+     "CANNOT_SEE",
+     "CANNOT_SEE",
+     "CANNOT_SEE",
+     "CANNOT_SEE",
+     "CANNOT_SEE",
+     "CANNOT_SEE"
+    ],
+    "right_zone_in_moved_list": false
+   }
+  ],
+  "marks": {
+   "2 km": {
+    "runs": 4,
+    "M1_found": 17,
+    "M1_trials": 18,
+    "M1_pass": true,
+    "all_found": 18,
+    "all_trials": 20,
+    "M2_false_each_run": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "M2_pass": true,
+    "false_pictures": 0,
+    "M3_said": 554,
+    "M3_hidden": 554,
+    "clear_wrong": 67,
+    "clear": 648,
+    "scatter_middle": 0.67,
+    "scatter_worst": 0.95,
+    "verdict_share": [
+     0.409,
+     0.379,
+     0.406,
+     0.358
+    ],
+    "wrong_zone_messages": 0
+   },
+   "3 km": {
+    "runs": 4,
+    "M1_found": 16,
+    "M1_trials": 19,
+    "M1_pass": false,
+    "all_found": 16,
+    "all_trials": 20,
+    "M2_false_each_run": [
+     0,
+     1,
+     1,
+     1
+    ],
+    "M2_pass": true,
+    "false_pictures": 6,
+    "M3_said": 581,
+    "M3_hidden": 581,
+    "clear_wrong": 23,
+    "clear": 581,
+    "scatter_middle": 1.42,
+    "scatter_worst": 1.68,
+    "verdict_share": [
+     0.352,
+     0.448,
+     0.427,
+     0.409
+    ],
+    "wrong_zone_messages": 0
+   },
+   "both": {
+    "M3_said": 1135,
+    "M3_hidden": 1135,
+    "M3_pass": true,
+    "M4_pass": true
+   }
+  }
+ },
+ "original_version": "not run: its 8 scenes need about 68 minutes, 48 were left",
+ "dropped": [
+  "original version, 8 scenes",
+  "6 hard cases",
+  "3 air cases",
+  "daily18 (no pictures)"
+ ],
+ "scorer": "camjob/new/slopecam/scripts/score.py",
+ "earlier_judging_from_results_folder": {
+  "what": "results/version2_judging.md: earlier version, other scenes, older way of counting; not a like-for-like comparison",
+  "M1": {
+   "2 km": "16 of 16",
+   "3 km": "18 of 18"
+  },
+  "M2": {
+   "2 km": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "3 km": [
+    0,
+    2,
+    1,
+    2
+   ]
+  },
+  "M3": "1207 of 1207",
+  "M4_cm": 0.69,
+  "clear_called_blind": "28 of 1103"
+ },
+ "software": {
+  "python": "3.13.18",
+  "numpy": "2.5.3",
+  "scipy": "1.18.1",
+  "opencv": "5.0.0"
+ }
+}

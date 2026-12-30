@@ -1,0 +1,43 @@
+{
+ "a": {
+  "k": 40,
+  "D": 60
+ },
+ "b": {
+  "k": 30,
+  "D": 60,
+  "smax": 6,
+  "cmin": 30,
+  "hmin": 0.3,
+  "rmin": 10,
+  "gmin": 50,
+  "camin": -0.9,
+  "camax": -0.4
+ },
+ "c": {
+  "w": 30,
+  "km_min": 1,
+  "km_max": 10
+ },
+ "deadline_s": 90,
+ "early_s": 600,
+ "floor_log10_mps": -9.4,
+ "noise_days_back": [
+  4,
+  12,
+  20,
+  28
+ ],
+ "noise_days_back_shifted": [
+  34,
+  42,
+  50,
+  58
+ ],
+ "volume_fit": [
+  2.6809,
+  0.0427,
+  0.4472,
+  1.1931
+ ]
+}

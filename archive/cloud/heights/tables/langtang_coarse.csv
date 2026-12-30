@@ -1,0 +1,4 @@
+first,second,years_apart,shift_x_m,shift_y_m,offset_m,spread_all_stable_m,spread_steep_stable_m,like_slopes,scar_upper_m,scar_lower_m,scar_strength_m,scar_p,like_upper_nmad_m,like_lower_nmad_m,like_strength_95th_m,found_1m,found_2m,found_5m,found_10m,found_15m,found_20m,found_30m,found_40m,found_60m,found_80m,half_found_at_m,nine_in_ten_found_at_m
+NASADEM 2000,Copernicus 2011-15,13,-4.21,0.57,-0.99,7.14,12.81,120,-4.84,12.85,2.14,0.06,8.05,7.36,2.12,0.08,0.08,0.27,0.52,0.71,0.78,0.91,0.96,0.99,0.99,10,30
+NASADEM 2000,AW3D30 2006-11,9,-0.98,1.97,2.18,7.16,12.78,120,4.15,-17.43,-17.43,0.78,9.13,8.74,-0.23,0.08,0.13,0.32,0.57,0.74,0.81,0.95,0.96,0.98,0.99,10,30
+AW3D30 2006-11,Copernicus 2011-15,5,-1.0,-1.13,-2.88,3.46,7.38,120,-8.18,32.96,8.18,0.02,6.69,4.17,2.84,0.08,0.14,0.34,0.7,0.82,0.89,0.95,0.96,0.98,0.98,10,30

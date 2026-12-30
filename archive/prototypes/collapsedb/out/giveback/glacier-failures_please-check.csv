@@ -1,0 +1,62 @@
+their_row,event,what,remark,in_the_file,read_here_as
+whole file,,volume,"the read-me says cubic metres, the numbers are millions of cubic metres (Aru-1: 68)",,
+"sheet Europe, row 247",Trift-2017,place,"the position is the Trift glacier in canton Bern; the references of the row describe the Trift glacier of the Weissmies above Saas-Grund, about 65 km away",,
+"sheet Asia, row 36",Kunlun Shan-B1,date,"year 2000, but the comment names the earthquake of November 2001 as the trigger; the inventory 10.5281/zenodo.10458200 has October 2001 to February 2002 at the same position",,
+"sheet North America, row 6",Mt. Baker Volcano-1983,date,"the name says 1983, the date columns say 1981",,
+"sheet South America and New Zealand, rows 25 and 47",Laguna Tumarina and Lake B_026,perhaps entered twice,"same day, 40 m apart",,
+"sheet Asia, rows 60 and 108",Mitui-Cho Lake and Guangxie Co,perhaps entered twice,"same year, 0.3 km apart, 5 deaths, 51 houses and 18 bridges in both",,
+"sheet Europe, rows 167 and 250",Morteratsch-1983 and Tschierva-1983,perhaps entered twice,"same day, three climbers killed in both",,
+"sheet Europe, rows 193 and 261",Planpincieux-29 August 2017 and The Whymper Serac-2017,perhaps entered twice,"same day, 1.5 km apart, similar volume",,
+"sheet Europe, rows 71 and 236",Bourgeat-1905 and Taconnaz-1905,perhaps entered twice,"same day, ice from 3200 m in both",,
+"sheet Europe, rows 200 and 226",Pleureur-1977 and Torrent de Merdenson-1977,perhaps entered twice,"same month, 0.2 km apart; kept as two here",,
+"sheet Europe, rows 87 and 130",Eiger-1982 and Moench-Sued-1982,perhaps entered twice,"same month, 1 km apart; kept as two here",,
+"sheet Europe, row 9",Balmhorn-1979,date,day and month are swapped in the source,|Fall|1979|1979-12-09 00:00:00|1979-01-10 00:00:00,1979-09-12 to 1979-10-01
+"sheet Europe, row 12",Balmhorn-1966,date,"day and month cannot be told apart in the source, wider range kept",||1966|1966-01-11 00:00:00|31/12/1966,1966-01-11 to 1966-12-31
+"sheet Europe, row 96",Fletschhorn-2018,date,"the range in the source contradicts itself, month used",|September|2018|15/08/2019|19/09/2018,2018-09-01 to 2018-09-30
+"sheet Europe, row 107",Forni-2018,date,day and month are swapped in the source,|October|2018|2018-01-10 00:00:00|2018-10-10 00:00:00,2018-10-01 to 2018-10-10
+"sheet Europe, row 159",Lex Blanche-2004,date,day and month are swapped in the source,|May|2004|2004-10-05 00:00:00|16/05/2004,2004-05-10 to 2004-05-16
+"sheet Europe, row 207",Rinderhorn,date,no date,||||,? to ?
+"sheet Europe, row 237",Titlis,date,no date,||||,? to ?
+"sheet Asia, row 4",Amney Machen-2019,date,day and month are swapped in the source,|July|2019|2019-09-07 00:00:00|20/07/2019,2019-07-09 to 2019-07-20
+"sheet Asia, row 5",Amney Machen-2016,date,day and month are swapped in the source,|October|2016|2016-04-10 00:00:00|2016-07-10 00:00:00,2016-10-04 to 2016-10-07
+"sheet Asia, row 6",Amney Machen-2007,date,day and month are swapped in the source,|Fall|2007|23/9/2007|2007-02-11 00:00:00,2007-09-23 to 2007-11-02
+"sheet Asia, row 7",Amney Machen-2004,date,day and month are swapped in the source,|Winter|2004|26/1/2004|2004-03-02 00:00:00,2004-01-26 to 2004-02-03
+"sheet Asia, row 10",Shuraki Kapali-1971/1973 (Sk-73),date,"day and month cannot be told apart in the source, wider range kept",|||15/09/1971|1973-03-08 00:00:00,1971-09-15 to 1973-08-03
+"sheet Asia, row 12",Shuraki Kapali-2006 (Sk-06),date,day and month are swapped in the source,|August|2006|21/08/2006|2006-01-09 00:00:00,2006-08-21 to 2006-09-01
+"sheet Asia, row 16",Shuraki Kapali-2010 (Sk-10),date,day and month are swapped in the source,||2010|27/08/2010|2010-04-09 00:00:00,2010-08-27 to 2010-09-04
+"sheet Asia, row 17",Shuraki Kapali-2004 (Sk-04),date,day and month are swapped in the source,|September|2004|2004-02-09 00:00:00|18/09/2004,2004-09-02 to 2004-09-18
+"sheet Asia, row 18",Shuraki Kapali-1994 (Sk-94),date,day and month are swapped in the source,|July|1994|1994-06-07 00:00:00|22/07/1994,1994-07-06 to 1994-07-22
+"sheet Asia, row 19",Shaklysu-2019 (Sha-19),date,day and month are swapped in the source,|July|2019|2019-06-07 00:00:00|2019-08-07 00:00:00,2019-07-06 to 2019-07-08
+"sheet Asia, row 35",Kunlun Shan-K2,date,"day and month cannot be told apart in the source, wider range kept",|||2000-10-01 00:00:00|2001-04-01 00:00:00,2000-01-10 to 2001-04-01
+"sheet Asia, row 37",Kunlun Shan-B2,date,"day and month cannot be told apart in the source, wider range kept",|||2001-10-01 00:00:00|2002-02-01 00:00:00,2001-01-10 to 2002-02-01
+"sheet Asia, row 38",Kunlun Shan-B3,date,"day and month cannot be told apart in the source, wider range kept",|||2001-10-01 00:00:00|2002-02-01 00:00:00,2001-01-10 to 2002-02-01
+"sheet Asia, row 39",Kunlun Shan-B4,date,"day and month cannot be told apart in the source, wider range kept",|||2001-10-01 00:00:00|2002-02-01 00:00:00,2001-01-10 to 2002-02-01
+"sheet Asia, row 44",Sedongpu Gully-1968/1974,date,the source stores the year as a day number,|||21/5/1905|27/5/1905,1968-01-01 to 1974-12-31
+"sheet Asia, row 47",Hailuogou-2022,date,"day and month are swapped in the source; the single day and the range in the source disagree, both covered",5|September|2022|2022-01-09 00:00:00|2022-04-09 00:00:00,2022-09-01 to 2022-09-05
+"sheet Asia, row 67",Terskol Glacier-2010,date,day and month are swapped in the source,|February|2010|2010-01-02 00:00:00|2010-11-02 00:00:00,2010-02-01 to 2010-02-11
+"sheet Asia, row 70",Bodorku glacier,date,"day and month cannot be told apart in the source, wider range kept",||2018|2018-01-07 00:00:00|15/10/2018,2018-01-07 to 2018-10-15
+"sheet Asia, row 71",Bezengi Wall,date,no date,||||,? to ?
+"sheet Asia, row 72",Mt. Donguz-Orunbashi,date,no date,||||,? to ?
+"sheet Asia, row 74",Kolka-1902,date,day and month are swapped in the source,|July|1902|1902-03-07 00:00:00|1902-06-07 00:00:00,1902-07-03 to 1902-07-06
+"sheet Asia, row 85",Ronti Peak,date,day and month are swapped in the source,|Fall|2016|19/09/2016|2016-09-10 00:00:00,2016-09-19 to 2016-10-09
+"sheet Asia, row 88",Pasu Glacier-April 2008,date,day and month are swapped in the source,|April|2008|2008-01-04 00:00:00|30/04/2008,2008-04-01 to 2008-04-30
+"sheet Asia, row 90",Oubuguoco Upper,date,the source stores the year as a day number,|||25/6/1905|26/6/1905,2003-01-01 to 2004-12-31
+"sheet Asia, row 92",Kongyangmi La Tsho,date,"day and month cannot be told apart in the source, wider range kept",||1997|1997-01-04 00:00:00|31/10/1997,1997-01-04 to 1997-10-31
+"sheet Asia, row 96",A lake in Jangothang,date,the source stores the year as a day number,|||19/5/1905|27/5/1905,1966-01-01 to 1974-12-31
+"sheet Asia, row 98",Jhomohari South,date,the source stores the year as a day number,||||1905-05-19 00:00:00,? to 1966-12-31
+"sheet Asia, row 99",GLOF-1966,date,the source stores the year as a day number,||||1905-05-19 00:00:00,? to 1966-12-31
+"sheet Asia, row 100",Upper Chokham Tsho,date,the source stores the year as a day number,||||1905-05-19 00:00:00,? to 1966-12-31
+"sheet Asia, row 101",Upper Shegong Tsho,date,the source stores the year as a day number,||||1905-05-19 00:00:00,? to 1966-12-31
+"sheet Asia, row 102",Upper Jiejiu Tsho,date,the source stores the year as a day number,||||1905-05-19 00:00:00,? to 1966-12-31
+"sheet Asia, row 103",Jichudrake North 2,date,the source stores the year as a day number,||||1905-05-19 00:00:00,? to 1966-12-31
+"sheet Asia, row 104",Langbu Co,date,day and month are swapped in the source,|Fall|1992|1992-01-09 00:00:00|30/11/1992,1992-09-01 to 1992-11-30
+"sheet Asia, row 116",Zhalonggabu,date,the source stores the year as a day number,|||1905-06-17 00:00:00|1905-06-18 00:00:00,1995-01-01 to 1996-12-31
+"sheet Asia, row 117",Cuoalong,date,the source stores the year as a day number,|||1905-08-05 00:00:00|19/5/1905,1955-01-01 to 1966-12-31
+"sheet North America, row 47",South Macoun Lake,date,the source stores the year as a day number,||||1905-05-02 00:00:00,? to 1949-12-31
+"sheet North America, row 48",Patience Mountain,date,the source stores the year as a day number,|||1905-05-04 00:00:00|1905-05-19 00:00:00,1922-01-01 to 1966-12-31
+"sheet South America and New Zealand, row 11",Mt. Tinguiririca Volcano-1994,date,day and month are swapped in the source,|Summer|1994|27/6/1994|1994-06-07 00:00:00,1994-06-27 to 1994-07-06
+"sheet South America and New Zealand, row 33",Laguna Sisaypampa-2016,date,"day and month cannot be told apart in the source, wider range kept",||2016|2015-01-07 00:00:00|30/06/2016,2015-01-07 to 2016-06-30
+"sheet South America and New Zealand, row 42",Lake B_013,date,"day and month cannot be told apart in the source, wider range kept",|||2008-01-06 00:00:00|31/5/2014,2008-01-06 to 2014-05-31
+"sheet South America and New Zealand, row 43",Lake B_018,date,day and month are swapped in the source,|Summer|2014|2014-01-06 00:00:00|24/8/2014,2014-06-01 to 2014-08-24
+"sheet South America and New Zealand, row 44",Lake C_093,date,day and month are swapped in the source,|Fall|2000|2000-03-09 00:00:00|2000-05-11 00:00:00,2000-09-03 to 2000-11-05
+"sheet South America and New Zealand, row 48",Mt. Tasman,date,no date,||||,? to ?

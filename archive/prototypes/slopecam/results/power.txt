@@ -1,0 +1,4 @@
+measured here, one core: reading 8 pictures of 12 Mpx 0.39 s, measuring 421 patches against 4 references 0.62 s
+one reference on the card: 1.9 MB
+likely: board 12 times slower (guess): 12 s of computing, awake 92 s an hour, 171 J an hour; average in daylight 0.055 W, over 24 h with 11 bursts 0.029 W
+bad case: board 40 times slower (guess): 40 s of computing, awake 230 s an hour, 582 J an hour; average in daylight 0.169 W, over 24 h with 11 bursts 0.082 W

@@ -1,0 +1,465 @@
+{
+ "blocks": [
+  {
+   "block": "B00",
+   "run": "all",
+   "searched_km2": 818.0145,
+   "reversed_per100": 0.3667,
+   "down_per100": 11.2467,
+   "flagged_share": 0.0139,
+   "reversed_share": 0.0007,
+   "flagged_share_fast": 0.0003
+  },
+  {
+   "block": "B00",
+   "run": "p1",
+   "searched_km2": 818.0145,
+   "reversed_per100": 0.7335,
+   "down_per100": 13.0805,
+   "flagged_share": 0.018,
+   "reversed_share": 0.0016,
+   "flagged_share_fast": 0.0003
+  },
+  {
+   "block": "B00",
+   "run": "p2",
+   "searched_km2": 818.0145,
+   "reversed_per100": 0.489,
+   "down_per100": 9.6575,
+   "flagged_share": 0.0115,
+   "reversed_share": 0.0004,
+   "flagged_share_fast": 0.0
+  },
+  {
+   "block": "B01",
+   "run": "all",
+   "searched_km2": 1037.7126,
+   "reversed_per100": 0.5782,
+   "down_per100": 17.6349,
+   "flagged_share": 0.0373,
+   "reversed_share": 0.0008,
+   "flagged_share_fast": 0.0
+  },
+  {
+   "block": "B01",
+   "run": "p1",
+   "searched_km2": 1037.7126,
+   "reversed_per100": 0.6746,
+   "down_per100": 17.0567,
+   "flagged_share": 0.041,
+   "reversed_share": 0.0005,
+   "flagged_share_fast": 0.0
+  },
+  {
+   "block": "B01",
+   "run": "p2",
+   "searched_km2": 1037.7126,
+   "reversed_per100": 0.7709,
+   "down_per100": 14.744,
+   "flagged_share": 0.024,
+   "reversed_share": 0.0007,
+   "flagged_share_fast": 0.0
+  },
+  {
+   "block": "B02",
+   "run": "all",
+   "searched_km2": 595.9188,
+   "reversed_per100": 0.0,
+   "down_per100": 20.3048,
+   "flagged_share": 0.0295,
+   "reversed_share": 0.0,
+   "flagged_share_fast": 0.0001
+  },
+  {
+   "block": "B02",
+   "run": "p1",
+   "searched_km2": 595.9188,
+   "reversed_per100": 0.0,
+   "down_per100": 16.7808,
+   "flagged_share": 0.0214,
+   "reversed_share": 0.0,
+   "flagged_share_fast": 0.0
+  },
+  {
+   "block": "B02",
+   "run": "p2",
+   "searched_km2": 595.9188,
+   "reversed_per100": 0.0,
+   "down_per100": 21.8151,
+   "flagged_share": 0.0316,
+   "reversed_share": 0.0,
+   "flagged_share_fast": 0.0001
+  },
+  {
+   "block": "B03",
+   "run": "all",
+   "searched_km2": 371.1216,
+   "reversed_per100": 0.0,
+   "down_per100": 61.4354,
+   "flagged_share": 0.1474,
+   "reversed_share": 0.0,
+   "flagged_share_fast": 0.001
+  },
+  {
+   "block": "B03",
+   "run": "p1",
+   "searched_km2": 371.1216,
+   "reversed_per100": 0.0,
+   "down_per100": 48.2322,
+   "flagged_share": 0.0969,
+   "reversed_share": 0.0,
+   "flagged_share_fast": 0.001
+  },
+  {
+   "block": "B03",
+   "run": "p2",
+   "searched_km2": 371.1216,
+   "reversed_per100": 0.0,
+   "down_per100": 66.8245,
+   "flagged_share": 0.1718,
+   "reversed_share": 0.0,
+   "flagged_share_fast": 0.0
+  },
+  {
+   "block": "B04",
+   "run": "all",
+   "searched_km2": 543.3323,
+   "reversed_per100": 0.0,
+   "down_per100": 57.4234,
+   "flagged_share": 0.1584,
+   "reversed_share": 0.0,
+   "flagged_share_fast": 0.0007
+  },
+  {
+   "block": "B04",
+   "run": "p1",
+   "searched_km2": 543.3323,
+   "reversed_per100": 0.0,
+   "down_per100": 61.2885,
+   "flagged_share": 0.1626,
+   "reversed_share": 0.0,
+   "flagged_share_fast": 0.0001
+  },
+  {
+   "block": "B04",
+   "run": "p2",
+   "searched_km2": 543.3323,
+   "reversed_per100": 0.0,
+   "down_per100": 41.7792,
+   "flagged_share": 0.0946,
+   "reversed_share": 0.0,
+   "flagged_share_fast": 0.0006
+  },
+  {
+   "block": "B10",
+   "run": "all",
+   "searched_km2": 3.4962,
+   "reversed_per100": 0.0,
+   "down_per100": 0.0,
+   "flagged_share": 0.0,
+   "reversed_share": 0.0,
+   "flagged_share_fast": 0.0
+  },
+  {
+   "block": "B10",
+   "run": "p1",
+   "searched_km2": 3.4962,
+   "reversed_per100": 0.0,
+   "down_per100": 28.6028,
+   "flagged_share": 0.0156,
+   "reversed_share": 0.0,
+   "flagged_share_fast": 0.0
+  },
+  {
+   "block": "B10",
+   "run": "p2",
+   "searched_km2": 3.4962,
+   "reversed_per100": 0.0,
+   "down_per100": 57.2056,
+   "flagged_share": 0.0374,
+   "reversed_share": 0.0,
+   "flagged_share_fast": 0.0
+  },
+  {
+   "block": "B11",
+   "run": "all",
+   "searched_km2": 163.2631,
+   "reversed_per100": 0.0,
+   "down_per100": 1.8375,
+   "flagged_share": 0.0027,
+   "reversed_share": 0.0,
+   "flagged_share_fast": 0.0
+  },
+  {
+   "block": "B11",
+   "run": "p1",
+   "searched_km2": 163.2631,
+   "reversed_per100": 0.0,
+   "down_per100": 3.675,
+   "flagged_share": 0.0048,
+   "reversed_share": 0.0,
+   "flagged_share_fast": 0.0
+  },
+  {
+   "block": "B11",
+   "run": "p2",
+   "searched_km2": 163.2631,
+   "reversed_per100": 0.0,
+   "down_per100": 1.8375,
+   "flagged_share": 0.0011,
+   "reversed_share": 0.0,
+   "flagged_share_fast": 0.0
+  },
+  {
+   "block": "B12",
+   "run": "all",
+   "searched_km2": 476.6106,
+   "reversed_per100": 0.0,
+   "down_per100": 4.6159,
+   "flagged_share": 0.0038,
+   "reversed_share": 0.0,
+   "flagged_share_fast": 0.0003
+  },
+  {
+   "block": "B12",
+   "run": "p1",
+   "searched_km2": 476.6106,
+   "reversed_per100": 0.0,
+   "down_per100": 3.9865,
+   "flagged_share": 0.0041,
+   "reversed_share": 0.0,
+   "flagged_share_fast": 0.0002
+  },
+  {
+   "block": "B12",
+   "run": "p2",
+   "searched_km2": 476.6106,
+   "reversed_per100": 0.0,
+   "down_per100": 4.4061,
+   "flagged_share": 0.0036,
+   "reversed_share": 0.0,
+   "flagged_share_fast": 0.0001
+  },
+  {
+   "block": "B13",
+   "run": "all",
+   "searched_km2": 753.3845,
+   "reversed_per100": 0.5309,
+   "down_per100": 22.0339,
+   "flagged_share": 0.0341,
+   "reversed_share": 0.0007,
+   "flagged_share_fast": 0.0004
+  },
+  {
+   "block": "B13",
+   "run": "p1",
+   "searched_km2": 753.3845,
+   "reversed_per100": 0.7964,
+   "down_per100": 16.5918,
+   "flagged_share": 0.023,
+   "reversed_share": 0.0005,
+   "flagged_share_fast": 0.0002
+  },
+  {
+   "block": "B13",
+   "run": "p2",
+   "searched_km2": 753.3845,
+   "reversed_per100": 0.7964,
+   "down_per100": 18.5828,
+   "flagged_share": 0.0285,
+   "reversed_share": 0.0005,
+   "flagged_share_fast": 0.0002
+  },
+  {
+   "block": "B14",
+   "run": "all",
+   "searched_km2": 1034.2972,
+   "reversed_per100": 0.5801,
+   "down_per100": 20.7871,
+   "flagged_share": 0.0315,
+   "reversed_share": 0.0003,
+   "flagged_share_fast": 0.0003
+  },
+  {
+   "block": "B14",
+   "run": "p1",
+   "searched_km2": 1034.2972,
+   "reversed_per100": 0.5801,
+   "down_per100": 20.0136,
+   "flagged_share": 0.0284,
+   "reversed_share": 0.0003,
+   "flagged_share_fast": 0.0001
+  },
+  {
+   "block": "B14",
+   "run": "p2",
+   "searched_km2": 1034.2972,
+   "reversed_per100": 0.5801,
+   "down_per100": 18.66,
+   "flagged_share": 0.0283,
+   "reversed_share": 0.0008,
+   "flagged_share_fast": 0.0001
+  }
+ ],
+ "states_units": {
+  "no motion above X": 4559,
+  "searched, not measurable": 3379,
+  "moving": 811,
+  "not observable": 314,
+  "not yet examined": 10
+ },
+ "states_ground": {
+  "moving": 0.1236,
+  "no motion above X": 0.5255,
+  "not observable": 0.0289,
+  "not yet examined": 0.0002,
+  "searched, not measurable": 0.3218
+ },
+ "reasons_ground": {
+  "moving: flagged above the block threshold": 0.1236,
+  "no motion above X: planted motion found in at least 80 % of tests like this unit": 0.5255,
+  "not observable: shadow, layover or motion across the line of sight in every look": 0.0289,
+  "not yet examined: no cell in the 0.001 degree unit grid": 0.0002,
+  "searched, not measurable: flagged, but block not trustworthy (over 5 % of searched ground flagged)": 0.0764,
+  "searched, not measurable: ground under 10 degrees": 0.0018,
+  "searched, not measurable: ice or snow": 0.219,
+  "searched, not measurable: measurable part under 0.08 km2": 0.0021,
+  "searched, not measurable: plants (low coherence)": 0.0055,
+  "searched, not measurable: split between looks: no single look measures half of it": 0.0014,
+  "searched, not measurable: too few usable pairs": 0.0093,
+  "searched, not measurable: too noisy: even planted 50 cm/yr not found in 80 % of tests": 0.0063
+ },
+ "X_ground": {
+  "3.0": 0.0742,
+  "5.0": 0.2978,
+  "10.0": 0.1237,
+  "20.0": 0.0298
+ },
+ "tested_answer_ground": 0.6193,
+ "tested_answer_ground_trusted_blocks_only": 0.5677,
+ "tested_answer_ground_above_people": 0.7566,
+ "moving_ground": {
+  "rock or soil slope": 400,
+  "cannot tell": 281,
+  "debris on ice or rock glacier": 130
+ },
+ "repeat_main": {
+  "measurable_both": 4154,
+  "flagged_first": 557,
+  "flagged_again": 431,
+  "share": 0.774,
+  "share_ci": [
+   0.721,
+   0.825
+  ],
+  "matched_share": 0.084,
+  "matched_ci": [
+   0.069,
+   0.101
+  ],
+  "ratio": 9.2,
+  "share_all_unflagged": 0.0317
+ },
+ "repeat_all_blocks": {
+  "measurable_both": 5205,
+  "flagged_first": 992,
+  "flagged_again": 735,
+  "share": 0.741,
+  "share_ci": [
+   0.693,
+   0.788
+  ],
+  "matched_share": 0.1427,
+  "matched_ci": [
+   0.106,
+   0.184
+  ],
+  "ratio": 5.2,
+  "share_all_unflagged": 0.0529
+ },
+ "repeat_reversed": {
+  "measurable_both": 4154,
+  "flagged_first": 21,
+  "flagged_again": 4,
+  "share": 0.19,
+  "share_ci": [
+   0.042,
+   0.389
+  ],
+  "matched_share": 0.019,
+  "matched_ci": [
+   0.0,
+   0.048
+  ],
+  "ratio": 10.0,
+  "share_all_unflagged": 0.0028
+ },
+ "repeat_reversed_all_blocks": {
+  "measurable_both": 5205,
+  "flagged_first": 21,
+  "flagged_again": 4,
+  "share": 0.19,
+  "share_ci": [
+   0.042,
+   0.389
+  ],
+  "matched_share": 0.019,
+  "matched_ci": [
+   0.0,
+   0.048
+  ],
+  "ratio": 10.0,
+  "share_all_unflagged": 0.0024
+ },
+ "repeat_unsearched_only": {
+  "measurable_both": 3604,
+  "flagged_first": 525,
+  "flagged_again": 407,
+  "share": 0.775,
+  "share_ci": [
+   0.72,
+   0.826
+  ],
+  "matched_share": 0.0823,
+  "matched_ci": [
+   0.068,
+   0.098
+  ],
+  "ratio": 9.4,
+  "share_all_unflagged": 0.0318
+ },
+ "change_trusted": {
+  "units": 461,
+  "faster": 1,
+  "slower": 4,
+  "luck_each_way_normal": 10.5,
+  "luck_faster_controls": 1.7,
+  "luck_slower_controls": 1.0,
+  "n_controls": 3977
+ },
+ "change_all_blocks": {
+  "units": 783,
+  "faster": 1,
+  "slower": 6,
+  "luck_each_way_normal": 17.9,
+  "luck_faster_controls": 3.0,
+  "luck_slower_controls": 1.8,
+  "n_controls": 3977
+ },
+ "agree": {
+  "units": 536,
+  "asc": 50,
+  "desc": 65,
+  "both": 22,
+  "both_by_chance": 6.06,
+  "either": 93
+ },
+ "agree_reversed": {
+  "units": 536,
+  "asc": 0,
+  "desc": 2,
+  "both": 0,
+  "both_by_chance": 0.0,
+  "either": 2
+ }
+}

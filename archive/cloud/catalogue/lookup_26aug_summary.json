@@ -1,0 +1,36 @@
+{
+ "day": "2026-08-25",
+ "scar_pixels_80m": 119,
+ "my_rerun_5_pairs_scar_pixels": 17,
+ "published_5_pairs_scar_pixels": 18,
+ "agreement_with_published_box": 0.9983,
+ "flagged_in_box_mine": 35,
+ "flagged_in_box_published": 31,
+ "flagged_in_both": 28,
+ "rerun_4_pairs_scar_pixels": 17,
+ "scar_units_flagged_with_4_pairs": [
+  "SU-45RUM55123045",
+  "SU-45RUM55513018",
+  "SU-45RUM55663057"
+ ],
+ "rerun_3_pairs_scar_pixels": 11,
+ "scar_units_flagged_with_3_pairs_public_by_16_aug": [
+  "SU-45RUM55663057"
+ ],
+ "hits_per_pair_on_scar": [
+  11,
+  13,
+  15,
+  20,
+  0
+ ],
+ "zones_in_window_at_least": 33,
+ "units_flagged_at_least": 30,
+ "zones_in_window_at_most": 72,
+ "units_flagged_at_most": 77,
+ "status_all_units_view_A": {
+  "not_yet_examined": 10363,
+  "not_observable": 1038
+ },
+ "units_visible_not_examined_view_A": 10363
+}

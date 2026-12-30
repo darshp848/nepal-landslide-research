@@ -1,0 +1,2 @@
+Case list sealed 2026-12-24 03:28:50 UTC, before any record of a collapse was fetched
+a976ddfe268d1ac1b314896e497dca83d24b397f156f30a470690fbac481a58b  cases_sealed.csv

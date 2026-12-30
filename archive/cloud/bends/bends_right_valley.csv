@@ -1,0 +1,61 @@
+test,seconds,slides,right_valley_pct,low95,high95
+check K2: noise only,60,600,50.0,46.0,54.0
+check K2: noise only,90,600,48.3,44.4,52.3
+check K2: noise only,120,600,48.8,44.9,52.8
+check K2: noise only,180,600,46.7,42.7,50.7
+check K2: noise only,300,600,46.3,42.4,50.3
+"main: KKN up+north, EVN, SHL",60,600,68.5,64.7,72.1
+"main: KKN up+north, EVN, SHL",90,600,77.3,73.8,80.5
+"main: KKN up+north, EVN, SHL",120,600,77.8,74.3,81.0
+"main: KKN up+north, EVN, SHL",180,600,78.3,74.9,81.4
+"main: KKN up+north, EVN, SHL",300,600,74.3,70.7,77.7
+KKN up+north alone,60,600,54.0,50.0,57.9
+KKN up+north alone,90,600,58.5,54.5,62.4
+KKN up+north alone,120,600,61.7,57.7,65.5
+KKN up+north alone,180,600,59.3,55.4,63.2
+KKN up+north alone,300,600,63.0,59.1,66.8
+KKN three components alone,60,600,62.7,58.7,66.4
+KKN three components alone,90,600,66.2,62.3,69.8
+KKN three components alone,120,600,68.8,65.0,72.4
+KKN three components alone,180,600,69.8,66.0,73.4
+KKN three components alone,300,600,69.7,65.9,73.2
+"KKN three comp., EVN, SHL",60,600,71.3,67.6,74.8
+"KKN three comp., EVN, SHL",90,600,77.8,74.3,81.0
+"KKN three comp., EVN, SHL",120,600,81.2,77.8,84.1
+"KKN three comp., EVN, SHL",180,600,82.8,79.6,85.6
+"KKN three comp., EVN, SHL",300,600,75.0,71.4,78.3
+"KKN up+north, SHL (no EVN)",60,600,53.5,49.5,57.5
+"KKN up+north, SHL (no EVN)",90,600,58.0,54.0,61.9
+"KKN up+north, SHL (no EVN)",120,600,62.3,58.4,66.1
+"KKN up+north, SHL (no EVN)",180,600,64.0,60.1,67.7
+"KKN up+north, SHL (no EVN)",300,600,65.5,61.6,69.2
+"KKN up+north, EVN",60,600,67.7,63.8,71.3
+"KKN up+north, EVN",90,600,77.2,73.6,80.3
+"KKN up+north, EVN",120,600,78.7,75.2,81.8
+"KKN up+north, EVN",180,600,80.2,76.8,83.2
+"KKN up+north, EVN",300,600,80.3,77.0,83.3
+two-stage slides,60,600,62.3,58.4,66.1
+two-stage slides,90,600,69.3,65.5,72.9
+two-stage slides,120,600,70.7,66.9,74.2
+two-stage slides,180,600,74.2,70.5,77.5
+two-stage slides,300,600,67.3,63.5,71.0
+three-way: also slides from neighbouring basins,60,900,53.0,49.7,56.2
+three-way: also slides from neighbouring basins,90,900,58.4,55.2,61.6
+three-way: also slides from neighbouring basins,120,900,60.3,57.1,63.5
+three-way: also slides from neighbouring basins,180,900,61.3,58.1,64.5
+three-way: also slides from neighbouring basins,300,900,56.9,53.6,60.1
+"second set: main: KKN up+north, EVN, SHL",60,600,67.0,63.1,70.6
+"second set: main: KKN up+north, EVN, SHL",90,600,76.8,73.3,80.0
+"second set: main: KKN up+north, EVN, SHL",120,600,76.2,72.6,79.4
+"second set: main: KKN up+north, EVN, SHL",180,600,76.8,73.3,80.0
+"second set: main: KKN up+north, EVN, SHL",300,600,70.7,66.9,74.2
+"second set: October set: KKN three comp., SHL",60,600,59.8,55.9,63.7
+"second set: October set: KKN three comp., SHL",90,600,67.3,63.5,71.0
+"second set: October set: KKN three comp., SHL",120,600,67.3,63.5,71.0
+"second set: October set: KKN three comp., SHL",180,600,68.7,64.8,72.2
+"second set: October set: KKN three comp., SHL",300,600,69.7,65.9,73.2
+"second set: August set without EVN: KKN up+north, SHL",60,600,53.8,49.8,57.8
+"second set: August set without EVN: KKN up+north, SHL",90,600,58.7,54.7,62.5
+"second set: August set without EVN: KKN up+north, SHL",120,600,57.2,53.2,61.1
+"second set: August set without EVN: KKN up+north, SHL",180,600,64.3,60.4,68.1
+"second set: August set without EVN: KKN up+north, SHL",300,600,63.7,59.7,67.4

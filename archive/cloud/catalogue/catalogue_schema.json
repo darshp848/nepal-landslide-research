@@ -1,0 +1,1082 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://example.org/slope-units/v0.1/schema.json",
+ "title": "Catalogue of high slopes: what is known and what cannot be seen (prototype v0.1)",
+ "description": "Research prototype. Not a hazard map and not a warning. Status words are limited to four; the words stable and safe are not allowed anywhere. Terms follow event_schema.json where they fit.",
+ "$comment": "names shared with event_schema.json: quantity, direction, start, end, detection_limit, sensor kinds, platform, track, record_status",
+ "$defs": {
+  "units": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "unit_id",
+    "lon",
+    "lat",
+    "easting_m",
+    "northing_m",
+    "area_km2",
+    "surface_area_km2",
+    "steep_high_km2",
+    "elev_min_m",
+    "elev_mean_m",
+    "elev_max_m",
+    "slope_mean_deg",
+    "aspect_deg",
+    "aspect_class",
+    "aspect_agreement",
+    "surface_class",
+    "glacier_share",
+    "snow_ice_share",
+    "bare_share",
+    "vegetated_share",
+    "seen_s1_85A",
+    "seen_s1_12A",
+    "seen_s1_158A",
+    "seen_s1_19D",
+    "seen_s1_121D",
+    "seen_nisar_98A",
+    "seen_nisar_26A",
+    "seen_nisar_170A",
+    "seen_nisar_48D",
+    "seen_nisar_149D",
+    "n_passes_well_s1",
+    "n_passes_well_nisar",
+    "best_pass",
+    "best_pass_share_well",
+    "any_pass_share_well",
+    "in_insar_window",
+    "insar_measurable_share",
+    "smallest_motion_cm_per_yr",
+    "smallest_motion_basis",
+    "smallest_motion_nisar_m_per_pair",
+    "last_seen",
+    "last_seen_pass",
+    "delay_until_public_days_median",
+    "delay_until_public_days_max",
+    "n_observations",
+    "n_motion_observations",
+    "status",
+    "status_reason",
+    "status_limit",
+    "status_period_start",
+    "status_period_end",
+    "sources_disagree",
+    "exploratory_unseen_weight_slow_low",
+    "exploratory_unseen_weight_slow_high",
+    "exploratory_unseen_weight_fast_low",
+    "exploratory_unseen_weight_fast_high",
+    "path_settlement_km",
+    "path_settlement_drop_m",
+    "path_settlement_name",
+    "path_settlement_buildings_150m",
+    "nearest_settlement_straight_km",
+    "travel_min_fast",
+    "travel_min_middle",
+    "travel_min_slow",
+    "path_river_km",
+    "path_road_km",
+    "path_bridge_km",
+    "path_hydropower_km",
+    "path_lake_km",
+    "people_within_10km_downstream",
+    "gorkha2015_landslide_sources",
+    "gorkha2015_mapped_share",
+    "check_done",
+    "check_result",
+    "checked_by",
+    "record_status",
+    "status_as_of",
+    "catalogue_version",
+    "provenance",
+    "licence"
+   ],
+   "properties": {
+    "unit_id": {
+     "type": "string",
+     "pattern": "^SU-45R[T-V][LMK]\\d{8}$",
+     "description": "SU- plus the 10 m MGRS square of the pixel deepest inside the unit"
+    },
+    "lon": {
+     "type": "number",
+     "minimum": 84,
+     "maximum": 87
+    },
+    "lat": {
+     "type": "number",
+     "minimum": 27,
+     "maximum": 29
+    },
+    "easting_m": {
+     "type": "number"
+    },
+    "northing_m": {
+     "type": "number"
+    },
+    "area_km2": {
+     "type": "number",
+     "exclusiveMinimum": 0,
+     "description": "map area"
+    },
+    "surface_area_km2": {
+     "type": "number",
+     "exclusiveMinimum": 0,
+     "description": "along the slope"
+    },
+    "steep_high_km2": {
+     "type": "number",
+     "minimum": 0,
+     "description": "over 30 degrees above 4000 m"
+    },
+    "elev_min_m": {
+     "type": "number"
+    },
+    "elev_mean_m": {
+     "type": "number"
+    },
+    "elev_max_m": {
+     "type": "number"
+    },
+    "slope_mean_deg": {
+     "type": "number",
+     "minimum": 0,
+     "maximum": 90
+    },
+    "aspect_deg": {
+     "type": "number",
+     "minimum": 0,
+     "maximum": 360
+    },
+    "aspect_class": {
+     "type": "string",
+     "enum": [
+      "N",
+      "NE",
+      "E",
+      "SE",
+      "S",
+      "SW",
+      "W",
+      "NW"
+     ]
+    },
+    "aspect_agreement": {
+     "type": "number",
+     "minimum": 0,
+     "maximum": 1,
+     "description": "1 = the whole unit faces one way"
+    },
+    "surface_class": {
+     "type": "string",
+     "enum": [
+      "rock",
+      "ice",
+      "debris",
+      "uncertain"
+     ],
+     "description": "from RGI 7.0, WorldCover 2021 and slope; ice = snow or clean ice, debris = bare ground on a mapped glacier, rock = bare and at least 40 degrees off glacier"
+    },
+    "glacier_share": {
+     "type": "number",
+     "minimum": 0,
+     "maximum": 1
+    },
+    "snow_ice_share": {
+     "type": "number",
+     "minimum": 0,
+     "maximum": 1
+    },
+    "bare_share": {
+     "type": "number",
+     "minimum": 0,
+     "maximum": 1
+    },
+    "vegetated_share": {
+     "type": "number",
+     "minimum": 0,
+     "maximum": 1
+    },
+    "seen_s1_85A": {
+     "type": "string",
+     "enum": [
+      "well",
+      "poorly",
+      "not_at_all",
+      "outside_swath"
+     ]
+    },
+    "seen_s1_12A": {
+     "type": "string",
+     "enum": [
+      "well",
+      "poorly",
+      "not_at_all",
+      "outside_swath"
+     ]
+    },
+    "seen_s1_158A": {
+     "type": "string",
+     "enum": [
+      "well",
+      "poorly",
+      "not_at_all",
+      "outside_swath"
+     ]
+    },
+    "seen_s1_19D": {
+     "type": "string",
+     "enum": [
+      "well",
+      "poorly",
+      "not_at_all",
+      "outside_swath"
+     ]
+    },
+    "seen_s1_121D": {
+     "type": "string",
+     "enum": [
+      "well",
+      "poorly",
+      "not_at_all",
+      "outside_swath"
+     ]
+    },
+    "seen_nisar_98A": {
+     "type": "string",
+     "enum": [
+      "well",
+      "poorly",
+      "not_at_all",
+      "outside_swath"
+     ]
+    },
+    "seen_nisar_26A": {
+     "type": "string",
+     "enum": [
+      "well",
+      "poorly",
+      "not_at_all",
+      "outside_swath"
+     ]
+    },
+    "seen_nisar_170A": {
+     "type": "string",
+     "enum": [
+      "well",
+      "poorly",
+      "not_at_all",
+      "outside_swath"
+     ]
+    },
+    "seen_nisar_48D": {
+     "type": "string",
+     "enum": [
+      "well",
+      "poorly",
+      "not_at_all",
+      "outside_swath"
+     ]
+    },
+    "seen_nisar_149D": {
+     "type": "string",
+     "enum": [
+      "well",
+      "poorly",
+      "not_at_all",
+      "outside_swath"
+     ]
+    },
+    "n_passes_well_s1": {
+     "type": "integer"
+    },
+    "n_passes_well_nisar": {
+     "type": "integer"
+    },
+    "best_pass": {
+     "type": "string"
+    },
+    "best_pass_share_well": {
+     "type": "number",
+     "minimum": 0,
+     "maximum": 1
+    },
+    "any_pass_share_well": {
+     "type": "number",
+     "minimum": 0,
+     "maximum": 1,
+     "description": "share of the unit well seen by at least one pass"
+    },
+    "in_insar_window": {
+     "type": "boolean"
+    },
+    "insar_measurable_share": {
+     "type": "number",
+     "minimum": 0,
+     "maximum": 1
+    },
+    "smallest_motion_cm_per_yr": {
+     "type": [
+      "number",
+      "null"
+     ],
+     "minimum": 0,
+     "description": "steady downslope motion that interferometry could show here"
+    },
+    "smallest_motion_basis": {
+     "type": "string",
+     "enum": [
+      "tested in this window",
+      "expected, not tested",
+      "none stated"
+     ]
+    },
+    "smallest_motion_nisar_m_per_pair": {
+     "type": [
+      "number",
+      "null"
+     ],
+     "minimum": 0
+    },
+    "last_seen": {
+     "type": "string",
+     "pattern": "^(\\d{4}-\\d{2}-\\d{2})?$",
+     "description": "last acquisition over the unit by a pass that sees it well, else poorly"
+    },
+    "last_seen_pass": {
+     "type": "string"
+    },
+    "delay_until_public_days_median": {
+     "type": [
+      "number",
+      "null"
+     ],
+     "minimum": 0
+    },
+    "delay_until_public_days_max": {
+     "type": [
+      "number",
+      "null"
+     ],
+     "minimum": 0
+    },
+    "n_observations": {
+     "type": "integer"
+    },
+    "n_motion_observations": {
+     "type": "integer"
+    },
+    "status": {
+     "type": "string",
+     "enum": [
+      "moving",
+      "no_motion_above_limit",
+      "not_observable",
+      "not_yet_examined"
+     ]
+    },
+    "status_reason": {
+     "type": "string",
+     "minLength": 5
+    },
+    "status_limit": {
+     "type": "string",
+     "description": "required for moving and no_motion_above_limit"
+    },
+    "status_period_start": {
+     "type": "string",
+     "pattern": "^(\\d{4}-\\d{2}-\\d{2})?$"
+    },
+    "status_period_end": {
+     "type": "string",
+     "pattern": "^(\\d{4}-\\d{2}-\\d{2})?$"
+    },
+    "sources_disagree": {
+     "type": "boolean"
+    },
+    "exploratory_unseen_weight_slow_low": {
+     "type": "number",
+     "minimum": 0,
+     "maximum": 1,
+     "description": "EXPLORATORY. Share of the chance of missing steady motion of 5 cm/yr that is left after the looks so far; 1 = never looked. Not a probability of collapse."
+    },
+    "exploratory_unseen_weight_slow_high": {
+     "type": "number",
+     "minimum": 0,
+     "maximum": 1,
+     "description": "EXPLORATORY. Share of the chance of missing steady motion of 5 cm/yr that is left after the looks so far; 1 = never looked. Not a probability of collapse."
+    },
+    "exploratory_unseen_weight_fast_low": {
+     "type": "number",
+     "minimum": 0,
+     "maximum": 1,
+     "description": "EXPLORATORY. The same for motion of 0.5 m or more per 12 days in summer 2026. Not a probability of collapse."
+    },
+    "exploratory_unseen_weight_fast_high": {
+     "type": "number",
+     "minimum": 0,
+     "maximum": 1,
+     "description": "EXPLORATORY. The same for motion of 0.5 m or more per 12 days in summer 2026. Not a probability of collapse."
+    },
+    "path_settlement_km": {
+     "type": [
+      "number",
+      "null"
+     ],
+     "minimum": 0,
+     "description": "along the flow line to the first mapped settlement"
+    },
+    "path_settlement_drop_m": {
+     "type": [
+      "number",
+      "null"
+     ]
+    },
+    "path_settlement_name": {
+     "type": "string"
+    },
+    "path_settlement_buildings_150m": {
+     "type": "integer"
+    },
+    "nearest_settlement_straight_km": {
+     "type": [
+      "number",
+      "null"
+     ],
+     "minimum": 0
+    },
+    "travel_min_fast": {
+     "type": [
+      "number",
+      "null"
+     ],
+     "minimum": 0,
+     "description": "minutes at 48 m/s"
+    },
+    "travel_min_middle": {
+     "type": [
+      "number",
+      "null"
+     ],
+     "minimum": 0,
+     "description": "minutes at 20 m/s"
+    },
+    "travel_min_slow": {
+     "type": [
+      "number",
+      "null"
+     ],
+     "minimum": 0,
+     "description": "minutes at 10 m/s"
+    },
+    "path_river_km": {
+     "type": [
+      "number",
+      "null"
+     ],
+     "minimum": 0
+    },
+    "path_road_km": {
+     "type": [
+      "number",
+      "null"
+     ],
+     "minimum": 0
+    },
+    "path_bridge_km": {
+     "type": [
+      "number",
+      "null"
+     ],
+     "minimum": 0
+    },
+    "path_hydropower_km": {
+     "type": [
+      "number",
+      "null"
+     ],
+     "minimum": 0
+    },
+    "path_lake_km": {
+     "type": [
+      "number",
+      "null"
+     ],
+     "minimum": 0
+    },
+    "people_within_10km_downstream": {
+     "type": "string",
+     "enum": [
+      "yes",
+      "none_mapped"
+     ]
+    },
+    "gorkha2015_landslide_sources": {
+     "type": "integer",
+     "description": "-1 = the unit could not be mapped then"
+    },
+    "gorkha2015_mapped_share": {
+     "type": "number",
+     "minimum": 0,
+     "maximum": 1
+    },
+    "check_done": {
+     "type": "string"
+    },
+    "check_result": {
+     "type": "string"
+    },
+    "checked_by": {
+     "type": "string"
+    },
+    "record_status": {
+     "type": "string",
+     "enum": [
+      "draft",
+      "checked_by_second_reader",
+      "confirmed_by_data_owner"
+     ]
+    },
+    "status_as_of": {
+     "type": "string",
+     "pattern": "^(\\d{4}-\\d{2}-\\d{2})?$"
+    },
+    "catalogue_version": {
+     "type": "string"
+    },
+    "provenance": {
+     "type": "string",
+     "minLength": 3
+    },
+    "licence": {
+     "type": "string",
+     "minLength": 3
+    }
+   },
+   "allOf": [
+    {
+     "if": {
+      "properties": {
+       "status": {
+        "enum": [
+         "moving",
+         "no_motion_above_limit"
+        ]
+       }
+      }
+     },
+     "then": {
+      "properties": {
+       "status_limit": {
+        "minLength": 1
+       },
+       "status_period_start": {
+        "minLength": 10
+       },
+       "status_period_end": {
+        "minLength": 10
+       },
+       "n_observations": {
+        "minimum": 1
+       }
+      }
+     }
+    },
+    {
+     "if": {
+      "properties": {
+       "status": {
+        "const": "moving"
+       }
+      }
+     },
+     "then": {
+      "properties": {
+       "n_motion_observations": {
+        "minimum": 1
+       }
+      }
+     }
+    },
+    {
+     "if": {
+      "properties": {
+       "status": {
+        "const": "not_observable"
+       }
+      }
+     },
+     "then": {
+      "properties": {
+       "n_passes_well_s1": {
+        "const": 0
+       },
+       "n_passes_well_nisar": {
+        "const": 0
+       },
+       "n_motion_observations": {
+        "const": 0
+       }
+      }
+     }
+    }
+   ]
+  },
+  "observability": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "unit_id",
+    "platform",
+    "track",
+    "look",
+    "state",
+    "share_well",
+    "share_poor",
+    "share_shadow",
+    "share_layover",
+    "share_outside",
+    "mean_abs_sensitivity",
+    "last_seen",
+    "last_seen_public_before_event",
+    "delay_days_median",
+    "delay_days_max",
+    "n_acquisitions_since_20jul",
+    "smallest_motion",
+    "smallest_motion_unit",
+    "smallest_motion_basis"
+   ],
+   "properties": {
+    "unit_id": {
+     "type": "string",
+     "pattern": "^SU-45R[T-V][LMK]\\d{8}$",
+     "description": "SU- plus the 10 m MGRS square of the pixel deepest inside the unit"
+    },
+    "platform": {
+     "type": "string"
+    },
+    "track": {
+     "type": "string",
+     "pattern": "^\\d+[AD]$"
+    },
+    "look": {
+     "type": "string",
+     "enum": [
+      "east",
+      "west"
+     ]
+    },
+    "state": {
+     "type": "string",
+     "enum": [
+      "well",
+      "poorly",
+      "not_at_all",
+      "outside_swath"
+     ]
+    },
+    "share_well": {
+     "type": "number",
+     "minimum": 0,
+     "maximum": 1
+    },
+    "share_poor": {
+     "type": "number",
+     "minimum": 0,
+     "maximum": 1
+    },
+    "share_shadow": {
+     "type": "number",
+     "minimum": 0,
+     "maximum": 1
+    },
+    "share_layover": {
+     "type": "number",
+     "minimum": 0,
+     "maximum": 1
+    },
+    "share_outside": {
+     "type": "number",
+     "minimum": 0,
+     "maximum": 1
+    },
+    "mean_abs_sensitivity": {
+     "type": [
+      "number",
+      "null"
+     ],
+     "minimum": 0,
+     "maximum": 1,
+     "description": "share of downslope motion that points along the line of sight"
+    },
+    "last_seen": {
+     "type": "string",
+     "pattern": "^(\\d{4}-\\d{2}-\\d{2})?$"
+    },
+    "last_seen_public_before_event": {
+     "type": "string",
+     "pattern": "^(\\d{4}-\\d{2}-\\d{2})?$",
+     "description": "last acquisition already in the public archive on 25 Aug 2026"
+    },
+    "delay_days_median": {
+     "type": [
+      "number",
+      "null"
+     ],
+     "minimum": 0
+    },
+    "delay_days_max": {
+     "type": [
+      "number",
+      "null"
+     ],
+     "minimum": 0
+    },
+    "n_acquisitions_since_20jul": {
+     "type": "integer"
+    },
+    "smallest_motion": {
+     "type": [
+      "number",
+      "null"
+     ],
+     "minimum": 0
+    },
+    "smallest_motion_unit": {
+     "type": "string"
+    },
+    "smallest_motion_basis": {
+     "type": "string"
+    }
+   }
+  },
+  "observations": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "obs_id",
+    "unit_id",
+    "source_id",
+    "source_ref",
+    "quantity",
+    "value",
+    "value_unit",
+    "sign_convention",
+    "direction",
+    "start",
+    "end",
+    "uncertainty_kind",
+    "uncertainty_low",
+    "uncertainty_high",
+    "detection_limit",
+    "result",
+    "sensor_kind",
+    "platform",
+    "track",
+    "method",
+    "spatial_support",
+    "processing_version",
+    "data_public_on",
+    "result_public_on",
+    "licence",
+    "recorded_on",
+    "recorded_by",
+    "note"
+   ],
+   "properties": {
+    "obs_id": {
+     "type": "string",
+     "pattern": "^OB-\\d{6}$"
+    },
+    "unit_id": {
+     "type": "string",
+     "pattern": "^(SU-45R[T-V][LMK]\\d{8})?$",
+     "description": "empty when the measurement lies outside every unit"
+    },
+    "source_id": {
+     "type": "string"
+    },
+    "source_ref": {
+     "type": "string"
+    },
+    "quantity": {
+     "type": "string",
+     "enum": [
+      "velocity",
+      "displacement",
+      "cumulative_displacement",
+      "crack_opening",
+      "seismic_event_rate",
+      "coherence",
+      "strain_rate"
+     ]
+    },
+    "value": {
+     "type": [
+      "number",
+      "null"
+     ]
+    },
+    "value_unit": {
+     "type": "string"
+    },
+    "sign_convention": {
+     "type": "string"
+    },
+    "direction": {
+     "type": "string",
+     "enum": [
+      "line_of_sight",
+      "slope_parallel",
+      "horizontal",
+      "vertical",
+      "3d",
+      "unknown"
+     ]
+    },
+    "start": {
+     "type": "string",
+     "pattern": "^(\\d{4}-\\d{2}-\\d{2})?$",
+     "minLength": 10
+    },
+    "end": {
+     "type": "string",
+     "pattern": "^(\\d{4}-\\d{2}-\\d{2})?$",
+     "minLength": 10
+    },
+    "uncertainty_kind": {
+     "type": "string",
+     "enum": [
+      "std",
+      "range",
+      "ci68",
+      "ci95",
+      "factor",
+      "digitising",
+      "not_stated"
+     ]
+    },
+    "uncertainty_low": {
+     "type": [
+      "number",
+      "null"
+     ]
+    },
+    "uncertainty_high": {
+     "type": [
+      "number",
+      "null"
+     ]
+    },
+    "detection_limit": {
+     "type": [
+      "number",
+      "null"
+     ],
+     "minimum": 0
+    },
+    "result": {
+     "type": "string",
+     "enum": [
+      "motion",
+      "motion_below_rule",
+      "motion_unresolved",
+      "motion_disputed",
+      "motion_failed_direction_check",
+      "reversed_sign_check",
+      "no_motion_above_limit",
+      "not_measurable",
+      "no_detection_coverage_unknown"
+     ]
+    },
+    "sensor_kind": {
+     "type": "string",
+     "enum": [
+      "sar_insar",
+      "sar_offset_tracking",
+      "sar_amplitude",
+      "optical_offset_tracking",
+      "optical_visual",
+      "gb_insar",
+      "gb_radar_doppler",
+      "gnss",
+      "total_station",
+      "extensometer",
+      "crackmeter",
+      "seismic",
+      "lidar_dem_differencing",
+      "photogrammetry",
+      "eyewitness"
+     ]
+    },
+    "platform": {
+     "type": "string"
+    },
+    "track": {
+     "type": "string"
+    },
+    "method": {
+     "type": "string",
+     "minLength": 3
+    },
+    "spatial_support": {
+     "type": "string"
+    },
+    "processing_version": {
+     "type": "string"
+    },
+    "data_public_on": {
+     "type": "string",
+     "pattern": "^(\\d{4}-\\d{2}-\\d{2})?$"
+    },
+    "result_public_on": {
+     "type": "string",
+     "pattern": "^(\\d{4}-\\d{2}-\\d{2})?$",
+     "description": "empty = not published"
+    },
+    "licence": {
+     "type": "string",
+     "minLength": 3
+    },
+    "recorded_on": {
+     "type": "string",
+     "pattern": "^(\\d{4}-\\d{2}-\\d{2})?$",
+     "minLength": 10
+    },
+    "recorded_by": {
+     "type": "string"
+    },
+    "note": {
+     "type": "string"
+    }
+   },
+   "allOf": [
+    {
+     "if": {
+      "properties": {
+       "result": {
+        "const": "no_motion_above_limit"
+       }
+      }
+     },
+     "then": {
+      "properties": {
+       "detection_limit": {
+        "type": "number"
+       }
+      }
+     }
+    },
+    {
+     "if": {
+      "properties": {
+       "result": {
+        "const": "motion"
+       }
+      }
+     },
+     "then": {
+      "properties": {
+       "value": {
+        "type": "number"
+       },
+       "value_unit": {
+        "minLength": 1
+       },
+       "sign_convention": {
+        "minLength": 3
+       }
+      }
+     }
+    }
+   ]
+  },
+  "sources": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "source_id",
+    "title",
+    "doi_or_url",
+    "licence",
+    "version",
+    "data_public_on",
+    "result_public_on",
+    "note"
+   ],
+   "properties": {
+    "source_id": {
+     "type": "string"
+    },
+    "title": {
+     "type": "string"
+    },
+    "doi_or_url": {
+     "type": "string"
+    },
+    "licence": {
+     "type": "string",
+     "minLength": 3
+    },
+    "version": {
+     "type": "string"
+    },
+    "data_public_on": {
+     "type": "string",
+     "pattern": "^(\\d{4}-\\d{2}-\\d{2})?$"
+    },
+    "result_public_on": {
+     "type": "string",
+     "pattern": "^(\\d{4}-\\d{2}-\\d{2})?$"
+    },
+    "note": {
+     "type": "string"
+    }
+   }
+  },
+  "checks": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "unit_id",
+    "check_type",
+    "result",
+    "checked_by",
+    "checked_on",
+    "images",
+    "note"
+   ],
+   "properties": {
+    "unit_id": {
+     "type": "string",
+     "pattern": "^SU-45R[T-V][LMK]\\d{8}$",
+     "description": "SU- plus the 10 m MGRS square of the pixel deepest inside the unit"
+    },
+    "check_type": {
+     "type": "string"
+    },
+    "result": {
+     "type": "string",
+     "enum": [
+      "glacier",
+      "debris",
+      "rock_slope",
+      "nothing_clear"
+     ]
+    },
+    "checked_by": {
+     "type": "string"
+    },
+    "checked_on": {
+     "type": "string",
+     "pattern": "^(\\d{4}-\\d{2}-\\d{2})?$",
+     "minLength": 10
+    },
+    "images": {
+     "type": "string"
+    },
+    "note": {
+     "type": "string"
+    }
+   }
+  }
+ }
+}

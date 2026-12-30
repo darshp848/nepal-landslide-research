@@ -1,0 +1,102 @@
+sample,model,n,cases,term,odds_ratio,low,high
+all,flag ~ north,4761,811,Intercept,0.1838331160365054,0.1479069887136372,0.2284855830384123
+all,flag ~ north,4761,811,north,1.5233672665283704,1.2138925075303475,1.9117407961034825
+all,flag ~ north + C(block)+lnarea+slope+height+I((height/1000)**2)+east,4760,811,Intercept,1.0251014497612698e-15,2.485230641623165e-22,4.228311709597835e-09
+all,flag ~ north + C(block)+lnarea+slope+height+I((height/1000)**2)+east,4760,811,C(block)[T.B01],1.667852285927794,1.0981256673225654,2.5331629434151606
+all,flag ~ north + C(block)+lnarea+slope+height+I((height/1000)**2)+east,4760,811,C(block)[T.B02],0.7149870487799901,0.4174135387738146,1.2247002850574265
+all,flag ~ north + C(block)+lnarea+slope+height+I((height/1000)**2)+east,4760,811,C(block)[T.B11],0.36492577430579015,0.06632964212022052,2.0077120348593516
+all,flag ~ north + C(block)+lnarea+slope+height+I((height/1000)**2)+east,4760,811,C(block)[T.B12],0.2977246796589718,0.15262274846609336,0.580778329370275
+all,flag ~ north + C(block)+lnarea+slope+height+I((height/1000)**2)+east,4760,811,C(block)[T.B13],0.9904748800202543,0.6155628492122036,1.5937292011801414
+all,flag ~ north + C(block)+lnarea+slope+height+I((height/1000)**2)+east,4760,811,C(block)[T.B14],0.6691793035060347,0.44016722512805734,1.0173427612892885
+all,flag ~ north + C(block)+lnarea+slope+height+I((height/1000)**2)+east,4760,811,north,1.7739762965607704,1.3912461483350915,2.2619950499237547
+all,flag ~ north + C(block)+lnarea+slope+height+I((height/1000)**2)+east,4760,811,lnarea,2.255104452391372,1.9499183426975952,2.6080559271830386
+all,flag ~ north + C(block)+lnarea+slope+height+I((height/1000)**2)+east,4760,811,slope,0.9086767760322974,0.8868922847614795,0.9309963537708658
+all,flag ~ north + C(block)+lnarea+slope+height+I((height/1000)**2)+east,4760,811,height,1.012181270128592,1.0059986407160406,1.0184018965173873
+all,flag ~ north + C(block)+lnarea+slope+height+I((height/1000)**2)+east,4760,811,I((height / 1000) ** 2),0.3876143111318702,0.21096568089966125,0.7121767557335225
+all,flag ~ north + C(block)+lnarea+slope+height+I((height/1000)**2)+east,4760,811,east,0.9648933411516183,0.8041442066498234,1.1577763690886844
+all,flag ~ north + C(block)+lnarea+slope+height+I((height/1000)**2)+east+A+D+vegetated+snow+relief+ice_share_2021+glacier_share_2010+rock_glacier_share,4674,725,Intercept,7.06090213738443e-13,6.263885067824814e-20,7.959331701313133e-06
+all,flag ~ north + C(block)+lnarea+slope+height+I((height/1000)**2)+east+A+D+vegetated+snow+relief+ice_share_2021+glacier_share_2010+rock_glacier_share,4674,725,C(block)[T.B01],1.938088942216942,1.2769232109268558,2.9415932890883485
+all,flag ~ north + C(block)+lnarea+slope+height+I((height/1000)**2)+east+A+D+vegetated+snow+relief+ice_share_2021+glacier_share_2010+rock_glacier_share,4674,725,C(block)[T.B02],1.0218917201882471,0.636483169977934,1.640676041481974
+all,flag ~ north + C(block)+lnarea+slope+height+I((height/1000)**2)+east+A+D+vegetated+snow+relief+ice_share_2021+glacier_share_2010+rock_glacier_share,4674,725,C(block)[T.B11],0.43708308154922015,0.13207137699873617,1.4465028268645246
+all,flag ~ north + C(block)+lnarea+slope+height+I((height/1000)**2)+east+A+D+vegetated+snow+relief+ice_share_2021+glacier_share_2010+rock_glacier_share,4674,725,C(block)[T.B12],0.31567327233779174,0.15521789473317502,0.6419982376371669
+all,flag ~ north + C(block)+lnarea+slope+height+I((height/1000)**2)+east+A+D+vegetated+snow+relief+ice_share_2021+glacier_share_2010+rock_glacier_share,4674,725,C(block)[T.B13],1.2414240190553796,0.7608753198446565,2.0254745487108923
+all,flag ~ north + C(block)+lnarea+slope+height+I((height/1000)**2)+east+A+D+vegetated+snow+relief+ice_share_2021+glacier_share_2010+rock_glacier_share,4674,725,C(block)[T.B14],0.7977588332189031,0.523372328172403,1.2159969523057095
+all,flag ~ north + C(block)+lnarea+slope+height+I((height/1000)**2)+east+A+D+vegetated+snow+relief+ice_share_2021+glacier_share_2010+rock_glacier_share,4674,725,north,1.8264112067748255,1.4138806738375918,2.3593065227906536
+all,flag ~ north + C(block)+lnarea+slope+height+I((height/1000)**2)+east+A+D+vegetated+snow+relief+ice_share_2021+glacier_share_2010+rock_glacier_share,4674,725,lnarea,2.902688619960947,2.1197818476989427,3.9747492099703146
+all,flag ~ north + C(block)+lnarea+slope+height+I((height/1000)**2)+east+A+D+vegetated+snow+relief+ice_share_2021+glacier_share_2010+rock_glacier_share,4674,725,slope,0.9295626609486277,0.8963348903152655,0.9640222086255845
+all,flag ~ north + C(block)+lnarea+slope+height+I((height/1000)**2)+east+A+D+vegetated+snow+relief+ice_share_2021+glacier_share_2010+rock_glacier_share,4674,725,height,1.009877557189366,1.00345069378739,1.0163455831252297
+all,flag ~ north + C(block)+lnarea+slope+height+I((height/1000)**2)+east+A+D+vegetated+snow+relief+ice_share_2021+glacier_share_2010+rock_glacier_share,4674,725,I((height / 1000) ** 2),0.4630190937628941,0.24705029939548065,0.8677855550614786
+all,flag ~ north + C(block)+lnarea+slope+height+I((height/1000)**2)+east+A+D+vegetated+snow+relief+ice_share_2021+glacier_share_2010+rock_glacier_share,4674,725,east,0.7221990408710492,0.5672844122475108,0.9194179204901148
+all,flag ~ north + C(block)+lnarea+slope+height+I((height/1000)**2)+east+A+D+vegetated+snow+relief+ice_share_2021+glacier_share_2010+rock_glacier_share,4674,725,A,1.341843320656921,0.9666855759646611,1.8625947691366136
+all,flag ~ north + C(block)+lnarea+slope+height+I((height/1000)**2)+east+A+D+vegetated+snow+relief+ice_share_2021+glacier_share_2010+rock_glacier_share,4674,725,D,0.7232523150317811,0.4956062619101072,1.0554626755174235
+all,flag ~ north + C(block)+lnarea+slope+height+I((height/1000)**2)+east+A+D+vegetated+snow+relief+ice_share_2021+glacier_share_2010+rock_glacier_share,4674,725,vegetated,0.39449068718130575,0.2403913746572609,0.6473730702470457
+all,flag ~ north + C(block)+lnarea+slope+height+I((height/1000)**2)+east+A+D+vegetated+snow+relief+ice_share_2021+glacier_share_2010+rock_glacier_share,4674,725,snow,0.18016507161752815,0.04588807024689413,0.707361474481399
+all,flag ~ north + C(block)+lnarea+slope+height+I((height/1000)**2)+east+A+D+vegetated+snow+relief+ice_share_2021+glacier_share_2010+rock_glacier_share,4674,725,relief,0.9985602752162671,0.9934203252987551,1.0037268191992335
+all,flag ~ north + C(block)+lnarea+slope+height+I((height/1000)**2)+east+A+D+vegetated+snow+relief+ice_share_2021+glacier_share_2010+rock_glacier_share,4674,725,ice_share_2021,0.1908332529865394,0.03772883704264198,0.9652386158700001
+all,flag ~ north + C(block)+lnarea+slope+height+I((height/1000)**2)+east+A+D+vegetated+snow+relief+ice_share_2021+glacier_share_2010+rock_glacier_share,4674,725,glacier_share_2010,0.985876219148158,0.11421047564781658,8.510181872274238
+all,flag ~ north + C(block)+lnarea+slope+height+I((height/1000)**2)+east+A+D+vegetated+snow+relief+ice_share_2021+glacier_share_2010+rock_glacier_share,4674,725,rock_glacier_share,166.8851023858707,65.96060147704878,422.231404424553
+ice-free,flag ~ north,3903,610,Intercept,0.16660209221232103,0.13125064741668252,0.21147520165294653
+ice-free,flag ~ north,3903,610,north,1.5174418604651192,1.1542855378401897,1.9948528543468942
+ice-free,flag ~ north + C(block)+lnarea+slope+height+I((height/1000)**2)+east,3902,610,Intercept,1.7861774718367146e-18,5.327965504750762e-26,5.988082989749489e-11
+ice-free,flag ~ north + C(block)+lnarea+slope+height+I((height/1000)**2)+east,3902,610,C(block)[T.B01],1.924940344756428,1.3481303750620677,2.748543760613954
+ice-free,flag ~ north + C(block)+lnarea+slope+height+I((height/1000)**2)+east,3902,610,C(block)[T.B02],0.8243309066662927,0.5262045397264958,1.291363704384735
+ice-free,flag ~ north + C(block)+lnarea+slope+height+I((height/1000)**2)+east,3902,610,C(block)[T.B11],0.43921319337616105,0.09440398609854939,2.0434330922669517
+ice-free,flag ~ north + C(block)+lnarea+slope+height+I((height/1000)**2)+east,3902,610,C(block)[T.B12],0.3410619474604775,0.17612073853849347,0.6604744731984505
+ice-free,flag ~ north + C(block)+lnarea+slope+height+I((height/1000)**2)+east,3902,610,C(block)[T.B13],1.0813406337571763,0.6263040195437815,1.8669807788653874
+ice-free,flag ~ north + C(block)+lnarea+slope+height+I((height/1000)**2)+east,3902,610,C(block)[T.B14],0.7321804392424863,0.5099333850475445,1.0512906417361496
+ice-free,flag ~ north + C(block)+lnarea+slope+height+I((height/1000)**2)+east,3902,610,north,1.8887265620376177,1.4275373587835456,2.498910451763063
+ice-free,flag ~ north + C(block)+lnarea+slope+height+I((height/1000)**2)+east,3902,610,lnarea,2.253636149114554,1.9381972856728937,2.6204122408687702
+ice-free,flag ~ north + C(block)+lnarea+slope+height+I((height/1000)**2)+east,3902,610,slope,0.9243620832916644,0.8970549728437707,0.9525004452275796
+ice-free,flag ~ north + C(block)+lnarea+slope+height+I((height/1000)**2)+east,3902,610,height,1.0144990391716944,1.007416463717198,1.0216314082089593
+ice-free,flag ~ north + C(block)+lnarea+slope+height+I((height/1000)**2)+east,3902,610,I((height / 1000) ** 2),0.3096486867041298,0.15353853314594673,0.6244836863619831
+ice-free,flag ~ north + C(block)+lnarea+slope+height+I((height/1000)**2)+east,3902,610,east,0.935294219830845,0.7521892291691965,1.1629723528681613
+ice-free,flag ~ north + C(block)+lnarea+slope+height+I((height/1000)**2)+east+A+D+vegetated+snow+relief+ice_share_2021+glacier_share_2010+rock_glacier_share,3878,586,Intercept,6.660539811940975e-14,1.5669576784118187e-21,2.8311415935250006e-06
+ice-free,flag ~ north + C(block)+lnarea+slope+height+I((height/1000)**2)+east+A+D+vegetated+snow+relief+ice_share_2021+glacier_share_2010+rock_glacier_share,3878,586,C(block)[T.B01],2.273706065637989,1.5480386706909315,3.3395414280003664
+ice-free,flag ~ north + C(block)+lnarea+slope+height+I((height/1000)**2)+east+A+D+vegetated+snow+relief+ice_share_2021+glacier_share_2010+rock_glacier_share,3878,586,C(block)[T.B02],1.205324557089224,0.7485877606149546,1.94073075243559
+ice-free,flag ~ north + C(block)+lnarea+slope+height+I((height/1000)**2)+east+A+D+vegetated+snow+relief+ice_share_2021+glacier_share_2010+rock_glacier_share,3878,586,C(block)[T.B11],0.4368477355251619,0.14517571185050848,1.314517019416932
+ice-free,flag ~ north + C(block)+lnarea+slope+height+I((height/1000)**2)+east+A+D+vegetated+snow+relief+ice_share_2021+glacier_share_2010+rock_glacier_share,3878,586,C(block)[T.B12],0.37682288539494796,0.18777528098557816,0.756199038617228
+ice-free,flag ~ north + C(block)+lnarea+slope+height+I((height/1000)**2)+east+A+D+vegetated+snow+relief+ice_share_2021+glacier_share_2010+rock_glacier_share,3878,586,C(block)[T.B13],1.4362848590833766,0.8518100058416628,2.4218008502891624
+ice-free,flag ~ north + C(block)+lnarea+slope+height+I((height/1000)**2)+east+A+D+vegetated+snow+relief+ice_share_2021+glacier_share_2010+rock_glacier_share,3878,586,C(block)[T.B14],0.8239058280280892,0.5519607775297146,1.2298352366570235
+ice-free,flag ~ north + C(block)+lnarea+slope+height+I((height/1000)**2)+east+A+D+vegetated+snow+relief+ice_share_2021+glacier_share_2010+rock_glacier_share,3878,586,north,1.9017520061520803,1.4314620082159533,2.5265502487285327
+ice-free,flag ~ north + C(block)+lnarea+slope+height+I((height/1000)**2)+east+A+D+vegetated+snow+relief+ice_share_2021+glacier_share_2010+rock_glacier_share,3878,586,lnarea,2.8308525538033855,2.058973014900436,3.8920986935628497
+ice-free,flag ~ north + C(block)+lnarea+slope+height+I((height/1000)**2)+east+A+D+vegetated+snow+relief+ice_share_2021+glacier_share_2010+rock_glacier_share,3878,586,slope,0.9376002049475559,0.9005580979189662,0.9761659423741047
+ice-free,flag ~ north + C(block)+lnarea+slope+height+I((height/1000)**2)+east+A+D+vegetated+snow+relief+ice_share_2021+glacier_share_2010+rock_glacier_share,3878,586,height,1.0106453145004237,1.003530802935578,1.0178102642527753
+ice-free,flag ~ north + C(block)+lnarea+slope+height+I((height/1000)**2)+east+A+D+vegetated+snow+relief+ice_share_2021+glacier_share_2010+rock_glacier_share,3878,586,I((height / 1000) ** 2),0.4313079487703106,0.21192097517330932,0.8778109223040336
+ice-free,flag ~ north + C(block)+lnarea+slope+height+I((height/1000)**2)+east+A+D+vegetated+snow+relief+ice_share_2021+glacier_share_2010+rock_glacier_share,3878,586,east,0.6788594510783581,0.5046585632823851,0.9131919833500137
+ice-free,flag ~ north + C(block)+lnarea+slope+height+I((height/1000)**2)+east+A+D+vegetated+snow+relief+ice_share_2021+glacier_share_2010+rock_glacier_share,3878,586,A,1.2266408264611528,0.8797481949278309,1.7103163448544862
+ice-free,flag ~ north + C(block)+lnarea+slope+height+I((height/1000)**2)+east+A+D+vegetated+snow+relief+ice_share_2021+glacier_share_2010+rock_glacier_share,3878,586,D,0.6182547215132794,0.40293069706310874,0.9486467609927343
+ice-free,flag ~ north + C(block)+lnarea+slope+height+I((height/1000)**2)+east+A+D+vegetated+snow+relief+ice_share_2021+glacier_share_2010+rock_glacier_share,3878,586,vegetated,0.4783751146455165,0.28028879546935453,0.816453436638111
+ice-free,flag ~ north + C(block)+lnarea+slope+height+I((height/1000)**2)+east+A+D+vegetated+snow+relief+ice_share_2021+glacier_share_2010+rock_glacier_share,3878,586,snow,0.1999210036757891,0.007707551516370828,5.185616680711383
+ice-free,flag ~ north + C(block)+lnarea+slope+height+I((height/1000)**2)+east+A+D+vegetated+snow+relief+ice_share_2021+glacier_share_2010+rock_glacier_share,3878,586,relief,0.9984498726705895,0.9930699323669666,1.0038589587138296
+ice-free,flag ~ north + C(block)+lnarea+slope+height+I((height/1000)**2)+east+A+D+vegetated+snow+relief+ice_share_2021+glacier_share_2010+rock_glacier_share,3878,586,ice_share_2021,23.5722060680493,0.11577750095134208,4799.282195148633
+ice-free,flag ~ north + C(block)+lnarea+slope+height+I((height/1000)**2)+east+A+D+vegetated+snow+relief+ice_share_2021+glacier_share_2010+rock_glacier_share,3878,586,glacier_share_2010,2.4933449848737022e-06,3.743353012379077e-10,0.016607488508394223
+ice-free,flag ~ north + C(block)+lnarea+slope+height+I((height/1000)**2)+east+A+D+vegetated+snow+relief+ice_share_2021+glacier_share_2010+rock_glacier_share,3878,586,rock_glacier_share,139.94432644896204,50.98968193187531,384.08583390301146
+no ice markers,flag ~ north,1954,137,Intercept,0.06339468302658466,0.04337501218297482,0.09265440247227408
+no ice markers,flag ~ north,1954,137,north,1.9830414746543852,1.4264199950109675,2.7568692979301668
+no ice markers,flag ~ north + C(block)+lnarea+slope+height+I((height/1000)**2)+east,1708,137,Intercept,1.6094796984003322e-20,2.051226407428339e-40,1.2628663955289503
+no ice markers,flag ~ north + C(block)+lnarea+slope+height+I((height/1000)**2)+east,1708,137,C(block)[T.B01],3.6347769146599056,1.3544587963901633,9.754156608200628
+no ice markers,flag ~ north + C(block)+lnarea+slope+height+I((height/1000)**2)+east,1708,137,C(block)[T.B02],3.2179804941338426,1.1207981566570178,9.239307184009588
+no ice markers,flag ~ north + C(block)+lnarea+slope+height+I((height/1000)**2)+east,1708,137,C(block)[T.B13],1.045852540254282,0.31793408709557314,3.4403594340846144
+no ice markers,flag ~ north + C(block)+lnarea+slope+height+I((height/1000)**2)+east,1708,137,C(block)[T.B14],0.582019603851273,0.20340083537027895,1.6654150837213855
+no ice markers,flag ~ north + C(block)+lnarea+slope+height+I((height/1000)**2)+east,1708,137,north,2.09793987130666,1.4280145123918762,3.082147741094094
+no ice markers,flag ~ north + C(block)+lnarea+slope+height+I((height/1000)**2)+east,1708,137,lnarea,2.5132452597827255,1.6880523761118287,3.7418280529714414
+no ice markers,flag ~ north + C(block)+lnarea+slope+height+I((height/1000)**2)+east,1708,137,slope,0.9580304357526189,0.9168131675105865,1.001100713158938
+no ice markers,flag ~ north + C(block)+lnarea+slope+height+I((height/1000)**2)+east,1708,137,height,1.014884844670758,0.9963604927581209,1.0337536016619557
+no ice markers,flag ~ north + C(block)+lnarea+slope+height+I((height/1000)**2)+east,1708,137,I((height / 1000) ** 2),0.32284984642515185,0.051523449756002426,2.02300163964858
+no ice markers,flag ~ north + C(block)+lnarea+slope+height+I((height/1000)**2)+east,1708,137,east,1.5364956214649228,1.0385358662750543,2.273218356192641
+no ice markers,flag ~ north + C(block)+lnarea+slope+height+I((height/1000)**2)+east+A+D+vegetated+snow+relief,1705,134,Intercept,1.5803256687339116e-19,2.1411724876552712e-40,116.63839478874209
+no ice markers,flag ~ north + C(block)+lnarea+slope+height+I((height/1000)**2)+east+A+D+vegetated+snow+relief,1705,134,C(block)[T.B01],3.2306556303680267,1.263801421866103,8.258525130172249
+no ice markers,flag ~ north + C(block)+lnarea+slope+height+I((height/1000)**2)+east+A+D+vegetated+snow+relief,1705,134,C(block)[T.B02],3.029489334647947,1.0215598520731566,8.984109555715403
+no ice markers,flag ~ north + C(block)+lnarea+slope+height+I((height/1000)**2)+east+A+D+vegetated+snow+relief,1705,134,C(block)[T.B13],1.056681539426043,0.31496580277597236,3.545070181977774
+no ice markers,flag ~ north + C(block)+lnarea+slope+height+I((height/1000)**2)+east+A+D+vegetated+snow+relief,1705,134,C(block)[T.B14],0.5869298089387648,0.20058758943400726,1.7173874096245119
+no ice markers,flag ~ north + C(block)+lnarea+slope+height+I((height/1000)**2)+east+A+D+vegetated+snow+relief,1705,134,north,2.2481743787644595,1.5291263738220116,3.305343576476222
+no ice markers,flag ~ north + C(block)+lnarea+slope+height+I((height/1000)**2)+east+A+D+vegetated+snow+relief,1705,134,lnarea,3.2824021009850974,1.731830954891461,6.221255903828459
+no ice markers,flag ~ north + C(block)+lnarea+slope+height+I((height/1000)**2)+east+A+D+vegetated+snow+relief,1705,134,slope,0.9818307186935947,0.9329853886885073,1.0332332873138115
+no ice markers,flag ~ north + C(block)+lnarea+slope+height+I((height/1000)**2)+east+A+D+vegetated+snow+relief,1705,134,height,1.0143123312198157,0.9949549649416559,1.0340463051258884
+no ice markers,flag ~ north + C(block)+lnarea+slope+height+I((height/1000)**2)+east+A+D+vegetated+snow+relief,1705,134,I((height / 1000) ** 2),0.3385010095534923,0.04951402146580962,2.3141512257867243
+no ice markers,flag ~ north + C(block)+lnarea+slope+height+I((height/1000)**2)+east+A+D+vegetated+snow+relief,1705,134,east,1.3195466454883809,0.7867928069879415,2.213039232381194
+no ice markers,flag ~ north + C(block)+lnarea+slope+height+I((height/1000)**2)+east+A+D+vegetated+snow+relief,1705,134,A,0.7487970150938391,0.41397075450819026,1.35443618590779
+no ice markers,flag ~ north + C(block)+lnarea+slope+height+I((height/1000)**2)+east+A+D+vegetated+snow+relief,1705,134,D,0.5987357307476264,0.32594537489545383,1.0998299190128937
+no ice markers,flag ~ north + C(block)+lnarea+slope+height+I((height/1000)**2)+east+A+D+vegetated+snow+relief,1705,134,vegetated,0.9215310842641041,0.400017391508635,2.1229565446197443
+no ice markers,flag ~ north + C(block)+lnarea+slope+height+I((height/1000)**2)+east+A+D+vegetated+snow+relief,1705,134,snow,172.88060532666336,3.791265192346928e-06,7883306015.745087
+no ice markers,flag ~ north + C(block)+lnarea+slope+height+I((height/1000)**2)+east+A+D+vegetated+snow+relief,1705,134,relief,0.993805145379872,0.9837352633356438,1.0039781065025515

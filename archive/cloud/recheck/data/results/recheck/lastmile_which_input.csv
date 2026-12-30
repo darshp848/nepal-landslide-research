@@ -1,0 +1,105 @@
+change,input,rank_corr,median_low_third,median_high_third,swing
+all six changes (the report's 39 %),act_sms,0.45,34.73,42.56,7.83
+all six changes (the report's 39 %),ready_median,-0.38,41.9,35.12,-6.78
+all six changes (the report's 39 %),p_auto_works,0.33,35.96,41.7,5.74
+all six changes (the report's 39 %),walk_median,-0.26,41.26,36.15,-5.1
+all six changes (the report's 39 %),cb_reach,0.3,35.8,40.73,4.93
+all six changes (the report's 39 %),lang_or,0.28,36.03,40.67,4.64
+all six changes (the report's 39 %),T1,0.24,36.43,40.94,4.5
+all six changes (the report's 39 %),cb_or,0.22,36.33,40.51,4.19
+all six changes (the report's 39 %),drill_ready_factor,-0.17,40.27,37.18,-3.1
+all six changes (the report's 39 %),drill_or,0.15,37.0,39.8,2.8
+"alarm at 1 min, text (the report's 8 %)",act_sms,0.43,6.4,8.85,2.45
+all six changes (the report's 39 %),siren_cover,0.1,37.11,39.43,2.32
+"alarm at 1 min, text (the report's 8 %)",act_voice,0.37,6.48,8.71,2.22
+"alarm at 1 min, text (the report's 8 %)",sms_delay_mean,-0.34,8.76,6.65,-2.1
+"alarm at 1 min, text (the report's 8 %)",sms_reach,0.34,6.58,8.64,2.07
+all six changes (the report's 39 %),tree_reach,0.09,37.57,39.5,1.93
+all six changes (the report's 39 %),other_Z1,-0.09,39.84,37.92,-1.92
+all six changes (the report's 39 %),act_voice,0.12,37.99,39.89,1.9
+"alarm at 1 min, text (the report's 8 %)",voice_reach_123,0.27,6.65,8.38,1.73
+all six changes (the report's 39 %),gos_ama_Z1,-0.04,39.4,37.72,-1.68
+"alarm at 1 min, text (the report's 8 %)",p_auto_works,0.29,6.87,8.4,1.53
+"alarm at 1 min, text (the report's 8 %)",ready_median,-0.22,8.39,6.99,-1.4
+all six changes (the report's 39 %),ready_sigma,-0.09,39.26,37.92,-1.34
+all six changes (the report's 39 %),act_siren,0.08,38.05,39.19,1.14
+all six changes (the report's 39 %),walk_sigma,-0.06,39.11,38.01,-1.1
+all six changes (the report's 39 %),T3,0.07,37.98,39.05,1.07
+all six changes (the report's 39 %),cb_delay_min,-0.04,38.97,37.94,-1.02
+all six changes (the report's 39 %),hydro_Z3,0.06,38.35,39.31,0.96
+all six changes (the report's 39 %),t_fast,-0.05,38.97,38.03,-0.95
+"alarm at 1 min, text (the report's 8 %)",walk_median,-0.15,8.2,7.27,-0.93
+"alarm at 1 min, text (the report's 8 %)",t_known,0.14,7.13,8.05,0.93
+all six changes (the report's 39 %),t_known,0.03,37.94,38.84,0.9
+"alarm at 1 min, text (the report's 8 %)",T1,0.16,7.32,8.19,0.86
+all six changes (the report's 39 %),drill_visitor_share,0.05,38.18,39.02,0.84
+all six changes (the report's 39 %),tree_delay_mean,-0.04,39.08,38.26,-0.82
+all six changes (the report's 39 %),sms_reach,-0.02,39.09,38.28,-0.81
+all six changes (the report's 39 %),lang_or_foreign,0.04,37.99,38.79,0.8
+all six changes (the report's 39 %),t_official,-0.02,39.27,38.5,-0.77
+"alarm at 1 min, text (the report's 8 %)",voice_reach_4,0.11,7.36,8.13,0.77
+all six changes (the report's 39 %),sms_foreign_factor,-0.03,39.09,38.4,-0.69
+"alarm at 1 min, text (the report's 8 %)",other_Z1,-0.1,7.96,7.29,-0.67
+all six changes (the report's 39 %),for_Z1,-0.02,38.61,37.98,-0.62
+"alarm at 1 min, text (the report's 8 %)",T4,-0.1,7.87,7.26,-0.61
+all six changes (the report's 39 %),tree_visitor_factor,0.01,38.5,39.09,0.59
+all six changes (the report's 39 %),voice_reach_4,-0.01,38.97,38.38,-0.58
+"alarm at 1 min, text (the report's 8 %)",t_fast,-0.08,7.94,7.38,-0.56
+all six changes (the report's 39 %),T5,0.03,38.11,38.66,0.55
+"alarm at 1 min, text (the report's 8 %)",T2,0.07,7.35,7.87,0.52
+all six changes (the report's 39 %),T2,0.04,38.09,38.59,0.5
+"alarm at 1 min, text (the report's 8 %)",T3,0.1,7.37,7.87,0.49
+all six changes (the report's 39 %),T4,0.04,38.15,38.62,0.48
+"alarm at 1 min, text (the report's 8 %)",T5,-0.1,7.88,7.42,-0.46
+"alarm at 1 min, text (the report's 8 %)",nuw_Z6,-0.07,7.8,7.36,-0.44
+all six changes (the report's 39 %),tree_works,0.03,38.5,38.94,0.44
+"alarm at 1 min, text (the report's 8 %)",gos_ama_Z1,-0.04,7.87,7.44,-0.43
+"alarm at 1 min, text (the report's 8 %)",ready_sigma,-0.07,7.91,7.49,-0.43
+"alarm at 1 min, text (the report's 8 %)",voice_delay_mean,-0.05,7.77,7.36,-0.41
+"alarm at 1 min, text (the report's 8 %)",voice_reach_5,0.04,7.36,7.74,0.38
+all six changes (the report's 39 %),voice_delay_mean,-0.03,38.36,38.7,0.34
+"alarm at 1 min, text (the report's 8 %)",hydro_n,0.05,7.42,7.73,0.31
+"alarm at 1 min, text (the report's 8 %)",drill_visitor_share,-0.03,7.77,7.47,-0.3
+all six changes (the report's 39 %),immobile,-0.07,38.68,38.38,-0.3
+"alarm at 1 min, text (the report's 8 %)",hydro_Z3,0.04,7.62,7.92,0.3
+"alarm at 1 min, text (the report's 8 %)",cb_reach,-0.04,7.74,7.45,-0.29
+all six changes (the report's 39 %),nuw_res,0.01,38.22,38.5,0.28
+all six changes (the report's 39 %),sms_delay_mean,-0.02,38.7,38.43,-0.27
+all six changes (the report's 39 %),voice_reach_6,-0.02,38.63,38.37,-0.27
+"alarm at 1 min, text (the report's 8 %)",for_Z1,0.02,7.5,7.75,0.25
+"alarm at 1 min, text (the report's 8 %)",walk_sigma,-0.02,7.8,7.55,-0.24
+all six changes (the report's 39 %),T6,-0.01,38.59,38.35,-0.24
+all six changes (the report's 39 %),voice_reach_5,-0.01,38.22,38.46,0.23
+all six changes (the report's 39 %),utt_Z4,-0.02,38.62,38.4,-0.22
+"alarm at 1 min, text (the report's 8 %)",nuw_Z4,0.03,7.52,7.73,0.21
+"alarm at 1 min, text (the report's 8 %)",tree_visitor_factor,-0.0,7.84,7.65,-0.2
+"alarm at 1 min, text (the report's 8 %)",tree_first_call,-0.01,7.73,7.54,-0.19
+all six changes (the report's 39 %),kal_Z4,0.03,38.51,38.33,-0.18
+all six changes (the report's 39 %),tree_first_call,-0.02,38.73,38.56,-0.17
+all six changes (the report's 39 %),for_Z2,-0.01,38.59,38.42,-0.17
+"alarm at 1 min, text (the report's 8 %)",tree_reach,-0.01,7.69,7.55,-0.14
+"alarm at 1 min, text (the report's 8 %)",sms_foreign_factor,0.01,7.68,7.82,0.14
+"alarm at 1 min, text (the report's 8 %)",tree_foreign_factor,0.0,7.76,7.62,-0.13
+"alarm at 1 min, text (the report's 8 %)",t_official,-0.03,7.69,7.56,-0.13
+"alarm at 1 min, text (the report's 8 %)",cb_delay_min,-0.0,7.5,7.62,0.13
+"alarm at 1 min, text (the report's 8 %)",immobile,-0.02,7.65,7.77,0.12
+"alarm at 1 min, text (the report's 8 %)",utt_Z4,0.01,7.55,7.67,0.11
+"alarm at 1 min, text (the report's 8 %)",act_siren,0.0,7.54,7.65,0.11
+"alarm at 1 min, text (the report's 8 %)",kal_Z4,0.02,7.68,7.79,0.1
+"alarm at 1 min, text (the report's 8 %)",lang_or_foreign,0.0,7.63,7.73,0.1
+"alarm at 1 min, text (the report's 8 %)",lang_or,-0.02,7.69,7.59,-0.1
+"alarm at 1 min, text (the report's 8 %)",siren_cover,0.0,7.65,7.57,-0.08
+all six changes (the report's 39 %),hydro_n,0.0,38.5,38.43,-0.08
+"alarm at 1 min, text (the report's 8 %)",tree_delay_mean,0.0,7.67,7.6,-0.08
+all six changes (the report's 39 %),tree_foreign_factor,0.01,38.33,38.26,-0.07
+"alarm at 1 min, text (the report's 8 %)",T6,-0.02,7.75,7.69,-0.06
+"alarm at 1 min, text (the report's 8 %)",voice_reach_6,-0.03,7.67,7.63,-0.04
+"alarm at 1 min, text (the report's 8 %)",drill_ready_factor,-0.01,7.59,7.64,0.04
+"alarm at 1 min, text (the report's 8 %)",nuw_res,0.02,7.75,7.71,-0.04
+"alarm at 1 min, text (the report's 8 %)",for_Z2,-0.01,7.69,7.65,-0.04
+all six changes (the report's 39 %),voice_reach_123,0.0,38.55,38.59,0.04
+"alarm at 1 min, text (the report's 8 %)",cb_or,0.02,7.64,7.67,0.03
+all six changes (the report's 39 %),nuw_Z6,-0.01,38.74,38.72,-0.02
+"alarm at 1 min, text (the report's 8 %)",tree_works,0.01,7.69,7.67,-0.01
+"alarm at 1 min, text (the report's 8 %)",drill_or,0.02,7.59,7.58,-0.01
+all six changes (the report's 39 %),nuw_Z4,-0.01,38.59,38.59,0.0

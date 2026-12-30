@@ -1,0 +1,67 @@
+{
+ "N": {
+  "call_long_if": "width_m < W",
+  "W_m": 1005.0,
+  "short_first_run": 53,
+  "short_called_long": 21,
+  "long_first_run": 15,
+  "long_caught": 10
+ },
+ "M": {
+  "features": [
+   "narrow",
+   "size",
+   "ice"
+  ],
+  "mean": [
+   3.3413694383095636,
+   6.564555696820826,
+   0.8052098761979961
+  ],
+  "sd": [
+   0.2373333049915816,
+   0.6604990796355287,
+   0.31734280346175453
+  ],
+  "coef": [
+   -1.5909513171011487,
+   0.7554868359144327,
+   -1.403111814638002
+  ],
+  "intercept": -3.486451875540898,
+  "call_long_if": "score > threshold",
+  "threshold": -3.776674830112375,
+  "share_short_called_long": 0.4005102040816326,
+  "share_long_caught": 1.0,
+  "fitted_on": "407 first-run cases (15 long)",
+  "coef_in_final_model.json": [
+   -1.5909513171011487,
+   0.7554868359144327,
+   -1.403111814638002
+  ]
+ },
+ "B": {
+  "features": [
+   "size",
+   "fall"
+  ],
+  "mean": [
+   6.564555696820826,
+   0.9154741174490749
+  ],
+  "sd": [
+   0.6604990796355287,
+   0.42724381876306267
+  ],
+  "coef": [
+   0.7531619263158479,
+   0.2689111290749716
+  ],
+  "intercept": -0.36543714496688123,
+  "call_long_if": "score > threshold",
+  "threshold": -0.2311022069404454,
+  "share_short_called_long": 0.4005102040816326,
+  "share_long_caught": 0.8,
+  "fitted_on": "407 first-run cases (15 long)"
+ }
+}

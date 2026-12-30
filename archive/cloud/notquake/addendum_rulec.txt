@@ -1,0 +1,18 @@
+ADDENDUM: RULE C (another chat's rule, frozen by them before this test). Written 2026-12-24 04:11:21 UTC, before Rule C was run on any case, day or quake here.
+My own frozen rules had been scored on the collapses by then; their false-alarm days were fetched but not yet counted in full. Nothing in Rule C was changed.
+Rule C: detector.py detect() with A=20, B=3, R=-0.25, W=120 s on lp1 (0.02-0.05 Hz) and sp (1-5 Hz) from s4_features.py; veto of b3_veto.py measure(): 5-10 Hz rise >= 10, an alarm that cannot be measured
+stands; issued no earlier than 40 s after onset. Single station: the nearest usable one, the same record as "near" for my rules.
+Only the reading of files is mine (their day_seg reads cached Kakani files). The file b1_run_collapse.py that calls the detector was not in the packet; arguments follow the texts and the defaults.
+A station with 20 samples a second has no 5-10 Hz band (limit 10 Hz), so there the veto cannot be measured and alarms stand, by the rule's own words. How often this happens is reported.
+Judged by the same marks: caught = issued from 60 s before (or the time error) to 180 s after; group >= 10 million m3 and <= 150 km: pass >= 50 %, drop < 30 %; false alarms <= 5 a year per station after the same list check.
+Several rules: four rules are now tested (second rule, lower limit, rival, Rule C). Besides the 95 % intervals, 98.75 % intervals (Bonferroni, 4 rules) are given. A pass on the plain share or rate counts as
+FIRM only if the 98.75 % interval also lies on the right side of the mark.
+Station health: normal level of a station = median of its hourly median levels over all its sampled days, in 20-50 s and in 1-5 Hz; reported = share of hours above five times that.
+SHA-256
+14f48a5f98b5b846789d782802b6837632ac53c506f55cf83ec685c162bfbbca  rulec/b2_veto_measures.py
+4b0aa5713f5a50606701f4cef90771635d9e54fdc930d2fa664eb472b55ba19d  rulec/b3_veto.py
+1242e059b1e465b7a1ef922b940588d5a60020abb774605e556a0f9a6af4a1f0  rulec/common.py
+dc3e71b7a209c3af48ee547497cb91de378e7b63e9b4f36d0635508b5d05de58  rulec/detector.py
+bdd0a2d4f235f98104231ad0264dfd653c7d80a5919d8070e81c4459b7097581  rulec/preregistration2_veto.md
+cc87165166cea33cd93989194ca580b2d4968f09fd33bf2566d711525dfe98fe  rulec/preregistration_first_job.md
+756792058f56c6012407a04e4353d14b58e328b9173111f8d86f9bdf0c87c2a3  rulec/s4_features.py

@@ -1,0 +1,3 @@
+interval_min,gauges,gauge_years,reports,single_reports_lost,chance_a_report_is_lost_alone,silences_per_gauge_year
+15.0,18,47.7,1676815,26627,0.015879509665645882,44.84
+60.0,102,270.6,2447593,28255,0.011543994446789151,20.29

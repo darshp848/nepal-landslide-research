@@ -1,0 +1,18 @@
+group,slides,right_valley_pct_180s
+5-15 million m3,176,74.4
+15-50 million m3,203,81.3
+50-200 million m3,221,78.7
+best signal/noise 0-3,124,71.8
+best signal/noise 3-10,163,75.5
+best signal/noise 10-30,140,84.3
+best signal/noise 30-1e+09,173,80.9
+true valley Trishuli,300,75.7
+true valley Budhi Gandaki,300,81.0
+misfit gap between valleys 0-0.02,161,57.8
+misfit gap between valleys 0.02-0.05,145,71.7
+misfit gap between valleys 0.05-0.1,140,89.3
+misfit gap between valleys 0.1-1,154,96.1
+true crust ak135,151,85.4
+true crust slow_top,139,74.1
+true crust thick_fast,141,78.0
+true crust thin_slow,169,75.7

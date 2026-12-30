@@ -1,0 +1,49 @@
+timing,change,median,p05,p95,p025,p975
+"gauge timing, 36-48 min","alarm at 1 min, text (the report's 8 %)",7.7,4.3,12.7,3.9,13.7
+"gauge timing, 36-48 min",all six changes (the report's 39 %),38.6,26.6,53.6,24.6,56.5
+"gauge timing, 36-48 min",phone tree alone,4.9,2.1,10.0,1.7,11.2
+"gauge timing, 36-48 min",sirens alone,0.6,0.1,1.9,0.1,2.4
+"gauge timing, 36-48 min",cell broadcast alone,1.2,0.2,3.8,0.2,4.6
+"gauge timing, 36-48 min",drills alone,2.2,1.1,3.9,0.9,4.3
+"gauge timing, 36-48 min",language alone,0.3,0.0,1.1,0.0,1.3
+"gauge timing, 36-48 min",alarm + cell broadcast,17.1,9.7,28.7,8.8,31.0
+"gauge timing, 36-48 min",alarm by siren instead of text,9.7,5.2,16.4,4.7,17.9
+"gauge timing, 36-48 min","alarm by siren people know, instead of text",17.5,10.7,28.1,9.6,30.5
+"gauge timing, 36-48 min",alarm by automatic phone call instead of text,20.4,11.8,33.5,10.8,36.7
+"gauge timing, 36-48 min","alarm + phone tree, tree waits for the border (original)",11.6,6.7,18.2,6.2,19.5
+"gauge timing, 36-48 min","alarm + phone tree, alarm starts the tree",13.2,7.8,20.9,7.2,22.9
+"gauge timing, 36-48 min","alarm by text, high share act (40-75 %)",10.9,6.2,18.2,5.6,20.1
+"gauge timing, 36-48 min","alarm by text, neighbours follow",9.1,5.1,15.4,4.5,16.7
+"gauge timing, 36-48 min","all six, alarm starts the tree",39.3,27.3,54.4,25.3,57.2
+"UNU timing, about 2 h","alarm at 1 min, text (the report's 8 %)",3.5,1.5,7.0,1.2,8.0
+"UNU timing, about 2 h",all six changes (the report's 39 %),38.6,26.8,53.1,25.0,56.0
+"UNU timing, about 2 h",phone tree alone,5.7,2.6,11.5,2.3,12.6
+"UNU timing, about 2 h",sirens alone,2.1,0.8,4.7,0.7,5.2
+"UNU timing, about 2 h",cell broadcast alone,4.0,1.1,9.1,0.7,10.2
+"UNU timing, about 2 h",drills alone,4.8,2.8,7.3,2.5,7.7
+"UNU timing, about 2 h",language alone,2.8,0.7,6.3,0.6,7.2
+"UNU timing, about 2 h",alarm + cell broadcast,13.5,6.5,25.1,5.6,27.8
+"UNU timing, about 2 h",alarm by siren instead of text,4.9,-0.7,12.2,-1.9,13.9
+"UNU timing, about 2 h","alarm by siren people know, instead of text",14.4,6.0,25.9,4.9,27.5
+"UNU timing, about 2 h",alarm by automatic phone call instead of text,17.9,8.7,32.0,7.5,34.6
+"UNU timing, about 2 h","alarm + phone tree, tree waits for the border (original)",9.3,5.0,16.0,4.5,17.4
+"UNU timing, about 2 h","alarm + phone tree, alarm starts the tree",10.3,5.5,18.1,5.0,19.7
+"UNU timing, about 2 h","alarm by text, high share act (40-75 %)",8.3,3.6,15.8,3.0,17.5
+"UNU timing, about 2 h","alarm by text, neighbours follow",4.1,1.7,8.3,1.4,9.4
+"UNU timing, about 2 h","all six, alarm starts the tree",39.2,27.2,53.6,25.4,56.5
+"gauge timing, alarm fires as often as measured in netalarm","alarm at 1 min, text (the report's 8 %)",3.3,1.3,7.0,1.0,7.9
+"gauge timing, alarm fires as often as measured in netalarm",all six changes (the report's 39 %),23.8,14.4,36.3,13.1,39.0
+"gauge timing, alarm fires as often as measured in netalarm",phone tree alone,4.9,2.1,10.0,1.7,11.2
+"gauge timing, alarm fires as often as measured in netalarm",sirens alone,0.6,0.1,1.9,0.1,2.4
+"gauge timing, alarm fires as often as measured in netalarm",cell broadcast alone,1.2,0.2,3.8,0.2,4.6
+"gauge timing, alarm fires as often as measured in netalarm",drills alone,2.2,1.1,3.9,0.9,4.3
+"gauge timing, alarm fires as often as measured in netalarm",language alone,0.3,0.0,1.1,0.0,1.3
+"gauge timing, alarm fires as often as measured in netalarm",alarm + cell broadcast,8.1,3.4,16.7,2.9,18.1
+"gauge timing, alarm fires as often as measured in netalarm",alarm by siren instead of text,4.4,1.6,9.1,1.3,10.1
+"gauge timing, alarm fires as often as measured in netalarm","alarm by siren people know, instead of text",8.5,3.7,16.3,3.2,18.3
+"gauge timing, alarm fires as often as measured in netalarm",alarm by automatic phone call instead of text,9.8,4.2,19.1,3.6,21.5
+"gauge timing, alarm fires as often as measured in netalarm","alarm + phone tree, tree waits for the border (original)",7.8,4.1,13.6,3.7,14.9
+"gauge timing, alarm fires as often as measured in netalarm","alarm + phone tree, alarm starts the tree",8.6,4.5,15.0,3.9,16.5
+"gauge timing, alarm fires as often as measured in netalarm","alarm by text, high share act (40-75 %)",5.0,2.0,10.2,1.7,11.5
+"gauge timing, alarm fires as often as measured in netalarm","alarm by text, neighbours follow",3.9,1.5,8.4,1.2,9.5
+"gauge timing, alarm fires as often as measured in netalarm","all six, alarm starts the tree",24.1,14.6,36.6,13.3,39.4

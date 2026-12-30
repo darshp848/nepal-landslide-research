@@ -1,0 +1,33 @@
+valley,flood,people,sensors,people_in_flood_per_collapse,chosen_pct_of_perfect,best_rule,gain_over_best_rule_pct
+A,as designed,all,5,1235.3,92.8,R2 evenly spaced,28.8
+A,as designed,all,10,1235.3,95.9,R2 evenly spaced,14.1
+A,as designed,near (60 min),5,1235.3,56.9,R4 side-valley mouths,59.7
+A,as designed,near (60 min),10,1235.3,70.5,R4 side-valley mouths,92.2
+A,flood rise at least 3 m,all,5,1067.6,92.8,R2 evenly spaced,25.3
+A,flood rise at least 3 m,all,10,1067.6,96.0,R2 evenly spaced,12.8
+A,flood rise at least 3 m,near (60 min),5,1067.6,57.7,R4 side-valley mouths,54.9
+A,flood rise at least 3 m,near (60 min),10,1067.6,69.3,R4 side-valley mouths,81.4
+A,half the flood rise,all,5,426.1,90.2,R4 side-valley mouths,41.8
+A,half the flood rise,all,10,426.1,94.2,R2 evenly spaced,23.1
+A,half the flood rise,near (60 min),5,426.1,56.3,R4 side-valley mouths,65.2
+A,half the flood rise,near (60 min),10,426.1,70.5,R4 side-valley mouths,101.5
+A,a quarter of the flood rise,all,5,153.2,86.8,R4 side-valley mouths,48.3
+A,a quarter of the flood rise,all,10,153.2,91.8,R2 evenly spaced,34.4
+A,a quarter of the flood rise,near (60 min),5,153.2,56.8,R4 side-valley mouths,70.4
+A,a quarter of the flood rise,near (60 min),10,153.2,71.2,R4 side-valley mouths,107.7
+B,as designed,all,5,784.7,95.0,R2 evenly spaced,5.5
+B,as designed,all,10,784.7,97.1,R2 evenly spaced,3.8
+B,as designed,near (60 min),5,784.7,54.6,R4 side-valley mouths,96.4
+B,as designed,near (60 min),10,784.7,67.8,R2 evenly spaced,70.1
+B,flood rise at least 3 m,all,5,700.0,95.1,R2 evenly spaced,5.2
+B,flood rise at least 3 m,all,10,700.0,96.7,R2 evenly spaced,3.0
+B,flood rise at least 3 m,near (60 min),5,700.0,56.0,R4 side-valley mouths,96.3
+B,flood rise at least 3 m,near (60 min),10,700.0,65.4,R2 evenly spaced,58.7
+B,half the flood rise,all,5,258.9,93.2,R2 evenly spaced,8.2
+B,half the flood rise,all,10,258.9,95.5,R2 evenly spaced,4.8
+B,half the flood rise,near (60 min),5,258.9,52.8,R4 side-valley mouths,87.6
+B,half the flood rise,near (60 min),10,258.9,67.7,R2 evenly spaced,72.1
+B,a quarter of the flood rise,all,5,88.3,90.1,R2 evenly spaced,11.8
+B,a quarter of the flood rise,all,10,88.3,94.4,R2 evenly spaced,7.5
+B,a quarter of the flood rise,near (60 min),5,88.3,51.8,R4 side-valley mouths,77.7
+B,a quarter of the flood rise,near (60 min),10,88.3,66.2,R4 side-valley mouths,70.5

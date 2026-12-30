@@ -1,0 +1,27 @@
+OLDPHOTOS2: RULES FIXED BEFORE ANY MOTION WAS MEASURED ON A NEW CASE OR LIKE SLOPE (24 December 2026)
+The first run's protocol.txt holds word for word except where listed here. Window sizes, tolerances, seasons, pairing, speed, smallest visible creep and the test for a usable failure are its own.
+
+WHAT DIFFERS, AND WHY
+1. CASES (TASK.md, step 2). Failures of 2005-2026 that the first run did not use (its 15 other failures, Langtang and Chamoli are out, and so are other failures of the same Red Glacier slope on Iliamna). 1 million m3 or more, or a scar of 0.05 km2 or more where no volume was found; narrowest width over 150 m; under 50 % of the outline inside RGI 6.0 glaciers. Mine walls and flanks that fell in an eruption are out. Every case and every rejected one is in cases_all.json and dispositions.csv.
+2. P2 is ten to twenty years before each failure (TASK.md, step 4); the first run used 1999-2010 for all. Sensors as in the first run's P2 (TM, ETM+). P1 is not asked for and not run.
+3. REPAIR. lib.py crop(): Sentinel-2 images south of the equator are stored in the southern UTM grid, Landsat in the northern one, so the first run silently lost all of Sentinel-2 there. One line now shifts the northing by 10 000 km. Test: Baige and Villa Santa Lucia rerun with the repaired file, frozen lists and speeds for W10 and P2 equal to the first run's to every digit it saved (repro_two_cases.csv).
+4. Each case has a cache folder of its own, because the frozen lib.py names its cloud-mask files by scene only and several new cases share a scene (no first-run case did).
+5. Like slopes may not overlap another failure in this list (the frozen "keep clear" list, filled in).
+
+OUTLINES  Published source outlines where found (USGS, papers); else the packet's own drawn ones (c1_outlines.py); else drawn here from optical pictures before and after (outlines2.py, scene names in chips.log). Deposits left out. No motion data of any kind was opened for a new case while drawing.
+EARTHQUAKE CASES  Measured and reported apart, never in the score.
+ORDER  numpy default_rng(20261224) permutation of the alphabetical list.
+
+SCORES (pass marks from TASK.md, unchanged)
+Usable: W10 speed exists, >= 30 like slopes measured, smallest visible creep <= 1 m/yr. Anything else is "not usable", never "still".
+Main score: share of usable new failures (no earthquake cases) whose W10 speed is above the 95th percentile of their own like slopes. Interval: exact binomial (Clopper-Pearson) 95 %, as in the first run.
+ Useful: >= 15 usable, share >= 40 % and lower end of the interval > 15 %. Drop: share < 20 %. Else undecided.
+Beside it, no mark:
+ - stricter: above the 95th percentile AND speed above the smallest visible creep;
+ - both runs pooled (first run's 9 usable failures as published in its speeds.csv);
+ - by kind (rock; soil and debris), by size (5 million m3 or more; under), by ground (bare rock; vegetation; debris). Labels are in cases_all.json. Where no volume was found, a scar of 0.25 km2 or more counts as the larger class (a guess: 20 m mean depth);
+ - matched odds ratio for "above the 95th percentile": conditional likelihood, one set per failure with its measured like slopes; 95 % interval from the profile likelihood;
+ - W10 against P2 for the same failure, where both are usable;
+ - watch list: among 1,000 like slopes of which one falls in ten years, slopes flagged = 5 % of the 999 others plus the true one if caught; divided by the chance that the true one is caught.
+ - robustness: counting a group of failures from one storm within 15 km once (Akatani, Akatani East, Nagatono, Ui, Kuridaira); only failures with >= 50 like slopes measured; only failures with a published or packet outline.
+Whether motion was published or seen before is stated for each case from the lists and papers found; "none found" is not "none".

@@ -1,0 +1,44 @@
+{
+ "similar": [
+  4,
+  2,
+  3,
+  3,
+  3,
+  1
+ ],
+ "counts": [
+  10,
+  5,
+  3,
+  7,
+  1.5
+ ],
+ "shaking": [
+  5,
+  4,
+  7
+ ],
+ "meaning": {
+  "similar": [
+   "power ratio",
+   "index into cc thresholds .5,.6,.7,.8",
+   "matches needed in last hour",
+   "hours rising",
+   "memory days",
+   "factor"
+  ],
+  "counts": [
+   "power ratio",
+   "events needed in last hour",
+   "hours rising",
+   "memory days",
+   "factor"
+  ],
+  "shaking": [
+   "times 7-day median",
+   "hours rising",
+   "memory days"
+  ]
+ }
+}

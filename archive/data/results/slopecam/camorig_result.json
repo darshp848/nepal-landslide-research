@@ -1,0 +1,1105 @@
+{
+ "marks_passed": {
+  "M1_2km": true,
+  "M1_3km": false,
+  "M2_2km": true,
+  "M2_3km": true,
+  "M3": true,
+  "M4_2km": true
+ },
+ "day_counting": "days run 0 to 29 and zones 0 to 29, as in the software",
+ "versions": {
+  "python": "3.13.18",
+  "numpy": "2.5.3",
+  "scipy": "1.18.1",
+  "opencv": "5.0.0"
+ },
+ "keys": {
+  "new_rule_exact": "new version's rule, with hidden share and snow recomputed unrounded (use this to compare)",
+  "new_rule_as_saved": "new version's score.py on the raw json as saved (rounded to 3 decimals)",
+  "old_rule": "original version's own rule"
+ },
+ "version": "original",
+ "commit_for_seeds": "64e44fd4bc087f4613c787b9c6505e0a31ffc3a2",
+ "runs_done": 8,
+ "by_distance": {
+  "2 km": {
+   "new_rule_exact": {
+    "found": 17,
+    "counting": 18,
+    "found_all": 18,
+    "all": 20,
+    "false_each": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "hidden_said": 554,
+    "hidden": 554,
+    "clear_wrong": 56,
+    "clear": 648,
+    "moved_pictures": 0,
+    "wrong_in_side_runs": 0,
+    "scatter_middle": 0.6691778009631225,
+    "scatter_worst": 0.9522727846319136
+   },
+   "new_rule_as_saved": {
+    "found": 17,
+    "counting": 18,
+    "found_all": 18,
+    "all": 20,
+    "false_each": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "hidden_said": 554,
+    "hidden": 554,
+    "clear_wrong": 55,
+    "clear": 647,
+    "moved_pictures": 0,
+    "wrong_in_side_runs": 0,
+    "scatter_middle": 0.6691778009631225,
+    "scatter_worst": 0.9522727846319136
+   },
+   "old_rule": {
+    "found": 17,
+    "counting": 18,
+    "found_all": 18,
+    "all": 20,
+    "false_each": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "hidden_said": 554,
+    "hidden": 554,
+    "clear_wrong": 55,
+    "clear": 647,
+    "moved_pictures": 0,
+    "wrong_in_side_runs": 0,
+    "scatter_middle": 0.6691778009631225,
+    "scatter_worst": 0.9522727846319136
+   },
+   "scatter_by_scene": [
+    0.747,
+    0.671,
+    0.635,
+    0.667
+   ]
+  },
+  "3 km": {
+   "new_rule_exact": {
+    "found": 16,
+    "counting": 19,
+    "found_all": 16,
+    "all": 20,
+    "false_each": [
+     0,
+     1,
+     1,
+     1
+    ],
+    "hidden_said": 581,
+    "hidden": 581,
+    "clear_wrong": 15,
+    "clear": 581,
+    "moved_pictures": 7,
+    "wrong_in_side_runs": 0,
+    "scatter_middle": 1.4170776906153746,
+    "scatter_worst": 1.6809932061408839
+   },
+   "new_rule_as_saved": {
+    "found": 16,
+    "counting": 19,
+    "found_all": 16,
+    "all": 20,
+    "false_each": [
+     0,
+     1,
+     1,
+     1
+    ],
+    "hidden_said": 581,
+    "hidden": 581,
+    "clear_wrong": 15,
+    "clear": 581,
+    "moved_pictures": 7,
+    "wrong_in_side_runs": 0,
+    "scatter_middle": 1.4170776906153746,
+    "scatter_worst": 1.6809932061408839
+   },
+   "old_rule": {
+    "found": 16,
+    "counting": 19,
+    "found_all": 16,
+    "all": 20,
+    "false_each": [
+     0,
+     1,
+     1,
+     1
+    ],
+    "hidden_said": 581,
+    "hidden": 581,
+    "clear_wrong": 15,
+    "clear": 582,
+    "moved_pictures": 7,
+    "wrong_in_side_runs": 0,
+    "scatter_middle": 1.4170776906153746,
+    "scatter_worst": 1.6809932061408839
+   },
+   "scatter_by_scene": [
+    1.281,
+    1.392,
+    1.442,
+    1.447
+   ]
+  }
+ },
+ "runs": [
+  {
+   "scene": 0,
+   "seed": 231425060,
+   "km": 2,
+   "new_rule_exact": {
+    "verdict": 0.41818181818181815,
+    "moved_pictures": 0,
+    "wrong": 0,
+    "scatter_med": 0.7468713123511328,
+    "scatter_max": 0.9522727846319136,
+    "hidden": 118,
+    "hidden_said": 118,
+    "clear": 190,
+    "clear_wrong": 29,
+    "false": 0,
+    "trials": 5,
+    "found": 5,
+    "all_trials": 5,
+    "all_found": 5
+   },
+   "new_rule_as_saved": {
+    "verdict": 0.41818181818181815,
+    "moved_pictures": 0,
+    "wrong": 0,
+    "scatter_med": 0.7468713123511328,
+    "scatter_max": 0.9522727846319136,
+    "hidden": 118,
+    "hidden_said": 118,
+    "clear": 189,
+    "clear_wrong": 28,
+    "false": 0,
+    "trials": 5,
+    "found": 5,
+    "all_trials": 5,
+    "all_found": 5
+   },
+   "old_rule": {
+    "verdict": 0.41818181818181815,
+    "moved_pictures": 0,
+    "wrong": 0,
+    "scatter_med": 0.7468713123511328,
+    "scatter_max": 0.9522727846319136,
+    "hidden": 118,
+    "hidden_said": 118,
+    "clear": 189,
+    "clear_wrong": 28,
+    "false": 0,
+    "trials": 5,
+    "found": 5,
+    "all_trials": 5,
+    "all_found": 5
+   },
+   "trials": [
+    {
+     "shift_day0": 8,
+     "usable_pictures": 9,
+     "counts": true,
+     "found_new_rule": true,
+     "hours_new": 5.5,
+     "found_old_rule": true,
+     "hours_old": 5.5
+    },
+    {
+     "shift_day0": 12,
+     "usable_pictures": 5,
+     "counts": true,
+     "found_new_rule": true,
+     "hours_new": 20.5,
+     "found_old_rule": true,
+     "hours_old": 20.5
+    },
+    {
+     "shift_day0": 16,
+     "usable_pictures": 11,
+     "counts": true,
+     "found_new_rule": true,
+     "hours_new": 5.5,
+     "found_old_rule": true,
+     "hours_old": 5.5
+    },
+    {
+     "shift_day0": 20,
+     "usable_pictures": 10,
+     "counts": true,
+     "found_new_rule": true,
+     "hours_new": 1.5,
+     "found_old_rule": true,
+     "hours_old": 1.5
+    },
+    {
+     "shift_day0": 24,
+     "usable_pictures": 6,
+     "counts": true,
+     "found_new_rule": true,
+     "hours_new": 4.5,
+     "found_old_rule": true,
+     "hours_old": 4.5
+    }
+   ],
+   "false_episodes": [],
+   "states": {
+    "CANNOT_SEE": 162,
+    "LEARNING": 30,
+    "STILL": 138
+   },
+   "rounded_half": []
+  },
+  {
+   "scene": 1,
+   "seed": 169661653,
+   "km": 3,
+   "new_rule_exact": {
+    "verdict": 0.36666666666666664,
+    "moved_pictures": 0,
+    "wrong": 0,
+    "scatter_med": 1.2808213328550604,
+    "scatter_max": 1.4693811035896056,
+    "hidden": 163,
+    "hidden_said": 163,
+    "clear": 122,
+    "clear_wrong": 3,
+    "false": 0,
+    "trials": 4,
+    "found": 4,
+    "all_trials": 5,
+    "all_found": 4
+   },
+   "new_rule_as_saved": {
+    "verdict": 0.36666666666666664,
+    "moved_pictures": 0,
+    "wrong": 0,
+    "scatter_med": 1.2808213328550604,
+    "scatter_max": 1.4693811035896056,
+    "hidden": 163,
+    "hidden_said": 163,
+    "clear": 122,
+    "clear_wrong": 3,
+    "false": 0,
+    "trials": 4,
+    "found": 4,
+    "all_trials": 5,
+    "all_found": 4
+   },
+   "old_rule": {
+    "verdict": 0.36666666666666664,
+    "moved_pictures": 0,
+    "wrong": 0,
+    "scatter_med": 1.2808213328550604,
+    "scatter_max": 1.4693811035896056,
+    "hidden": 163,
+    "hidden_said": 163,
+    "clear": 123,
+    "clear_wrong": 3,
+    "false": 0,
+    "trials": 4,
+    "found": 4,
+    "all_trials": 5,
+    "all_found": 4
+   },
+   "trials": [
+    {
+     "shift_day0": 8,
+     "usable_pictures": 9,
+     "counts": true,
+     "found_new_rule": true,
+     "hours_new": 2.5,
+     "found_old_rule": true,
+     "hours_old": 2.5
+    },
+    {
+     "shift_day0": 12,
+     "usable_pictures": 2,
+     "counts": false,
+     "found_new_rule": false,
+     "hours_new": null,
+     "found_old_rule": false,
+     "hours_old": null
+    },
+    {
+     "shift_day0": 16,
+     "usable_pictures": 3,
+     "counts": true,
+     "found_new_rule": true,
+     "hours_new": 1.5,
+     "found_old_rule": true,
+     "hours_old": 1.5
+    },
+    {
+     "shift_day0": 20,
+     "usable_pictures": 6,
+     "counts": true,
+     "found_new_rule": true,
+     "hours_new": 1.5,
+     "found_old_rule": true,
+     "hours_old": 1.5
+    },
+    {
+     "shift_day0": 24,
+     "usable_pictures": 7,
+     "counts": true,
+     "found_new_rule": true,
+     "hours_new": 5.5,
+     "found_old_rule": true,
+     "hours_old": 5.5
+    }
+   ],
+   "false_episodes": [],
+   "states": {
+    "CANNOT_SEE": 179,
+    "LEARNING": 30,
+    "STILL": 121
+   },
+   "rounded_half": []
+  },
+  {
+   "scene": 2,
+   "seed": 670800576,
+   "km": 2,
+   "new_rule_exact": {
+    "verdict": 0.39090909090909093,
+    "moved_pictures": 0,
+    "wrong": 0,
+    "scatter_med": 0.670931930585029,
+    "scatter_max": 0.7363504967814596,
+    "hidden": 134,
+    "hidden_said": 134,
+    "clear": 169,
+    "clear_wrong": 23,
+    "false": 0,
+    "trials": 5,
+    "found": 4,
+    "all_trials": 5,
+    "all_found": 4
+   },
+   "new_rule_as_saved": {
+    "verdict": 0.39090909090909093,
+    "moved_pictures": 0,
+    "wrong": 0,
+    "scatter_med": 0.670931930585029,
+    "scatter_max": 0.7363504967814596,
+    "hidden": 134,
+    "hidden_said": 134,
+    "clear": 169,
+    "clear_wrong": 23,
+    "false": 0,
+    "trials": 5,
+    "found": 4,
+    "all_trials": 5,
+    "all_found": 4
+   },
+   "old_rule": {
+    "verdict": 0.39090909090909093,
+    "moved_pictures": 0,
+    "wrong": 0,
+    "scatter_med": 0.670931930585029,
+    "scatter_max": 0.7363504967814596,
+    "hidden": 134,
+    "hidden_said": 134,
+    "clear": 169,
+    "clear_wrong": 23,
+    "false": 0,
+    "trials": 5,
+    "found": 4,
+    "all_trials": 5,
+    "all_found": 4
+   },
+   "trials": [
+    {
+     "shift_day0": 8,
+     "usable_pictures": 8,
+     "counts": true,
+     "found_new_rule": true,
+     "hours_new": 3.5,
+     "found_old_rule": true,
+     "hours_old": 3.5
+    },
+    {
+     "shift_day0": 12,
+     "usable_pictures": 3,
+     "counts": true,
+     "found_new_rule": false,
+     "hours_new": null,
+     "found_old_rule": false,
+     "hours_old": null
+    },
+    {
+     "shift_day0": 16,
+     "usable_pictures": 8,
+     "counts": true,
+     "found_new_rule": true,
+     "hours_new": 2.5,
+     "found_old_rule": true,
+     "hours_old": 2.5
+    },
+    {
+     "shift_day0": 20,
+     "usable_pictures": 9,
+     "counts": true,
+     "found_new_rule": true,
+     "hours_new": 3.5,
+     "found_old_rule": true,
+     "hours_old": 3.5
+    },
+    {
+     "shift_day0": 24,
+     "usable_pictures": 4,
+     "counts": true,
+     "found_new_rule": true,
+     "hours_new": 23.5,
+     "found_old_rule": true,
+     "hours_old": 23.5
+    }
+   ],
+   "false_episodes": [],
+   "states": {
+    "CANNOT_SEE": 173,
+    "LEARNING": 28,
+    "STILL": 129
+   },
+   "rounded_half": []
+  },
+  {
+   "scene": 3,
+   "seed": 858865741,
+   "km": 3,
+   "new_rule_exact": {
+    "verdict": 0.4727272727272727,
+    "moved_pictures": 1,
+    "wrong": 0,
+    "scatter_med": 1.3922745110176562,
+    "scatter_max": 1.6184571938363967,
+    "hidden": 131,
+    "hidden_said": 131,
+    "clear": 163,
+    "clear_wrong": 5,
+    "false": 1,
+    "trials": 5,
+    "found": 4,
+    "all_trials": 5,
+    "all_found": 4
+   },
+   "new_rule_as_saved": {
+    "verdict": 0.4727272727272727,
+    "moved_pictures": 1,
+    "wrong": 0,
+    "scatter_med": 1.3922745110176562,
+    "scatter_max": 1.6184571938363967,
+    "hidden": 131,
+    "hidden_said": 131,
+    "clear": 163,
+    "clear_wrong": 5,
+    "false": 1,
+    "trials": 5,
+    "found": 4,
+    "all_trials": 5,
+    "all_found": 4
+   },
+   "old_rule": {
+    "verdict": 0.4727272727272727,
+    "moved_pictures": 1,
+    "wrong": 0,
+    "scatter_med": 1.3922745110176562,
+    "scatter_max": 1.6184571938363967,
+    "hidden": 131,
+    "hidden_said": 131,
+    "clear": 163,
+    "clear_wrong": 5,
+    "false": 1,
+    "trials": 5,
+    "found": 4,
+    "all_trials": 5,
+    "all_found": 4
+   },
+   "trials": [
+    {
+     "shift_day0": 8,
+     "usable_pictures": 10,
+     "counts": true,
+     "found_new_rule": true,
+     "hours_new": 3.5,
+     "found_old_rule": true,
+     "hours_old": 3.5
+    },
+    {
+     "shift_day0": 12,
+     "usable_pictures": 4,
+     "counts": true,
+     "found_new_rule": false,
+     "hours_new": null,
+     "found_old_rule": false,
+     "hours_old": null
+    },
+    {
+     "shift_day0": 16,
+     "usable_pictures": 9,
+     "counts": true,
+     "found_new_rule": true,
+     "hours_new": 2.5,
+     "found_old_rule": true,
+     "hours_old": 2.5
+    },
+    {
+     "shift_day0": 20,
+     "usable_pictures": 5,
+     "counts": true,
+     "found_new_rule": true,
+     "hours_new": 20.5,
+     "found_old_rule": true,
+     "hours_old": 20.5
+    },
+    {
+     "shift_day0": 24,
+     "usable_pictures": 11,
+     "counts": true,
+     "found_new_rule": true,
+     "hours_new": 2.5,
+     "found_old_rule": true,
+     "hours_old": 2.5
+    }
+   ],
+   "false_episodes": [
+    {
+     "scene": 3,
+     "km": 3,
+     "first_day0": 10,
+     "first_hour": 10,
+     "last_day0": 10,
+     "last_hour": 10,
+     "pictures": 1,
+     "named_zones": [
+      15
+     ],
+     "all_flagged_zones": [
+      15
+     ],
+     "largest_move_cm": 3.32,
+     "zones_in_side_branch_block": [
+      1,
+      2,
+      6,
+      7,
+      8,
+      13,
+      14
+     ]
+    }
+   ],
+   "states": {
+    "CANNOT_SEE": 152,
+    "LEARNING": 22,
+    "MOVED": 1,
+    "STILL": 155
+   },
+   "rounded_half": []
+  },
+  {
+   "scene": 4,
+   "seed": 70593412,
+   "km": 2,
+   "new_rule_exact": {
+    "verdict": 0.41818181818181815,
+    "moved_pictures": 0,
+    "wrong": 0,
+    "scatter_med": 0.6346095419745854,
+    "scatter_max": 0.7473114689261856,
+    "hidden": 145,
+    "hidden_said": 145,
+    "clear": 156,
+    "clear_wrong": 0,
+    "false": 0,
+    "trials": 4,
+    "found": 4,
+    "all_trials": 5,
+    "all_found": 4
+   },
+   "new_rule_as_saved": {
+    "verdict": 0.41818181818181815,
+    "moved_pictures": 0,
+    "wrong": 0,
+    "scatter_med": 0.6346095419745854,
+    "scatter_max": 0.7473114689261856,
+    "hidden": 145,
+    "hidden_said": 145,
+    "clear": 156,
+    "clear_wrong": 0,
+    "false": 0,
+    "trials": 4,
+    "found": 4,
+    "all_trials": 5,
+    "all_found": 4
+   },
+   "old_rule": {
+    "verdict": 0.41818181818181815,
+    "moved_pictures": 0,
+    "wrong": 0,
+    "scatter_med": 0.6346095419745854,
+    "scatter_max": 0.7473114689261856,
+    "hidden": 145,
+    "hidden_said": 145,
+    "clear": 156,
+    "clear_wrong": 0,
+    "false": 0,
+    "trials": 4,
+    "found": 4,
+    "all_trials": 5,
+    "all_found": 4
+   },
+   "trials": [
+    {
+     "shift_day0": 8,
+     "usable_pictures": 7,
+     "counts": true,
+     "found_new_rule": true,
+     "hours_new": 19.5,
+     "found_old_rule": true,
+     "hours_old": 19.5
+    },
+    {
+     "shift_day0": 12,
+     "usable_pictures": 4,
+     "counts": true,
+     "found_new_rule": true,
+     "hours_new": 22.5,
+     "found_old_rule": true,
+     "hours_old": 22.5
+    },
+    {
+     "shift_day0": 16,
+     "usable_pictures": 4,
+     "counts": true,
+     "found_new_rule": true,
+     "hours_new": 20.5,
+     "found_old_rule": true,
+     "hours_old": 20.5
+    },
+    {
+     "shift_day0": 20,
+     "usable_pictures": 9,
+     "counts": true,
+     "found_new_rule": true,
+     "hours_new": 3.5,
+     "found_old_rule": true,
+     "hours_old": 3.5
+    },
+    {
+     "shift_day0": 24,
+     "usable_pictures": 0,
+     "counts": false,
+     "found_new_rule": false,
+     "hours_new": null,
+     "found_old_rule": false,
+     "hours_old": null
+    }
+   ],
+   "false_episodes": [],
+   "states": {
+    "CANNOT_SEE": 151,
+    "LEARNING": 41,
+    "STILL": 138
+   },
+   "rounded_half": []
+  },
+  {
+   "scene": 5,
+   "seed": 181679419,
+   "km": 3,
+   "new_rule_exact": {
+    "verdict": 0.43333333333333335,
+    "moved_pictures": 2,
+    "wrong": 0,
+    "scatter_med": 1.4418808702130932,
+    "scatter_max": 1.6635057914158726,
+    "hidden": 137,
+    "hidden_said": 137,
+    "clear": 153,
+    "clear_wrong": 4,
+    "false": 1,
+    "trials": 5,
+    "found": 4,
+    "all_trials": 5,
+    "all_found": 4
+   },
+   "new_rule_as_saved": {
+    "verdict": 0.43333333333333335,
+    "moved_pictures": 2,
+    "wrong": 0,
+    "scatter_med": 1.4418808702130932,
+    "scatter_max": 1.6635057914158726,
+    "hidden": 137,
+    "hidden_said": 137,
+    "clear": 153,
+    "clear_wrong": 4,
+    "false": 1,
+    "trials": 5,
+    "found": 4,
+    "all_trials": 5,
+    "all_found": 4
+   },
+   "old_rule": {
+    "verdict": 0.43333333333333335,
+    "moved_pictures": 2,
+    "wrong": 0,
+    "scatter_med": 1.4418808702130932,
+    "scatter_max": 1.6635057914158726,
+    "hidden": 137,
+    "hidden_said": 137,
+    "clear": 153,
+    "clear_wrong": 4,
+    "false": 1,
+    "trials": 5,
+    "found": 4,
+    "all_trials": 5,
+    "all_found": 4
+   },
+   "trials": [
+    {
+     "shift_day0": 8,
+     "usable_pictures": 5,
+     "counts": true,
+     "found_new_rule": true,
+     "hours_new": 22.5,
+     "found_old_rule": true,
+     "hours_old": 22.5
+    },
+    {
+     "shift_day0": 12,
+     "usable_pictures": 4,
+     "counts": true,
+     "found_new_rule": true,
+     "hours_new": 22.5,
+     "found_old_rule": true,
+     "hours_old": 22.5
+    },
+    {
+     "shift_day0": 16,
+     "usable_pictures": 3,
+     "counts": true,
+     "found_new_rule": false,
+     "hours_new": null,
+     "found_old_rule": false,
+     "hours_old": null
+    },
+    {
+     "shift_day0": 20,
+     "usable_pictures": 6,
+     "counts": true,
+     "found_new_rule": true,
+     "hours_new": 23.5,
+     "found_old_rule": true,
+     "hours_old": 23.5
+    },
+    {
+     "shift_day0": 24,
+     "usable_pictures": 7,
+     "counts": true,
+     "found_new_rule": true,
+     "hours_new": 2.5,
+     "found_old_rule": true,
+     "hours_old": 2.5
+    }
+   ],
+   "false_episodes": [
+    {
+     "scene": 5,
+     "km": 3,
+     "first_day0": 12,
+     "first_hour": 7,
+     "last_day0": 12,
+     "last_hour": 8,
+     "pictures": 2,
+     "named_zones": [
+      1
+     ],
+     "all_flagged_zones": [
+      1
+     ],
+     "largest_move_cm": 3.93,
+     "zones_in_side_branch_block": [
+      7,
+      8,
+      9,
+      13,
+      14,
+      15
+     ]
+    }
+   ],
+   "states": {
+    "CANNOT_SEE": 156,
+    "LEARNING": 31,
+    "MOVED": 2,
+    "STILL": 141
+   },
+   "rounded_half": []
+  },
+  {
+   "scene": 6,
+   "seed": 320259425,
+   "km": 2,
+   "new_rule_exact": {
+    "verdict": 0.37575757575757573,
+    "moved_pictures": 0,
+    "wrong": 0,
+    "scatter_med": 0.667423671341216,
+    "scatter_max": 0.7758475426824811,
+    "hidden": 157,
+    "hidden_said": 157,
+    "clear": 133,
+    "clear_wrong": 4,
+    "false": 0,
+    "trials": 4,
+    "found": 4,
+    "all_trials": 5,
+    "all_found": 5
+   },
+   "new_rule_as_saved": {
+    "verdict": 0.37575757575757573,
+    "moved_pictures": 0,
+    "wrong": 0,
+    "scatter_med": 0.667423671341216,
+    "scatter_max": 0.7758475426824811,
+    "hidden": 157,
+    "hidden_said": 157,
+    "clear": 133,
+    "clear_wrong": 4,
+    "false": 0,
+    "trials": 4,
+    "found": 4,
+    "all_trials": 5,
+    "all_found": 5
+   },
+   "old_rule": {
+    "verdict": 0.37575757575757573,
+    "moved_pictures": 0,
+    "wrong": 0,
+    "scatter_med": 0.667423671341216,
+    "scatter_max": 0.7758475426824811,
+    "hidden": 157,
+    "hidden_said": 157,
+    "clear": 133,
+    "clear_wrong": 4,
+    "false": 0,
+    "trials": 4,
+    "found": 4,
+    "all_trials": 5,
+    "all_found": 5
+   },
+   "trials": [
+    {
+     "shift_day0": 8,
+     "usable_pictures": 6,
+     "counts": true,
+     "found_new_rule": true,
+     "hours_new": 20.5,
+     "found_old_rule": true,
+     "hours_old": 20.5
+    },
+    {
+     "shift_day0": 12,
+     "usable_pictures": 2,
+     "counts": false,
+     "found_new_rule": true,
+     "hours_new": 23.5,
+     "found_old_rule": true,
+     "hours_old": 23.5
+    },
+    {
+     "shift_day0": 16,
+     "usable_pictures": 5,
+     "counts": true,
+     "found_new_rule": true,
+     "hours_new": 1.5,
+     "found_old_rule": true,
+     "hours_old": 1.5
+    },
+    {
+     "shift_day0": 20,
+     "usable_pictures": 6,
+     "counts": true,
+     "found_new_rule": true,
+     "hours_new": 20.5,
+     "found_old_rule": true,
+     "hours_old": 20.5
+    },
+    {
+     "shift_day0": 24,
+     "usable_pictures": 8,
+     "counts": true,
+     "found_new_rule": true,
+     "hours_new": 3.5,
+     "found_old_rule": true,
+     "hours_old": 3.5
+    }
+   ],
+   "false_episodes": [],
+   "states": {
+    "CANNOT_SEE": 176,
+    "LEARNING": 30,
+    "STILL": 124
+   },
+   "rounded_half": []
+  },
+  {
+   "scene": 7,
+   "seed": 213255385,
+   "km": 3,
+   "new_rule_exact": {
+    "verdict": 0.42424242424242425,
+    "moved_pictures": 4,
+    "wrong": 0,
+    "scatter_med": 1.447243706337554,
+    "scatter_max": 1.6809932061408839,
+    "hidden": 150,
+    "hidden_said": 150,
+    "clear": 143,
+    "clear_wrong": 3,
+    "false": 1,
+    "trials": 5,
+    "found": 4,
+    "all_trials": 5,
+    "all_found": 4
+   },
+   "new_rule_as_saved": {
+    "verdict": 0.42424242424242425,
+    "moved_pictures": 4,
+    "wrong": 0,
+    "scatter_med": 1.447243706337554,
+    "scatter_max": 1.6809932061408839,
+    "hidden": 150,
+    "hidden_said": 150,
+    "clear": 143,
+    "clear_wrong": 3,
+    "false": 1,
+    "trials": 5,
+    "found": 4,
+    "all_trials": 5,
+    "all_found": 4
+   },
+   "old_rule": {
+    "verdict": 0.42424242424242425,
+    "moved_pictures": 4,
+    "wrong": 0,
+    "scatter_med": 1.447243706337554,
+    "scatter_max": 1.6809932061408839,
+    "hidden": 150,
+    "hidden_said": 150,
+    "clear": 143,
+    "clear_wrong": 3,
+    "false": 1,
+    "trials": 5,
+    "found": 4,
+    "all_trials": 5,
+    "all_found": 4
+   },
+   "trials": [
+    {
+     "shift_day0": 8,
+     "usable_pictures": 4,
+     "counts": true,
+     "found_new_rule": true,
+     "hours_new": 22.5,
+     "found_old_rule": true,
+     "hours_old": 22.5
+    },
+    {
+     "shift_day0": 12,
+     "usable_pictures": 7,
+     "counts": true,
+     "found_new_rule": true,
+     "hours_new": 2.5,
+     "found_old_rule": true,
+     "hours_old": 2.5
+    },
+    {
+     "shift_day0": 16,
+     "usable_pictures": 3,
+     "counts": true,
+     "found_new_rule": false,
+     "hours_new": null,
+     "found_old_rule": false,
+     "hours_old": null
+    },
+    {
+     "shift_day0": 20,
+     "usable_pictures": 7,
+     "counts": true,
+     "found_new_rule": true,
+     "hours_new": 4.5,
+     "found_old_rule": true,
+     "hours_old": 4.5
+    },
+    {
+     "shift_day0": 24,
+     "usable_pictures": 8,
+     "counts": true,
+     "found_new_rule": true,
+     "hours_new": 5.5,
+     "found_old_rule": true,
+     "hours_old": 5.5
+    }
+   ],
+   "false_episodes": [
+    {
+     "scene": 7,
+     "km": 3,
+     "first_day0": 20,
+     "first_hour": 14,
+     "last_day0": 21,
+     "last_hour": 8,
+     "pictures": 4,
+     "named_zones": [
+      23
+     ],
+     "all_flagged_zones": [
+      23
+     ],
+     "largest_move_cm": 3.1,
+     "zones_in_side_branch_block": [
+      14,
+      15,
+      19,
+      20,
+      21,
+      26,
+      27
+     ]
+    }
+   ],
+   "states": {
+    "CANNOT_SEE": 159,
+    "LEARNING": 31,
+    "MOVED": 4,
+    "STILL": 136
+   },
+   "rounded_half": [
+    0.49966
+   ]
+  }
+ ],
+ "score_py_new": "| method | distance | scatter of still zones, cm: middle, worst | 5 cm shifts found | with blind days | false MOVED episodes, each run | hidden pictures called blind | clear pictures called blind |\n|---|---|---|---|---|---|---|---|\n| main | 2 km | 0.67, 0.95 | 17 of 18 (94.4 %) | 18 of 20 (90.0 %) | 0, 0, 0, 0 | 554 of 554 (100.0 %) | 55 of 647 (8.5 %) |\n| main | 3 km | 1.42, 1.68 | 16 of 19 (84.2 %) | 16 of 20 (80.0 %) | 0, 1, 1, 1 | 581 of 581 (100.0 %) | 15 of 581 (2.6 %) |\n",
+ "score_py_orig": "| method | distance | scatter of still zones, cm: middle, worst | 5 cm shifts found | with blind days | false MOVED episodes, each run | hidden pictures called blind | clear pictures called blind |\n|---|---|---|---|---|---|---|---|\n| main | 2 km | 0.67, 0.95 | 17 of 18 (94.4 %) | 18 of 20 (90.0 %) | 0, 0, 0, 0 | 554 of 554 (100.0 %) | 55 of 647 (8.5 %) |\n| main | 3 km | 1.44, 1.68 | 16 of 19 (84.2 %) | 16 of 20 (80.0 %) | 0, 1, 1, 1 | 581 of 581 (100.0 %) | 15 of 582 (2.6 %) |\n"
+}

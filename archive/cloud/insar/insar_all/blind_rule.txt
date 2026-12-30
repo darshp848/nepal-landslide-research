@@ -1,0 +1,19 @@
+BLIND DETECTION RULE, track insar. Written 2026-12-24 01:12:08 UTC, before any velocity, coherence or time series inside
+5 km of 85.527 E, 28.288 N was printed, plotted or summarised. (Known beforehand: geometry of the scar in each frame, from the DEM only.)
+
+DATA    LiCSAR unwrapped phase, frames 121D_06267, 019D_06217, 085A_06253. Pixel of a pair used if phase non-zero and coherence >= 0.25.
+        Per pair: robust fit of 1,x,y,h,h^2 to off-glacier pixels removed. Pixels in mostly-broken loops (>50 % of loops, |closure|>pi/2) nulled.
+MAP A   small-baseline velocity, all pairs <= 96 d, >= 100 usable pairs per pixel, minus Gaussian-window (1.5 km) regression on height of off-glacier neighbours.
+MAP C   same anomaly from a dt-weighted stack of pairs <= 24 d, >= 30 usable pairs (for motion too quick for long pairs).
+COMBINE frames not in layover/shadow with |LOS sensitivity to downslope| >= 0.3, inverse-variance weighted -> downslope rate r (cm/yr) and sigma;
+        sigma^2 = epoch-bootstrap variance + variance of anomalies on off-glacier control slopes.
+FLAG    a pixel on slope >= 20 deg if  A: r >= 2 cm/yr and r/sigma >= 4,  or  C: r >= 3 cm/yr and r/sigma >= 3.
+CLUSTER 8-connected, >= 4 pixels (0.043 km2), A and C separately, then merged where they touch.
+        False-alarm yardstick: the same rule with the sign reversed (apparent upslope motion).
+WATCH-LISTED = any cluster overlapping >= 25 % of the measurable scar pixels, or >= 4 scar pixels.
+RANK    clusters sorted by (area x median rate). Independent of the rule, scar mean r is compared with >= 500 control footprints of the same shape on
+        slopes with mean slope >= 30 deg, mean elevation 4000-5700 m, <= 20 % glacier, >= 25 % measurable, > 5 km from the scar.
+MEASURABLE for the scar: >= 25 % of its pixels have a value in map A.
+SUMMER  per year: pairs with both dates 1 Jun - 30 Nov, <= 48 d; scar mean anomaly; a year is 'moving' if downslope >= 3 sigma, sigma from control footprints.
+2015    rate change tested only if >= 10 pre-25-April-2015 pairs are usable on >= 25 % of the scar, else 'cannot be answered'.
+Tuning on the blanked window (1524 km2): A gave 13 downslope vs 5 upslope clusters; C 21 vs 3.

@@ -1,0 +1,4 @@
+ADDED LATER (after the marks were known, before this check was computed)
+Why: the speed of the flagged units falls from SHORT to MIDDLE to LONG without levelling off, so LONG pairs may still hold part of the error.
+VERY LONG = pairs of 100-200 days inside one April-November, up to 90 per frame. Same pixels, look and reference. Trial speeds in line of sight +-3 cm/yr. Units: the ones used for the main mark (would not wrap in LONG) that also have LONG line-of-sight speed below 2.2 cm/yr, so that VERY LONG would not wrap either; the same rule for plants.
+Reading: median VERY LONG / LONG, divided by that of matched plants. >= 0.7: the speed levels off, the rest is probably real motion. < 0.4: it goes on falling, even the LONG speed is mostly error. Between: undecided. This check changes no mark and no unit's verdict.

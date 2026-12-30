@@ -1,0 +1,7 @@
+# SIMULATED sources, SIMULATED background, INVENTED network hypothetical8. Rule v1 95ac1e84c1ac9755. Collapse near one of the two valleys.
+volume_mm3,n,found,missed_share,missed_lo,missed_hi,found_but_after_180s,median_delay_s,p90_delay_s,median_error_km,p90_error_km,truth_inside_r90,withdrawn
+3,100,20,0.8,0.711,0.867,0,66.0,90.0,10.1,24.7,20,0
+10,100,44,0.56,0.462,0.653,0,60.0,84.2,9.6,29.8,44,0
+30,100,59,0.41,0.319,0.508,0,60.0,76.8,15.0,30.4,56,0
+100,100,80,0.2,0.133,0.289,0,60.0,80.6,17.0,32.5,75,0
+300,100,87,0.13,0.078,0.21,0,60.0,80.0,18.4,33.3,80,0

@@ -1,0 +1,13 @@
+option,median,lo,hi,first
+alarm at 1 minute,3.5,1.5,7.2,6.4
+cell broadcast,4.1,1.3,9.3,18.9
+local language and place,2.7,0.7,6.3,4.4
+sirens,2.2,0.8,4.8,1.0
+drills,4.7,2.8,7.2,18.1
+phone tree,5.9,2.6,11.6,47.5
+alarm + cell broadcast,14.1,6.7,25.7,
+alarm + local language and place,7.4,3.2,14.5,
+alarm + sirens,8.9,4.5,15.3,
+alarm + drills,9.9,5.8,15.4,
+alarm + phone tree,9.4,5.0,16.0,
+all six,38.9,27.4,53.5,

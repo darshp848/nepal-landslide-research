@@ -1,0 +1,35 @@
+valley,test,value,reference,ratio_pct,note
+A,lose the most useful of 10 sensors,63649.46484375,67010.875,94.9837875366211,sensor chosen no. 1
+A,"lose one of 10, mean",66201.0234375,67010.875,98.79146575927734,
+A,lose the most useful of 5 sensors,52889.08203125,64925.546875,81.46112060546875,
+A,two of 10 sensors must agree,58912.4921875,67010.875,87.9148178100586,
+A,two of 20 sensors must agree,64678.75,68339.9453125,94.64266967773438,
+A,sites in Nepal only (10),65476.01171875,67010.875,97.70952606201172,6 of the free 10 are in Nepal
+A,sites within 2 km of a main road or with people (10),66788.25,67010.875,99.66777801513672,7 of the free 10 qualify
+A,flow speed x 0.67,118922.90625,119106.53125,99.84583282470703,"base network vs one re-chosen for this case; vs best rule (R2) 10: +10%, 5: +21%; 97% of perfect"
+A,flow speed x 1.5,35023.609375,35148.47265625,99.64476013183594,"base network vs one re-chosen for this case; vs best rule (R2) 10: +20%, 5: +31%; 94% of perfect"
+A,starts above 5000 m only,65408.6484375,65541.7109375,99.79698181152344,"base network vs one re-chosen for this case; vs best rule (R2) 10: +15%, 5: +30%; 96% of perfect"
+A,"starts above 3000 m, 30 deg",64863.1953125,66059.859375,98.18851470947266,"base network vs one re-chosen for this case; vs best rule (R2) 10: +9%, 5: +19%; 93% of perfect"
+A,volume exponent 0.4,105067.515625,104984.8671875,100.07872772216797,"base network vs one re-chosen for this case; vs best rule (R2) 10: +13%, 5: +23%; 96% of perfect"
+A,volume exponent 0.9,42664.55078125,42835.42578125,99.60108947753906,"base network vs one re-chosen for this case; vs best rule (R2) 10: +17%, 5: +34%; 95% of perfect"
+A,only volumes >= 10 Mm3,236431.578125,237345.359375,99.61499786376953,"base network vs one re-chosen for this case; vs best rule (R2) 10: +11%, 5: +19%; 96% of perfect"
+A,1 in 4 collapses runs on,29589.408203125,29496.357421875,100.31546020507812,"base network vs one re-chosen for this case; vs best rule (R2) 10: +16%, 5: +30%; 95% of perfect"
+A,every collapse runs on,133368.0625,133950.484375,99.56519317626953,"base network vs one re-chosen for this case; vs best rule (R2) 10: +13%, 5: +25%; 95% of perfect"
+A,delivery 0.5 min,67269.34375,67393.59375,99.81563568115234,"base network vs one re-chosen for this case; vs best rule (R2) 10: +14%, 5: +27%; 96% of perfect"
+A,delivery 5.0 min,66464.15625,66573.5546875,99.8356704711914,"base network vs one re-chosen for this case; vs best rule (R2) 10: +15%, 5: +28%; 96% of perfect"
+A,delivery 10.0 min,65534.5625,65680.765625,99.77739715576172,"base network vs one re-chosen for this case; vs best rule (R2) 10: +16%, 5: +29%; 95% of perfect"
+A,cap 30 min,34843.30078125,34860.453125,99.95079803466797,"base network vs one re-chosen for this case; vs best rule (R2) 10: +11%, 5: +24%; 96% of perfect"
+A,cap 120 min,121653.53125,122034.203125,99.68805694580078,"base network vs one re-chosen for this case; vs best rule (R2) 10: +17%, 5: +27%; 95% of perfect"
+A,post sees 0 km upstream,66792.046875,66739.2578125,100.07909393310547,"base network vs one re-chosen for this case; vs best rule (R2) 10: +15%, 5: +28%; 95% of perfect"
+A,post sees 2 km upstream,67208.3984375,67317.421875,99.83805084228516,"base network vs one re-chosen for this case; vs best rule (R2) 10: +14%, 5: +27%; 96% of perfect"
+A,alarm decision 0.5 min,67093.734375,67218.2265625,99.8147964477539,"base network vs one re-chosen for this case; vs best rule (R2) 10: +14%, 5: +27%; 96% of perfect"
+A,alarm decision 5.0 min,66281.1484375,66396.6015625,99.82611846923828,"base network vs one re-chosen for this case; vs best rule (R2) 10: +15%, 5: +28%; 95% of perfect"
+A,catch chance 0.80,63703.296875,65084.2734375,97.87816619873047,"base network vs one re-chosen for this case; vs best rule (R2) 10: +14%, 5: +27%; 91% of perfect"
+A,catch chance 1.00,67323.2265625,67609.71875,99.57625579833984,"base network vs one re-chosen for this case; vs best rule (R2) 10: +13%, 5: +27%; 96% of perfect"
+A,near people: lose the most useful of 10 sensors,2852.80029296875,3216.98876953125,88.67921447753906,
+A,near people: sites in Nepal only (10),2972.650390625,3216.98876953125,92.40474700927734,7 of the free 10 are in Nepal
+A,near people: sites within 2 km of a main road or with people (10),3109.5888671875,3216.98876953125,96.6614761352539,5 of the free 10 qualify
+A,near people: two of 10 sensors must agree,1396.042724609375,3216.98876953125,43.39594268798828,
+A,"mobile network blocked, 5 sirens",18938.87530135107,67293.29272931829,28.143778574680734,share of 10-sensor people-minutes that sirens alone deliver
+A,"mobile network blocked, 10 sirens",26682.62777720408,67293.29272931829,39.65124412106381,share of 10-sensor people-minutes that sirens alone deliver
+A,"mobile network blocked, 20 sirens",37485.5155944249,67293.29272931829,55.70468329616042,share of 10-sensor people-minutes that sirens alone deliver

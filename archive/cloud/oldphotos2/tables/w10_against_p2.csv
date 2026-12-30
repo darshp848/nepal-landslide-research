@@ -1,0 +1,20 @@
+site,name,above95,percentile_among_like,speed_m_yr,like_p95_m_yr,above95_P2,percentile_among_like_P2,speed_m_yr_P2,like_p95_m_yr_P2
+assapaat_2021,Assapaat,True,98.75,0.378,0.283,False,92.5,0.24,0.265
+ellsworth_2022,Ellsworth Glacier,False,93.75,0.36,0.368,False,77.5,0.489,1.007
+bureya_2018,Bureya reservoir,True,100.0,0.436,0.207,False,83.75,0.232,0.581
+mantam_2016,Mantam (Dzongu),False,27.5,-0.179,0.386,False,65.0,0.113,0.41
+achoma_2020,Achoma,False,45.161,0.032,0.394,False,77.419,0.244,0.434
+westsalt_2014,West Salt Creek,False,51.25,-0.01,0.349,False,67.5,0.154,0.427
+chaos_2022,Chaos Canyon,True,100.0,1.347,0.07,False,93.75,0.26,0.304
+butangbunasi_2009,Butangbunasi,True,100.0,0.664,0.309,False,9.434,-0.376,0.226
+hsiaolin_2009,Hsiaolin,False,1.25,-0.274,0.355,False,80.0,0.207,0.497
+chunchi_2021,Chunchi,False,81.25,0.126,0.396,True,97.403,0.426,0.334
+sikkim_2023,South Lhonak moraine (Sikkim),True,100.0,1.086,0.224,False,32.5,-0.071,0.366
+naltar_2021,Upper Naltar,False,92.5,0.301,0.315,False,88.608,0.205,0.475
+kameng_2021,Upper Kameng,False,17.5,-0.368,0.319,False,91.25,0.337,0.512
+chilcotin_2024,Chilcotin River,False,11.25,-0.417,0.222,False,51.25,-0.027,0.349
+mudcreek_2017,Mud Creek,False,41.25,-0.032,0.402,False,42.5,-0.02,0.32
+kotropi_2017,Kotropi,False,81.25,0.184,0.26,False,38.75,-0.019,0.396
+brienz_2023,Brienz/Brinzauls,True,100.0,1.531,0.228,False,3.75,-0.611,0.314
+shuicheng_2019,Shuicheng (Jichang),False,12.5,-0.349,0.387,False,23.75,-0.132,0.645
+meager_2010,Mount Meager,False,8.75,-0.162,0.17,True,100.0,0.909,0.36

@@ -1,0 +1,8 @@
+# SIMULATED sources, SIMULATED background, INVENTED network hypothetical8. Rule v1 95ac1e84c1ac9755. Two collapses of 100 million m3 in the region.
+seconds_apart,n,any_alarm,one_alarm_each
+0,100,79,0
+30,100,75,0
+60,100,83,0
+120,100,85,0
+300,100,90,61
+600,100,92,64

@@ -1,0 +1,6 @@
+rule,all_caught,all_n,all_pct,all_lo,all_hi,all_lo4,all_hi4,all_after_check,mark_caught,mark_n,mark_pct,mark_lo,mark_hi,mark_lo4,mark_hi4,mark_after_check,median_s,max_s,fa_raw,fa_raw_lo,fa_raw_hi,fa_raw_lo4,fa_raw_hi4,fa_raw_n,fa_checked,fa_checked_lo,fa_checked_hi,fa_checked_lo4,fa_checked_hi4,fa_checked_n,fa_checked45,fa_checked45_lo,fa_checked45_hi,fa_checked45_lo4,fa_checked45_hi4,fa_checked45_n,q_flagged,q_n,q_flagged_below55,q_n_below55
+Second rule (frozen),8,49,16,7,30,6,33,8.0,7,32,22,9,40,7,45,7.0,52.5,101.0,45.5,35.6,57.2,33.2,60.7,72,13.3,8.2,20.3,7.1,22.4,21,3.2,1.0,7.4,0.7,8.7,5,97,359,20,188
+Lower limit (-0.2),11,49,22,12,37,10,40,10.0,9,32,28,14,47,11,52,8.0,58.0,101.0,60.6,49.1,74.0,46.3,77.9,96,20.2,13.8,28.5,12.4,31.0,32,4.4,1.8,9.1,1.3,10.6,7,113,359,29,188
+Rival: slow waves only,35,49,71,57,83,53,86,30.0,26,32,81,64,93,59,95,24.0,39.0,101.0,560.6,524.4,598.8,514.8,609.4,888,222.2,199.6,246.7,193.8,253.6,352,21.5,14.9,30.0,13.4,32.5,34,244,359,91,188
+Rule C with filter,6,49,12,5,25,3,28,4.0,5,32,16,5,33,4,38,4.0,57.5,93.0,46.3,36.3,58.2,33.9,61.6,73,36.1,27.4,46.8,25.3,49.9,57,12.0,7.3,18.8,6.2,20.9,19,24,359,4,188
+Rule C without filter,10,49,20,10,34,8,38,,8,32,25,11,43,9,48,,32.5,93.0,86.2,72.3,102.0,68.8,106.5,136,57.0,45.9,70.1,43.1,73.9,90,21.5,14.9,30.1,13.4,32.6,34,33,359,4,188

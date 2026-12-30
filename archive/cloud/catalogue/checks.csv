@@ -1,0 +1,21 @@
+unit_id,check_type,result,checked_by,checked_on,images,note
+SU-45RTM55285133,"optical_visual, one image",debris,"Claude (AI), single reader",2026-12-24,S2B_45RTM_20261026_0_L2A,moraine wall and debris-covered tongue beside a lake. Confidence high.
+SU-45RTM55345835,"optical_visual, one image",glacier,"Claude (AI), single reader",2026-12-24,S2B_45RTM_20261026_0_L2A,crevassed ice around a rock island. Confidence high.
+SU-45RTM58976924,"optical_visual, one image",glacier,"Claude (AI), single reader",2026-12-24,S2B_45RTM_20261026_0_L2A,broken steep ice with rock. Confidence medium.
+SU-45RTM61794815,"optical_visual, one image",glacier,"Claude (AI), single reader",2026-12-24,S2B_45RTM_20261026_0_L2A,arched crevasses on a tongue. Confidence high.
+SU-45RTM66264503,"optical_visual, one image",nothing_clear,"Claude (AI), single reader",2026-12-24,S2B_45RTM_20261026_0_L2A,"snow and rock mixed, no form to name. Confidence low."
+SU-45RTM66566027,"optical_visual, one image",debris,"Claude (AI), single reader",2026-12-24,S2B_45RTM_20261026_0_L2A,debris-covered tongue at the foot of the slope. Confidence high.
+SU-45RUM02834305,"optical_visual, one image",glacier,"Claude (AI), single reader",2026-12-24,S2B_45RUM_20261125_0_L2A,icefall. Confidence high.
+SU-45RUM13693555,"optical_visual, one image",glacier,"Claude (AI), single reader",2026-12-24,S2B_45RUM_20261125_0_L2A,"stepped ice with cross crevasses, patchy rock. Confidence medium."
+SU-45RUM40726048,"optical_visual, one image",glacier,"Claude (AI), single reader",2026-12-24,S2B_45RUM_20261125_0_L2A,crevassed basin. Confidence high.
+SU-45RUM51616117,"optical_visual, one image",glacier,"Claude (AI), single reader",2026-12-24,S2B_45RUM_20261125_0_L2A,"edge of a tongue, part in shadow. Confidence medium."
+SU-45RUM51644518,"optical_visual, one image",nothing_clear,"Claude (AI), single reader",2026-12-24,S2B_45RUM_20261125_0_L2A,"snow, rock and deep shadow. Confidence low."
+SU-45RUM53891356,"optical_visual, one image",rock_slope,"Claude (AI), single reader",2026-12-24,S2B_45RUM_20261125_0_L2A,snow-streaked wall above a glacier. Confidence medium.
+SU-45RUM57466126,"optical_visual, one image",glacier,"Claude (AI), single reader",2026-12-24,S2B_45RUM_20261125_0_L2A,crevassed ice at a ridge foot. Confidence medium.
+SU-45RUM60044548,"optical_visual, one image",debris,"Claude (AI), single reader",2026-12-24,S2B_45RUM_20261125_0_L2A,ragged ice or moraine bank above a debris-covered glacier. Confidence medium.
+SU-45RUM61245001,"optical_visual, one image",nothing_clear,"Claude (AI), single reader",2026-12-24,S2B_45RUM_20261125_0_L2A,"snowy ribs, rock or ice. Confidence low."
+SU-45RUM69281677,"optical_visual, one image",glacier,"Claude (AI), single reader",2026-12-24,S2B_45RUM_20261125_0_L2A,smooth ice in shadow. Confidence medium.
+SU-45RUM72163855,"optical_visual, one image",glacier,"Claude (AI), single reader",2026-12-24,S2B_45RUM_20261125_0_L2A,"dirty ice below an icefall, next to rock. Confidence medium."
+SU-45RUM74894536,"optical_visual, one image",glacier,"Claude (AI), single reader",2026-12-24,S2B_45RUM_20261125_0_L2A,smooth snow or ice cover on a spur. Confidence low.
+SU-45RUM81941425,"optical_visual, one image",glacier,"Claude (AI), single reader",2026-12-24,S2B_45RUM_20261125_0_L2A,crevassed tongue. Confidence high.
+SU-45RUM85063480,"optical_visual, one image",glacier,"Claude (AI), single reader",2026-12-24,S2B_45RUM_20261125_0_L2A,tongue ending in a lake. Confidence high.

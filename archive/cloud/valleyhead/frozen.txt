@@ -1,0 +1,34 @@
+valleyhead: what was fixed, and when
+STEP 1  2026-12-24 10:38:26 UTC  split by place, drawn from metadata only, before any waveform was opened
+  split.csv sha256 359a6730e4b6acbfc4d1bb570fd8d755c620de9231cfb2662f6a39d281d98b4f
+  seed "valleyhead-2026-12-24"; places ordered by sha256(seed|large|0|place), first 4 to tuning; condition set beforehand: sealed >= 12 large events and >= 7 places, tuning >= 4 large; first draw met it.
+  Saint Elias region (all image-dated cases) was put in the sealed part by choice before the draw. Small-only places alternate by hash.
+STEP 2  2026-12-24 11:17:49 UTC  rules, settings, scoring, recipe, fixed after tuning and before any sealed value was read or printed
+  rules.py sha256 c1cc2568b5edb1ed04b5010be3b17dc10a17393974319fc5e61bf7e4ff03f53b
+  params.json sha256 a9fd0e2531c4e4fd7d2ccd94f08260428dfd92d5275157771d2bec7dda1b6566
+  evaluate.py sha256 d9d441486b4fd5cc408922690331eca34290648e66ca094fa618c7afb492f010
+  vh.py sha256 1bce1ee93348368b57f3d2f5f09a143f2dc3cabe3334d657da1c3a8c9348bf58
+  degrade.py sha256 1f00e73ddce1c68a65158fa246e158dab64576edd647c8616ba00eb6fcce2e1f
+  jobs.py sha256 fc2f2a7f519a51086ad2f8cfce360aa1f57a19e538862d32e191ca31a7a3ca31
+  protocol.md sha256 52f85b9f41987be95689bc3009bde2449995d208f6c843bac1fe7f2d8e6574e3
+  Note: sealed records were being turned into loudness files in the background from 10:46 UTC on; only counts of files were printed, no values.
+STEP 3  2026-12-24 11:19:02 UTC  REPAIR 1, made after the sealed collapses had been opened and scored once (rule b 0 of 15, rule a 2 of 15)
+  Fault: rules.py kept a whole-day running sum in single precision, so after a very loud second the loudness of the rest of the day was wrong.
+  Repair: double precision and a plain 5-second sum. No setting, test or definition was changed; nothing was tuned again. Both scores are reported.
+  rules.py (repaired) sha256 e80d053cf7a6082e087eb492a9817a862bdb3bdba8ee43c2cf14a3a9f2c91997; the frozen one is kept in scripts/as_frozen/rules.py
+STEP 4  2026-12-24 11:26:37 UTC  REPAIR 2, after opening
+  Fault: the station search left out Swiss strong-motion channels (code HG), so Brienz 2023 and Piz Scerscen 2024 seemed to have no open healthy record.
+  Repair: those channels are read as strong-motion sensors under the frozen station rule. No rule setting changed.
+  vh.py (repaired) sha256 ab3a6ee45b8daeb672f52352f92fbe83edc0ed8e407b4189c62358f3d535f83e; the frozen one is in scripts/as_frozen/vh.py
+STEP 5  2026-12-24 11:39:05 UTC  EarthScope's own servers removed from vh.py (data access rule); no effect on any rule or score
+  vh.py sha256 d5a2f1e6d6629f8f3cb1ee1e46b1b7f3c9a6afd7ee3daa82f0cf732911b298de
+STEP 6  2026-12-24 12:11:09 UTC  corrections to wording after a review: see scripts/protocol_corrections.md; no rule, setting or score changed
+STEP 7  2026-12-24 12:11:09 UTC  final files
+  1b0859a6cb5928389b5c808ac67236df7519aff2579be80687ec6a3041bb2f2a  valleyhead.md
+  ae1f987ec12dae50795b61d585616ae1dbb1670bc3db5b596ddf00f39bac5cb5  cases.csv
+  9b023eeb353b3571b04ca0bf2c06021b241f568c47a9a3030128a800512eb8ac  cases_image_dated.csv
+  9007f7de02bbf8f3b94b85de174457e188cc82690480f350afa92b43d7c6daef  quiet_time.csv
+  145f6084964e7d96755e07829ef3fc008c2ebd3fb40be0002ba0dd4adf0ddf31  data_access.md
+  35d80eb9f5ff03767e024c99d20e5b732ca1cb6b6ed2f47d22ae792a942eee8e  fig1_large_collapses.png
+  cd07c06d4b208146008d1a8e4e31c4a64b00a545923fbfbfb2ef6e2ecf5f415a  fig2_tradeoff.png
+  35a9f9d1624659c7eba57689604a59346a23f11676de802ccd2e495452fc1995  fig3_false_alarms.png

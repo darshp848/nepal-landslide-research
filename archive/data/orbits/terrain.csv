@@ -1,0 +1,16 @@
+name,seen_well,hidden_with_s1_nisar,scar_best,scar_best_view,scar_good_passes_per_day
+iQPS,99.3,0.7,86,"16 deg, looking 320",3.5
+Synspective StriX,99.3,0.7,87,"16 deg, looking 280",1.44
+ICEYE,98.9,1.1,81,"20 deg, looking 280",6.25
+Capella,98.3,1.6,77,"24 deg, looking 260",0.88
+Umbra,96.3,3.6,81,"20 deg, looking 280",0.75
+ALOS-4,96.0,3.9,87,"16 deg, looking 280",0.12
+ALOS-2,93.2,5.9,87,"16 deg, looking 280",0.06
+COSMO-SkyMed (both generations),91.1,8.3,68,"28 deg, looking 280",0.44
+RADARSAT Constellation,89.9,8.5,75,"24 deg, looking 280",0.25
+SAOCOM-1,89.3,9.6,68,"28 deg, looking 280",0.12
+LuTan-1,87.4,10.7,68,"28 deg, looking 280",0.25
+"TerraSAR-X, TanDEM-X, PAZ",85.3,11.9,58,"32 deg, looking 280",0.0
+KOMPSAT-5,67.8,16.0,68,"28 deg, looking 280",0.06
+Sentinel-1 C/D,73.1,20.6,47,"36 deg, looking 280",0.0
+NISAR,68.0,20.6,40,"40 deg, looking 250",0.0

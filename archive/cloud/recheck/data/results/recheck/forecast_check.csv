@@ -1,0 +1,33 @@
+scenario,sensors,Kw,K,false_per_year,warned_7d,lo,hi,warned_1d,chance_7d,installs_per_year,sensor_in_place,same_number_of_sensors_placed_blindly
+base,satellites alone,,2.303,0.069,10.9,10.3,11.5,12.0,1.4,,,
+base,ground sensor on every slope,,3.41,0.094,63.6,62.7,64.6,81.9,2.0,,,
+base,satellites then ground,1.1,4.15,0.064,38.5,37.5,39.4,56.3,1.5,0.689,0.6470000147819519,41.1
+base,satellites then ground,1.5,5.05,0.047,33.2,32.3,34.1,44.9,1.1,0.482,0.3499999940395355,22.3
+base,satellites then ground,2.0,5.05,0.036,24.2,23.4,25.1,29.8,0.8,0.239,0.12999999523162842,8.3
+base,satellites then ground,3.0,6.146,0.01,8.4,7.8,8.9,10.4,0.3,0.045,0.019999999552965164,1.3
+base,satellites then ground,5.0,3.41,0.003,0.8,0.7,1.0,1.0,0.1,0.005,0.0020000000949949026,0.1
+base,satellites then ground,8.0,16.403,0.0,0.1,0.1,0.2,0.1,0.0,0.0,0.0,0.0
+episodes_monitored_sites,satellites alone,,3.41,0.061,3.0,2.7,3.3,3.3,1.3,,,
+episodes_monitored_sites,ground sensor on every slope,,13.479,0.071,14.8,14.1,15.4,39.8,1.4,,,
+episodes_monitored_sites,satellites then ground,1.1,13.479,0.076,17.7,17.0,18.5,42.9,1.9,0.675,0.6589999794960022,9.8
+episodes_monitored_sites,satellites then ground,1.5,13.479,0.075,17.8,17.0,18.5,38.6,2.0,0.56,0.41600000858306885,6.2
+episodes_monitored_sites,satellites then ground,2.0,11.076,0.076,16.7,15.9,17.4,29.7,2.1,0.373,0.22499999403953552,3.3
+episodes_monitored_sites,satellites then ground,3.0,5.05,0.089,10.2,9.6,10.8,12.6,2.2,0.17,0.08100000023841858,1.2
+episodes_monitored_sites,satellites then ground,5.0,5.05,0.015,1.3,1.1,1.5,1.7,0.4,0.03,0.012000000104308128,0.2
+episodes_monitored_sites,satellites then ground,8.0,4.15,0.002,0.1,0.1,0.2,0.2,0.0,0.002,0.0010000000474974513,0.0
+T_short,satellites alone,,2.303,0.056,5.4,4.9,5.8,6.1,1.3,,,
+T_short,ground sensor on every slope,,4.15,0.088,32.6,31.7,33.6,60.4,2.0,,,
+T_short,satellites then ground,1.1,3.41,0.083,28.5,27.6,29.4,50.4,1.8,0.691,0.6460000276565552,21.1
+T_short,satellites then ground,1.5,3.41,0.075,24.6,23.8,25.5,37.7,1.6,0.481,0.34599998593330383,11.3
+T_short,satellites then ground,2.0,3.41,0.056,16.0,15.3,16.8,21.0,1.3,0.233,0.12099999934434891,3.9
+T_short,satellites then ground,3.0,3.41,0.021,4.0,3.7,4.4,5.0,0.6,0.041,0.017999999225139618,0.6
+T_short,satellites then ground,5.0,1.892,0.006,0.2,0.2,0.3,0.3,0.2,0.006,0.0020000000949949026,0.1
+T_short,satellites then ground,8.0,1.05,0.0,0.0,-0.0,0.0,0.0,0.0,0.0,0.0,0.0
+monitored episodes + short run-up,satellites alone,,3.41,0.069,1.9,1.6,2.1,2.1,1.6,,,
+monitored episodes + short run-up,ground sensor on every slope,,16.403,0.086,5.0,4.6,5.4,16.6,1.8,,,
+monitored episodes + short run-up,satellites then ground,1.1,13.479,0.1,8.0,7.5,8.6,26.3,2.5,0.684,0.6629999876022339,3.3
+monitored episodes + short run-up,satellites then ground,1.5,13.479,0.097,8.0,7.5,8.5,24.0,2.5,0.555,0.4059999883174896,2.0
+monitored episodes + short run-up,satellites then ground,2.0,11.076,0.094,7.6,7.1,8.2,18.1,2.5,0.368,0.21400000154972076,1.1
+monitored episodes + short run-up,satellites then ground,3.0,5.05,0.084,5.7,5.2,6.2,8.7,2.0,0.171,0.07999999821186066,0.4
+monitored episodes + short run-up,satellites then ground,5.0,2.802,0.033,1.2,1.0,1.4,1.6,0.8,0.036,0.014999999664723873,0.1
+monitored episodes + short run-up,satellites then ground,8.0,5.05,0.002,0.0,0.0,0.1,0.1,0.0,0.002,0.0010000000474974513,0.0

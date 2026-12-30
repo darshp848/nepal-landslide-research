@@ -1,0 +1,20 @@
+set,case,network,day,issued,index,n_lp,n_hf,M55,M45
+rerun third,14,Hubbard Glacier,2011-10-18,2011-10-18T05:28:46,-3.41,7,7,"M6.1 102 km ESE of Kimbe, Papua New Guinea","M6.1 102 km ESE of Kimbe, Papua New Guinea"
+rerun third,23,Askja Caldera,2014-10-07,2014-10-07T10:23:00,-1.86,5,5,"M5.5 100 km WNW of Höfn, Iceland","M5.5 100 km WNW of Höfn, Iceland"
+rerun third,42,"Iliamna, Red Glacier",2023-10-23,2023-10-23T10:48:40,-3.54,4,2,"M6 Kermadec Islands, New Zealand","M6.0 Kermadec Islands, New Zealand"
+rerun third,41,Lamplugh Glacier 2,2022-05-04,2022-05-04T22:27:16,-2.32,3,7,"M5.6 90 km ESE of Bobon, Philippines","M5.6 90 km ESE of Bobon, Philippines"
+rerun third,47,Pedersen Glacier Lagoon,2024-12-08,2024-12-08T20:01:36,-2.25,7,7,"M6.3 108 km SSW of Adak, Alaska","M6.3 108 km SSW of Adak, Alaska"
+rerun third,24,Mount Sulzer / Flat Creek,2015-11-08,2015-11-08T10:51:40,-3.28,7,7,"M5.6 117 km SE of Atka, Alaska","M5.6 117 km SE of Atka, Alaska"
+new days,24,Mount Sulzer / Flat Creek,2015-10-26,2015-10-26T09:21:46,-3.31,8,8,"M7.5 Hindu Kush region, Afghanistan","M7.5 Hindu Kush region, Afghanistan"
+new days,41,Lamplugh Glacier 2,2021-09-13,2021-09-13T23:04:20,-2.77,5,2,"M5.8 223 km SE of Shing?, Japan","M5.8 223 km SE of Shing?, Japan"
+new days,25,Mount Steele,2018-09-23,2018-09-23T06:04:10,-2.98,7,7,"M5.8 199 km SE of Inarajan Village, Guam","M5.8 199 km SE of Inarajan Village, Guam"
+new days,30,"Xinmo Village, China",2017-02-06,2017-02-06T17:08:26,-2.38,3,5,,"M5.1 36 km NW of P?palkoti, India"
+new days,18,Bingham Canyon pit,2015-03-07,2015-03-07T23:06:36,-3.05,5,7,"M5.6 207 km ESE of Kimbe, Papua New Guinea","M5.6 207 km ESE of Kimbe, Papua New Guinea"
+new days,6,Mount Steller,2010-08-12,2010-08-12T12:06:30,-3.18,6,5,M7.1 Ecuador,M7.1 Ecuador
+new days,63,Piz Scerscen,2023-12-07,2023-12-07T13:16:50,-3.11,8,8,"M7.1 118 km S of Isangel, Vanuatu","M7.1 118 km S of Isangel, Vanuatu"
+new days,24,Mount Sulzer / Flat Creek,2015-09-16,2015-09-16T14:16:26,-3.63,7,7,"M6.1 156 km ESE of Kimbe, Papua New Guinea","M6.1 156 km ESE of Kimbe, Papua New Guinea"
+new days,32,"Fagraskógarfjall, Iceland",2018-08-21,2018-08-21T21:43:00,-2.96,6,5,"M7.3 40 km ENE of Carúpano, Venezuela","M7.3 40 km ENE of Carúpano, Venezuela"
+new days,9,Butangbunasi / Fuxing,2018-06-02,2018-06-02T16:34:10,-2.55,6,5,"M5.7 160 km SE of Sarangani, Philippines","M5.7 160 km SE of Sarangani, Philippines"
+new days,39,"Assapaat, Greenland",2024-12-27,2024-12-27T12:58:16,-2.52,3,3,M6.8 Kuril Islands,M6.8 Kuril Islands
+new days,47,Pedersen Glacier Lagoon,2019-01-17,2019-01-17T13:16:30,-3.13,7,2,,"M5.3 138 km NNW of San Luis, Mexico"
+new days,21,Oso,2014-11-23,2014-11-23T11:03:50,-2.29,7,6,,M5.2 off the coast of Oregon

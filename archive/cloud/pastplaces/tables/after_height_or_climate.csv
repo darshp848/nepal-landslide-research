@@ -1,0 +1,31 @@
+unseen,kind,model,auc
+STE,logistic,ii,0.5484
+STE,logistic,ii + height above sea level,0.5433
+STE,logistic,ii + mean air temperature,0.5517
+STE,logistic,iii,0.5301
+STE,logistic,iii + height above sea level,0.5199
+STE,forest,ii,0.5663
+STE,forest,ii + height above sea level,0.619
+STE,forest,ii + mean air temperature,0.6081
+STE,forest,iii,0.6278
+STE,forest,iii + height above sea level,0.6499
+GLBA,logistic,ii,0.6827
+GLBA,logistic,ii + height above sea level,0.683
+GLBA,logistic,ii + mean air temperature,0.6778
+GLBA,logistic,iii,0.7712
+GLBA,logistic,iii + height above sea level,0.7414
+GLBA,forest,ii,0.7734
+GLBA,forest,ii + height above sea level,0.8154
+GLBA,forest,ii + mean air temperature,0.8166
+GLBA,forest,iii,0.8001
+GLBA,forest,iii + height above sea level,0.7992
+CHU,logistic,ii,0.8178
+CHU,logistic,ii + height above sea level,0.8191
+CHU,logistic,ii + mean air temperature,0.8189
+CHU,logistic,iii,0.5437
+CHU,logistic,iii + height above sea level,0.552
+CHU,forest,ii,0.7847
+CHU,forest,ii + height above sea level,0.8533
+CHU,forest,ii + mean air temperature,0.7999
+CHU,forest,iii,0.8447
+CHU,forest,iii + height above sea level,0.8437

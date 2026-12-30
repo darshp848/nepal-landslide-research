@@ -1,2 +1,5 @@
 # Preserve source hashes and the original CSV line endings across systems.
 /followup/** -text
+
+# Preserve archived file bytes and the checksums in the release inventory.
+/archive/** -text

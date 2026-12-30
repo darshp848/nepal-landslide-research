@@ -1,0 +1,196 @@
+site,unit_id,latitude,longitude,center_region,terrain_label,model_cm_per_year,seven_site_study,ten_site_study,interpretation
+P001,SU-45RUM05566168,28.56879,85.01029,Nepal,debris on ice or rock glacier,5.5217,False,False,unconfirmed
+P002,SU-45RVM39121320,28.15075,86.3769,Southern Tibet,rock or soil slope,1.8646,False,False,unconfirmed
+P008,SU-45RUM41387692,28.70783,85.37911,Southern Tibet,rock or soil slope,3.2449,False,False,unconfirmed
+P017,SU-45RUM66495103,28.48208,85.63624,Southern Tibet,rock or soil slope,1.4188,False,False,unconfirmed
+P023,SU-45RUM15647350,28.67997,85.10534,Nepal,cannot tell,3.1691,False,False,unconfirmed
+P029,SU-45RUM41326573,28.60917,85.37544,Southern Tibet,rock or soil slope,4.4941,False,False,unconfirmed
+P033,SU-45RUM97451098,28.11754,85.95468,Southern Tibet,rock or soil slope,4.6798,False,False,unconfirmed
+P035,SU-45RUM18946363,28.58767,85.14919,Nepal,rock or soil slope,2.6803,False,False,unconfirmed
+P039,SU-45RUM18226447,28.59405,85.14083,Nepal,rock or soil slope,2.5781,False,False,unconfirmed
+P040,SU-45RUM12466423,28.5911,85.08472,Nepal,debris on ice or rock glacier,1.7015,False,False,unconfirmed
+P041,SU-45RUM29807227,28.66332,85.25202,Southern Tibet,rock or soil slope,1.3937,False,False,unconfirmed
+P042,SU-45RUM31095913,28.54372,85.27172,Southern Tibet,rock or soil slope,2.2946,False,False,unconfirmed
+P045,SU-45RUM97482109,28.21218,85.9546,Southern Tibet,cannot tell,3.8117,False,False,unconfirmed
+P053,SU-45RVM48630384,28.04938,86.47592,Southern Tibet,debris on ice or rock glacier,2.1158,False,False,unconfirmed
+P055,SU-45RUM24377230,28.66704,85.20386,Southern Tibet,rock or soil slope,4.9159,False,False,unconfirmed
+P057,SU-45RUM92113006,28.29219,85.89844,Southern Tibet,debris on ice or rock glacier,2.2661,False,False,unconfirmed
+P059,SU-45RUM07097056,28.64978,85.02533,Southern Tibet,rock or soil slope,2.9721,False,False,unconfirmed
+P067,SU-45RUM36286906,28.63583,85.32611,Southern Tibet,rock or soil slope,2.7109,False,False,unconfirmed
+P068,SU-45RUM95412847,28.27818,85.9333,Southern Tibet,rock or soil slope,2.4298,False,False,unconfirmed
+P072,SU-45RUM95441326,28.14128,85.9335,Southern Tibet,cannot tell,3.6598,False,False,unconfirmed
+P082,SU-45RUM16787611,28.69703,85.12774,Southern Tibet,rock or soil slope,1.0537,False,False,unconfirmed
+P087,SU-45RTM67527977,28.72567,84.62607,Nepal,debris on ice or rock glacier,4.5061,False,False,unconfirmed
+P097,SU-45RUM22547245,28.66733,85.18444,Southern Tibet,rock or soil slope,3.4909,False,False,unconfirmed
+P105,SU-45RUM68115154,28.48521,85.65115,Southern Tibet,rock or soil slope,1.5555,False,False,unconfirmed
+P112,SU-45RUM15737449,28.68372,85.11477,Nepal,cannot tell,3.3468,False,False,unconfirmed
+P113,SU-45RUM23807074,28.65257,85.1991,Southern Tibet,rock or soil slope,2.4962,False,False,unconfirmed
+P116,SU-45RVM47010780,28.10011,86.46361,Southern Tibet,rock or soil slope,2.6421,False,False,unconfirmed
+P119,SU-45RVM44701824,28.19307,86.44526,Southern Tibet,rock or soil slope,2.8974,False,False,unconfirmed
+P123,SU-45RUM10067263,28.66742,85.05953,Nepal,rock or soil slope,1.4025,False,False,unconfirmed
+P126,SU-45RUM43246987,28.64856,85.39555,Southern Tibet,cannot tell,3.886,False,False,unconfirmed
+P127,SU-45RUM76331320,28.13829,85.74294,Nepal,rock or soil slope,2.6249,False,False,unconfirmed
+P128,SU-45RUM95800408,28.05717,85.93856,Southern Tibet,debris on ice or rock glacier,3.9056,True,False,unconfirmed
+P134,SU-45RUM96913012,28.29218,85.953,Southern Tibet,debris on ice or rock glacier,2.2711,False,False,unconfirmed
+P135,SU-45RVM23341083,28.12195,86.21192,Nepal,cannot tell,2.6625,False,False,unconfirmed
+P137,SU-45RVM11611836,28.18983,86.10128,Southern Tibet,cannot tell,3.2518,False,False,unconfirmed
+P138,SU-45RVM52981092,28.11851,86.51906,Southern Tibet,cannot tell,3.4367,False,False,unconfirmed
+P145,SU-45RUM20477404,28.68612,85.16462,Southern Tibet,rock or soil slope,1.9098,False,False,unconfirmed
+P146,SU-45RVM49560969,28.10903,86.4895,Southern Tibet,rock or soil slope,2.2369,False,False,unconfirmed
+P149,SU-45RVM06271155,28.12251,86.04333,Southern Tibet,rock or soil slope,1.7403,False,False,unconfirmed
+P153,SU-45RTM60357524,28.68044,84.54558,Nepal,cannot tell,3.5514,False,False,unconfirmed
+P156,SU-45RVM52591866,28.19686,86.51936,Southern Tibet,debris on ice or rock glacier,2.525,False,False,unconfirmed
+P163,SU-45RTM82797140,28.65073,84.7755,Southern Tibet,cannot tell,2.0401,False,False,unconfirmed
+P164,SU-45RUM84283003,28.29268,85.8215,Southern Tibet,rock or soil slope,2.0593,False,False,unconfirmed
+P172,SU-45RUM36646801,28.62847,85.32984,Southern Tibet,rock or soil slope,2.0159,False,False,unconfirmed
+P177,SU-45RUM14087866,28.71879,85.09296,Southern Tibet,rock or soil slope,2.4512,False,False,unconfirmed
+P179,SU-45RUM20447833,28.72045,85.16122,Southern Tibet,rock or soil slope,3.4108,False,True,unconfirmed
+P180,SU-45RVM09092220,28.22253,86.07557,Southern Tibet,cannot tell,2.7541,False,False,unconfirmed
+P182,SU-45RTM85226717,28.61267,84.80494,Southern Tibet,rock or soil slope,2.9643,False,False,unconfirmed
+P183,SU-45RVM53700792,28.09587,86.52666,Southern Tibet,debris on ice or rock glacier,3.268,False,False,unconfirmed
+P184,SU-45RTM67763582,28.32533,84.66003,Nepal,debris on ice or rock glacier,1.4237,False,False,unconfirmed
+P192,SU-45RUM84582769,28.27085,85.8255,Southern Tibet,rock or soil slope,1.4037,False,False,unconfirmed
+P195,SU-45RVM32552619,28.25987,86.31146,Southern Tibet,cannot tell,2.3415,False,False,unconfirmed
+P197,SU-45RVM43711653,28.17316,86.42488,Southern Tibet,rock or soil slope,3.5808,False,False,unconfirmed
+P210,SU-45RUM21017875,28.71915,85.16551,Southern Tibet,rock or soil slope,2.9274,False,False,unconfirmed
+P211,SU-45RUM88150537,28.07317,85.85706,Nepal,rock or soil slope,2.8938,False,False,unconfirmed
+P215,SU-45RUL88819673,27.9946,85.86799,Nepal,rock or soil slope,2.6933,False,False,unconfirmed
+P220,SU-45RUM47925637,28.52478,85.4465,Southern Tibet,rock or soil slope,2.0168,False,False,unconfirmed
+P222,SU-45RUM97182178,28.21378,85.94679,Southern Tibet,rock or soil slope,2.7695,False,False,unconfirmed
+P230,SU-45RTM77817281,28.66367,84.72594,Southern Tibet,rock or soil slope,1.5706,False,False,unconfirmed
+P231,SU-45RUM32445913,28.54582,85.28652,Southern Tibet,rock or soil slope,3.5238,False,False,unconfirmed
+P233,SU-45RTM72057692,28.70216,84.65978,Southern Tibet,cannot tell,4.8944,False,False,unconfirmed
+P237,SU-45RUM35177461,28.6849,85.31621,Southern Tibet,rock or soil slope,2.4484,False,False,unconfirmed
+P239,SU-45RUM97782106,28.21278,85.9575,Southern Tibet,debris on ice or rock glacier,2.4271,False,False,unconfirmed
+P240,SU-45RVM14612340,28.23167,86.13206,Southern Tibet,rock or soil slope,1.8954,False,False,unconfirmed
+P242,SU-45RUM42527302,28.67333,85.39518,Southern Tibet,rock or soil slope,3.2846,False,False,unconfirmed
+P250,SU-45RUM23357317,28.66,85.18488,Southern Tibet,rock or soil slope,1.1905,False,True,unconfirmed
+P251,SU-45RVM34321266,28.13767,86.32886,Southern Tibet,rock or soil slope,1.8236,False,False,unconfirmed
+P252,SU-45RVM32161155,28.13545,86.30978,Southern Tibet,rock or soil slope,2.6321,False,False,unconfirmed
+P260,SU-45RUM20687236,28.66518,85.16561,Southern Tibet,rock or soil slope,1.517,False,False,unconfirmed
+P269,SU-45RUM18317533,28.68839,85.14,Southern Tibet,rock or soil slope,3.9209,False,True,unconfirmed
+P271,SU-45RUM33526177,28.56947,85.29834,Southern Tibet,rock or soil slope,2.6876,False,False,unconfirmed
+P274,SU-45RVM26401074,28.12137,86.24146,Southern Tibet,rock or soil slope,5.8874,False,False,unconfirmed
+P276,SU-45RVM04801191,28.124,86.02984,Southern Tibet,rock or soil slope,3.1543,True,False,unconfirmed
+P278,SU-45RUM09406696,28.61722,85.04797,Nepal,rock or soil slope,2.8364,False,False,unconfirmed
+P279,SU-45RUM64485571,28.52185,85.61743,Southern Tibet,rock or soil slope,2.2422,False,False,unconfirmed
+P281,SU-45RTM69565886,28.53312,84.64326,Nepal,debris on ice or rock glacier,3.6157,False,False,unconfirmed
+P289,SU-45RVM46530360,28.05639,86.45378,Southern Tibet,debris on ice or rock glacier,2.6186,False,False,unconfirmed
+P290,SU-45RUM94122919,28.27978,85.92175,Southern Tibet,cannot tell,3.0479,False,False,unconfirmed
+P291,SU-45RUM22876465,28.59889,85.18464,Southern Tibet,rock or soil slope,3.0234,False,False,unconfirmed
+P293,SU-45RUM03527917,28.72827,84.98664,Southern Tibet,rock or soil slope,3.7615,False,False,unconfirmed
+P297,SU-45RUL88219745,27.99867,85.86606,Nepal,rock or soil slope,3.7279,False,False,unconfirmed
+P299,SU-45RUM97422547,28.25203,85.9515,Southern Tibet,rock or soil slope,2.8356,False,False,unconfirmed
+P301,SU-45RTM68783735,28.3436,84.64106,Nepal,debris on ice or rock glacier,1.7368,False,False,unconfirmed
+P303,SU-45RVM46922712,28.26841,86.46101,Southern Tibet,rock or soil slope,4.1595,False,False,unconfirmed
+P305,SU-45RUM02806993,28.63327,84.98986,Southern Tibet,rock or soil slope,4.4586,False,False,unconfirmed
+P307,SU-45RUM86620699,28.08867,85.84394,Nepal,rock or soil slope,2.2396,False,False,unconfirmed
+P310,SU-45RUM32986786,28.6145,85.30178,Southern Tibet,rock or soil slope,2.2281,False,False,unconfirmed
+P313,SU-45RUM15226960,28.64099,85.10842,Nepal,debris on ice or rock glacier,4.3824,False,False,unconfirmed
+P317,SU-45RUM22156471,28.59626,85.18135,Southern Tibet,cannot tell,2.0905,False,False,unconfirmed
+P322,SU-45RVL07689877,28.01067,86.05977,Southern Tibet,cannot tell,2.096,False,False,unconfirmed
+P325,SU-45RUM31005100,28.48112,85.27112,Southern Tibet,rock or soil slope,1.9904,False,False,unconfirmed
+P330,SU-45RUM90041779,28.18338,85.88287,Southern Tibet,cannot tell,2.0232,False,False,unconfirmed
+P331,SU-45RUM17327794,28.71219,85.13271,Southern Tibet,cannot tell,3.4086,False,False,unconfirmed
+P333,SU-45RVM05970468,28.06044,86.03784,Southern Tibet,cannot tell,2.3552,False,False,unconfirmed
+P335,SU-45RUM12646363,28.58739,85.08639,Nepal,debris on ice or rock glacier,1.5857,False,False,unconfirmed
+P341,SU-45RVM36840009,28.02407,86.36366,Southern Tibet,cannot tell,3.6008,False,False,unconfirmed
+P342,SU-45RVM38041797,28.18545,86.36994,Southern Tibet,rock or soil slope,2.2132,False,False,unconfirmed
+P345,SU-45RUM34786231,28.57617,85.30764,Southern Tibet,cannot tell,2.2705,False,False,unconfirmed
+P347,SU-45RUM18557842,28.71833,85.14228,Southern Tibet,rock or soil slope,2.529,False,False,unconfirmed
+P348,SU-45RUM88602382,28.23813,85.86798,Southern Tibet,rock or soil slope,2.1292,False,False,unconfirmed
+P354,SU-45RVM12451839,28.18878,86.1065,Southern Tibet,cannot tell,4.223,False,False,unconfirmed
+P356,SU-45RUM17567383,28.67948,85.13449,Southern Tibet,cannot tell,1.322,False,False,unconfirmed
+P357,SU-45RVM10681500,28.15678,86.0893,Southern Tibet,debris on ice or rock glacier,2.8448,False,False,unconfirmed
+P370,SU-45RVM25292331,28.23311,86.23611,Southern Tibet,rock or soil slope,1.4512,True,False,unconfirmed
+P374,SU-45RVM43652262,28.21557,86.42636,Southern Tibet,cannot tell,4.2049,False,False,unconfirmed
+P377,SU-45RVM34951323,28.13363,86.35408,Southern Tibet,debris on ice or rock glacier,3.5431,False,False,unconfirmed
+P378,SU-45RUM35476663,28.61807,85.30824,Southern Tibet,rock or soil slope,2.1406,False,False,unconfirmed
+P380,SU-45RUM92652673,28.26118,85.9093,Southern Tibet,rock or soil slope,2.0668,False,False,unconfirmed
+P386,SU-45RUM98983003,28.29433,85.96557,Southern Tibet,cannot tell,2.2691,False,False,unconfirmed
+P388,SU-45RVM53132331,28.23475,86.5229,Southern Tibet,rock or soil slope,1.5557,True,False,unconfirmed
+P390,SU-45RTM81956954,28.64104,84.76857,Southern Tibet,cannot tell,2.3521,False,False,unconfirmed
+P391,SU-45RVM38102430,28.23787,86.37846,Southern Tibet,cannot tell,3.1532,False,False,unconfirmed
+P393,SU-45RUM12766246,28.57356,85.08222,Nepal,debris on ice or rock glacier,2.3799,False,False,unconfirmed
+P396,SU-45RVM44252121,28.214,86.42639,Southern Tibet,cannot tell,3.3821,False,False,unconfirmed
+P397,SU-45RVM12451788,28.18292,86.10465,Southern Tibet,rock or soil slope,1.7826,True,False,unconfirmed
+P398,SU-45RTM93176975,28.63883,84.88116,Southern Tibet,cannot tell,1.7381,False,False,unconfirmed
+P403,SU-45RVM03091599,28.16867,86.02156,Southern Tibet,rock or soil slope,2.5969,False,False,unconfirmed
+P409,SU-45RVM38851767,28.184,86.37622,Southern Tibet,cannot tell,6.3481,False,False,unconfirmed
+P411,SU-45RUM25697974,28.73452,85.21122,Southern Tibet,rock or soil slope,2.8928,False,False,unconfirmed
+P414,SU-45RUM87911152,28.11645,85.84851,Nepal,cannot tell,1.4935,False,False,unconfirmed
+P415,SU-45RUM63045574,28.52492,85.60878,Southern Tibet,cannot tell,5.7988,False,False,unconfirmed
+P418,SU-45RVM48481386,28.15267,86.47761,Southern Tibet,cannot tell,5.686,False,False,unconfirmed
+P422,SU-45RTM64497926,28.72322,84.59155,Nepal,cannot tell,5.2431,False,False,unconfirmed
+P425,SU-45RVM22830984,28.12233,86.20772,Nepal,cannot tell,3.1727,False,False,unconfirmed
+P426,SU-45RUM02237629,28.69988,84.97699,Southern Tibet,rock or soil slope,2.3062,True,False,unconfirmed
+P427,SU-45RVM17581392,28.15202,86.16376,Southern Tibet,rock or soil slope,2.9918,False,True,unconfirmed
+P428,SU-45RUM24827977,28.73439,85.20822,Southern Tibet,rock or soil slope,1.5641,False,False,unconfirmed
+P429,SU-45RUM21226387,28.58907,85.17371,Nepal,cannot tell,2.0192,False,False,unconfirmed
+P434,SU-45RTM78267419,28.67417,84.72944,Southern Tibet,rock or soil slope,2.3307,False,False,unconfirmed
+P438,SU-45RUM10516912,28.64792,85.07169,Nepal,rock or soil slope,1.2888,False,False,unconfirmed
+P439,SU-45RTM89667959,28.72789,84.85378,Southern Tibet,debris on ice or rock glacier,1.1984,False,False,unconfirmed
+P441,SU-45RVM18991380,28.1453,86.17406,Southern Tibet,cannot tell,3.7956,False,False,unconfirmed
+P449,SU-45RUM66435058,28.47458,85.63347,Southern Tibet,rock or soil slope,2.6172,False,False,unconfirmed
+P452,SU-45RUM93462841,28.27457,85.91516,Southern Tibet,cannot tell,2.1857,False,False,unconfirmed
+P455,SU-45RVM11192574,28.25658,86.0931,Southern Tibet,rock or soil slope,3.5507,False,False,unconfirmed
+P456,SU-45RTM66177965,28.72576,84.60672,Nepal,rock or soil slope,3.066,False,False,unconfirmed
+P457,SU-45RTM77547374,28.67217,84.72699,Southern Tibet,rock or soil slope,3.7139,False,False,unconfirmed
+P464,SU-45RTM89847989,28.72973,84.85338,Southern Tibet,rock or soil slope,1.9127,False,False,unconfirmed
+P465,SU-45RVM17882685,28.26767,86.16206,Southern Tibet,rock or soil slope,2.7951,False,False,unconfirmed
+P466,SU-45RVM14221758,28.17979,86.12331,Southern Tibet,rock or soil slope,2.6847,False,False,unconfirmed
+P468,SU-45RVM49500720,28.08817,86.48156,Southern Tibet,rock or soil slope,3.3486,False,True,unconfirmed
+P470,SU-45RUM12797905,28.72513,85.0826,Southern Tibet,cannot tell,1.1676,False,False,unconfirmed
+P477,SU-45RUM83952796,28.272,85.81455,Southern Tibet,cannot tell,1.5632,False,False,unconfirmed
+P479,SU-45RUM88692496,28.27329,85.86161,Southern Tibet,cannot tell,1.1557,False,False,unconfirmed
+P489,SU-45RUM21706447,28.59293,85.17922,Southern Tibet,debris on ice or rock glacier,1.7452,False,False,unconfirmed
+P490,SU-45RTM94496801,28.62273,84.89782,Southern Tibet,rock or soil slope,1.44,False,False,unconfirmed
+P493,SU-45RUM32895877,28.54261,85.28864,Southern Tibet,rock or soil slope,2.6183,True,False,unconfirmed
+P498,SU-45RVM40262079,28.2232,86.38232,Southern Tibet,rock or soil slope,2.2478,False,True,unconfirmed
+P501,SU-45RUM16187503,28.69026,85.11987,Southern Tibet,rock or soil slope,1.3419,False,False,unconfirmed
+P503,SU-45RUM85840819,28.0948,85.84098,Nepal,rock or soil slope,1.4315,False,False,unconfirmed
+P504,SU-45RUM25637923,28.72849,85.21335,Southern Tibet,rock or soil slope,3.0085,False,False,unconfirmed
+P506,SU-45RVM04590462,28.06242,86.03206,Southern Tibet,cannot tell,5.3245,False,False,unconfirmed
+P511,SU-45RTM72057824,28.71322,84.67222,Southern Tibet,cannot tell,2.7042,False,False,unconfirmed
+P512,SU-45RUM35116207,28.57367,85.307,Southern Tibet,cannot tell,2.0574,False,False,unconfirmed
+P517,SU-45RUM95231488,28.15322,85.93339,Southern Tibet,rock or soil slope,2.4503,False,False,unconfirmed
+P520,SU-45RTM79227215,28.65622,84.74372,Southern Tibet,rock or soil slope,2.7655,False,False,unconfirmed
+P521,SU-45RUM35415778,28.53367,85.31369,Southern Tibet,rock or soil slope,1.7473,False,False,unconfirmed
+P522,SU-45RUM23566564,28.60603,85.19491,Southern Tibet,rock or soil slope,1.5614,False,False,unconfirmed
+P523,SU-45RUM10547629,28.70111,85.06045,Southern Tibet,rock or soil slope,2.9592,False,True,unconfirmed
+P532,SU-45RUM27283951,28.37529,85.22993,Southern Tibet,cannot tell,2.031,False,False,unconfirmed
+P536,SU-45RTM96626807,28.6233,84.92262,Southern Tibet,rock or soil slope,2.4892,False,False,unconfirmed
+P538,SU-45RTM61497971,28.72283,84.55769,Nepal,cannot tell,2.6397,False,False,unconfirmed
+P539,SU-45RUM06917122,28.65178,85.02389,Southern Tibet,rock or soil slope,2.0587,False,False,unconfirmed
+P544,SU-45RUM89022961,28.29159,85.86438,Southern Tibet,cannot tell,3.4099,False,False,unconfirmed
+P545,SU-45RVM40682745,28.26557,86.39546,Southern Tibet,cannot tell,3.4573,False,False,unconfirmed
+P548,SU-45RVM07890462,28.06428,86.06317,Southern Tibet,rock or soil slope,3.7499,False,False,unconfirmed
+P549,SU-45RVM40711275,28.14338,86.39049,Southern Tibet,cannot tell,5.0422,False,False,unconfirmed
+P551,SU-45RTM90657896,28.72467,84.85694,Southern Tibet,cannot tell,0.9337,False,False,unconfirmed
+P552,SU-45RUM04036309,28.57767,84.99469,Nepal,cannot tell,3.7013,False,False,unconfirmed
+P562,SU-45RVM11881659,28.1735,86.09922,Southern Tibet,rock or soil slope,2.8303,False,False,unconfirmed
+P563,SU-45RVM43770741,28.08908,86.42839,Southern Tibet,rock or soil slope,3.2235,False,True,unconfirmed
+P568,SU-45RUM89802499,28.24644,85.87567,Southern Tibet,rock or soil slope,4.7478,False,False,unconfirmed
+P571,SU-45RTM98636687,28.61322,84.93821,Southern Tibet,cannot tell,3.3118,False,False,unconfirmed
+P574,SU-45RVM51511341,28.14428,86.5085,Southern Tibet,rock or soil slope,1.0976,False,False,unconfirmed
+P579,SU-45RUM02176819,28.62867,84.98161,Southern Tibet,rock or soil slope,1.1355,False,False,unconfirmed
+P581,SU-45RUM15287302,28.66912,85.10502,Nepal,cannot tell,2.2143,False,False,unconfirmed
+P583,SU-45RUM16667782,28.70944,85.12666,Southern Tibet,cannot tell,2.2949,False,False,unconfirmed
+P585,SU-45RVM53251080,28.11867,86.52049,Southern Tibet,cannot tell,2.3652,False,False,unconfirmed
+P588,SU-45RVM14791176,28.13178,86.132,Southern Tibet,cannot tell,1.9803,False,False,unconfirmed
+P602,SU-45RUM23866696,28.61707,85.19474,Nepal,rock or soil slope,3.0978,False,True,unconfirmed
+P606,SU-45RVM04651767,28.18072,86.03175,Southern Tibet,rock or soil slope,3.2953,False,False,unconfirmed
+P610,SU-45RVM47101848,28.19942,86.45481,Southern Tibet,cannot tell,4.4721,False,False,unconfirmed
+P623,SU-45RUM11686315,28.58072,85.08069,Nepal,debris on ice or rock glacier,2.1262,False,False,unconfirmed
+P629,SU-45RUM96401446,28.15344,85.94584,Southern Tibet,rock or soil slope,2.2553,False,False,unconfirmed
+P630,SU-45RVM05401683,28.1724,86.03446,Southern Tibet,rock or soil slope,3.3312,False,False,unconfirmed
+P640,SU-45RUM24647173,28.66095,85.20611,Southern Tibet,rock or soil slope,2.0635,False,True,unconfirmed
+P647,SU-45RUM48795934,28.55328,85.453,Southern Tibet,rock or soil slope,1.6887,False,False,unconfirmed
+P650,SU-45RUM34126732,28.62055,85.30497,Southern Tibet,rock or soil slope,1.5956,False,False,unconfirmed
+P653,SU-45RVM21422478,28.25033,86.19389,Southern Tibet,cannot tell,2.2291,False,False,unconfirmed
+P672,SU-45RUM14807182,28.66397,85.10297,Nepal,rock or soil slope,2.9775,False,False,unconfirmed
+P673,SU-45RUM91841512,28.15811,85.89895,Southern Tibet,cannot tell,3.9703,False,False,unconfirmed
+P678,SU-45RUM85482457,28.24283,85.83253,Southern Tibet,debris on ice or rock glacier,1.9123,False,False,unconfirmed
+P685,SU-45RUM21706288,28.58144,85.17598,Nepal,cannot tell,1.8729,False,False,unconfirmed
+P691,SU-45RUM26086750,28.62122,85.21722,Southern Tibet,rock or soil slope,4.8567,False,False,unconfirmed
+P693,SU-45RVM48211053,28.11811,86.47336,Southern Tibet,debris on ice or rock glacier,2.4604,False,False,unconfirmed

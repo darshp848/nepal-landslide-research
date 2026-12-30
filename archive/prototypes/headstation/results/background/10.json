@@ -1,0 +1,24 @@
+{
+ "station": "CH.BERNI",
+ "channel": "BHZ",
+ "start": "2025-02-27",
+ "days": 30,
+ "coverage": 0.9997569444444444,
+ "exit_code": 0,
+ "safe": false,
+ "python_alarms": [],
+ "c_alarms": [],
+ "node_alarms": [],
+ "shifted_alarms": [
+  [],
+  [],
+  []
+ ],
+ "sent_ms": [],
+ "end": "END seconds 2592000 alarms 0 health 4335 max_health_gap_ms 603051 max_silence_ms 1994 max_episode_s 22 worst_send_ms 0 votes 0 airtime_ms 5613825 dropped 0 faults 0 pages 100 history_min 43199 bg_um_s 0.0220 waiting 0",
+ "episodes": 2,
+ "background_um_s": 0.022961673649424405,
+ "skipped_for_gaps": [
+  "2024-09-10"
+ ]
+}

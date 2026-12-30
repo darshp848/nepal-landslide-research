@@ -1,0 +1,21 @@
+valley,alarm,people_per_collapse,any_warning_pct,ten_min_pct,can_walk_out_pct
+A,perfect: 1 min after collapse,170.43813,98.24793,86.22277,91.091225
+A,"perfect, 1 min to react",170.43813,98.24793,86.22277,93.55691
+A,"perfect, 5 min to react",170.43813,98.24793,86.22277,88.34269
+A,"perfect, 10 min to react",170.43813,98.24793,86.22277,81.73944
+A,"1 stream posts, chosen for near people",170.43813,32.1628,30.634838,31.05914
+A,"3 stream posts, chosen for near people",170.43813,59.641148,50.304867,53.60854
+A,"5 stream posts, chosen for near people",170.43813,66.225586,58.17614,61.02116
+A,"10 stream posts, chosen for near people",170.43813,78.46915,67.8035,72.13971
+A,"20 stream posts, chosen for near people",170.43813,86.70912,74.57189,78.91141
+A,"5 stream posts, chosen for main score",170.43813,69.284,55.939354,61.021202
+A,"10 stream posts, chosen for main score",170.43813,76.78987,65.070435,69.31187
+A,"10 stream posts, R1 largest towns",170.43813,5.623034,1.5451488,2.77064
+A,"10 stream posts, R2 evenly spaced",170.43813,37.890522,29.240927,34.143703
+A,"10 stream posts, R3 border first",170.43813,32.576473,18.380728,22.213358
+A,"10 stream posts, R4 side-valley mouths",170.43813,50.651512,35.97582,38.73504
+A,distant seismic only (3 min),170.43813,62.14276,53.75155,56.589226
+A,distant seismic + 5 posts,170.43813,82.47829,71.831474,75.68942
+A,distant seismic + 10 posts,170.43813,85.62747,74.51545,78.48541
+A,distant seismic + 20 posts,170.43813,89.41439,77.6017,81.9044
+A,alarm 38 min after collapse (as on 26 Aug 2026),170.43813,43.460434,23.587599,30.795101

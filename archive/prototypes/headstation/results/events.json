@@ -1,0 +1,3298 @@
+[
+ {
+  "kind": "collapse",
+  "t": "2003-07-25T10:20:37",
+  "case": 3,
+  "place": "Iliamna, Red Glacier",
+  "volume_Mm3": "16.0",
+  "type": "ice avalanche",
+  "pair": {
+   "first_s": 16,
+   "agreed_s": null
+  },
+  "first": {
+   "sta": "AV.IVS",
+   "cha": "EHZ",
+   "km": 2.2,
+   "usable": true,
+   "exit_code": 0,
+   "c_alarms": [
+    64396,
+    86416
+   ],
+   "python_alarms": [
+    64396,
+    86416
+   ],
+   "same": true,
+   "alarm_s": 17,
+   "new_alarm": true,
+   "decision_after_onset_s": 41,
+   "by_override": false,
+   "other_alarms": 1,
+   "peak_um_s": 3.7503339916102885,
+   "background_um_s": 0.054946192257969685,
+   "clipped": false,
+   "flat_top": 0.281,
+   "node_alarms": [
+    64396.994,
+    86416.994
+   ],
+   "shifted_alarm_s": [
+    16,
+    16,
+    16
+   ],
+   "sent_ms": [
+    1403,
+    1466
+   ],
+   "episode": {
+    "onset_s": -24,
+    "loud_best": 20,
+    "top_best": 40,
+    "quake_shaped": false,
+    "peak_um_s": 3.7503339916102885,
+    "limit_um_s": 0.5955521325912274
+   }
+  },
+  "second": {
+   "sta": "AV.INE",
+   "cha": "EHZ",
+   "km": 3.6,
+   "usable": true,
+   "exit_code": 0,
+   "c_alarms": [
+    86418
+   ],
+   "python_alarms": [
+    86418
+   ],
+   "same": true,
+   "alarm_s": 19,
+   "new_alarm": true,
+   "decision_after_onset_s": 15,
+   "by_override": false,
+   "other_alarms": 0,
+   "peak_um_s": 4.025664189288976,
+   "background_um_s": 0.05239454002713228,
+   "clipped": false,
+   "flat_top": 0.314,
+   "node_alarms": [
+    86418.994
+   ],
+   "shifted_alarm_s": [
+    18,
+    17,
+    17
+   ],
+   "sent_ms": [
+    1718
+   ],
+   "episode": {
+    "onset_s": 4,
+    "loud_best": 20,
+    "top_best": 40,
+    "quake_shaped": false,
+    "peak_um_s": 4.025664189288976,
+    "limit_um_s": 0.5955521325912274
+   },
+   "km_from_first": 5.8
+  },
+  "unusable": []
+ },
+ {
+  "kind": "collapse",
+  "t": "2004-02-09T21:47:54",
+  "case": 4,
+  "place": "Iliamna, Umbrella Glacier",
+  "volume_Mm3": "3.5",
+  "type": "ice avalanche",
+  "pair": {
+   "first_s": 40,
+   "agreed_s": null
+  },
+  "first": {
+   "sta": "AV.IVS",
+   "cha": "EHZ",
+   "km": 2.0,
+   "usable": true,
+   "exit_code": 0,
+   "c_alarms": [],
+   "python_alarms": [],
+   "same": true,
+   "alarm_s": null,
+   "new_alarm": false,
+   "decision_after_onset_s": null,
+   "by_override": null,
+   "other_alarms": 0,
+   "peak_um_s": 2.7158797089296516,
+   "background_um_s": 0.26467414035114023,
+   "clipped": false,
+   "flat_top": 0.033,
+   "node_alarms": [],
+   "shifted_alarm_s": [
+    null,
+    null,
+    null
+   ],
+   "sent_ms": []
+  },
+  "second": {
+   "sta": "AV.INE",
+   "cha": "EHZ",
+   "km": 4.0,
+   "usable": true,
+   "exit_code": 0,
+   "c_alarms": [
+    86440,
+    87796
+   ],
+   "python_alarms": [
+    86440,
+    87796
+   ],
+   "same": true,
+   "alarm_s": 41,
+   "new_alarm": true,
+   "decision_after_onset_s": 36,
+   "by_override": false,
+   "other_alarms": 1,
+   "peak_um_s": 4.1097004319154085,
+   "background_um_s": 0.04113893521385343,
+   "clipped": false,
+   "flat_top": 0.183,
+   "node_alarms": [
+    86440.994,
+    87796.994
+   ],
+   "shifted_alarm_s": [
+    41,
+    41,
+    41
+   ],
+   "sent_ms": [
+    2883,
+    1581
+   ],
+   "episode": {
+    "onset_s": 5,
+    "loud_best": 20,
+    "top_best": 36,
+    "quake_shaped": false,
+    "peak_um_s": 4.1097004319154085,
+    "limit_um_s": 1.8136820846589203
+   },
+   "km_from_first": 5.8
+  },
+  "unusable": []
+ },
+ {
+  "kind": "collapse",
+  "t": "2004-09-10T11:36:15",
+  "case": 5,
+  "place": "Iliamna, Lateral Glacier",
+  "volume_Mm3": "5.0",
+  "type": "rock and ice avalanche",
+  "pair": {
+   "first_s": 40,
+   "agreed_s": null
+  },
+  "first": {
+   "sta": "AV.INE",
+   "cha": "EHZ",
+   "km": 2.8,
+   "usable": true,
+   "exit_code": 0,
+   "c_alarms": [],
+   "python_alarms": [],
+   "same": true,
+   "alarm_s": null,
+   "new_alarm": false,
+   "decision_after_onset_s": null,
+   "by_override": null,
+   "other_alarms": 0,
+   "peak_um_s": 0.15803684589039918,
+   "background_um_s": 0.023948274693153696,
+   "clipped": false,
+   "flat_top": 0.001,
+   "node_alarms": [],
+   "shifted_alarm_s": [
+    null,
+    null,
+    null
+   ],
+   "sent_ms": []
+  },
+  "second": {
+   "sta": "AV.IVS",
+   "cha": "EHZ",
+   "km": 3.1,
+   "usable": true,
+   "exit_code": 0,
+   "c_alarms": [
+    34901,
+    86440
+   ],
+   "python_alarms": [
+    34900,
+    86440
+   ],
+   "same": true,
+   "alarm_s": 41,
+   "new_alarm": true,
+   "decision_after_onset_s": 35,
+   "by_override": true,
+   "other_alarms": 1,
+   "peak_um_s": 2.940640409134796,
+   "background_um_s": 0.026765036824763562,
+   "clipped": false,
+   "flat_top": 0.104,
+   "node_alarms": [
+    34901.994,
+    86440.994
+   ],
+   "shifted_alarm_s": [
+    43,
+    39,
+    40
+   ],
+   "sent_ms": [
+    1872,
+    2655
+   ],
+   "episode": {
+    "onset_s": 6,
+    "loud_best": 20,
+    "top_best": 40,
+    "quake_shaped": true,
+    "peak_um_s": 2.940640409134796,
+    "limit_um_s": 0.5
+   },
+   "km_from_first": 5.8
+  },
+  "unusable": []
+ },
+ {
+  "kind": "collapse",
+  "t": "2005-09-14T19:59:38",
+  "case": 6,
+  "place": "Mount Steller",
+  "volume_Mm3": "50.0",
+  "type": "rock and ice avalanche",
+  "pair": null,
+  "first": {
+   "sta": "XZ.KHIT",
+   "cha": "BHZ",
+   "km": 12.0,
+   "usable": true,
+   "exit_code": 0,
+   "c_alarms": [
+    86455
+   ],
+   "python_alarms": [
+    86455
+   ],
+   "same": true,
+   "alarm_s": 56,
+   "new_alarm": true,
+   "decision_after_onset_s": 50,
+   "by_override": false,
+   "other_alarms": 0,
+   "peak_um_s": 91.08317502119445,
+   "background_um_s": 0.02369404386485022,
+   "clipped": false,
+   "flat_top": 0.006,
+   "node_alarms": [
+    86455.994
+   ],
+   "shifted_alarm_s": [
+    50,
+    53,
+    50
+   ],
+   "sent_ms": [
+    1798
+   ],
+   "episode": {
+    "onset_s": 6,
+    "loud_best": 20,
+    "top_best": 26,
+    "quake_shaped": false,
+    "peak_um_s": 91.08317502119445,
+    "limit_um_s": 0.5
+   }
+  },
+  "second": null,
+  "unusable": []
+ },
+ {
+  "kind": "collapse",
+  "t": "2009-08-08T22:16:16",
+  "case": 8,
+  "place": "Hsiaolin",
+  "volume_Mm3": "25.0",
+  "type": "debris avalanche, debris flow",
+  "pair": null,
+  "first": null,
+  "second": null,
+  "unusable": [
+   {
+    "sta": "TW.TPUB",
+    "cha": "HHZ",
+    "km": 15.5,
+    "usable": false,
+    "why": "no data"
+   }
+  ]
+ },
+ {
+  "kind": "collapse",
+  "t": "2009-08-10T11:05:56",
+  "case": 9,
+  "place": "Butangbunasi / Fuxing",
+  "volume_Mm3": "83.8",
+  "type": "landslide",
+  "pair": null,
+  "first": null,
+  "second": null,
+  "unusable": [
+   {
+    "sta": "TW.TPUB",
+    "cha": "HHZ",
+    "km": 14.9,
+    "usable": false,
+    "why": "no data"
+   }
+  ]
+ },
+ {
+  "kind": "collapse",
+  "t": "2012-05-21T14:25:32",
+  "case": 14,
+  "place": "Hubbard Glacier",
+  "volume_Mm3": "9.0",
+  "type": "rock avalanche",
+  "pair": null,
+  "first": null,
+  "second": null,
+  "unusable": [
+   {
+    "sta": "XZ.BCP",
+    "cha": "BHZ",
+    "km": 15.6,
+    "usable": false,
+    "why": "no data"
+   }
+  ]
+ },
+ {
+  "kind": "collapse",
+  "t": "2013-02-02T13:55:50",
+  "case": 16,
+  "place": "Iliamna",
+  "volume_Mm3": "5.6",
+  "type": "ice avalanche",
+  "pair": {
+   "first_s": 103,
+   "agreed_s": null
+  },
+  "first": {
+   "sta": "AV.IVE",
+   "cha": "EHZ",
+   "km": 1.0,
+   "usable": true,
+   "exit_code": 0,
+   "c_alarms": [
+    86503
+   ],
+   "python_alarms": [
+    86503
+   ],
+   "same": true,
+   "alarm_s": 104,
+   "new_alarm": true,
+   "decision_after_onset_s": 36,
+   "by_override": false,
+   "other_alarms": 0,
+   "peak_um_s": 8.129659865810778,
+   "background_um_s": 0.03885806848355908,
+   "clipped": false,
+   "flat_top": 0.563,
+   "node_alarms": [
+    86503.994
+   ],
+   "shifted_alarm_s": [
+    103,
+    102,
+    102
+   ],
+   "sent_ms": [
+    1581
+   ],
+   "episode": {
+    "onset_s": 68,
+    "loud_best": 20,
+    "top_best": 40,
+    "quake_shaped": false,
+    "peak_um_s": 8.129659865810778,
+    "limit_um_s": 3.629710165940013
+   }
+  },
+  "second": {
+   "sta": "AV.IVS",
+   "cha": "EHZ",
+   "km": 3.3,
+   "usable": true,
+   "exit_code": 0,
+   "c_alarms": [],
+   "python_alarms": [],
+   "same": true,
+   "alarm_s": null,
+   "new_alarm": false,
+   "decision_after_onset_s": null,
+   "by_override": null,
+   "other_alarms": 0,
+   "peak_um_s": 1.6422112567370697,
+   "background_um_s": 1.024305882634736,
+   "clipped": false,
+   "flat_top": 0.005,
+   "node_alarms": [],
+   "shifted_alarm_s": [
+    null,
+    null,
+    null
+   ],
+   "sent_ms": [],
+   "km_from_first": 3.7
+  },
+  "unusable": []
+ },
+ {
+  "kind": "collapse",
+  "t": "2013-04-11T03:30:24",
+  "case": 17,
+  "place": "Bingham Canyon pit",
+  "volume_Mm3": "30.0",
+  "type": "rock avalanche",
+  "pair": null,
+  "first": {
+   "sta": "UU.NOQ",
+   "cha": "HHZ",
+   "km": 13.6,
+   "usable": true,
+   "exit_code": 0,
+   "c_alarms": [
+    86426
+   ],
+   "python_alarms": [
+    86426
+   ],
+   "same": true,
+   "alarm_s": 27,
+   "new_alarm": true,
+   "decision_after_onset_s": 15,
+   "by_override": false,
+   "other_alarms": 0,
+   "peak_um_s": 3.9674881610314783,
+   "background_um_s": 0.038859917360061676,
+   "clipped": false,
+   "flat_top": 0.014,
+   "node_alarms": [
+    86427.994
+   ],
+   "shifted_alarm_s": [
+    26,
+    28,
+    27
+   ],
+   "sent_ms": [
+    1398
+   ],
+   "episode": {
+    "onset_s": 12,
+    "loud_best": 20,
+    "top_best": 30,
+    "quake_shaped": false,
+    "peak_um_s": 3.9674881610314783,
+    "limit_um_s": 0.5
+   }
+  },
+  "second": null,
+  "unusable": []
+ },
+ {
+  "kind": "collapse",
+  "t": "2013-04-11T05:04:58",
+  "case": 18,
+  "place": "Bingham Canyon pit",
+  "volume_Mm3": "22.0",
+  "type": "rock avalanche",
+  "pair": null,
+  "first": {
+   "sta": "UU.NOQ",
+   "cha": "HHZ",
+   "km": 13.6,
+   "usable": true,
+   "exit_code": 0,
+   "c_alarms": [
+    80752,
+    86456
+   ],
+   "python_alarms": [
+    80752,
+    86456
+   ],
+   "same": true,
+   "alarm_s": 57,
+   "new_alarm": true,
+   "decision_after_onset_s": 18,
+   "by_override": false,
+   "other_alarms": 1,
+   "peak_um_s": 4.215096626962375,
+   "background_um_s": 0.03912003826850058,
+   "clipped": false,
+   "flat_top": 0.006,
+   "node_alarms": [
+    80752.994,
+    86456.994
+   ],
+   "shifted_alarm_s": [
+    57,
+    56,
+    55
+   ],
+   "sent_ms": [
+    1375,
+    1358
+   ],
+   "episode": {
+    "onset_s": 39,
+    "loud_best": 20,
+    "top_best": 30,
+    "quake_shaped": false,
+    "peak_um_s": 4.215096626962375,
+    "limit_um_s": 0.5
+   }
+  },
+  "second": null,
+  "unusable": []
+ },
+ {
+  "kind": "collapse",
+  "t": "2014-03-22T17:37:25",
+  "case": 21,
+  "place": "Oso",
+  "volume_Mm3": "8.3",
+  "type": "debris avalanche-flow",
+  "pair": null,
+  "first": {
+   "sta": "TA.B05D",
+   "cha": "BHZ",
+   "km": 18.1,
+   "usable": true,
+   "exit_code": 0,
+   "c_alarms": [],
+   "python_alarms": [],
+   "same": true,
+   "alarm_s": null,
+   "new_alarm": false,
+   "decision_after_onset_s": null,
+   "by_override": null,
+   "other_alarms": 0,
+   "peak_um_s": 0.14732611995389897,
+   "background_um_s": 0.028099085738727218,
+   "clipped": false,
+   "flat_top": 0.01,
+   "node_alarms": [],
+   "shifted_alarm_s": [
+    null,
+    null,
+    null
+   ],
+   "sent_ms": []
+  },
+  "second": null,
+  "unusable": []
+ },
+ {
+  "kind": "collapse",
+  "t": "2014-07-21T23:24:04",
+  "case": 23,
+  "place": "Askja Caldera",
+  "volume_Mm3": "20.0",
+  "type": "rock slide, outburst flood",
+  "pair": {
+   "first_s": 22,
+   "agreed_s": 24
+  },
+  "first": {
+   "sta": "Z7.MOFO",
+   "cha": "HHZ",
+   "km": 3.5,
+   "usable": true,
+   "exit_code": 0,
+   "c_alarms": [
+    86422,
+    87449
+   ],
+   "python_alarms": [
+    86422,
+    87449
+   ],
+   "same": true,
+   "alarm_s": 23,
+   "new_alarm": true,
+   "decision_after_onset_s": 18,
+   "by_override": false,
+   "other_alarms": 1,
+   "peak_um_s": 8.296721353606658,
+   "background_um_s": 0.034540463805965906,
+   "clipped": false,
+   "flat_top": 0.004,
+   "node_alarms": [
+    86422.994,
+    87449.994
+   ],
+   "shifted_alarm_s": [
+    23,
+    24,
+    23
+   ],
+   "sent_ms": [
+    1621,
+    1609
+   ],
+   "episode": {
+    "onset_s": 5,
+    "loud_best": 20,
+    "top_best": 38,
+    "quake_shaped": false,
+    "peak_um_s": 8.296721353606658,
+    "limit_um_s": 0.5
+   }
+  },
+  "second": {
+   "sta": "Z7.ASK",
+   "cha": "HHZ",
+   "km": 4.8,
+   "usable": true,
+   "exit_code": 0,
+   "c_alarms": [
+    86424
+   ],
+   "python_alarms": [
+    86424
+   ],
+   "same": true,
+   "alarm_s": 25,
+   "new_alarm": true,
+   "decision_after_onset_s": 21,
+   "by_override": false,
+   "other_alarms": 0,
+   "peak_um_s": 15.703132601570726,
+   "background_um_s": 0.05631940689098181,
+   "clipped": false,
+   "flat_top": 0.003,
+   "node_alarms": [
+    86424.994
+   ],
+   "shifted_alarm_s": [
+    23,
+    23,
+    23
+   ],
+   "sent_ms": [
+    1438
+   ],
+   "episode": {
+    "onset_s": 4,
+    "loud_best": 20,
+    "top_best": 40,
+    "quake_shaped": false,
+    "peak_um_s": 15.703132601570726,
+    "limit_um_s": 0.54612371352532
+   },
+   "km_from_first": 7.5
+  },
+  "unusable": [
+   {
+    "sta": "Z7.OSKV",
+    "cha": "HHZ",
+    "km": 3.1,
+    "usable": false,
+    "why": "gaps: 59% of the day before, 0% of the event"
+   }
+  ]
+ },
+ {
+  "kind": "collapse",
+  "t": "2015-10-18T05:18:36",
+  "case": 26,
+  "place": "Taan Fjord",
+  "volume_Mm3": "76.0",
+  "type": "rock avalanche",
+  "pair": null,
+  "first": {
+   "sta": "AK.RKAV",
+   "cha": "BHZ",
+   "km": 16.7,
+   "usable": true,
+   "exit_code": 0,
+   "c_alarms": [],
+   "python_alarms": [],
+   "same": true,
+   "alarm_s": null,
+   "new_alarm": false,
+   "decision_after_onset_s": null,
+   "by_override": null,
+   "other_alarms": 0,
+   "peak_um_s": 0.7806323609235843,
+   "background_um_s": 0.026252270878109548,
+   "clipped": false,
+   "flat_top": 0.01,
+   "node_alarms": [],
+   "shifted_alarm_s": [
+    null,
+    null,
+    null
+   ],
+   "sent_ms": [],
+   "episode": {
+    "onset_s": 46,
+    "loud_best": 8,
+    "top_best": 17,
+    "quake_shaped": false,
+    "peak_um_s": 0.7806323609235843,
+    "limit_um_s": 0.5
+   }
+  },
+  "second": null,
+  "unusable": []
+ },
+ {
+  "kind": "collapse",
+  "t": "2016-05-22T07:57:34",
+  "case": 27,
+  "place": "Iliamna, Red Glacier",
+  "volume_Mm3": "16.0",
+  "type": "rock and ice avalanche",
+  "pair": {
+   "first_s": 65,
+   "agreed_s": null
+  },
+  "first": {
+   "sta": "AV.ILSW",
+   "cha": "BHZ",
+   "km": 6.2,
+   "usable": true,
+   "exit_code": 0,
+   "c_alarms": [
+    13070,
+    86465
+   ],
+   "python_alarms": [
+    13070,
+    86465
+   ],
+   "same": true,
+   "alarm_s": 66,
+   "new_alarm": true,
+   "decision_after_onset_s": 62,
+   "by_override": false,
+   "other_alarms": 1,
+   "peak_um_s": 2.515862546398695,
+   "background_um_s": 0.02391753224516669,
+   "clipped": false,
+   "flat_top": 0.008,
+   "node_alarms": [
+    13070.994,
+    86465.994
+   ],
+   "shifted_alarm_s": [
+    65,
+    66,
+    66
+   ],
+   "sent_ms": [
+    1643,
+    1575
+   ],
+   "episode": {
+    "onset_s": 4,
+    "loud_best": 20,
+    "top_best": 40,
+    "quake_shaped": false,
+    "peak_um_s": 2.515862546398695,
+    "limit_um_s": 0.8803473261867613
+   }
+  },
+  "second": {
+   "sta": "AV.IVE",
+   "cha": "EHZ",
+   "km": 3.4,
+   "usable": true,
+   "exit_code": 0,
+   "c_alarms": [],
+   "python_alarms": [],
+   "same": true,
+   "alarm_s": null,
+   "new_alarm": false,
+   "decision_after_onset_s": null,
+   "by_override": null,
+   "other_alarms": 0,
+   "peak_um_s": 0.03855773607780664,
+   "background_um_s": 0.026014889333658826,
+   "clipped": false,
+   "flat_top": 0.007,
+   "node_alarms": [],
+   "shifted_alarm_s": [
+    null,
+    null,
+    null
+   ],
+   "sent_ms": [],
+   "km_from_first": 7.8
+  },
+  "unusable": [
+   {
+    "sta": "AV.ILW",
+    "cha": "BHZ",
+    "km": 5.0,
+    "usable": false,
+    "why": "gaps: 59% of the day before, 100% of the event"
+   },
+   {
+    "sta": "AV.ILS",
+    "cha": "BHZ",
+    "km": 7.9,
+    "usable": false,
+    "why": "no data"
+   },
+   {
+    "sta": "AV.IVS",
+    "cha": "EHZ",
+    "km": 2.2,
+    "usable": false,
+    "why": "no data"
+   }
+  ]
+ },
+ {
+  "kind": "collapse",
+  "t": "2018-07-11T00:24:06",
+  "case": 33,
+  "place": "Iliamna, Red Glacier",
+  "volume_Mm3": "2.46",
+  "type": "ice avalanche",
+  "pair": {
+   "first_s": null,
+   "agreed_s": null
+  },
+  "first": {
+   "sta": "AV.IVE",
+   "cha": "EHZ",
+   "km": 3.8,
+   "usable": true,
+   "exit_code": 0,
+   "c_alarms": [],
+   "python_alarms": [],
+   "same": true,
+   "alarm_s": null,
+   "new_alarm": false,
+   "decision_after_onset_s": null,
+   "by_override": null,
+   "other_alarms": 0,
+   "peak_um_s": 0.031332656494031955,
+   "background_um_s": 0.023083987932115236,
+   "clipped": false,
+   "flat_top": 0.001,
+   "node_alarms": [],
+   "shifted_alarm_s": [
+    null,
+    null,
+    null
+   ],
+   "sent_ms": []
+  },
+  "second": {
+   "sta": "AV.ILW",
+   "cha": "EHZ",
+   "km": 4.5,
+   "usable": true,
+   "exit_code": 0,
+   "c_alarms": [],
+   "python_alarms": [],
+   "same": true,
+   "alarm_s": null,
+   "new_alarm": false,
+   "decision_after_onset_s": null,
+   "by_override": null,
+   "other_alarms": 0,
+   "peak_um_s": 0.03137630551483448,
+   "background_um_s": 0.02308333290671694,
+   "clipped": false,
+   "flat_top": 0.002,
+   "node_alarms": [],
+   "shifted_alarm_s": [
+    null,
+    null,
+    null
+   ],
+   "sent_ms": [],
+   "km_from_first": 8.2
+  },
+  "unusable": [
+   {
+    "sta": "AV.ILSW",
+    "cha": "BHZ",
+    "km": 6.8,
+    "usable": false,
+    "why": "gaps: 67% of the day before, 100% of the event"
+   },
+   {
+    "sta": "AV.ILS",
+    "cha": "BHZ",
+    "km": 8.6,
+    "usable": false,
+    "why": "no data"
+   },
+   {
+    "sta": "AV.ILNE",
+    "cha": "SHZ",
+    "km": 2.7,
+    "usable": false,
+    "why": "no data"
+   },
+   {
+    "sta": "AV.IVS",
+    "cha": "EHZ",
+    "km": 2.9,
+    "usable": false,
+    "why": "no data"
+   }
+  ]
+ },
+ {
+  "kind": "collapse",
+  "t": "2019-06-21T00:03:12",
+  "case": 36,
+  "place": "Iliamna, Red Glacier",
+  "volume_Mm3": "11.0",
+  "type": "rock and ice avalanche",
+  "pair": {
+   "first_s": -19,
+   "agreed_s": 12
+  },
+  "first": {
+   "sta": "AV.ILSW",
+   "cha": "BHZ",
+   "km": 6.4,
+   "usable": true,
+   "exit_code": 0,
+   "c_alarms": [
+    86434
+   ],
+   "python_alarms": [
+    86434
+   ],
+   "same": true,
+   "alarm_s": 35,
+   "new_alarm": true,
+   "decision_after_onset_s": 63,
+   "by_override": false,
+   "other_alarms": 0,
+   "peak_um_s": 3.684780513079379,
+   "background_um_s": 0.0236302106178898,
+   "clipped": false,
+   "flat_top": 0.012,
+   "node_alarms": [
+    86434.994
+   ],
+   "shifted_alarm_s": [
+    36,
+    37,
+    33
+   ],
+   "sent_ms": [
+    2461
+   ],
+   "episode": {
+    "onset_s": -28,
+    "loud_best": 20,
+    "top_best": 38,
+    "quake_shaped": false,
+    "peak_um_s": 3.684780513079379,
+    "limit_um_s": 0.5
+   }
+  },
+  "second": {
+   "sta": "AV.ILS",
+   "cha": "BHZ",
+   "km": 8.0,
+   "usable": true,
+   "exit_code": 0,
+   "c_alarms": [
+    86381
+   ],
+   "python_alarms": [
+    86381
+   ],
+   "same": true,
+   "alarm_s": -18,
+   "new_alarm": true,
+   "decision_after_onset_s": 16,
+   "by_override": false,
+   "other_alarms": 0,
+   "peak_um_s": 4.327520688748231,
+   "background_um_s": 0.02683608350370637,
+   "clipped": false,
+   "flat_top": 0.006,
+   "node_alarms": [
+    86381.994
+   ],
+   "shifted_alarm_s": [
+    -19,
+    -16,
+    -17
+   ],
+   "sent_ms": [
+    1381
+   ],
+   "episode": {
+    "onset_s": -34,
+    "loud_best": 20,
+    "top_best": 38,
+    "quake_shaped": false,
+    "peak_um_s": 4.327520688748231,
+    "limit_um_s": 0.6129454486327817
+   },
+   "km_from_first": 5.0
+  },
+  "unusable": []
+ },
+ {
+  "kind": "collapse",
+  "t": "2023-06-06T01:13:02",
+  "case": 42,
+  "place": "Iliamna, Red Glacier",
+  "volume_Mm3": "12.0",
+  "type": "rock and ice avalanche",
+  "pair": {
+   "first_s": 88,
+   "agreed_s": 92
+  },
+  "first": {
+   "sta": "AV.ILNE",
+   "cha": "BHZ",
+   "km": 3.4,
+   "usable": true,
+   "exit_code": 0,
+   "c_alarms": [
+    86488
+   ],
+   "python_alarms": [
+    86488
+   ],
+   "same": true,
+   "alarm_s": 89,
+   "new_alarm": true,
+   "decision_after_onset_s": 36,
+   "by_override": false,
+   "other_alarms": 0,
+   "peak_um_s": 9.604823156035824,
+   "background_um_s": 0.0255537498426903,
+   "clipped": false,
+   "flat_top": 0.002,
+   "node_alarms": [
+    86488.994
+   ],
+   "shifted_alarm_s": [
+    88,
+    86,
+    85
+   ],
+   "sent_ms": [
+    2255
+   ],
+   "episode": {
+    "onset_s": 53,
+    "loud_best": 20,
+    "top_best": 39,
+    "quake_shaped": false,
+    "peak_um_s": 9.604823156035824,
+    "limit_um_s": 2.0373826110808033
+   }
+  },
+  "second": {
+   "sta": "AV.IVE",
+   "cha": "BHZ",
+   "km": 3.6,
+   "usable": true,
+   "exit_code": 0,
+   "c_alarms": [
+    86492
+   ],
+   "python_alarms": [
+    86492
+   ],
+   "same": true,
+   "alarm_s": 93,
+   "new_alarm": true,
+   "decision_after_onset_s": 48,
+   "by_override": false,
+   "other_alarms": 0,
+   "peak_um_s": 146.79836567954754,
+   "background_um_s": 0.02532657117328438,
+   "clipped": false,
+   "flat_top": 0.004,
+   "node_alarms": [
+    86492.994
+   ],
+   "shifted_alarm_s": [
+    89,
+    90,
+    91
+   ],
+   "sent_ms": [
+    1803
+   ],
+   "episode": {
+    "onset_s": 45,
+    "loud_best": 20,
+    "top_best": 18,
+    "quake_shaped": false,
+    "peak_um_s": 146.79836567954754,
+    "limit_um_s": 3.890690512409616
+   },
+   "km_from_first": 5.2
+  },
+  "unusable": []
+ },
+ {
+  "kind": "collapse",
+  "t": "2025-05-28T13:23:58",
+  "case": 48,
+  "place": "Blatten, Switzerland",
+  "volume_Mm3": "9.57",
+  "type": "rock and ice avalanche",
+  "pair": null,
+  "first": {
+   "sta": "CH.LAUCH",
+   "cha": "HHZ",
+   "km": 5.8,
+   "usable": true,
+   "exit_code": 0,
+   "c_alarms": [
+    86452
+   ],
+   "python_alarms": [
+    86452
+   ],
+   "same": true,
+   "alarm_s": 53,
+   "new_alarm": true,
+   "decision_after_onset_s": 25,
+   "by_override": false,
+   "other_alarms": 0,
+   "peak_um_s": 60.911590228992296,
+   "background_um_s": 0.024887484264540183,
+   "clipped": false,
+   "flat_top": 0.002,
+   "node_alarms": [
+    86452.994
+   ],
+   "shifted_alarm_s": [
+    51,
+    51,
+    51
+   ],
+   "sent_ms": [
+    1678
+   ],
+   "episode": {
+    "onset_s": 28,
+    "loud_best": 20,
+    "top_best": 14,
+    "quake_shaped": false,
+    "peak_um_s": 60.911590228992296,
+    "limit_um_s": 0.5
+   }
+  },
+  "second": null,
+  "unusable": [
+   {
+    "sta": "CH.LAUCH",
+    "cha": "BHZ",
+    "km": 5.8,
+    "usable": false,
+    "why": "gaps: 0% of the day before, 0% of the event"
+   },
+   {
+    "sta": "9S.SPZ03",
+    "cha": "EHZ",
+    "km": 12.8,
+    "usable": false,
+    "why": "no data"
+   },
+   {
+    "sta": "9S.SPZ01",
+    "cha": "EHZ",
+    "km": 13.4,
+    "usable": false,
+    "why": "no data"
+   },
+   {
+    "sta": "9S.SPZ02",
+    "cha": "EHZ",
+    "km": 14.2,
+    "usable": false,
+    "why": "no data"
+   }
+  ]
+ },
+ {
+  "kind": "collapse",
+  "t": "2009-08-09T02:52:00",
+  "case": 52,
+  "place": "Taoyuan (near Butangbunasi)",
+  "volume_Mm3": "96.9",
+  "type": "landslide",
+  "pair": null,
+  "first": null,
+  "second": null,
+  "unusable": [
+   {
+    "sta": "TW.TPUB",
+    "cha": "HHZ",
+    "km": 16.0,
+    "usable": false,
+    "why": "no data"
+   }
+  ]
+ },
+ {
+  "kind": "collapse",
+  "t": "2024-04-14T04:56:00",
+  "case": 63,
+  "place": "Piz Scerscen",
+  "volume_Mm3": "5.0",
+  "type": "rock and ice avalanche",
+  "pair": null,
+  "first": null,
+  "second": null,
+  "unusable": [
+   {
+    "sta": "CH.BERNI",
+    "cha": "BHZ",
+    "km": 10.6,
+    "usable": false,
+    "why": "gaps: 27% of the day before, 0% of the event"
+   },
+   {
+    "sta": "CH.BERNI",
+    "cha": "HHZ",
+    "km": 10.6,
+    "usable": false,
+    "why": "gaps: 27% of the day before, 0% of the event"
+   }
+  ]
+ },
+ {
+  "kind": "collapse",
+  "t": "2023-09-13T19:19:29",
+  "case": 94,
+  "place": "St Elias Mountains (USGS ak023brp07sr)",
+  "volume_Mm3": "",
+  "type": "landslide",
+  "pair": {
+   "first_s": -60,
+   "agreed_s": 39
+  },
+  "first": {
+   "sta": "YG.SE9",
+   "cha": "HHZ",
+   "km": 11.2,
+   "usable": true,
+   "exit_code": 0,
+   "c_alarms": [
+    86438
+   ],
+   "python_alarms": [
+    86438
+   ],
+   "same": true,
+   "alarm_s": 39,
+   "new_alarm": true,
+   "decision_after_onset_s": 24,
+   "by_override": false,
+   "other_alarms": 0,
+   "peak_um_s": 46.31541749807467,
+   "background_um_s": 0.03427890404690708,
+   "clipped": false,
+   "flat_top": 0.0084,
+   "node_alarms": [
+    86438.994
+   ],
+   "shifted_alarm_s": [
+    38,
+    37,
+    37
+   ],
+   "sent_ms": [
+    1615
+   ],
+   "episode": {
+    "onset_s": 15,
+    "loud_best": 20,
+    "top_best": 28,
+    "quake_shaped": false,
+    "peak_um_s": 46.31541749807467,
+    "limit_um_s": 0.5
+   }
+  },
+  "second": {
+   "sta": "YG.SE14",
+   "cha": "HHZ",
+   "km": 12.0,
+   "usable": true,
+   "exit_code": 0,
+   "c_alarms": [
+    85702,
+    86437
+   ],
+   "python_alarms": [
+    85702,
+    86437
+   ],
+   "same": true,
+   "alarm_s": 38,
+   "new_alarm": true,
+   "decision_after_onset_s": 35,
+   "by_override": false,
+   "other_alarms": 1,
+   "peak_um_s": 187.2560702232273,
+   "background_um_s": 0.08178524805896531,
+   "clipped": false,
+   "flat_top": 0.012,
+   "node_alarms": [
+    85702.994,
+    86437.994
+   ],
+   "shifted_alarm_s": [
+    38,
+    16,
+    16
+   ],
+   "sent_ms": [
+    1523,
+    1649
+   ],
+   "episode": {
+    "onset_s": 3,
+    "loud_best": 20,
+    "top_best": 32,
+    "quake_shaped": false,
+    "peak_um_s": 187.2560702232273,
+    "limit_um_s": 0.8422379030107334
+   },
+   "km_from_first": 4.3
+  },
+  "unusable": [
+   {
+    "sta": "YG.SE12",
+    "cha": "HHZ",
+    "km": 11.9,
+    "usable": false,
+    "why": "no data"
+   }
+  ]
+ },
+ {
+  "kind": "earthquake",
+  "t": "2004-02-10T20:33:51.267",
+  "id": "ak0041w552xi",
+  "mag": 5.5,
+  "depth": 65.6,
+  "km": 92.3,
+  "pair": null,
+  "first": {
+   "sta": "AV.IVS",
+   "cha": "EHZ",
+   "km": 2.2,
+   "usable": true,
+   "exit_code": 0,
+   "c_alarms": [
+    66234,
+    67316,
+    69543,
+    71910,
+    73035,
+    74825,
+    75803,
+    77503,
+    80037,
+    83923,
+    86444
+   ],
+   "python_alarms": [
+    66234,
+    67316,
+    69543,
+    71910,
+    73035,
+    74825,
+    75803,
+    77503,
+    80037,
+    83923,
+    86444
+   ],
+   "same": true,
+   "alarm_s": 45,
+   "new_alarm": true,
+   "decision_after_onset_s": 30,
+   "by_override": true,
+   "other_alarms": 10,
+   "peak_um_s": 2.5415377440341413,
+   "background_um_s": 0.07158390631465107,
+   "clipped": false,
+   "flat_top": 0.16,
+   "node_alarms": [
+    66234.994,
+    67316.994,
+    69543.994,
+    71910.994,
+    73035.994,
+    74825.994,
+    75803.994,
+    77503.994,
+    80037.994,
+    83923.994,
+    86444.994
+   ],
+   "shifted_alarm_s": [
+    44,
+    44,
+    44
+   ],
+   "sent_ms": [
+    1358,
+    1449,
+    1352,
+    1752,
+    1455,
+    1329,
+    1392,
+    1649,
+    1798,
+    1678,
+    1838
+   ],
+   "episode": {
+    "onset_s": 15,
+    "loud_best": 20,
+    "top_best": 40,
+    "quake_shaped": true,
+    "peak_um_s": 2.5415377440341413,
+    "limit_um_s": 0.7723355624010664
+   }
+  },
+  "second": null,
+  "unusable": []
+ },
+ {
+  "kind": "earthquake",
+  "t": "2002-09-10T09:42:03.808",
+  "id": "ak002bmkkpr0",
+  "mag": 5.2,
+  "depth": 117.2,
+  "km": 11.3,
+  "pair": null,
+  "first": {
+   "sta": "AV.IVS",
+   "cha": "EHZ",
+   "km": 2.2,
+   "usable": true,
+   "exit_code": 0,
+   "c_alarms": [
+    5213,
+    12042,
+    13420,
+    14784,
+    20207,
+    22984,
+    24344,
+    25732,
+    28442,
+    36731,
+    44972,
+    50500,
+    53214,
+    54602,
+    57394,
+    62881,
+    72530,
+    75263,
+    79378,
+    80810,
+    84941,
+    86331
+   ],
+   "python_alarms": [
+    5213,
+    12042,
+    13420,
+    14784,
+    20207,
+    22984,
+    24344,
+    25732,
+    28442,
+    36731,
+    44972,
+    50500,
+    53214,
+    54602,
+    57394,
+    62881,
+    72530,
+    75263,
+    79378,
+    80810,
+    84941,
+    86331
+   ],
+   "same": true,
+   "alarm_s": -60,
+   "new_alarm": false,
+   "decision_after_onset_s": null,
+   "by_override": null,
+   "other_alarms": 22,
+   "peak_um_s": 3113.9450900791876,
+   "background_um_s": 0.7849739094779582,
+   "clipped": true,
+   "flat_top": 0.099,
+   "node_alarms": [
+    5214.994,
+    12042.994,
+    13421.994,
+    14784.994,
+    20207.994,
+    22985.994,
+    24344.994,
+    25732.994,
+    28442.994,
+    36732.994,
+    44972.994,
+    50501.994,
+    53215.994,
+    54602.994,
+    57394.994,
+    62882.994,
+    72531.994,
+    75253.994,
+    79378.994,
+    80811.994,
+    84941.994,
+    86332.994
+   ],
+   "shifted_alarm_s": [
+    null,
+    null,
+    null
+   ],
+   "sent_ms": [
+    1575,
+    1546,
+    1603,
+    1672,
+    1815,
+    1689,
+    1643,
+    1683,
+    1375,
+    1712,
+    1501,
+    1775,
+    1746,
+    1643,
+    1415,
+    1363,
+    1798,
+    1661,
+    1352,
+    1392,
+    2215,
+    1472
+   ],
+   "episode": {
+    "onset_s": -83,
+    "loud_best": 20,
+    "top_best": 24,
+    "quake_shaped": false,
+    "peak_um_s": 3113.9450900791876,
+    "limit_um_s": 24.394132221317143
+   }
+  },
+  "second": null,
+  "unusable": []
+ },
+ {
+  "kind": "earthquake",
+  "t": "2004-03-05T09:25:01.396",
+  "id": "ak0042znftjv",
+  "mag": 5.0,
+  "depth": 61.7,
+  "km": 96.7,
+  "pair": null,
+  "first": {
+   "sta": "AV.IVS",
+   "cha": "EHZ",
+   "km": 2.2,
+   "usable": true,
+   "exit_code": 0,
+   "c_alarms": [
+    39691,
+    70734,
+    86445
+   ],
+   "python_alarms": [
+    39691,
+    70734,
+    86445
+   ],
+   "same": true,
+   "alarm_s": 46,
+   "new_alarm": true,
+   "decision_after_onset_s": 30,
+   "by_override": true,
+   "other_alarms": 2,
+   "peak_um_s": 2.9837895189594894,
+   "background_um_s": 0.04616158540758341,
+   "clipped": false,
+   "flat_top": 0.156,
+   "node_alarms": [
+    39691.994,
+    70734.994,
+    86445.994
+   ],
+   "shifted_alarm_s": [
+    45,
+    45,
+    44
+   ],
+   "sent_ms": [
+    1558,
+    1335,
+    1661
+   ],
+   "episode": {
+    "onset_s": 16,
+    "loud_best": 20,
+    "top_best": 40,
+    "quake_shaped": true,
+    "peak_um_s": 2.9837895189594894,
+    "limit_um_s": 0.5
+   }
+  },
+  "second": null,
+  "unusable": []
+ },
+ {
+  "kind": "earthquake",
+  "t": "2004-02-10T20:33:51.267",
+  "id": "ak0041w552xi",
+  "mag": 5.5,
+  "depth": 65.6,
+  "km": 96.0,
+  "pair": null,
+  "first": {
+   "sta": "AV.INE",
+   "cha": "EHZ",
+   "km": 2.8,
+   "usable": true,
+   "exit_code": 0,
+   "c_alarms": [
+    4484,
+    86445
+   ],
+   "python_alarms": [
+    4484,
+    86445
+   ],
+   "same": true,
+   "alarm_s": 46,
+   "new_alarm": true,
+   "decision_after_onset_s": 30,
+   "by_override": true,
+   "other_alarms": 1,
+   "peak_um_s": 5.277068060187975,
+   "background_um_s": 0.03984801705737533,
+   "clipped": false,
+   "flat_top": 0.385,
+   "node_alarms": [
+    4484.994,
+    86445.994
+   ],
+   "shifted_alarm_s": [
+    47,
+    44,
+    46
+   ],
+   "sent_ms": [
+    1798,
+    1335
+   ],
+   "episode": {
+    "onset_s": 16,
+    "loud_best": 20,
+    "top_best": 40,
+    "quake_shaped": true,
+    "peak_um_s": 5.277068060187975,
+    "limit_um_s": 0.5
+   }
+  },
+  "second": null,
+  "unusable": []
+ },
+ {
+  "kind": "earthquake",
+  "t": "2005-05-19T01:12:29.562",
+  "id": "ak0056dwdb4c",
+  "mag": 5.4,
+  "depth": 95.5,
+  "km": 21.2,
+  "pair": null,
+  "first": {
+   "sta": "AV.INE",
+   "cha": "EHZ",
+   "km": 2.8,
+   "usable": true,
+   "exit_code": 0,
+   "c_alarms": [
+    86442
+   ],
+   "python_alarms": [
+    86442
+   ],
+   "same": true,
+   "alarm_s": 43,
+   "new_alarm": true,
+   "decision_after_onset_s": 30,
+   "by_override": true,
+   "other_alarms": 0,
+   "peak_um_s": 5.328760873805793,
+   "background_um_s": 0.025567569762579723,
+   "clipped": false,
+   "flat_top": 0.287,
+   "node_alarms": [
+    86442.994
+   ],
+   "shifted_alarm_s": [
+    42,
+    42,
+    42
+   ],
+   "sent_ms": [
+    1649
+   ],
+   "episode": {
+    "onset_s": 13,
+    "loud_best": 20,
+    "top_best": 40,
+    "quake_shaped": true,
+    "peak_um_s": 5.328760873805793,
+    "limit_um_s": 0.5
+   }
+  },
+  "second": null,
+  "unusable": []
+ },
+ {
+  "kind": "earthquake",
+  "t": "2004-03-05T09:25:01.396",
+  "id": "ak0042znftjv",
+  "mag": 5.0,
+  "depth": 61.7,
+  "km": 92.7,
+  "pair": null,
+  "first": {
+   "sta": "AV.INE",
+   "cha": "EHZ",
+   "km": 2.8,
+   "usable": true,
+   "exit_code": 0,
+   "c_alarms": [
+    70736,
+    86444
+   ],
+   "python_alarms": [
+    70736,
+    86444
+   ],
+   "same": true,
+   "alarm_s": 45,
+   "new_alarm": true,
+   "decision_after_onset_s": 30,
+   "by_override": true,
+   "other_alarms": 1,
+   "peak_um_s": 5.57975810084251,
+   "background_um_s": 0.04001858092373696,
+   "clipped": false,
+   "flat_top": 0.305,
+   "node_alarms": [
+    70736.994,
+    86444.994
+   ],
+   "shifted_alarm_s": [
+    44,
+    44,
+    44
+   ],
+   "sent_ms": [
+    1672,
+    1318
+   ],
+   "episode": {
+    "onset_s": 15,
+    "loud_best": 20,
+    "top_best": 39,
+    "quake_shaped": true,
+    "peak_um_s": 5.57975810084251,
+    "limit_um_s": 0.5
+   }
+  },
+  "second": null,
+  "unusable": []
+ },
+ {
+  "kind": "earthquake",
+  "t": "2006-08-07T18:58:18.166",
+  "id": "ak006a2hr9yw",
+  "mag": 3.5,
+  "depth": 1.5,
+  "km": 60.5,
+  "pair": null,
+  "first": {
+   "sta": "XZ.KHIT",
+   "cha": "BHZ",
+   "km": 12.0,
+   "usable": true,
+   "exit_code": 0,
+   "c_alarms": [],
+   "python_alarms": [],
+   "same": true,
+   "alarm_s": null,
+   "new_alarm": false,
+   "decision_after_onset_s": null,
+   "by_override": null,
+   "other_alarms": 0,
+   "peak_um_s": 14.949836115716957,
+   "background_um_s": 0.023566519594706938,
+   "clipped": false,
+   "flat_top": 0.004,
+   "node_alarms": [],
+   "shifted_alarm_s": [
+    null,
+    null,
+    null
+   ],
+   "sent_ms": [],
+   "episode": {
+    "onset_s": 11,
+    "loud_best": 20,
+    "top_best": 8,
+    "quake_shaped": true,
+    "peak_um_s": 14.949836115716957,
+    "limit_um_s": 0.5
+   }
+  },
+  "second": null,
+  "unusable": []
+ },
+ {
+  "kind": "earthquake",
+  "t": "2005-04-30T05:19:18.705",
+  "id": "ak0055ijkxby",
+  "mag": 3.4,
+  "depth": 6.3,
+  "km": 33.8,
+  "pair": null,
+  "first": null,
+  "second": null,
+  "unusable": [
+   {
+    "sta": "XZ.KHIT",
+    "cha": "BHZ",
+    "km": 12.0,
+    "usable": false,
+    "why": "no data"
+   }
+  ]
+ },
+ {
+  "kind": "earthquake",
+  "t": "2005-02-26T17:29:54.863",
+  "id": "ak0052mjxhfi",
+  "mag": 3.3,
+  "depth": 5.6,
+  "km": 99.7,
+  "pair": null,
+  "first": null,
+  "second": null,
+  "unusable": [
+   {
+    "sta": "XZ.KHIT",
+    "cha": "BHZ",
+    "km": 12.0,
+    "usable": false,
+    "why": "no data"
+   }
+  ]
+ },
+ {
+  "kind": "earthquake",
+  "t": "2010-03-04T00:18:51.290",
+  "id": "usp000h8nd",
+  "mag": 6.3,
+  "depth": 21.0,
+  "km": 45.8,
+  "pair": null,
+  "first": null,
+  "second": null,
+  "unusable": [
+   {
+    "sta": "TW.TPUB",
+    "cha": "HHZ",
+    "km": 15.5,
+    "usable": false,
+    "why": "no data"
+   }
+  ]
+ },
+ {
+  "kind": "earthquake",
+  "t": "2009-10-03T17:36:06.120",
+  "id": "usp000h2b0",
+  "mag": 6.1,
+  "depth": 28.0,
+  "km": 91.5,
+  "pair": null,
+  "first": null,
+  "second": null,
+  "unusable": [
+   {
+    "sta": "TW.TPUB",
+    "cha": "HHZ",
+    "km": 15.5,
+    "usable": false,
+    "why": "no data"
+   }
+  ]
+ },
+ {
+  "kind": "earthquake",
+  "t": "2009-11-05T09:32:56.560",
+  "id": "usp000h3s7",
+  "mag": 5.6,
+  "depth": 18.0,
+  "km": 49.3,
+  "pair": null,
+  "first": null,
+  "second": null,
+  "unusable": [
+   {
+    "sta": "TW.TPUB",
+    "cha": "HHZ",
+    "km": 15.5,
+    "usable": false,
+    "why": "no data"
+   }
+  ]
+ },
+ {
+  "kind": "earthquake",
+  "t": "2012-05-12T20:16:33.861",
+  "id": "ak01264ahbui",
+  "mag": 3.7,
+  "depth": 3.2,
+  "km": 76.9,
+  "pair": null,
+  "first": null,
+  "second": null,
+  "unusable": [
+   {
+    "sta": "XZ.BCP",
+    "cha": "BHZ",
+    "km": 15.6,
+    "usable": false,
+    "why": "no data"
+   }
+  ]
+ },
+ {
+  "kind": "earthquake",
+  "t": "2011-11-27T02:21:26.057",
+  "id": "ak011f7g7app",
+  "mag": 3.7,
+  "depth": 11.4,
+  "km": 32.4,
+  "pair": null,
+  "first": {
+   "sta": "AK.BCP",
+   "cha": "BHZ",
+   "km": 15.6,
+   "usable": true,
+   "exit_code": 0,
+   "c_alarms": [],
+   "python_alarms": [],
+   "same": true,
+   "alarm_s": null,
+   "new_alarm": false,
+   "decision_after_onset_s": null,
+   "by_override": null,
+   "other_alarms": 0,
+   "peak_um_s": 154.24185855491027,
+   "background_um_s": 0.0336811657139222,
+   "clipped": false,
+   "flat_top": 0.004,
+   "node_alarms": [],
+   "shifted_alarm_s": [
+    null,
+    null,
+    null
+   ],
+   "sent_ms": [],
+   "episode": {
+    "onset_s": 3,
+    "loud_best": 20,
+    "top_best": 3,
+    "quake_shaped": true,
+    "peak_um_s": 154.24185855491027,
+    "limit_um_s": 0.5
+   }
+  },
+  "second": null,
+  "unusable": []
+ },
+ {
+  "kind": "earthquake",
+  "t": "2012-07-25T14:51:39.831",
+  "id": "ak0129ikvxa7",
+  "mag": 3.6,
+  "depth": 14.0,
+  "km": 90.6,
+  "pair": null,
+  "first": null,
+  "second": null,
+  "unusable": [
+   {
+    "sta": "XZ.BCP",
+    "cha": "BHZ",
+    "km": 15.6,
+    "usable": false,
+    "why": "no data"
+   }
+  ]
+ },
+ {
+  "kind": "earthquake",
+  "t": "2013-01-13T12:44:08.374",
+  "id": "ak013lpe5tx",
+  "mag": 5.0,
+  "depth": 133.8,
+  "km": 58.7,
+  "pair": null,
+  "first": {
+   "sta": "AV.IVE",
+   "cha": "EHZ",
+   "km": 1.0,
+   "usable": true,
+   "exit_code": 0,
+   "c_alarms": [
+    86448
+   ],
+   "python_alarms": [
+    86448
+   ],
+   "same": true,
+   "alarm_s": 49,
+   "new_alarm": true,
+   "decision_after_onset_s": 30,
+   "by_override": true,
+   "other_alarms": 0,
+   "peak_um_s": 6.0948656147813525,
+   "background_um_s": 0.04277044667618214,
+   "clipped": false,
+   "flat_top": 0.455,
+   "node_alarms": [
+    86448.994
+   ],
+   "shifted_alarm_s": [
+    48,
+    47,
+    48
+   ],
+   "sent_ms": [
+    2495
+   ],
+   "episode": {
+    "onset_s": 19,
+    "loud_best": 20,
+    "top_best": 40,
+    "quake_shaped": true,
+    "peak_um_s": 6.0948656147813525,
+    "limit_um_s": 0.5
+   }
+  },
+  "second": null,
+  "unusable": []
+ },
+ {
+  "kind": "earthquake",
+  "t": "2013-08-01T21:32:47.372",
+  "id": "ak0139sm5zgh",
+  "mag": 4.8,
+  "depth": 127.6,
+  "km": 15.1,
+  "pair": null,
+  "first": {
+   "sta": "AV.IVE",
+   "cha": "EHZ",
+   "km": 1.0,
+   "usable": true,
+   "exit_code": 0,
+   "c_alarms": [
+    86446
+   ],
+   "python_alarms": [
+    86446
+   ],
+   "same": true,
+   "alarm_s": 47,
+   "new_alarm": true,
+   "decision_after_onset_s": 31,
+   "by_override": true,
+   "other_alarms": 0,
+   "peak_um_s": 8.168600911391836,
+   "background_um_s": 0.04379883831932948,
+   "clipped": false,
+   "flat_top": 0.589,
+   "node_alarms": [
+    86446.994
+   ],
+   "shifted_alarm_s": [
+    47,
+    45,
+    47
+   ],
+   "sent_ms": [
+    1655
+   ],
+   "episode": {
+    "onset_s": 16,
+    "loud_best": 20,
+    "top_best": 40,
+    "quake_shaped": true,
+    "peak_um_s": 8.168600911391836,
+    "limit_um_s": 0.5
+   }
+  },
+  "second": null,
+  "unusable": []
+ },
+ {
+  "kind": "earthquake",
+  "t": "2013-05-17T05:24:55.804",
+  "id": "ak0136anqz64",
+  "mag": 4.8,
+  "depth": 56.5,
+  "km": 97.0,
+  "pair": null,
+  "first": {
+   "sta": "AV.IVE",
+   "cha": "EHZ",
+   "km": 1.0,
+   "usable": true,
+   "exit_code": 0,
+   "c_alarms": [
+    86447
+   ],
+   "python_alarms": [
+    86447
+   ],
+   "same": true,
+   "alarm_s": 48,
+   "new_alarm": true,
+   "decision_after_onset_s": 33,
+   "by_override": true,
+   "other_alarms": 0,
+   "peak_um_s": 8.618747715401305,
+   "background_um_s": 0.05217450624017751,
+   "clipped": false,
+   "flat_top": 0.663,
+   "node_alarms": [
+    86447.994
+   ],
+   "shifted_alarm_s": [
+    47,
+    46,
+    46
+   ],
+   "sent_ms": [
+    1369
+   ],
+   "episode": {
+    "onset_s": 15,
+    "loud_best": 20,
+    "top_best": 36,
+    "quake_shaped": true,
+    "peak_um_s": 8.618747715401305,
+    "limit_um_s": 0.54612371352532
+   }
+  },
+  "second": null,
+  "unusable": []
+ },
+ {
+  "kind": "earthquake",
+  "t": "2014-03-14T16:03:51.170",
+  "id": "uu60059347",
+  "mag": 3.2,
+  "depth": 14.02,
+  "km": 72.6,
+  "pair": null,
+  "first": {
+   "sta": "UU.NOQ",
+   "cha": "HHZ",
+   "km": 13.6,
+   "usable": true,
+   "exit_code": 0,
+   "c_alarms": [],
+   "python_alarms": [],
+   "same": true,
+   "alarm_s": null,
+   "new_alarm": false,
+   "decision_after_onset_s": null,
+   "by_override": null,
+   "other_alarms": 0,
+   "peak_um_s": 20.640909472120338,
+   "background_um_s": 0.03742339033542034,
+   "clipped": false,
+   "flat_top": 0.002,
+   "node_alarms": [],
+   "shifted_alarm_s": [
+    null,
+    null,
+    null
+   ],
+   "sent_ms": [],
+   "episode": {
+    "onset_s": 13,
+    "loud_best": 20,
+    "top_best": 8,
+    "quake_shaped": true,
+    "peak_um_s": 20.640909472120338,
+    "limit_um_s": 0.5
+   }
+  },
+  "second": null,
+  "unusable": []
+ },
+ {
+  "kind": "earthquake",
+  "t": "2012-11-06T09:13:57.720",
+  "id": "uu60003937",
+  "mag": 3.11,
+  "depth": 9.23,
+  "km": 86.7,
+  "pair": null,
+  "first": null,
+  "second": null,
+  "unusable": [
+   {
+    "sta": "UU.NOQ",
+    "cha": "HHZ",
+    "km": 13.6,
+    "usable": false,
+    "why": "no data"
+   }
+  ]
+ },
+ {
+  "kind": "earthquake",
+  "t": "2013-12-06T07:55:51.180",
+  "id": "uw60645891",
+  "mag": 3.47,
+  "depth": 19.388,
+  "km": 83.0,
+  "pair": null,
+  "first": {
+   "sta": "TA.B05D",
+   "cha": "BHZ",
+   "km": 18.1,
+   "usable": true,
+   "exit_code": 0,
+   "c_alarms": [],
+   "python_alarms": [],
+   "same": true,
+   "alarm_s": null,
+   "new_alarm": false,
+   "decision_after_onset_s": null,
+   "by_override": null,
+   "other_alarms": 0,
+   "peak_um_s": 11.424736660659024,
+   "background_um_s": 0.0256263946036652,
+   "clipped": false,
+   "flat_top": 0.005,
+   "node_alarms": [],
+   "shifted_alarm_s": [
+    null,
+    null,
+    null
+   ],
+   "sent_ms": [],
+   "episode": {
+    "onset_s": 12,
+    "loud_best": 20,
+    "top_best": 10,
+    "quake_shaped": true,
+    "peak_um_s": 11.424736660659024,
+    "limit_um_s": 0.5
+   }
+  },
+  "second": null,
+  "unusable": []
+ },
+ {
+  "kind": "earthquake",
+  "t": "2013-04-10T15:32:29.390",
+  "id": "uw60516527",
+  "mag": 3.37,
+  "depth": 53.419,
+  "km": 70.3,
+  "pair": null,
+  "first": {
+   "sta": "TA.B05D",
+   "cha": "BHZ",
+   "km": 18.1,
+   "usable": true,
+   "exit_code": 0,
+   "c_alarms": [],
+   "python_alarms": [],
+   "same": true,
+   "alarm_s": null,
+   "new_alarm": false,
+   "decision_after_onset_s": null,
+   "by_override": null,
+   "other_alarms": 0,
+   "peak_um_s": 15.893110959391471,
+   "background_um_s": 0.02964597839561612,
+   "clipped": false,
+   "flat_top": 0.0025,
+   "node_alarms": [],
+   "shifted_alarm_s": [
+    null,
+    null,
+    null
+   ],
+   "sent_ms": [],
+   "episode": {
+    "onset_s": 12,
+    "loud_best": 20,
+    "top_best": 7,
+    "quake_shaped": true,
+    "peak_um_s": 15.893110959391471,
+    "limit_um_s": 0.5
+   }
+  },
+  "second": null,
+  "unusable": []
+ },
+ {
+  "kind": "earthquake",
+  "t": "2013-03-22T19:32:13.230",
+  "id": "uw60512021",
+  "mag": 3.23,
+  "depth": 40.802,
+  "km": 99.1,
+  "pair": null,
+  "first": {
+   "sta": "TA.B05D",
+   "cha": "BHZ",
+   "km": 18.1,
+   "usable": true,
+   "exit_code": 0,
+   "c_alarms": [],
+   "python_alarms": [],
+   "same": true,
+   "alarm_s": null,
+   "new_alarm": false,
+   "decision_after_onset_s": null,
+   "by_override": null,
+   "other_alarms": 0,
+   "peak_um_s": 3.3089861400856058,
+   "background_um_s": 0.02711424531560972,
+   "clipped": false,
+   "flat_top": 0.0025,
+   "node_alarms": [],
+   "shifted_alarm_s": [
+    null,
+    null,
+    null
+   ],
+   "sent_ms": [],
+   "episode": {
+    "onset_s": 15,
+    "loud_best": 20,
+    "top_best": 11,
+    "quake_shaped": true,
+    "peak_um_s": 3.3089861400856058,
+    "limit_um_s": 0.5
+   }
+  },
+  "second": null,
+  "unusable": []
+ },
+ {
+  "kind": "earthquake",
+  "t": "2014-09-29T13:43:01.660",
+  "id": "usb000sh06",
+  "mag": 5.6,
+  "depth": 10.0,
+  "km": 65.9,
+  "pair": null,
+  "first": null,
+  "second": null,
+  "unusable": [
+   {
+    "sta": "Z7.OSKV",
+    "cha": "HHZ",
+    "km": 3.1,
+    "usable": false,
+    "why": "no data"
+   }
+  ]
+ },
+ {
+  "kind": "earthquake",
+  "t": "2014-09-01T11:41:09.540",
+  "id": "usc000s8ny",
+  "mag": 5.5,
+  "depth": 0.0,
+  "km": 54.7,
+  "pair": null,
+  "first": null,
+  "second": null,
+  "unusable": [
+   {
+    "sta": "Z7.OSKV",
+    "cha": "HHZ",
+    "km": 3.1,
+    "usable": false,
+    "why": "no data"
+   }
+  ]
+ },
+ {
+  "kind": "earthquake",
+  "t": "2014-09-07T07:07:59.750",
+  "id": "usb000sa3x",
+  "mag": 5.5,
+  "depth": 4.98,
+  "km": 64.1,
+  "pair": null,
+  "first": null,
+  "second": null,
+  "unusable": [
+   {
+    "sta": "Z7.OSKV",
+    "cha": "HHZ",
+    "km": 3.1,
+    "usable": false,
+    "why": "no data"
+   }
+  ]
+ },
+ {
+  "kind": "earthquake",
+  "t": "2015-11-14T02:12:22.397",
+  "id": "ak015ely5ukf",
+  "mag": 4.0,
+  "depth": 12.9,
+  "km": 16.4,
+  "pair": null,
+  "first": {
+   "sta": "AK.RKAV",
+   "cha": "BHZ",
+   "km": 16.7,
+   "usable": true,
+   "exit_code": 0,
+   "c_alarms": [
+    10433
+   ],
+   "python_alarms": [
+    10433
+   ],
+   "same": true,
+   "alarm_s": null,
+   "new_alarm": false,
+   "decision_after_onset_s": null,
+   "by_override": null,
+   "other_alarms": 1,
+   "peak_um_s": 395.1870154530622,
+   "background_um_s": 0.023831938655198,
+   "clipped": false,
+   "flat_top": 0.002,
+   "node_alarms": [
+    10433.994
+   ],
+   "shifted_alarm_s": [
+    null,
+    null,
+    null
+   ],
+   "sent_ms": [
+    2278
+   ],
+   "episode": {
+    "onset_s": 3,
+    "loud_best": 20,
+    "top_best": 4,
+    "quake_shaped": true,
+    "peak_um_s": 395.1870154530622,
+    "limit_um_s": 0.5
+   }
+  },
+  "second": null,
+  "unusable": []
+ },
+ {
+  "kind": "earthquake",
+  "t": "2015-12-19T04:16:19.491",
+  "id": "ak015g7v6pp9",
+  "mag": 3.7,
+  "depth": 17.5,
+  "km": 35.2,
+  "pair": null,
+  "first": null,
+  "second": null,
+  "unusable": [
+   {
+    "sta": "XZ.RKAV",
+    "cha": "BHZ",
+    "km": 16.7,
+    "usable": false,
+    "why": "no data"
+   }
+  ]
+ },
+ {
+  "kind": "earthquake",
+  "t": "2016-01-17T02:53:54.319",
+  "id": "ak016s5n8qv",
+  "mag": 3.7,
+  "depth": 9.8,
+  "km": 58.4,
+  "pair": null,
+  "first": null,
+  "second": null,
+  "unusable": [
+   {
+    "sta": "XZ.RKAV",
+    "cha": "BHZ",
+    "km": 16.7,
+    "usable": false,
+    "why": "no data"
+   }
+  ]
+ },
+ {
+  "kind": "earthquake",
+  "t": "2016-01-24T10:30:29.557",
+  "id": "ak01613v15nv",
+  "mag": 7.1,
+  "depth": 125.6,
+  "km": 50.1,
+  "pair": null,
+  "first": null,
+  "second": null,
+  "unusable": [
+   {
+    "sta": "AV.ILW",
+    "cha": "BHZ",
+    "km": 5.0,
+    "usable": false,
+    "why": "no data"
+   }
+  ]
+ },
+ {
+  "kind": "earthquake",
+  "t": "2015-07-29T02:35:59.449",
+  "id": "ak0159nc9dk8",
+  "mag": 6.4,
+  "depth": 119.3,
+  "km": 18.7,
+  "pair": null,
+  "first": null,
+  "second": null,
+  "unusable": [
+   {
+    "sta": "AV.ILW",
+    "cha": "BHZ",
+    "km": 5.0,
+    "usable": false,
+    "why": "gaps: 93% of the day before, 83% of the event"
+   }
+  ]
+ },
+ {
+  "kind": "earthquake",
+  "t": "2017-03-02T02:11:30.682",
+  "id": "ak0172sx1gks",
+  "mag": 5.6,
+  "depth": 78.0,
+  "km": 59.9,
+  "pair": null,
+  "first": null,
+  "second": null,
+  "unusable": [
+   {
+    "sta": "AV.ILW",
+    "cha": "BHZ",
+    "km": 5.0,
+    "usable": false,
+    "why": "no data"
+   }
+  ]
+ },
+ {
+  "kind": "earthquake",
+  "t": "2018-11-21T18:21:44.289",
+  "id": "ak018exsi6u4",
+  "mag": 5.6,
+  "depth": 143.3,
+  "km": 7.5,
+  "pair": null,
+  "first": {
+   "sta": "AV.ILSW",
+   "cha": "BHZ",
+   "km": 6.8,
+   "usable": true,
+   "exit_code": 0,
+   "c_alarms": [],
+   "python_alarms": [],
+   "same": true,
+   "alarm_s": null,
+   "new_alarm": false,
+   "decision_after_onset_s": null,
+   "by_override": null,
+   "other_alarms": 0,
+   "peak_um_s": 258.1826364598304,
+   "background_um_s": 0.023337659006060683,
+   "clipped": false,
+   "flat_top": 0.004,
+   "node_alarms": [],
+   "shifted_alarm_s": [
+    null,
+    null,
+    null
+   ],
+   "sent_ms": [],
+   "episode": {
+    "onset_s": 18,
+    "loud_best": 20,
+    "top_best": 2,
+    "quake_shaped": true,
+    "peak_um_s": 258.1826364598304,
+    "limit_um_s": 0.5
+   }
+  },
+  "second": null,
+  "unusable": []
+ },
+ {
+  "kind": "earthquake",
+  "t": "2017-08-11T06:18:17.663",
+  "id": "ak017a8wiw06",
+  "mag": 4.9,
+  "depth": 95.7,
+  "km": 38.5,
+  "pair": null,
+  "first": null,
+  "second": null,
+  "unusable": [
+   {
+    "sta": "AV.ILSW",
+    "cha": "BHZ",
+    "km": 6.8,
+    "usable": false,
+    "why": "gaps: 100% of the day before, 0% of the event"
+   }
+  ]
+ },
+ {
+  "kind": "earthquake",
+  "t": "2018-03-09T07:32:37.071",
+  "id": "ak01834kwkl7",
+  "mag": 4.9,
+  "depth": 100.2,
+  "km": 25.8,
+  "pair": null,
+  "first": null,
+  "second": null,
+  "unusable": [
+   {
+    "sta": "AV.ILSW",
+    "cha": "BHZ",
+    "km": 6.8,
+    "usable": false,
+    "why": "gaps: 73% of the day before, 100% of the event"
+   }
+  ]
+ },
+ {
+  "kind": "earthquake",
+  "t": "2023-03-19T15:06:27.280",
+  "id": "ak0233l8vwxa",
+  "mag": 5.4,
+  "depth": 65.4,
+  "km": 81.6,
+  "pair": null,
+  "first": null,
+  "second": null,
+  "unusable": [
+   {
+    "sta": "AV.ILNE",
+    "cha": "BHZ",
+    "km": 3.4,
+    "usable": false,
+    "why": "gaps: 43% of the day before, 0% of the event"
+   }
+  ]
+ },
+ {
+  "kind": "earthquake",
+  "t": "2024-05-11T01:53:05.660",
+  "id": "ak02462bum3w",
+  "mag": 4.8,
+  "depth": 98.7,
+  "km": 28.2,
+  "pair": null,
+  "first": {
+   "sta": "AV.ILNE",
+   "cha": "BHZ",
+   "km": 3.4,
+   "usable": true,
+   "exit_code": 0,
+   "c_alarms": [],
+   "python_alarms": [],
+   "same": true,
+   "alarm_s": null,
+   "new_alarm": false,
+   "decision_after_onset_s": null,
+   "by_override": null,
+   "other_alarms": 0,
+   "peak_um_s": 100.06915260647858,
+   "background_um_s": 0.024013643532217393,
+   "clipped": false,
+   "flat_top": 0.002,
+   "node_alarms": [],
+   "shifted_alarm_s": [
+    null,
+    null,
+    null
+   ],
+   "sent_ms": [],
+   "episode": {
+    "onset_s": 13,
+    "loud_best": 20,
+    "top_best": 3,
+    "quake_shaped": true,
+    "peak_um_s": 100.06915260647858,
+    "limit_um_s": 0.5
+   }
+  },
+  "second": null,
+  "unusable": []
+ },
+ {
+  "kind": "earthquake",
+  "t": "2023-08-06T00:17:51.206",
+  "id": "ak023a0j9eo0",
+  "mag": 4.7,
+  "depth": 107.9,
+  "km": 44.1,
+  "pair": null,
+  "first": {
+   "sta": "AV.ILNE",
+   "cha": "BHZ",
+   "km": 3.4,
+   "usable": true,
+   "exit_code": 0,
+   "c_alarms": [],
+   "python_alarms": [],
+   "same": true,
+   "alarm_s": null,
+   "new_alarm": false,
+   "decision_after_onset_s": null,
+   "by_override": null,
+   "other_alarms": 0,
+   "peak_um_s": 24.861427634178522,
+   "background_um_s": 0.025536463470731942,
+   "clipped": false,
+   "flat_top": 0.008,
+   "node_alarms": [],
+   "shifted_alarm_s": [
+    null,
+    null,
+    null
+   ],
+   "sent_ms": [],
+   "episode": {
+    "onset_s": 15,
+    "loud_best": 20,
+    "top_best": 3,
+    "quake_shaped": true,
+    "peak_um_s": 24.861427634178522,
+    "limit_um_s": 0.5
+   }
+  },
+  "second": null,
+  "unusable": []
+ },
+ {
+  "kind": "earthquake",
+  "t": "2025-07-21T10:52:17.295",
+  "id": "us7000qe8u",
+  "mag": 4.1,
+  "depth": 10.0,
+  "km": 20.0,
+  "pair": null,
+  "first": null,
+  "second": null,
+  "unusable": [
+   {
+    "sta": "CH.LAUCH",
+    "cha": "BHZ",
+    "km": 5.8,
+    "usable": false,
+    "why": "gaps: 0% of the day before, 0% of the event"
+   }
+  ]
+ },
+ {
+  "kind": "earthquake",
+  "t": "2026-01-12T06:28:50.680",
+  "id": "us7000rp4v",
+  "mag": 3.6,
+  "depth": 10.0,
+  "km": 98.4,
+  "pair": null,
+  "first": {
+   "sta": "CH.LAUCH",
+   "cha": "BHZ",
+   "km": 5.8,
+   "usable": true,
+   "exit_code": 0,
+   "c_alarms": [],
+   "python_alarms": [],
+   "same": true,
+   "alarm_s": null,
+   "new_alarm": false,
+   "decision_after_onset_s": null,
+   "by_override": null,
+   "other_alarms": 0,
+   "peak_um_s": 4.262619280130399,
+   "background_um_s": 0.030829877742414944,
+   "clipped": false,
+   "flat_top": 0.005,
+   "node_alarms": [],
+   "shifted_alarm_s": [
+    null,
+    null,
+    null
+   ],
+   "sent_ms": [],
+   "episode": {
+    "onset_s": 16,
+    "loud_best": 20,
+    "top_best": 20,
+    "quake_shaped": true,
+    "peak_um_s": 4.262619280130399,
+    "limit_um_s": 0.5
+   }
+  },
+  "second": null,
+  "unusable": []
+ },
+ {
+  "kind": "earthquake",
+  "t": "2022-09-29T23:08:10.228",
+  "id": "ak022ci7x3po",
+  "mag": 5.0,
+  "depth": 13.3,
+  "km": 84.3,
+  "pair": null,
+  "first": {
+   "sta": "YG.SE9",
+   "cha": "HHZ",
+   "km": 11.2,
+   "usable": true,
+   "exit_code": 0,
+   "c_alarms": [],
+   "python_alarms": [],
+   "same": true,
+   "alarm_s": null,
+   "new_alarm": false,
+   "decision_after_onset_s": null,
+   "by_override": null,
+   "other_alarms": 0,
+   "peak_um_s": 308.8358209121111,
+   "background_um_s": 0.03197939464739451,
+   "clipped": false,
+   "flat_top": 0.0024,
+   "node_alarms": [],
+   "shifted_alarm_s": [
+    null,
+    null,
+    null
+   ],
+   "sent_ms": [],
+   "episode": {
+    "onset_s": 14,
+    "loud_best": 20,
+    "top_best": 10,
+    "quake_shaped": true,
+    "peak_um_s": 308.8358209121111,
+    "limit_um_s": 0.5
+   }
+  },
+  "second": null,
+  "unusable": []
+ },
+ {
+  "kind": "earthquake",
+  "t": "2023-01-11T07:00:48.085",
+  "id": "ak023ib2ygy",
+  "mag": 4.8,
+  "depth": 11.0,
+  "km": 72.6,
+  "pair": null,
+  "first": {
+   "sta": "YG.SE9",
+   "cha": "HHZ",
+   "km": 11.2,
+   "usable": true,
+   "exit_code": 0,
+   "c_alarms": [],
+   "python_alarms": [],
+   "same": true,
+   "alarm_s": null,
+   "new_alarm": false,
+   "decision_after_onset_s": null,
+   "by_override": null,
+   "other_alarms": 0,
+   "peak_um_s": 40.24592169796365,
+   "background_um_s": 0.023691820027658777,
+   "clipped": false,
+   "flat_top": 0.0016,
+   "node_alarms": [],
+   "shifted_alarm_s": [
+    null,
+    null,
+    null
+   ],
+   "sent_ms": [],
+   "episode": {
+    "onset_s": 12,
+    "loud_best": 20,
+    "top_best": 10,
+    "quake_shaped": true,
+    "peak_um_s": 40.24592169796365,
+    "limit_um_s": 0.5
+   }
+  },
+  "second": null,
+  "unusable": []
+ },
+ {
+  "kind": "earthquake",
+  "t": "2023-07-17T01:27:33.127",
+  "id": "ak02393h606z",
+  "mag": 3.9,
+  "depth": 4.0,
+  "km": 38.6,
+  "pair": null,
+  "first": {
+   "sta": "YG.SE9",
+   "cha": "HHZ",
+   "km": 11.2,
+   "usable": true,
+   "exit_code": 0,
+   "c_alarms": [
+    19445,
+    41193
+   ],
+   "python_alarms": [
+    19445,
+    41193
+   ],
+   "same": true,
+   "alarm_s": null,
+   "new_alarm": false,
+   "decision_after_onset_s": null,
+   "by_override": null,
+   "other_alarms": 2,
+   "peak_um_s": 33.950141245385915,
+   "background_um_s": 0.03378130179142966,
+   "clipped": false,
+   "flat_top": 0.002,
+   "node_alarms": [
+    19445.994,
+    41193.994
+   ],
+   "shifted_alarm_s": [
+    null,
+    null,
+    null
+   ],
+   "sent_ms": [
+    2672,
+    1586
+   ],
+   "episode": {
+    "onset_s": 6,
+    "loud_best": 20,
+    "top_best": 10,
+    "quake_shaped": false,
+    "peak_um_s": 33.950141245385915,
+    "limit_um_s": 0.5
+   }
+  },
+  "second": null,
+  "unusable": []
+ },
+ {
+  "kind": "earthquake",
+  "t": "2023-10-22T01:54:21.100",
+  "id": "us6000lh8c",
+  "mag": 5.2,
+  "depth": 25.706,
+  "km": 85.7,
+  "pair": null,
+  "first": {
+   "sta": "21.UT60",
+   "cha": "HHZ",
+   "km": null,
+   "usable": true,
+   "exit_code": 0,
+   "c_alarms": [],
+   "python_alarms": [],
+   "same": true,
+   "alarm_s": null,
+   "new_alarm": false,
+   "decision_after_onset_s": null,
+   "by_override": null,
+   "other_alarms": 0,
+   "peak_um_s": 146.78925225896813,
+   "background_um_s": 0.02410348164176823,
+   "clipped": false,
+   "flat_top": 0.003,
+   "node_alarms": [],
+   "shifted_alarm_s": [
+    null,
+    null,
+    null
+   ],
+   "sent_ms": [],
+   "episode": {
+    "onset_s": 12,
+    "loud_best": 20,
+    "top_best": 10,
+    "quake_shaped": true,
+    "peak_um_s": 146.78925225896813,
+    "limit_um_s": 0.5
+   }
+  },
+  "second": null,
+  "unusable": []
+ },
+ {
+  "kind": "earthquake",
+  "t": "2025-02-27T21:06:10.378",
+  "id": "us6000pvwf",
+  "mag": 5.0,
+  "depth": 10.0,
+  "km": 41.3,
+  "pair": null,
+  "first": null,
+  "second": null,
+  "unusable": [
+   {
+    "sta": "21.UT60",
+    "cha": "HHZ",
+    "km": null,
+    "usable": false,
+    "why": "no data"
+   }
+  ]
+ },
+ {
+  "kind": "earthquake",
+  "t": "2023-12-31T16:36:23.043",
+  "id": "us6000m0uh",
+  "mag": 4.6,
+  "depth": 22.322,
+  "km": 44.0,
+  "pair": null,
+  "first": {
+   "sta": "21.UT60",
+   "cha": "HHZ",
+   "km": null,
+   "usable": true,
+   "exit_code": 0,
+   "c_alarms": [],
+   "python_alarms": [],
+   "same": true,
+   "alarm_s": null,
+   "new_alarm": false,
+   "decision_after_onset_s": null,
+   "by_override": null,
+   "other_alarms": 0,
+   "peak_um_s": 24.30627164781259,
+   "background_um_s": 0.023708826295582287,
+   "clipped": false,
+   "flat_top": 0.003,
+   "node_alarms": [],
+   "shifted_alarm_s": [
+    null,
+    null,
+    null
+   ],
+   "sent_ms": [],
+   "episode": {
+    "onset_s": 7,
+    "loud_best": 20,
+    "top_best": 17,
+    "quake_shaped": true,
+    "peak_um_s": 24.30627164781259,
+    "limit_um_s": 0.5
+   }
+  },
+  "second": null,
+  "unusable": []
+ },
+ {
+  "kind": "earthquake",
+  "t": "2023-04-01T05:42:20.397",
+  "id": "us6000k1b0",
+  "mag": 4.5,
+  "depth": 10.0,
+  "km": 74.1,
+  "pair": null,
+  "first": null,
+  "second": null,
+  "unusable": [
+   {
+    "sta": "21.UT60",
+    "cha": "HHZ",
+    "km": null,
+    "usable": false,
+    "why": "no data"
+   }
+  ]
+ },
+ {
+  "kind": "earthquake",
+  "t": "2024-01-07T14:28:32.992",
+  "id": "us6000m2cb",
+  "mag": 4.5,
+  "depth": 10.0,
+  "km": 79.2,
+  "pair": null,
+  "first": {
+   "sta": "21.UT60",
+   "cha": "HHZ",
+   "km": null,
+   "usable": true,
+   "exit_code": 0,
+   "c_alarms": [],
+   "python_alarms": [],
+   "same": true,
+   "alarm_s": null,
+   "new_alarm": false,
+   "decision_after_onset_s": null,
+   "by_override": null,
+   "other_alarms": 0,
+   "peak_um_s": 3.377916489320573,
+   "background_um_s": 0.023747877420290997,
+   "clipped": false,
+   "flat_top": 0.005,
+   "node_alarms": [],
+   "shifted_alarm_s": [
+    null,
+    null,
+    null
+   ],
+   "sent_ms": [],
+   "episode": {
+    "onset_s": 16,
+    "loud_best": 20,
+    "top_best": 19,
+    "quake_shaped": true,
+    "peak_um_s": 3.377916489320573,
+    "limit_um_s": 0.5
+   }
+  },
+  "second": null,
+  "unusable": []
+ },
+ {
+  "kind": "earthquake",
+  "t": "2024-01-07T14:08:34.933",
+  "id": "us6000m2c9",
+  "mag": 4.1,
+  "depth": 10.0,
+  "km": 83.5,
+  "pair": null,
+  "first": {
+   "sta": "21.UT60",
+   "cha": "HHZ",
+   "km": null,
+   "usable": true,
+   "exit_code": 0,
+   "c_alarms": [],
+   "python_alarms": [],
+   "same": true,
+   "alarm_s": null,
+   "new_alarm": false,
+   "decision_after_onset_s": null,
+   "by_override": null,
+   "other_alarms": 0,
+   "peak_um_s": 3.332261231431278,
+   "background_um_s": 0.023749780814836606,
+   "clipped": false,
+   "flat_top": 0.0085,
+   "node_alarms": [],
+   "shifted_alarm_s": [
+    null,
+    null,
+    null
+   ],
+   "sent_ms": [],
+   "episode": {
+    "onset_s": 15,
+    "loud_best": 20,
+    "top_best": 16,
+    "quake_shaped": true,
+    "peak_um_s": 3.332261231431278,
+    "limit_um_s": 0.5
+   }
+  },
+  "second": null,
+  "unusable": []
+ }
+]

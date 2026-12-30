@@ -1,0 +1,150 @@
+alert_utc,events_in_2h,first_event,median_gap_s,max_score,strong_events_24h_before,strong_events_24h_after,n_quakes_checked,largest_quake,n_M3_within_3deg_24h,nearest,separate_episodes,likely_cause
+2021-02-27T21:07:46,7,19:11:48,895,6.0,10,14,1,"M4.1 1.5 deg, 1.1 h before (104 km NNW of Lobujya, Nepal)",1,"M4.1 1.48 deg, 1.1 h before",6,aftershocks or swarm: M>=4 within 3 deg in the 24 h before
+2021-03-04T18:47:40,7,17:06:38,553,16.4,16,21,4,"M7.4 108.8 deg, 1.1 h before (Kermadec Islands, New Zealand)",0,,4,waves of a distant M>=5.5 in the window
+2021-05-01T15:41:59,7,14:41:36,247,11.3,13,8,1,"M6.9 47.6 deg, 14.2 h before (30 km SSE of Onagawa Ch?, Japan)",0,,4,unexplained
+2021-05-19T01:56:25,7,00:38:02,768,6.1,16,45,3,"M5.3 1.0 deg, 2.0 h before (36 km E of Pokhara, Nepal)",1,"M5.3 0.96 deg, 2.0 h before",5,aftershocks or swarm: M>=4 within 3 deg in the 24 h before
+2021-05-19T08:02:23,7,06:04:44,189,10.4,28,32,4,"M5.3 1.0 deg, 8.1 h before (36 km E of Pokhara, Nepal)",2,"M5.3 0.96 deg, 8.1 h before",4,aftershocks or swarm: M>=4 within 3 deg in the 24 h before
+2021-05-19T20:18:08,7,18:40:20,449,6.6,52,15,4,"M5.3 1.0 deg, 20.3 h before (36 km E of Pokhara, Nepal)",3,"M4.5 0.91 deg, 3.4 h before",5,aftershocks or swarm: M>=4 within 3 deg in the 24 h before
+2021-05-21T13:39:59,7,12:17:35,52,5.4,23,28,0,,0,,3,waves of a distant M>=5.5 in the window
+2021-05-21T20:34:44,7,19:06:20,249,31.9,35,15,2,"M7.3 13.0 deg, 2.5 h before (Southern Qinghai, China)",0,,4,unexplained
+2021-05-25T22:46:25,7,20:50:37,921,10.1,14,22,2,"M4.5 1.5 deg, 2.0 h before (118 km ESE of Saga, China)",1,"M4.5 1.52 deg, 2.0 h before",7,aftershocks or swarm: M>=4 within 3 deg in the 24 h before
+2021-05-26T07:27:22,7,06:09:33,418,5.4,31,19,2,"M4.5 1.5 deg, 10.7 h before (118 km ESE of Saga, China)",1,"M4.5 1.52 deg, 10.7 h before",5,aftershocks or swarm: M>=4 within 3 deg in the 24 h before
+2021-05-27T05:59:32,7,04:28:57,57,7.3,20,10,0,,0,,3,one long shaking episode counted several times
+2021-05-28T07:54:10,7,06:49:29,610,5.0,11,22,1,"M4.4 9.5 deg, 7.0 h before (217 km WNW of Qamdo, China)",0,,4,unexplained
+2021-05-29T02:09:58,7,01:11:07,234,9.3,24,17,1,"M4.5 10.0 deg, 9.3 h before (68 km NW of Monywa, Myanmar)",0,,4,waves of a distant M>=5.5 in the window
+2021-06-03T13:30:35,7,12:48:58,366,4.3,16,6,1,"M6.2 47.9 deg, 3.3 h before (132 km WSW of Ternate, Indonesia)",0,,4,unexplained
+2021-09-27T07:28:48,7,05:44:01,762,7.3,20,11,2,"M6.0 50.9 deg, 1.2 h before (6 km N of Thrapsanón, Greece)",0,,4,waves of a distant M>=5.5 in the window
+2021-10-18T09:56:23,7,08:34:09,33,22.5,11,30,3,"M4.2 0.4 deg, 1.7 h before (24 km NE of Nagarkot, Nepal)",2,"M4.2 0.39 deg, 1.7 h before",3,aftershocks or swarm: M>=4 within 3 deg in the 24 h before
+2021-10-20T06:12:16,7,04:55:21,416,10.9,12,2,0,,0,,4,unexplained
+2021-11-27T09:50:13,7,07:51:47,1002,9.1,7,16,1,"M4.4 8.9 deg, 0.0 h before (25 km WSW of Falam, Myanmar)",0,,4,unexplained
+2021-12-21T22:55:04,7,22:20:41,60,20.5,16,23,0,,0,,4,unexplained
+2021-12-22T10:38:16,7,10:02:07,26,88.7,21,17,0,,0,,3,one long shaking episode counted several times
+2021-12-22T20:48:42,7,19:36:55,420,11.0,28,7,0,,0,,5,unexplained
+2022-05-12T18:18:58,7,17:05:14,575,4.6,13,21,1,"M4.2 6.5 deg, 4.9 h before (western Xizang)",0,,7,unexplained
+2022-10-19T10:00:37,7,08:58:14,322,7.3,12,15,2,"M4.9 0.7 deg, 0.6 h before (10 km SE of Kod?ri??, Nepal)",1,"M4.9 0.68 deg, 0.6 h before",5,aftershocks or swarm: M>=4 within 3 deg in the 24 h before
+2022-11-13T22:31:15,7,22:15:02,34,6.8,11,14,2,"M4.1 6.5 deg, 6.8 h before (western Xizang)",0,,2,one long shaking episode counted several times
+2022-11-14T09:08:04,7,08:16:08,22,27.1,20,7,4,"M6.1 44.6 deg, 1.0 h before (85 km SSE of Toba, Japan)",0,,2,waves of a distant M>=5.5 in the window
+2022-12-03T03:05:32,7,01:25:00,74,12.5,11,10,0,,0,,4,unexplained
+2023-02-06T02:31:28,7,01:28:38,241,9.8,11,10,2,"M7.8 41.3 deg, 1.2 h before (Pazarcik earthquake, Kahramanmaras earthquake sequence)",0,,4,waves of a distant M>=5.5 in the window
+2023-10-03T17:56:02,7,16:06:36,184,4.3,7,4,8,"M5.7 3.9 deg, 8.6 h before (39 km NE of Dipayal, Nepal)",0,,4,unexplained
+2023-10-07T08:46:48,7,07:19:08,70,12.6,17,10,5,"M6.3 21.0 deg, 2.1 h before (32 km NNE of Zindah Jān, Afghanistan)",0,,3,waves of a distant M>=5.5 in the window
+2023-10-15T12:31:02,7,10:40:06,121,12.1,14,3,2,"M6.3 20.9 deg, 8.9 h before (34 km NNW of Herāt, Afghanistan)",0,,3,one long shaking episode counted several times
+2023-10-26T12:58:26,7,11:01:42,138,9.1,17,16,2,"M4.5 8.9 deg, 18.4 h before (151 km E of Aqqan, China)",0,,4,unexplained
+2023-11-03T18:38:35,7,17:13:18,96,38.0,10,19,1,"M5.7 2.9 deg, 0.6 h before (43 km E of Dailekh, Nepal)",1,"M5.7 2.95 deg, 0.6 h before",4,aftershocks or swarm: M>=4 within 3 deg in the 24 h before
+2023-11-14T07:09:21,7,05:49:24,22,6.8,20,7,3,"M6.1 31.9 deg, 0.1 h before (South Indian Ocean)",0,,2,waves of a distant M>=5.5 in the window
+2023-11-15T21:11:42,7,19:16:48,80,35.6,17,11,0,,0,,4,unexplained
+2023-11-28T18:45:38,7,16:48:39,82,20.5,15,3,3,"M4.7 2.4 deg, 20.5 h before (124 km WSW of Rikaze, China)",1,"M4.7 2.38 deg, 20.5 h before",4,aftershocks or swarm: M>=4 within 3 deg in the 24 h before
+2023-12-02T18:17:56,7,16:27:54,862,8.9,20,14,6,"M7.6 43.3 deg, 3.7 h before (19 km E of Gamut, Philippines)",0,,4,waves of a distant M>=5.5 in the window
+2023-12-12T21:10:03,7,20:09:31,53,15.0,13,14,1,"M4.3 9.3 deg, 1.0 h before (81 km NE of Mawlaik, Myanmar)",0,,3,one long shaking episode counted several times
+2023-12-31T20:05:08,7,19:34:10,95,14.1,15,6,1,"M4.6 0.5 deg, 3.5 h before (27 km E of Nagarkot, Nepal)",1,"M4.6 0.47 deg, 3.5 h before",4,aftershocks or swarm: M>=4 within 3 deg in the 24 h before
+2024-03-24T17:55:59,7,16:17:52,37,10.8,18,13,1,"M6.9 64.2 deg, 21.6 h before (36 km ENE of Ambunti, Papua New Guinea)",0,,2,one long shaking episode counted several times
+2024-04-14T22:33:06,7,21:07:48,30,14.9,8,3,1,"M6.5 71.8 deg, 1.6 h before (111 km ESE of Kimbe, Papua New Guinea)",0,,3,waves of a distant M>=5.5 in the window
+2024-04-17T08:17:29,7,06:47:06,486,16.5,13,15,0,,0,,5,unexplained
+2024-05-17T02:08:50,7,00:25:58,28,11.9,14,1,0,,0,,3,one long shaking episode counted several times
+2024-06-21T10:21:25,7,08:23:33,1346,5.9,15,8,0,,0,,5,unexplained
+2024-11-08T07:01:11,7,05:02:36,27,49.8,15,24,1,"M4.7 6.5 deg, 2.0 h before (119 km ENE of Lhasa, China)",0,,3,one long shaking episode counted several times
+2024-11-10T16:21:26,7,14:22:14,65,15.1,17,18,0,,0,,4,waves of a distant M>=5.5 in the window
+2024-11-23T10:15:39,7,08:36:32,27,17.6,14,7,1,"M4.3 6.3 deg, 19.6 h before (98 km ENE of Lhasa, China)",0,,3,one long shaking episode counted several times
+2025-01-15T13:32:28,7,11:46:56,432,8.7,8,117,0,,0,,6,Tingri M7.1 aftershock sequence (7 Jan 2025 on)
+2025-01-15T19:47:23,17,17:51:28,205,10.8,51,93,1,"M4.4 6.3 deg, 4.8 h before (104 km E of Lhasa, China)",0,,11,Tingri M7.1 aftershock sequence (7 Jan 2025 on)
+2025-01-16T02:43:16,7,00:57:52,513,17.1,78,99,2,"M4.4 2.3 deg, 5.9 h before (Southern Tibetan Plateau)",1,"M4.4 2.25 deg, 5.9 h before",4,Tingri M7.1 aftershock sequence (7 Jan 2025 on)
+2025-01-16T08:48:06,10,07:05:23,310,6.3,107,88,5,"M4.9 2.1 deg, 5.5 h before (Southern Tibetan Plateau)",4,"M4.9 2.12 deg, 5.5 h before",7,Tingri M7.1 aftershock sequence (7 Jan 2025 on)
+2025-01-16T16:16:27,7,14:34:44,846,5.2,106,81,5,"M4.9 2.1 deg, 12.9 h before (Southern Tibetan Plateau)",4,"M4.9 2.12 deg, 12.9 h before",5,Tingri M7.1 aftershock sequence (7 Jan 2025 on)
+2025-01-16T23:02:00,8,21:12:00,608,9.5,93,79,4,"M4.9 2.1 deg, 19.7 h before (Southern Tibetan Plateau)",3,"M4.9 2.12 deg, 19.7 h before",6,Tingri M7.1 aftershock sequence (7 Jan 2025 on)
+2025-01-17T07:30:23,7,06:13:39,545,7.3,92,73,1,"M4.5 6.5 deg, 18.3 h before (western Xizang)",0,,4,Tingri M7.1 aftershock sequence (7 Jan 2025 on)
+2025-01-17T14:46:51,7,12:56:57,830,8.7,83,78,0,,0,,4,Tingri M7.1 aftershock sequence (7 Jan 2025 on)
+2025-01-17T20:59:14,7,19:25:03,431,5.8,77,86,0,,0,,5,Tingri M7.1 aftershock sequence (7 Jan 2025 on)
+2025-01-18T03:12:57,8,01:37:03,884,4.6,72,90,0,,0,,6,Tingri M7.1 aftershock sequence (7 Jan 2025 on)
+2025-01-18T11:38:39,7,09:45:43,1188,16.5,73,98,0,,0,,5,Tingri M7.1 aftershock sequence (7 Jan 2025 on)
+2025-01-18T17:48:20,9,16:01:37,892,11.4,82,92,2,"M4.8 2.1 deg, 2.2 h before (Southern Tibetan Plateau)",2,"M4.6 2.11 deg, 1.4 h before",6,Tingri M7.1 aftershock sequence (7 Jan 2025 on)
+2025-01-19T00:50:19,7,23:03:18,441,9.2,87,92,3,"M4.8 2.1 deg, 9.2 h before (Southern Tibetan Plateau)",2,"M4.6 2.11 deg, 8.4 h before",5,Tingri M7.1 aftershock sequence (7 Jan 2025 on)
+2025-01-19T08:04:10,7,06:32:11,1127,7.2,92,75,3,"M4.8 2.1 deg, 16.5 h before (Southern Tibetan Plateau)",2,"M4.6 2.11 deg, 15.6 h before",5,Tingri M7.1 aftershock sequence (7 Jan 2025 on)
+2025-01-19T15:34:08,7,14:09:13,546,6.7,94,76,3,"M4.8 2.1 deg, 24.0 h before (Southern Tibetan Plateau)",2,"M4.6 2.11 deg, 23.1 h before",5,Tingri M7.1 aftershock sequence (7 Jan 2025 on)
+2025-01-19T22:08:50,7,20:15:29,934,5.3,92,72,2,"M4.5 2.1 deg, 4.2 h before (Southern Tibetan Plateau)",2,"M4.4 2.06 deg, 4.2 h before",5,Tingri M7.1 aftershock sequence (7 Jan 2025 on)
+2025-01-20T08:43:35,7,07:08:55,802,7.2,77,81,2,"M4.5 2.1 deg, 14.8 h before (Southern Tibetan Plateau)",2,"M4.4 2.06 deg, 14.7 h before",5,Tingri M7.1 aftershock sequence (7 Jan 2025 on)
+2025-01-20T15:38:01,7,14:22:32,539,5.4,76,75,2,"M4.5 2.1 deg, 21.7 h before (Southern Tibetan Plateau)",2,"M4.4 2.06 deg, 21.6 h before",6,Tingri M7.1 aftershock sequence (7 Jan 2025 on)
+2025-01-21T03:10:33,7,01:32:58,547,9.5,68,83,4,"M5.0 2.1 deg, 6.1 h before (Southern Tibetan Plateau)",2,"M4.8 2.03 deg, 2.9 h before",3,Tingri M7.1 aftershock sequence (7 Jan 2025 on)
+2025-01-21T09:26:44,8,07:47:49,856,13.5,76,70,5,"M5.0 2.1 deg, 12.4 h before (Southern Tibetan Plateau)",2,"M4.8 2.03 deg, 9.2 h before",5,Tingri M7.1 aftershock sequence (7 Jan 2025 on)
+2025-01-21T17:18:31,7,16:09:26,68,10.5,73,54,4,"M5.0 2.1 deg, 20.3 h before (Southern Tibetan Plateau)",2,"M4.8 2.03 deg, 17.1 h before",3,Tingri M7.1 aftershock sequence (7 Jan 2025 on)
+2025-01-21T23:27:13,7,21:43:02,1068,5.9,80,45,3,"M4.8 2.0 deg, 23.2 h before (Southern Tibetan Plateau)",1,"M4.8 2.03 deg, 23.2 h before",5,Tingri M7.1 aftershock sequence (7 Jan 2025 on)
+2025-01-22T08:13:01,7,07:13:50,94,8.5,75,34,1,"M4.6 8.5 deg, 9.6 h before (western Xizang)",0,,4,Tingri M7.1 aftershock sequence (7 Jan 2025 on)
+2025-01-22T20:40:57,7,18:47:22,454,8.6,53,37,4,"M4.2 2.2 deg, 9.2 h before (Southern Tibetan Plateau)",1,"M4.2 2.25 deg, 9.2 h before",5,Tingri M7.1 aftershock sequence (7 Jan 2025 on)
+2025-01-23T12:22:01,7,11:01:38,763,11.0,36,45,2,"M4.4 7.7 deg, 20.9 h before (17 km SE of Lakhipur, India)",0,,5,Tingri M7.1 aftershock sequence (7 Jan 2025 on)
+2025-01-24T05:56:47,7,03:59:20,378,9.4,45,44,1,"M5.0 9.4 deg, 10.6 h before (104 km E of Wāngjing, India)",0,,5,Tingri M7.1 aftershock sequence (7 Jan 2025 on)
+2025-01-24T12:07:04,7,10:18:25,488,8.8,47,52,2,"M4.6 2.2 deg, 6.1 h before (Southern Tibetan Plateau)",1,"M4.6 2.24 deg, 6.1 h before",5,Tingri M7.1 aftershock sequence (7 Jan 2025 on)
+2025-01-24T23:01:27,7,22:10:52,129,11.7,47,62,1,"M4.6 2.2 deg, 17.0 h before (Southern Tibetan Plateau)",1,"M4.6 2.24 deg, 17.0 h before",4,Tingri M7.1 aftershock sequence (7 Jan 2025 on)
+2025-01-25T07:14:15,7,06:00:49,42,16.2,51,48,0,,0,,2,Tingri M7.1 aftershock sequence (7 Jan 2025 on)
+2025-01-25T14:19:15,7,12:59:57,86,6.0,54,50,0,,0,,4,Tingri M7.1 aftershock sequence (7 Jan 2025 on)
+2025-01-25T20:32:30,7,18:45:25,816,13.8,62,42,0,,0,,5,Tingri M7.1 aftershock sequence (7 Jan 2025 on)
+2025-01-26T12:03:04,7,10:23:29,1007,6.4,50,50,0,,0,,6,Tingri M7.1 aftershock sequence (7 Jan 2025 on)
+2025-01-26T22:04:01,7,20:19:08,301,17.9,42,55,0,,0,,4,Tingri M7.1 aftershock sequence (7 Jan 2025 on)
+2025-01-27T11:36:55,7,09:51:55,162,13.6,53,53,1,"M4.8 2.1 deg, 2.1 h before (97 km NE of Lobuche, Nepal)",1,"M4.8 2.08 deg, 2.1 h before",3,Tingri M7.1 aftershock sequence (7 Jan 2025 on)
+2025-01-27T21:55:51,7,20:32:29,691,7.5,56,57,1,"M4.8 2.1 deg, 12.4 h before (97 km NE of Lobuche, Nepal)",1,"M4.8 2.08 deg, 12.4 h before",6,Tingri M7.1 aftershock sequence (7 Jan 2025 on)
+2025-01-28T04:40:30,7,03:03:01,299,12.4,55,52,1,"M4.8 2.1 deg, 19.1 h before (97 km NE of Lobuche, Nepal)",1,"M4.8 2.08 deg, 19.1 h before",4,Tingri M7.1 aftershock sequence (7 Jan 2025 on)
+2025-01-28T14:13:30,7,13:07:06,484,10.7,53,49,2,"M4.0 7.0 deg, 2.2 h before (western Xizang)",0,,5,Tingri M7.1 aftershock sequence (7 Jan 2025 on)
+2025-01-29T02:26:36,7,00:32:28,1136,10.4,55,42,2,"M4.0 7.0 deg, 14.4 h before (western Xizang)",0,,4,Tingri M7.1 aftershock sequence (7 Jan 2025 on)
+2025-01-29T17:22:38,7,15:24:27,1106,9.7,44,44,0,,0,,5,Tingri M7.1 aftershock sequence (7 Jan 2025 on)
+2025-01-30T08:49:17,7,07:05:05,618,6.8,45,48,1,"M4.6 7.1 deg, 4.4 h before (Xizang-Qinghai border region)",0,,5,Tingri M7.1 aftershock sequence (7 Jan 2025 on)
+2025-01-30T16:53:16,7,15:02:28,962,16.7,44,56,1,"M4.6 7.1 deg, 12.4 h before (Xizang-Qinghai border region)",0,,5,Tingri M7.1 aftershock sequence (7 Jan 2025 on)
+2025-01-31T00:38:16,7,22:55:47,62,5.5,48,45,1,"M4.6 7.1 deg, 20.2 h before (Xizang-Qinghai border region)",0,,4,Tingri M7.1 aftershock sequence (7 Jan 2025 on)
+2025-01-31T09:13:30,7,07:17:07,846,4.4,50,66,0,,0,,7,Tingri M7.1 aftershock sequence (7 Jan 2025 on)
+2025-02-01T01:47:19,7,23:49:24,1064,4.0,50,56,1,"M4.4 8.1 deg, 16.1 h before (168 km N of Shi Yomi, India)",0,,5,Tingri M7.1 aftershock sequence (7 Jan 2025 on)
+2025-02-01T08:16:59,12,06:33:36,30,14.1,62,40,1,"M4.4 8.1 deg, 22.6 h before (168 km N of Shi Yomi, India)",0,,6,Tingri M7.1 aftershock sequence (7 Jan 2025 on)
+2025-02-02T07:32:24,7,06:04:30,597,8.7,41,31,3,"M4.2 1.9 deg, 0.3 h before (87 km NNE of Lobuche, Nepal)",1,"M4.2 1.92 deg, 0.3 h before",4,Tingri M7.1 aftershock sequence (7 Jan 2025 on)
+2025-02-02T16:42:54,7,15:11:41,980,8.9,34,33,1,"M4.2 1.9 deg, 9.4 h before (87 km NNE of Lobuche, Nepal)",1,"M4.2 1.92 deg, 9.4 h before",6,Tingri M7.1 aftershock sequence (7 Jan 2025 on)
+2025-02-03T09:30:01,7,08:02:47,838,7.1,37,48,0,,0,,5,Tingri M7.1 aftershock sequence (7 Jan 2025 on)
+2025-02-03T18:09:27,7,16:55:47,694,7.7,40,30,0,,0,,5,Tingri M7.1 aftershock sequence (7 Jan 2025 on)
+2025-02-04T01:20:59,7,23:28:40,738,13.8,53,13,0,,0,,4,Tingri M7.1 aftershock sequence (7 Jan 2025 on)
+2025-02-07T09:59:28,7,08:40:54,224,8.8,7,34,0,,0,,4,Tingri M7.1 aftershock sequence (7 Jan 2025 on)
+2025-02-07T17:30:17,7,16:02:24,34,13.6,24,27,0,,0,,3,Tingri M7.1 aftershock sequence (7 Jan 2025 on)
+2025-02-08T23:37:04,7,22:19:33,364,9.1,30,15,1,"M7.6 133.0 deg, 0.2 h before (210 km SSW of George Town, Cayman Islands)",0,,5,Tingri M7.1 aftershock sequence (7 Jan 2025 on)
+2025-02-12T14:36:57,7,12:45:20,905,11.0,18,31,1,"M4.4 7.2 deg, 21.4 h before (Xizang-Qinghai border region)",0,,5,Tingri M7.1 aftershock sequence (7 Jan 2025 on)
+2025-02-13T07:07:41,7,05:25:23,242,13.7,39,41,0,,0,,4,Tingri M7.1 aftershock sequence (7 Jan 2025 on)
+2025-02-13T16:22:09,7,14:32:37,30,18.3,35,36,0,,0,,3,Tingri M7.1 aftershock sequence (7 Jan 2025 on)
+2025-02-14T00:54:25,7,23:27:12,652,6.8,39,26,0,,0,,5,Tingri M7.1 aftershock sequence (7 Jan 2025 on)
+2025-02-15T01:55:11,7,00:29:56,200,10.3,31,17,0,,0,,4,Tingri M7.1 aftershock sequence (7 Jan 2025 on)
+2025-02-17T18:09:03,7,17:06:18,380,7.3,31,16,1,"M4.2 7.2 deg, 18.0 h before (10 km SSE of Nāngloi Jāt, India)",0,,4,Tingri M7.1 aftershock sequence (7 Jan 2025 on)
+2025-02-19T21:33:05,7,20:43:51,62,14.0,22,16,0,,0,,3,Tingri M7.1 aftershock sequence (7 Jan 2025 on)
+2025-02-21T11:14:09,7,10:32:44,196,12.7,13,21,1,"M4.9 2.0 deg, 1.0 h before (87 km NE of Lobuche, Nepal)",1,"M4.9 2.05 deg, 1.0 h before",4,Tingri M7.1 aftershock sequence (7 Jan 2025 on)
+2025-02-23T20:53:20,7,20:13:53,209,8.1,17,10,1,"M6.0 87.5 deg, 2.6 h before (85 km SE of Lata, Solomon Islands)",0,,4,Tingri M7.1 aftershock sequence (7 Jan 2025 on)
+2025-03-03T05:59:57,7,04:28:06,1243,16.0,17,10,1,"M4.1 9.6 deg, 1.2 h before (133 km SE of Phek, India)",0,,5,Tingri M7.1 aftershock sequence (7 Jan 2025 on)
+2025-03-05T15:08:12,7,13:32:23,482,7.4,19,6,2,"M5.4 9.1 deg, 9.5 h before (64 km E of Wāngjing, India)",0,,4,Tingri M7.1 aftershock sequence (7 Jan 2025 on)
+2025-03-08T13:14:05,7,12:37:23,252,18.2,7,14,2,"M5.0 2.1 deg, 4.4 h before (100 km NE of Lobuche, Nepal)",2,"M5.0 2.15 deg, 4.4 h before",4,Tingri M7.1 aftershock sequence (7 Jan 2025 on)
+2025-03-14T21:05:11,7,19:36:59,663,16.0,28,7,3,"M5.1 9.1 deg, 23.8 h before (50 km SSW of Padam, India)",0,,5,Tingri M7.1 aftershock sequence (7 Jan 2025 on)
+2025-03-26T12:04:50,7,10:56:10,691,12.0,8,21,0,,0,,6,Tingri M7.1 aftershock sequence (7 Jan 2025 on)
+2025-03-28T23:49:48,7,22:23:59,82,11.3,25,11,4,"M7.7 11.3 deg, 17.5 h before (2025 Mandalay, Burma (Myanmar) Earthquake)",0,,4,Tingri M7.1 aftershock sequence (7 Jan 2025 on)
+2025-04-01T00:08:23,7,23:12:55,100,10.2,22,21,0,,0,,4,Tingri M7.1 aftershock sequence (7 Jan 2025 on)
+2025-04-02T00:53:59,7,23:12:13,448,9.4,26,41,2,"M4.3 1.8 deg, 0.6 h before (68 km NNE of Lobuche, Nepal)",1,"M4.3 1.77 deg, 0.6 h before",4,Tingri M7.1 aftershock sequence (7 Jan 2025 on)
+2025-04-02T07:08:13,9,05:26:33,526,10.5,35,27,2,"M4.3 1.8 deg, 6.8 h before (68 km NNE of Lobuche, Nepal)",1,"M4.3 1.77 deg, 6.8 h before",6,Tingri M7.1 aftershock sequence (7 Jan 2025 on)
+2025-04-02T14:15:46,7,12:18:42,129,13.6,37,23,3,"M4.3 1.8 deg, 13.9 h before (68 km NNE of Lobuche, Nepal)",1,"M4.3 1.77 deg, 13.9 h before",4,Tingri M7.1 aftershock sequence (7 Jan 2025 on)
+2025-04-06T03:58:21,7,02:24:22,30,24.2,16,25,1,"M4.4 2.2 deg, 1.1 h before (120 km NNE of Lobuche, Nepal)",1,"M4.4 2.19 deg, 1.1 h before",3,Tingri M7.1 aftershock sequence (7 Jan 2025 on)
+2025-04-10T00:58:53,7,23:51:02,354,8.4,19,15,0,,0,,5,Tingri M7.1 aftershock sequence (7 Jan 2025 on)
+2025-04-13T20:07:46,7,18:24:24,629,14.6,24,20,2,"M6.5 107.0 deg, 0.1 h before (south of the Fiji Islands)",0,,6,Tingri M7.1 aftershock sequence (7 Jan 2025 on)
+2025-04-14T20:20:50,7,19:19:15,211,7.3,22,16,0,,0,,3,Tingri M7.1 aftershock sequence (7 Jan 2025 on)
+2025-04-28T11:47:39,7,10:59:27,193,13.2,26,1,1,"M4.4 1.9 deg, 0.8 h before (143 km N of Lobuche, Nepal)",1,"M4.4 1.95 deg, 0.8 h before",4,Tingri M7.1 aftershock sequence (7 Jan 2025 on)
+2025-04-30T18:45:53,7,18:10:15,112,5.3,18,23,0,,0,,4,Tingri M7.1 aftershock sequence (7 Jan 2025 on)
+2025-05-11T22:08:21,7,21:38:54,189,7.9,19,30,1,"M5.5 2.4 deg, 0.9 h before (126 km W of Rikaze, China)",1,"M5.5 2.40 deg, 0.9 h before",4,Tingri M7.1 aftershock sequence (7 Jan 2025 on)
+2025-05-12T14:42:40,7,13:39:40,202,8.7,31,11,1,"M5.5 2.4 deg, 17.5 h before (126 km W of Rikaze, China)",1,"M5.5 2.40 deg, 17.5 h before",4,Tingri M7.1 aftershock sequence (7 Jan 2025 on)
+2025-05-14T09:15:31,7,07:49:19,188,9.6,17,13,2,"M6.0 49.5 deg, 10.4 h before (20 km SSE of Fry, Greece)",0,,4,Tingri M7.1 aftershock sequence (7 Jan 2025 on)
+2025-07-11T02:26:48,7,01:18:05,556,12.1,9,67,2,"M4.5 7.6 deg, 22.9 h before (8 km NNE of Jhajjar, India)",0,,6,"KKN sensor failing, 11-14 Jul 2025"
+2025-07-11T08:49:02,11,07:04:33,188,8.8,35,48,1,"M4.3 9.3 deg, 8.4 h before (90 km E of Phek, India)",0,,7,"KKN sensor failing, 11-14 Jul 2025"
+2025-07-11T16:46:49,7,14:54:00,554,10.2,63,44,2,"M4.3 9.3 deg, 16.3 h before (90 km E of Phek, India)",0,,6,"KKN sensor failing, 11-14 Jul 2025"
+2025-07-12T13:07:26,7,11:24:33,1094,10.3,37,50,1,"M4.1 7.5 deg, 22.8 h before (10 km NW of Kharkhauda, India)",0,,6,"KKN sensor failing, 11-14 Jul 2025"
+2025-07-13T13:08:00,7,11:15:24,206,48.5,52,19,0,,0,,5,"KKN sensor failing, 11-14 Jul 2025"
+2026-01-16T09:46:43,7,08:38:28,245,52.9,19,15,1,"M6.0 102.3 deg, 6.3 h before (off the coast of Oregon)",0,,4,unexplained
+2026-01-19T19:54:28,7,17:55:55,34,7.7,11,18,1,"M6.0 96.2 deg, 6.9 h before (277 km ESE of Tadine, New Caledonia)",0,,2,one long shaking episode counted several times
+2026-01-22T22:34:58,7,21:01:13,49,13.0,24,10,1,"M6.2 58.4 deg, 9.9 h before (127 km S of Vilyuchinsk, Russia)",0,,3,one long shaking episode counted several times
+2026-03-04T18:06:52,7,17:08:42,30,13.7,19,13,1,"M6.4 69.0 deg, 0.2 h before (223 km ESE of Attu Station, Alaska)",0,,3,waves of a distant M>=5.5 in the window
+2026-03-05T20:01:58,7,18:13:36,796,5.4,19,16,1,"M4.6 9.8 deg, 6.2 h before (90 km SSE of Hakha, Burma (Myanmar))",0,,5,waves of a distant M>=5.5 in the window
+2026-03-06T22:36:02,7,20:40:38,926,6.0,21,20,1,"M6.2 84.8 deg, 8.1 h before (170 km SE of Kirakira, Solomon Islands)",0,,4,waves of a distant M>=5.5 in the window
+2026-03-21T21:19:18,7,19:40:08,620,17.6,15,1,1,"M6.6 110.1 deg, 9.0 h before (northern Mid-Atlantic Ridge)",0,,5,unexplained
+2026-03-28T01:26:00,7,01:02:57,71,16.8,23,15,0,,0,,4,unexplained
+2026-04-14T20:40:04,7,19:00:35,34,11.4,25,9,0,,0,,3,one long shaking episode counted several times
+2026-05-03T19:48:11,7,18:43:22,134,9.5,15,8,0,,0,,4,unexplained
+2026-05-05T04:25:05,7,02:31:52,336,8.6,13,10,1,"M6.0 40.7 deg, 22.3 h before (10 km WSW of Nena, Philippines)",0,,4,unexplained
+2026-05-15T11:32:25,7,09:55:30,226,9.3,16,15,2,"M6.7 48.0 deg, 0.2 h before (41 km ESE of Ōfunato, Japan)",0,,5,waves of a distant M>=5.5 in the window
+2026-05-18T08:52:38,7,07:31:23,351,3.8,19,14,0,,0,,6,unexplained
+2026-06-06T20:24:15,7,18:34:48,610,10.7,17,5,0,,0,,5,unexplained
+2026-06-15T09:28:53,7,08:46:57,27,10.0,14,5,1,"M6.2 44.9 deg, 0.2 h before (76 km ESE of Pondaguitan, Philippines)",0,,2,waves of a distant M>=5.5 in the window
+2026-06-26T11:55:47,7,11:19:18,41,8.6,9,12,1,"M6.5 44.0 deg, 0.4 h before (44 km SW of Balangonan, Philippines)",0,,3,waves of a distant M>=5.5 in the window
+2026-10-22T15:14:38,7,13:22:29,814,9.0,14,37,6,"M7.0 8.7 deg, 0.7 h before (192 km ENE of Nagqu, China)",0,,5,waves of a distant M>=5.5 in the window

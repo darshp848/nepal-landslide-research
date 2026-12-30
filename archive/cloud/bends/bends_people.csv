@@ -1,0 +1,8 @@
+method,slides_heard_pct,seconds_after_start,right_valley_warned_pct,both_valleys_warned_pct,people_warned,warned_needlessly_per_slide,flooded_per_slide,missed_per_slide,missed_pct_of_flooded
+warn both valleys at any alarm,63.7,32,63.7,63.7,29487.5,26868.7,4167.9,388.9,9.3
+"arrival times + error circle, stations of 26 August",63.7,60,63.7,61.9,29254.1,26635.3,4167.9,388.9,9.3
+"arrival times + error circle, without EVN",63.7,60,63.7,63.7,29477.0,26859.6,4167.9,391.2,9.4
+"matching, stations of 26 August",63.7,180,50.0,0.0,19093.3,16811.9,4167.9,670.4,16.1
+"matching, without EVN",63.7,180,42.0,0.0,19232.1,17064.1,4167.9,797.1,19.1
+"matching inside the error circle, stations of 26 August",63.7,180,50.2,0.0,19105.5,16824.0,4167.9,670.4,16.1
+valley known perfectly (limit),100.0,0,100.0,0.0,29905.1,27034.8,4167.9,53.7,1.3

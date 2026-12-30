@@ -1,0 +1,12 @@
+rate_cm_yr,detected_scar_size,detected_0p1km2,scar_itself,low_coherence_footprints
+0,0.012,0.0,False,0.02
+1,0.042,0.005,False,0.04
+2,0.548,0.158,False,0.2
+3,0.915,0.598,True,0.567
+4,0.975,0.795,True,0.75
+5,1.0,0.892,True,0.89
+6,1.0,0.922,True,0.96
+8,1.0,0.93,True,0.983
+10,1.0,0.938,True,0.99
+15,1.0,0.938,True,0.99
+20,1.0,0.942,True,0.997

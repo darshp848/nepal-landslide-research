@@ -1,0 +1,305 @@
+code,slope,year,reader1_judged,reader2_judged,judged,pictures_in_barest_look,cover_of_barest_look
+C353,Langtang Lirung,1988,True,True,True,9,0.98
+C353,Langtang Lirung,1989,True,True,True,8,0.97
+C353,Langtang Lirung,1990,True,True,True,9,1.0
+C353,Langtang Lirung,1991,False,False,False,9,0.98
+C353,Langtang Lirung,1992,True,True,True,13,0.97
+C353,Langtang Lirung,1993,True,True,True,9,0.98
+C353,Langtang Lirung,1994,True,True,True,11,0.97
+C353,Langtang Lirung,1995,False,False,False,7,0.98
+C353,Langtang Lirung,1996,True,True,True,14,0.98
+C353,Langtang Lirung,1997,True,True,True,11,0.99
+C353,Langtang Lirung,1998,True,True,True,8,0.97
+C353,Langtang Lirung,1999,True,False,False,5,0.99
+C353,Langtang Lirung,2000,True,True,True,11,0.97
+C353,Langtang Lirung,2001,True,True,True,8,1.0
+C353,Langtang Lirung,2002,False,False,False,5,0.96
+C353,Langtang Lirung,2003,True,True,True,6,0.96
+C353,Langtang Lirung,2004,True,True,True,12,0.98
+C353,Langtang Lirung,2005,True,True,True,14,0.99
+C353,Langtang Lirung,2006,True,True,True,13,1.0
+C353,Langtang Lirung,2007,True,True,True,15,1.0
+C353,Langtang Lirung,2008,True,True,True,13,0.99
+C353,Langtang Lirung,2009,True,True,True,17,0.99
+C353,Langtang Lirung,2010,True,True,True,18,1.0
+C353,Langtang Lirung,2011,True,True,True,11,0.99
+C353,Langtang Lirung,2012,True,True,True,9,1.0
+C353,Langtang Lirung,2013,True,True,True,16,1.0
+C353,Langtang Lirung,2014,True,True,True,14,0.99
+C353,Langtang Lirung,2015,True,True,True,16,1.0
+C353,Langtang Lirung,2016,True,True,True,17,1.0
+C353,Langtang Lirung,2017,True,True,True,15,1.0
+C353,Langtang Lirung,2018,True,True,True,17,1.0
+C353,Langtang Lirung,2019,True,True,True,16,1.0
+C353,Langtang Lirung,2020,True,True,True,16,1.0
+C353,Langtang Lirung,2021,True,True,True,20,1.0
+C353,Langtang Lirung,2022,True,True,True,14,1.0
+C353,Langtang Lirung,2023,True,True,True,19,1.0
+C353,Langtang Lirung,2024,True,True,True,16,1.0
+C353,Langtang Lirung,2025,True,True,True,15,1.0
+C292,like slope C292 of Chamar,1988,True,True,True,13,1.0
+C292,like slope C292 of Chamar,1989,True,False,False,11,0.99
+C292,like slope C292 of Chamar,1990,True,True,True,11,0.99
+C292,like slope C292 of Chamar,1991,True,True,True,12,0.99
+C292,like slope C292 of Chamar,1992,True,True,True,13,0.97
+C292,like slope C292 of Chamar,1993,True,True,True,19,1.0
+C292,like slope C292 of Chamar,1994,True,True,True,16,1.0
+C292,like slope C292 of Chamar,1995,True,False,False,11,0.99
+C292,like slope C292 of Chamar,1996,True,True,True,14,0.99
+C292,like slope C292 of Chamar,1997,False,True,False,11,0.97
+C292,like slope C292 of Chamar,1998,True,True,True,11,0.96
+C292,like slope C292 of Chamar,1999,True,False,False,6,0.94
+C292,like slope C292 of Chamar,2000,True,True,True,12,1.0
+C292,like slope C292 of Chamar,2001,True,True,True,9,1.0
+C292,like slope C292 of Chamar,2002,True,True,True,9,1.0
+C292,like slope C292 of Chamar,2003,True,True,True,12,1.0
+C292,like slope C292 of Chamar,2004,True,True,True,16,1.0
+C292,like slope C292 of Chamar,2005,True,True,True,18,1.0
+C292,like slope C292 of Chamar,2006,True,True,True,18,1.0
+C292,like slope C292 of Chamar,2007,True,True,True,17,1.0
+C292,like slope C292 of Chamar,2008,True,True,True,16,1.0
+C292,like slope C292 of Chamar,2009,True,True,True,21,1.0
+C292,like slope C292 of Chamar,2010,True,True,True,19,1.0
+C292,like slope C292 of Chamar,2011,True,True,True,18,1.0
+C292,like slope C292 of Chamar,2012,True,True,True,15,1.0
+C292,like slope C292 of Chamar,2013,True,True,True,20,1.0
+C292,like slope C292 of Chamar,2014,True,True,True,19,1.0
+C292,like slope C292 of Chamar,2015,True,True,True,22,1.0
+C292,like slope C292 of Chamar,2016,True,True,True,19,1.0
+C292,like slope C292 of Chamar,2017,True,True,True,20,1.0
+C292,like slope C292 of Chamar,2018,True,True,True,18,1.0
+C292,like slope C292 of Chamar,2019,True,True,True,17,1.0
+C292,like slope C292 of Chamar,2020,True,True,True,20,1.0
+C292,like slope C292 of Chamar,2021,True,True,True,20,1.0
+C292,like slope C292 of Chamar,2022,True,True,True,19,1.0
+C292,like slope C292 of Chamar,2023,True,True,True,21,1.0
+C292,like slope C292 of Chamar,2024,True,True,True,18,1.0
+C292,like slope C292 of Chamar,2025,True,True,True,22,1.0
+C755,like slope C755 of Langtang Lirung,1988,True,False,False,7,0.91
+C755,like slope C755 of Langtang Lirung,1989,True,True,True,7,0.89
+C755,like slope C755 of Langtang Lirung,1990,False,False,False,8,0.97
+C755,like slope C755 of Langtang Lirung,1991,False,False,False,7,0.89
+C755,like slope C755 of Langtang Lirung,1992,True,True,True,14,0.91
+C755,like slope C755 of Langtang Lirung,1993,True,True,True,10,0.92
+C755,like slope C755 of Langtang Lirung,1994,True,True,True,12,0.91
+C755,like slope C755 of Langtang Lirung,1995,False,False,False,7,0.9
+C755,like slope C755 of Langtang Lirung,1996,True,True,True,11,0.92
+C755,like slope C755 of Langtang Lirung,1997,True,True,True,8,0.9
+C755,like slope C755 of Langtang Lirung,1998,True,True,True,8,0.91
+C755,like slope C755 of Langtang Lirung,1999,True,False,False,4,0.88
+C755,like slope C755 of Langtang Lirung,2000,True,True,True,8,0.9
+C755,like slope C755 of Langtang Lirung,2001,True,True,True,7,0.95
+C755,like slope C755 of Langtang Lirung,2002,True,True,True,4,0.94
+C755,like slope C755 of Langtang Lirung,2003,True,True,True,6,0.9
+C755,like slope C755 of Langtang Lirung,2004,True,True,True,9,0.9
+C755,like slope C755 of Langtang Lirung,2005,True,True,True,9,0.88
+C755,like slope C755 of Langtang Lirung,2006,True,True,True,13,0.97
+C755,like slope C755 of Langtang Lirung,2007,True,True,True,12,0.94
+C755,like slope C755 of Langtang Lirung,2008,True,True,True,10,0.88
+C755,like slope C755 of Langtang Lirung,2009,True,True,True,13,0.9
+C755,like slope C755 of Langtang Lirung,2010,True,True,True,15,0.93
+C755,like slope C755 of Langtang Lirung,2011,True,True,True,10,0.93
+C755,like slope C755 of Langtang Lirung,2012,True,True,True,9,0.98
+C755,like slope C755 of Langtang Lirung,2013,True,True,True,14,0.98
+C755,like slope C755 of Langtang Lirung,2014,True,True,True,11,0.92
+C755,like slope C755 of Langtang Lirung,2015,True,True,True,15,0.97
+C755,like slope C755 of Langtang Lirung,2016,True,True,True,14,0.98
+C755,like slope C755 of Langtang Lirung,2017,True,True,True,14,0.99
+C755,like slope C755 of Langtang Lirung,2018,True,True,True,16,0.97
+C755,like slope C755 of Langtang Lirung,2019,True,True,True,13,0.99
+C755,like slope C755 of Langtang Lirung,2020,True,True,True,15,0.95
+C755,like slope C755 of Langtang Lirung,2021,True,True,True,15,0.97
+C755,like slope C755 of Langtang Lirung,2022,False,False,False,11,0.92
+C755,like slope C755 of Langtang Lirung,2023,True,True,True,16,0.99
+C755,like slope C755 of Langtang Lirung,2024,True,True,True,14,1.0
+C755,like slope C755 of Langtang Lirung,2025,True,True,True,11,0.96
+C564,like slope C564 of Chamar,1988,True,True,True,12,1.0
+C564,like slope C564 of Chamar,1989,True,False,False,14,1.0
+C564,like slope C564 of Chamar,1990,True,True,True,10,1.0
+C564,like slope C564 of Chamar,1991,True,True,True,17,1.0
+C564,like slope C564 of Chamar,1992,True,True,True,19,1.0
+C564,like slope C564 of Chamar,1993,True,True,True,20,1.0
+C564,like slope C564 of Chamar,1994,True,True,True,18,1.0
+C564,like slope C564 of Chamar,1995,True,False,False,10,1.0
+C564,like slope C564 of Chamar,1996,True,True,True,7,1.0
+C564,like slope C564 of Chamar,1997,False,False,False,1,0.56
+C564,like slope C564 of Chamar,1998,True,True,True,3,0.94
+C564,like slope C564 of Chamar,1999,True,False,False,5,0.99
+C564,like slope C564 of Chamar,2000,True,True,True,10,1.0
+C564,like slope C564 of Chamar,2001,True,True,True,10,0.99
+C564,like slope C564 of Chamar,2002,True,True,True,7,0.99
+C564,like slope C564 of Chamar,2003,True,True,True,11,0.99
+C564,like slope C564 of Chamar,2004,True,True,True,17,1.0
+C564,like slope C564 of Chamar,2005,True,True,True,18,1.0
+C564,like slope C564 of Chamar,2006,True,True,True,19,1.0
+C564,like slope C564 of Chamar,2007,True,True,True,22,1.0
+C564,like slope C564 of Chamar,2008,True,True,True,22,1.0
+C564,like slope C564 of Chamar,2009,True,True,True,24,1.0
+C564,like slope C564 of Chamar,2010,True,True,True,22,1.0
+C564,like slope C564 of Chamar,2011,True,True,True,18,1.0
+C564,like slope C564 of Chamar,2012,True,True,True,15,0.99
+C564,like slope C564 of Chamar,2013,True,True,True,23,1.0
+C564,like slope C564 of Chamar,2014,True,True,True,22,1.0
+C564,like slope C564 of Chamar,2015,True,True,True,23,1.0
+C564,like slope C564 of Chamar,2016,True,True,True,22,1.0
+C564,like slope C564 of Chamar,2017,True,True,True,19,1.0
+C564,like slope C564 of Chamar,2018,True,True,True,17,1.0
+C564,like slope C564 of Chamar,2019,True,True,True,23,1.0
+C564,like slope C564 of Chamar,2020,True,True,True,22,1.0
+C564,like slope C564 of Chamar,2021,True,True,True,22,1.0
+C564,like slope C564 of Chamar,2022,True,True,True,20,1.0
+C564,like slope C564 of Chamar,2023,True,True,True,22,1.0
+C564,like slope C564 of Chamar,2024,True,True,True,19,1.0
+C564,like slope C564 of Chamar,2025,True,True,True,22,1.0
+C439,Chamar,1988,True,True,True,10,0.99
+C439,Chamar,1989,True,False,False,8,0.98
+C439,Chamar,1990,True,True,True,10,0.99
+C439,Chamar,1991,False,False,False,8,0.97
+C439,Chamar,1992,True,True,True,14,0.99
+C439,Chamar,1993,True,True,True,16,0.99
+C439,Chamar,1994,True,True,True,11,1.0
+C439,Chamar,1995,False,False,False,7,0.97
+C439,Chamar,1996,True,True,True,15,0.99
+C439,Chamar,1997,True,True,True,11,0.98
+C439,Chamar,1998,True,True,True,10,0.96
+C439,Chamar,1999,True,True,True,6,0.96
+C439,Chamar,2000,True,True,True,10,0.99
+C439,Chamar,2001,True,True,True,11,1.0
+C439,Chamar,2002,True,True,True,7,1.0
+C439,Chamar,2003,True,True,True,10,0.99
+C439,Chamar,2004,True,True,True,15,1.0
+C439,Chamar,2005,True,True,True,13,1.0
+C439,Chamar,2006,True,True,True,15,1.0
+C439,Chamar,2007,True,True,True,18,1.0
+C439,Chamar,2008,True,True,True,17,0.99
+C439,Chamar,2009,True,True,True,23,1.0
+C439,Chamar,2010,True,True,True,18,0.99
+C439,Chamar,2011,True,True,True,19,1.0
+C439,Chamar,2012,True,True,True,15,1.0
+C439,Chamar,2013,True,True,True,20,1.0
+C439,Chamar,2014,True,True,True,17,1.0
+C439,Chamar,2015,True,True,True,22,1.0
+C439,Chamar,2016,True,True,True,19,1.0
+C439,Chamar,2017,True,True,True,20,1.0
+C439,Chamar,2018,True,True,True,18,1.0
+C439,Chamar,2019,True,True,True,19,1.0
+C439,Chamar,2020,True,True,True,20,1.0
+C439,Chamar,2021,True,True,True,17,1.0
+C439,Chamar,2022,True,True,True,19,1.0
+C439,Chamar,2023,True,True,True,22,1.0
+C439,Chamar,2024,True,True,True,18,1.0
+C439,Chamar,2025,True,True,True,22,1.0
+C974,like slope C974 of Langtang Lirung,1988,True,True,True,9,0.95
+C974,like slope C974 of Langtang Lirung,1989,True,False,False,7,0.91
+C974,like slope C974 of Langtang Lirung,1990,True,True,True,10,0.97
+C974,like slope C974 of Langtang Lirung,1991,False,False,False,7,0.9
+C974,like slope C974 of Langtang Lirung,1992,True,True,True,14,0.92
+C974,like slope C974 of Langtang Lirung,1993,True,True,True,8,0.94
+C974,like slope C974 of Langtang Lirung,1994,True,True,True,13,0.99
+C974,like slope C974 of Langtang Lirung,1995,False,False,False,6,0.92
+C974,like slope C974 of Langtang Lirung,1996,True,True,True,12,0.94
+C974,like slope C974 of Langtang Lirung,1997,True,True,True,13,0.96
+C974,like slope C974 of Langtang Lirung,1998,True,True,True,9,0.92
+C974,like slope C974 of Langtang Lirung,1999,True,True,True,5,0.9
+C974,like slope C974 of Langtang Lirung,2000,True,True,True,9,0.96
+C974,like slope C974 of Langtang Lirung,2001,True,True,True,9,0.98
+C974,like slope C974 of Langtang Lirung,2002,True,True,True,6,0.95
+C974,like slope C974 of Langtang Lirung,2003,True,True,True,6,0.95
+C974,like slope C974 of Langtang Lirung,2004,True,True,True,10,0.96
+C974,like slope C974 of Langtang Lirung,2005,True,True,True,11,0.95
+C974,like slope C974 of Langtang Lirung,2006,True,True,True,13,0.96
+C974,like slope C974 of Langtang Lirung,2007,True,True,True,14,0.99
+C974,like slope C974 of Langtang Lirung,2008,True,True,True,14,0.97
+C974,like slope C974 of Langtang Lirung,2009,True,True,True,17,0.98
+C974,like slope C974 of Langtang Lirung,2010,True,True,True,15,0.97
+C974,like slope C974 of Langtang Lirung,2011,True,True,True,12,0.98
+C974,like slope C974 of Langtang Lirung,2012,True,True,True,11,0.98
+C974,like slope C974 of Langtang Lirung,2013,True,True,True,15,0.99
+C974,like slope C974 of Langtang Lirung,2014,True,True,True,15,0.98
+C974,like slope C974 of Langtang Lirung,2015,True,True,True,18,1.0
+C974,like slope C974 of Langtang Lirung,2016,True,True,True,16,1.0
+C974,like slope C974 of Langtang Lirung,2017,True,True,True,18,1.0
+C974,like slope C974 of Langtang Lirung,2018,True,True,True,18,1.0
+C974,like slope C974 of Langtang Lirung,2019,True,True,True,15,1.0
+C974,like slope C974 of Langtang Lirung,2020,True,True,True,17,1.0
+C974,like slope C974 of Langtang Lirung,2021,True,True,True,16,0.99
+C974,like slope C974 of Langtang Lirung,2022,True,True,True,15,0.98
+C974,like slope C974 of Langtang Lirung,2023,True,True,True,20,0.99
+C974,like slope C974 of Langtang Lirung,2024,True,True,True,15,1.0
+C974,like slope C974 of Langtang Lirung,2025,True,True,True,19,1.0
+C459,like slope C459 of Chamar,1988,True,True,True,12,1.0
+C459,like slope C459 of Chamar,1989,True,True,True,15,1.0
+C459,like slope C459 of Chamar,1990,True,True,True,11,1.0
+C459,like slope C459 of Chamar,1991,True,True,True,18,1.0
+C459,like slope C459 of Chamar,1992,True,True,True,18,0.99
+C459,like slope C459 of Chamar,1993,True,True,True,21,1.0
+C459,like slope C459 of Chamar,1994,True,True,True,18,0.99
+C459,like slope C459 of Chamar,1995,False,False,False,8,1.0
+C459,like slope C459 of Chamar,1996,True,True,True,8,0.99
+C459,like slope C459 of Chamar,1997,False,False,False,1,0.56
+C459,like slope C459 of Chamar,1998,True,True,True,6,0.96
+C459,like slope C459 of Chamar,1999,True,True,True,8,0.99
+C459,like slope C459 of Chamar,2000,True,True,True,11,1.0
+C459,like slope C459 of Chamar,2001,True,True,True,12,1.0
+C459,like slope C459 of Chamar,2002,False,False,False,9,0.98
+C459,like slope C459 of Chamar,2003,True,True,True,13,0.99
+C459,like slope C459 of Chamar,2004,True,True,True,18,1.0
+C459,like slope C459 of Chamar,2005,True,True,True,20,1.0
+C459,like slope C459 of Chamar,2006,True,True,True,17,1.0
+C459,like slope C459 of Chamar,2007,True,True,True,19,1.0
+C459,like slope C459 of Chamar,2008,True,True,True,20,1.0
+C459,like slope C459 of Chamar,2009,True,True,True,21,1.0
+C459,like slope C459 of Chamar,2010,True,True,True,19,0.99
+C459,like slope C459 of Chamar,2011,True,True,True,19,1.0
+C459,like slope C459 of Chamar,2012,True,True,True,17,1.0
+C459,like slope C459 of Chamar,2013,True,True,True,19,1.0
+C459,like slope C459 of Chamar,2014,True,True,True,20,1.0
+C459,like slope C459 of Chamar,2015,True,True,True,24,1.0
+C459,like slope C459 of Chamar,2016,True,True,True,20,1.0
+C459,like slope C459 of Chamar,2017,True,True,True,19,1.0
+C459,like slope C459 of Chamar,2018,True,True,True,18,1.0
+C459,like slope C459 of Chamar,2019,True,True,True,20,1.0
+C459,like slope C459 of Chamar,2020,True,True,True,21,1.0
+C459,like slope C459 of Chamar,2021,True,True,True,21,1.0
+C459,like slope C459 of Chamar,2022,True,True,True,16,1.0
+C459,like slope C459 of Chamar,2023,True,True,True,24,1.0
+C459,like slope C459 of Chamar,2024,True,True,True,19,1.0
+C459,like slope C459 of Chamar,2025,True,True,True,24,1.0
+C149,like slope C149 of Langtang Lirung,1988,True,True,True,9,0.91
+C149,like slope C149 of Langtang Lirung,1989,True,True,True,7,0.89
+C149,like slope C149 of Langtang Lirung,1990,True,True,True,10,0.96
+C149,like slope C149 of Langtang Lirung,1991,False,False,False,8,0.89
+C149,like slope C149 of Langtang Lirung,1992,True,True,True,12,0.94
+C149,like slope C149 of Langtang Lirung,1993,True,True,True,10,0.93
+C149,like slope C149 of Langtang Lirung,1994,True,True,True,13,0.91
+C149,like slope C149 of Langtang Lirung,1995,False,False,False,7,0.9
+C149,like slope C149 of Langtang Lirung,1996,True,True,True,10,0.91
+C149,like slope C149 of Langtang Lirung,1997,True,True,True,9,0.91
+C149,like slope C149 of Langtang Lirung,1998,True,True,True,8,0.9
+C149,like slope C149 of Langtang Lirung,1999,True,False,False,4,0.92
+C149,like slope C149 of Langtang Lirung,2000,True,True,True,11,0.92
+C149,like slope C149 of Langtang Lirung,2001,True,True,True,5,0.94
+C149,like slope C149 of Langtang Lirung,2002,False,True,False,4,0.88
+C149,like slope C149 of Langtang Lirung,2003,True,True,True,6,0.91
+C149,like slope C149 of Langtang Lirung,2004,True,True,True,10,0.95
+C149,like slope C149 of Langtang Lirung,2005,True,True,True,12,0.92
+C149,like slope C149 of Langtang Lirung,2006,True,True,True,12,0.97
+C149,like slope C149 of Langtang Lirung,2007,True,True,True,12,0.95
+C149,like slope C149 of Langtang Lirung,2008,True,True,True,11,0.93
+C149,like slope C149 of Langtang Lirung,2009,True,True,True,14,0.94
+C149,like slope C149 of Langtang Lirung,2010,True,True,True,14,0.94
+C149,like slope C149 of Langtang Lirung,2011,True,True,True,9,0.93
+C149,like slope C149 of Langtang Lirung,2012,True,True,True,10,0.92
+C149,like slope C149 of Langtang Lirung,2013,True,True,True,13,0.98
+C149,like slope C149 of Langtang Lirung,2014,True,True,True,13,0.95
+C149,like slope C149 of Langtang Lirung,2015,True,True,True,16,0.99
+C149,like slope C149 of Langtang Lirung,2016,True,True,True,13,0.98
+C149,like slope C149 of Langtang Lirung,2017,True,True,True,13,0.97
+C149,like slope C149 of Langtang Lirung,2018,True,True,True,17,0.99
+C149,like slope C149 of Langtang Lirung,2019,True,True,True,13,0.98
+C149,like slope C149 of Langtang Lirung,2020,True,True,True,15,0.98
+C149,like slope C149 of Langtang Lirung,2021,True,True,True,13,0.98
+C149,like slope C149 of Langtang Lirung,2022,True,True,True,14,0.96
+C149,like slope C149 of Langtang Lirung,2023,True,True,True,21,0.98
+C149,like slope C149 of Langtang Lirung,2024,True,True,True,13,1.0
+C149,like slope C149 of Langtang Lirung,2025,True,True,True,12,0.98

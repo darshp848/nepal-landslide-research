@@ -1,0 +1,16 @@
+part,version,mass_g,price_usd,price_status
+"GNSS board, two-band (u-blox ZED-F9P)",all,20,215,checked: ArduSimple list price; SparkFun 260
+Two-band antenna on metal plate,all,120,56,derived from SparkFun kit 316 minus board 260
+"Computer, clock, 868 MHz radio",all,30,35,unchecked
+Tilt and vibration chips,all,5,15,unchecked
+"7 lithium D cells (Li-SOCl2, 17 Ah)",all,630,154,unchecked
+"Low foam-lined box, 25 x 25 x 12 cm",all,240,30,unchecked
+Radio antenna and cable,all,40,12,unchecked
+"Lifting eye, line release",all,50,10,unchecked
+"Wiring, fuse, buffer",all,50,15,unchecked
+"Marker, spare cord",all,25,5,unchecked
+"3 swivel pads, 120 cm2, two-part glue",bare rock: three glue pads,350,25,unchecked
+"Ice screw, 13 cm",hard ice: motor ice screw,130,65,unchecked
+Gear motor and driver,hard ice: motor ice screw,250,45,unchecked
+"Frame, claws, extra cell",hard ice: motor ice screw,240,25,unchecked
+"Cord loop, ratchet, small motor",loose rock: line round boulder,350,50,unchecked

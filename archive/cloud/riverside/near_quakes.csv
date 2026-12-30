@@ -1,0 +1,145 @@
+station,channel,part,time,mag,km,record,rang_a,rang_b,loudest_x_usual
+CKN,Kidazgeni Creek (Mount Spurr),tuning,2013-01-21 06:17:06.258000,3.0,112.8,measured,False,False,55.5
+CKN,Kidazgeni Creek (Mount Spurr),tuning,2013-08-11 13:08:55.066000,2.6,114.1,measured,False,False,20.6
+CKN,Kidazgeni Creek (Mount Spurr),tuning,2014-03-03 16:23:38.001000,2.6,94.0,measured,False,False,288.1
+CKN,Kidazgeni Creek (Mount Spurr),tuning,2014-06-05 14:30:17.196000,3.2,28.4,measured,False,False,181.3
+CKN,Kidazgeni Creek (Mount Spurr),tuning,2016-05-15 09:40:38.067000,2.6,124.8,measured,False,False,74.7
+CKN,Kidazgeni Creek (Mount Spurr),tuning,2016-11-25 09:03:25.400000,2.9,116.4,measured,False,False,166.5
+CKN,Kidazgeni Creek (Mount Spurr),tuning,2017-01-15 19:32:52.166000,2.7,84.6,measured,False,False,177.0
+CKN,Kidazgeni Creek (Mount Spurr),tuning,2018-03-27 10:56:50.112000,2.9,113.0,measured,False,False,146.7
+CKN,Kidazgeni Creek (Mount Spurr),tuning,2018-07-12 02:44:12.120000,3.1,94.3,measured,False,False,112.3
+CKN,Kidazgeni Creek (Mount Spurr),tuning,2018-10-10 20:48:43.453000,2.8,10.8,not measurable,,,
+CKN,Kidazgeni Creek (Mount Spurr),tuning,2018-11-13 17:22:08.372000,2.8,103.4,not measurable,,,
+CKN,Kidazgeni Creek (Mount Spurr),tuning,2019-12-21 08:03:00.028000,2.9,113.5,not measurable,,,
+DFR,Drift River,sealed,2007-02-21 01:03:01.692000,2.8,186.9,measured,False,False,5.7
+DFR,Drift River,sealed,2007-05-18 17:54:56.849000,3.7,116.2,measured,False,False,88.7
+DFR,Drift River,sealed,2007-07-06 19:07:14.855000,2.7,123.3,measured,False,False,16.5
+DFR,Drift River,sealed,2008-01-18 06:05:40.780000,2.6,184.3,measured,False,False,2.9
+DFR,Drift River,sealed,2008-02-08 05:09:26.648000,2.5,40.8,measured,False,False,4.1
+DFR,Drift River,sealed,2008-04-23 21:55:03.708000,2.5,134.8,measured,False,False,1.4
+DFR,Drift River,sealed,2008-12-20 02:12:56.129000,2.5,120.2,measured,False,False,14.1
+DFR,Drift River,sealed,2009-06-28 17:09:04.740000,2.7,95.5,measured,False,False,84.2
+DFR,Drift River,sealed,2010-03-02 04:27:14.935000,2.5,192.6,measured,False,False,1.9
+DFR,Drift River,sealed,2011-03-10 00:14:42.174000,2.5,144.4,measured,False,False,13.7
+DFR,Drift River,sealed,2012-01-07 06:51:03.405000,3.0,140.6,measured,False,False,47.4
+DFR,Drift River,sealed,2012-09-22 15:59:41.431000,3.4,132.6,measured,False,False,2.4
+DRZ,Whangaehu River,tuning,2005-03-12 15:32:48.200000,3.9,224.1,measured,False,False,2.5
+DRZ,Whangaehu River,tuning,2005-05-23 05:37:07.500000,3.9,197.8,measured,False,False,2.1
+DRZ,Whangaehu River,tuning,2005-09-24 23:07:57.200000,4.0,226.4,measured,False,False,3.6
+DRZ,Whangaehu River,tuning,2006-03-05 08:48:51.800000,4.0,143.8,measured,False,False,6.4
+DRZ,Whangaehu River,tuning,2006-04-15 00:09:22.700000,4.3,208.2,measured,False,False,4.4
+DRZ,Whangaehu River,tuning,2006-04-26 21:57:18.100000,3.7,23.2,measured,False,False,9.9
+DRZ,Whangaehu River,tuning,2006-06-24 16:46:06.200000,3.8,266.6,measured,False,False,2.6
+DRZ,Whangaehu River,tuning,2007-01-26 16:03:55.400000,3.8,200.8,measured,False,False,1.6
+DRZ,Whangaehu River,tuning,2007-07-01 09:04:35,3.7,165.5,measured,False,False,2.5
+DRZ,Whangaehu River,tuning,2007-11-16 01:04:03.900000,4.9,172.9,measured,False,False,19.8
+DRZ,Whangaehu River,tuning,2007-12-01 09:21:45.640000,3.9,90.6,measured,False,False,97.3
+DRZ,Whangaehu River,tuning,2008-03-03 17:10:45.700000,4.1,211.9,measured,False,False,3.6
+JRO,South Coldwater Creek,sealed,2017-07-09 00:27:13.900000,2.51,73.4,measured,False,False,38.9
+JRO,South Coldwater Creek,sealed,2018-02-10 01:37:34.730000,2.66,50.3,measured,False,False,227.8
+JRO,South Coldwater Creek,sealed,2018-04-12 06:39:58.780000,2.99,77.0,measured,False,False,53.7
+JRO,South Coldwater Creek,sealed,2018-05-28 02:08:28.730000,2.97,29.1,measured,False,False,203.8
+JRO,South Coldwater Creek,sealed,2018-07-18 17:54:18.790000,2.5,74.2,measured,False,False,43.5
+JRO,South Coldwater Creek,sealed,2018-09-25 13:18:50.110000,2.56,87.7,measured,False,False,93.3
+JRO,South Coldwater Creek,sealed,2020-04-12 13:46:03.820000,2.63,58.9,measured,False,False,187.5
+JRO,South Coldwater Creek,sealed,2020-11-12 20:49:44.080000,2.85,37.7,measured,False,False,574.1
+JRO,South Coldwater Creek,sealed,2022-06-07 01:58:28.720000,2.65,75.2,measured,False,False,239.9
+JRO,South Coldwater Creek,sealed,2022-12-14 20:56:46.740000,2.91,52.0,measured,False,False,2086.1
+JRO,South Coldwater Creek,sealed,2022-12-15 12:49:20.830000,2.74,36.6,measured,False,False,1194.6
+JRO,South Coldwater Creek,sealed,2022-12-23 07:02:07.610000,2.89,45.9,measured,False,False,13.0
+MCAR,Kennicott River,sealed,2016-04-20 05:45:34.759000,3.3,90.2,measured,False,False,2784.5
+MCAR,Kennicott River,sealed,2017-10-11 06:05:20.580000,3.9,100.1,measured,False,False,5218.6
+MCAR,Kennicott River,sealed,2017-10-12 02:35:17.947000,3.4,98.5,measured,False,False,3058.6
+MCAR,Kennicott River,sealed,2017-12-15 13:16:43.373000,2.6,98.7,measured,False,False,342.6
+MCAR,Kennicott River,sealed,2018-04-04 06:50:24.613000,3.3,98.6,measured,False,False,415.6
+MCAR,Kennicott River,sealed,2019-10-23 17:03:45.459000,3.0,98.3,measured,False,False,165.1
+MCAR,Kennicott River,sealed,2019-11-25 08:34:32.361000,2.6,96.8,measured,False,False,186.8
+MCAR,Kennicott River,sealed,2020-08-09 22:46:50.099000,2.9,87.3,measured,False,False,311.7
+MCAR,Kennicott River,sealed,2020-12-16 04:24:53.464000,3.6,98.1,measured,False,False,1584.0
+MCAR,Kennicott River,sealed,2022-09-21 08:13:10.620000,3.2,97.5,measured,False,False,965.6
+MCAR,Kennicott River,sealed,2024-07-08 18:49:52.918000,2.6,100.0,measured,False,False,260.2
+MCAR,Kennicott River,sealed,2024-08-30 11:03:39.384000,2.5,85.2,measured,False,False,460.1
+MILD,Kautz Creek,tuning,2022-12-14 20:56:46.740000,2.91,25.2,measured,False,False,7437.6
+MILD,Kautz Creek,tuning,2023-08-22 23:44:12.180000,2.74,13.6,measured,False,False,3912.8
+MILD,Kautz Creek,tuning,2023-08-27 10:10:23.740000,2.66,17.3,measured,False,False,2505.2
+MILD,Kautz Creek,tuning,2024-02-22 13:02:49.580000,3.38,98.2,measured,False,False,4539.4
+MILD,Kautz Creek,tuning,2024-03-26 17:09:50.200000,2.51,64.8,measured,False,False,97.2
+MILD,Kautz Creek,tuning,2024-07-12 06:16:03.440000,3.48,65.1,measured,False,False,250.7
+MILD,Kautz Creek,tuning,2025-01-21 01:03:24.610000,2.78,89.7,measured,False,False,1632.9
+MILD,Kautz Creek,tuning,2025-02-20 15:55:10.580000,2.62,50.5,measured,False,False,422.9
+MILD,Kautz Creek,tuning,2025-03-18 06:10:50.330000,3.23,85.6,measured,False,False,543.6
+MILD,Kautz Creek,tuning,2026-01-22 04:22:05.760000,3.01,98.6,measured,False,False,2860.4
+MILD,Kautz Creek,tuning,2026-03-11 10:49:32.380000,2.86,96.3,measured,False,False,1088.4
+MILD,Kautz Creek,tuning,2026-07-09 06:04:57.530000,2.61,50.4,measured,False,False,106.1
+NEP07,Bhotekoshi River,sealed,2015-06-11 16:12:20.290000,4.8,40.6,measured,False,False,970.3
+NEP07,Bhotekoshi River,sealed,2015-06-25 15:22:19.450000,3.7,58.1,measured,False,False,10.5
+NEP07,Bhotekoshi River,sealed,2015-09-29 10:54:42.010000,4.4,17.8,measured,False,False,824.6
+NEP07,Bhotekoshi River,sealed,2015-10-05 07:33:21.920000,4.5,31.4,measured,False,False,443.9
+NEP07,Bhotekoshi River,sealed,2015-10-05 07:36:25.480000,4.3,29.4,measured,False,False,157.9
+NEP07,Bhotekoshi River,sealed,2015-10-06 12:02:40.700000,4.0,29.7,measured,False,False,271.2
+QAD,Montecito creeks,sealed,2014-02-02 21:51:20.100000,2.89,37.8,not measurable,,,
+QAD,Montecito creeks,sealed,2014-03-06 23:04:25.240000,2.77,93.1,not measurable,,,
+QAD,Montecito creeks,sealed,2014-07-08 12:39:21.080000,2.59,65.5,not measurable,,,
+QAD,Montecito creeks,sealed,2015-06-10 09:41:46.250000,2.54,65.5,not measurable,,,
+QAD,Montecito creeks,sealed,2015-11-06 03:30:38.350000,2.89,84.4,not measurable,,,
+QAD,Montecito creeks,sealed,2017-08-24 09:01:36.510000,2.62,28.5,measured,False,False,111.6
+QAD,Montecito creeks,sealed,2018-04-16 16:36:48.880000,3.78,86.6,measured,False,False,110.7
+QAD,Montecito creeks,sealed,2018-06-09 03:49:59.880000,2.59,64.7,measured,False,False,4.8
+QAD,Montecito creeks,sealed,2019-04-16 13:26:57.700000,2.64,86.6,measured,False,False,7.0
+QAD,Montecito creeks,sealed,2019-12-01 23:21:56.730000,2.51,64.1,measured,False,False,8.7
+QAD,Montecito creeks,sealed,2020-01-25 10:31:39.110000,2.63,94.2,measured,False,False,8.9
+QAD,Montecito creeks,sealed,2021-12-24 17:23:01.340000,2.92,83.2,measured,False,False,5.0
+RER,Tahoma Creek,tuning,2014-01-25 16:58:25.920000,2.63,66.0,measured,False,False,481.3
+RER,Tahoma Creek,tuning,2014-08-05 17:24:58.140000,2.55,69.7,measured,False,False,87.6
+RER,Tahoma Creek,tuning,2015-04-10 15:02:10.800000,3.19,96.0,measured,False,False,6.3
+RER,Tahoma Creek,tuning,2015-10-15 07:00:32.390000,2.63,92.6,measured,False,False,476.5
+RER,Tahoma Creek,tuning,2015-10-15 11:10:09.620000,2.72,92.2,measured,False,False,278.9
+RER,Tahoma Creek,tuning,2015-11-02 13:20:01.010000,2.7,73.1,measured,False,False,246.5
+RER,Tahoma Creek,tuning,2016-08-18 14:11:46.360000,2.77,35.6,measured,False,False,129.3
+RER,Tahoma Creek,tuning,2016-10-22 17:17:05.380000,3.0,83.7,measured,False,False,353.7
+RER,Tahoma Creek,tuning,2018-04-29 17:55:29.570000,3.35,95.1,measured,False,False,494.8
+RER,Tahoma Creek,tuning,2018-07-18 17:54:18.790000,2.5,19.1,measured,False,False,154.2
+RER,Tahoma Creek,tuning,2020-01-09 17:20:16.030000,2.69,89.0,measured,False,False,174.0
+RER,Tahoma Creek,tuning,2021-04-10 07:38:15.790000,2.8,74.5,measured,False,False,593.9
+SEP,South Fork Toutle River,sealed,2013-08-03 02:11:16.250000,3.13,24.7,measured,False,False,381.5
+SEP,South Fork Toutle River,sealed,2013-08-08 19:13:23.320000,2.57,24.1,measured,False,False,226.6
+SEP,South Fork Toutle River,sealed,2013-08-24 01:08:08.340000,3.47,24.4,measured,False,False,309.3
+SEP,South Fork Toutle River,sealed,2014-09-04 08:52:01.220000,2.56,99.8,measured,False,False,10.8
+SEP,South Fork Toutle River,sealed,2014-09-16 12:43:41.420000,2.95,24.5,measured,False,False,660.0
+SEP,South Fork Toutle River,sealed,2014-11-19 17:28:40.640000,2.82,57.3,measured,False,False,143.0
+SEP,South Fork Toutle River,sealed,2015-06-04 13:48:24.310000,2.75,40.3,measured,False,False,1060.2
+SEP,South Fork Toutle River,sealed,2016-01-02 04:50:25.720000,3.06,74.9,not measurable,,,
+SEP,South Fork Toutle River,sealed,2016-12-09 09:50:29.960000,3.33,18.6,measured,False,False,200.4
+SEP,South Fork Toutle River,sealed,2017-07-11 10:30:29.510000,2.8,86.9,not measurable,,,
+SEP,South Fork Toutle River,sealed,2018-01-08 06:52:13.750000,2.75,109.0,not measurable,,,
+SEP,South Fork Toutle River,sealed,2018-02-10 01:37:34.730000,2.66,55.1,not measurable,,,
+TABR,Tahoma Creek,tuning,2022-12-15 12:49:20.830000,2.74,53.6,measured,False,False,355.6
+TABR,Tahoma Creek,tuning,2023-04-19 01:00:57.520000,2.8,73.1,measured,False,False,1041.9
+TABR,Tahoma Creek,tuning,2023-08-08 11:51:12.750000,2.84,90.5,measured,False,False,47.2
+TABR,Tahoma Creek,tuning,2024-02-07 19:11:29.070000,3.07,26.6,measured,False,False,416.7
+TABR,Tahoma Creek,tuning,2024-03-07 01:48:35.340000,3.12,77.8,measured,False,False,635.7
+TABR,Tahoma Creek,tuning,2024-03-26 17:09:50.200000,2.51,61.6,measured,False,False,38.8
+TABR,Tahoma Creek,tuning,2024-10-04 22:40:52.230000,2.61,90.6,measured,False,False,43.3
+TABR,Tahoma Creek,tuning,2025-01-21 01:03:24.610000,2.78,90.2,measured,False,False,233.6
+TABR,Tahoma Creek,tuning,2026-03-11 10:49:32.380000,2.86,92.1,measured,False,False,127.3
+TABR,Tahoma Creek,tuning,2026-04-11 15:59:19.830000,2.75,55.9,measured,False,False,175.3
+TABR,Tahoma Creek,tuning,2026-06-26 05:31:29.590000,2.82,69.6,measured,False,False,21.1
+TABR,Tahoma Creek,tuning,2026-09-28 00:12:09.330000,2.56,70.5,measured,False,False,18.1
+TIMB,White River (Mount Hood),sealed,2013-01-31 01:03:17.270000,3.66,84.9,not measurable,,,
+TIMB,White River (Mount Hood),sealed,2013-05-25 16:40:50.980000,2.61,80.6,not measurable,,,
+TIMB,White River (Mount Hood),sealed,2014-04-07 03:33:12.630000,3.32,95.5,measured,False,False,51.6
+TIMB,White River (Mount Hood),sealed,2014-09-04 08:52:01.220000,2.56,4.1,measured,False,False,749.5
+TIMB,White River (Mount Hood),sealed,2014-12-29 16:31:17.220000,2.51,90.8,measured,False,False,4.9
+TIMB,White River (Mount Hood),sealed,2015-05-15 22:42:43.620000,2.92,39.8,measured,False,False,24.1
+TIMB,White River (Mount Hood),sealed,2016-02-08 16:50:07.960000,2.88,93.9,measured,False,False,23.1
+TIMB,White River (Mount Hood),sealed,2016-07-17 01:16:43.880000,3.07,91.5,measured,False,False,28.2
+TIMB,White River (Mount Hood),sealed,2017-10-10 02:45:37.050000,2.75,7.3,measured,False,False,678.2
+TIMB,White River (Mount Hood),sealed,2018-05-28 02:08:28.730000,2.97,86.2,measured,False,False,49.8
+TIMB,White River (Mount Hood),sealed,2018-08-30 23:38:18.160000,2.57,70.0,not measurable,,,
+TIMB,White River (Mount Hood),sealed,2018-09-25 13:18:50.110000,2.56,102.5,measured,False,False,15.5
+NEP07,Bhotekoshi River,sealed,2016-02-05 16:20:11.740000,5.2,60.8,measured,False,False,3902.9
+NEP07,Bhotekoshi River,sealed,2016-04-04 04:31:26.640000,4.2,45.5,measured,False,False,1159.4
+NEP07,Bhotekoshi River,sealed,2016-05-13 23:20:59.460000,4.0,40.4,measured,False,False,2065.6
+NEP07,Bhotekoshi River,sealed,2016-05-23 19:09:52.790000,4.3,83.5,measured,False,False,354.3
+NEP07,Bhotekoshi River,sealed,2017-02-27 03:37:45.990000,4.7,54.6,measured,False,False,225.2
+NEP07,Bhotekoshi River,sealed,2017-08-21 12:03:13.970000,4.5,40.3,measured,False,False,177.0

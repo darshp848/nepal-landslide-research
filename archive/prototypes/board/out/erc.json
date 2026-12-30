@@ -1,0 +1,50 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-24T11:44:00",
+    "ignored_checks": [],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.9",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/3c207390-b760-5436-9f52-b42a149c7b94",
+            "violations": []
+        },
+        {
+            "path": "/power/",
+            "uuid_path": "/3c207390-b760-5436-9f52-b42a149c7b94/0b829bb7-9a65-559c-adc8-8adfc674c185",
+            "violations": []
+        },
+        {
+            "path": "/processor/",
+            "uuid_path": "/3c207390-b760-5436-9f52-b42a149c7b94/88c17d3e-cf27-512e-bac1-78313c82e807",
+            "violations": []
+        },
+        {
+            "path": "/geophone/",
+            "uuid_path": "/3c207390-b760-5436-9f52-b42a149c7b94/60e22c00-94d6-5f18-9cb8-9096cfd51b05",
+            "violations": []
+        },
+        {
+            "path": "/cable/",
+            "uuid_path": "/3c207390-b760-5436-9f52-b42a149c7b94/e2815f27-e6e3-576c-ba4d-ecc992ef074c",
+            "violations": []
+        },
+        {
+            "path": "/outside/",
+            "uuid_path": "/3c207390-b760-5436-9f52-b42a149c7b94/677e4b04-1aa7-5d8a-938b-175c341f0682",
+            "violations": []
+        },
+        {
+            "path": "/radarhalf/",
+            "uuid_path": "/3c207390-b760-5436-9f52-b42a149c7b94/3cf1245d-5d02-5b27-b026-50409eac1399",
+            "violations": []
+        }
+    ],
+    "source": "valley-board.kicad_sch"
+}

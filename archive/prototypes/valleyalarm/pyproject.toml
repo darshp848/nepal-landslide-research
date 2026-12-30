@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "valleyalarm"
+version = "0.1.0"
+description = "Research software: ground shaking to a valley alarm draft. Not a life-safety system."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.26", "scipy>=1.11"]
+
+[project.optional-dependencies]
+test = ["pytest>=7", "lxml>=4.9"]
+data = ["obspy>=1.4"]
+plots = ["matplotlib>=3.8"]
+
+[project.scripts]
+valleyalarm = "valleyalarm.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["valleyalarm*"]
+
+[tool.setuptools.package-data]
+valleyalarm = ["data/*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

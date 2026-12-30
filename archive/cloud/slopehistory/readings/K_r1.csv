@@ -1,0 +1,67 @@
+code,verdict,p2km,p500m,bad_years,why,group
+K6202,none,8,3,Y01,"Same gullies, debris channels and snow patches every year; stripes and cloud shadow explain the red.",1
+K5409,none,30,15,Y01 Y02 Y03,"Grey rubble on valley ice clear from Y05, but earlier years dark or snowy; probably glacier debris. South wall always in shadow.",1
+K3704,event,85,45,,"Lake near centre largely filled, moraine paler and new grey channel running south from Y05 on.",1
+K7537,none,12,6,Y05,Valley gully and dirty avalanche snow recur; dark south wall is shadow or cloud.,1
+K3452,none,7,3,,Dry slopes with unchanged gullies; last year has only a colour jump.,1
+K8589,event,80,20,Y01,"New pale lobe running down to the east-southeast from late Y04, absent in earlier autumns.",1
+K4327,event,85,75,Y05,"New grey tongue at centre crossing the brown slope from summer Y04, still there in Y06.",1
+K2815,none,8,3,Y03,Grey rubble gully present from first year; changes are snow and cloud.,1
+K1738,none,5,2,Y04,"Gullied slope unchanged; only snow line shifts, faulty picture in Y04.",1
+K7961,none,14,6,Y01 Y02,Pale moraine lobe southeast seems old and also in relief; no new deposit seen.,1
+K4509,none,12,6,,Dark dirty glacier tongue and fan recur; red in Y03 is little snow.,1
+K5883,none,12,6,Y02,"Steep snowy rock wall; no compact new tongue, changes follow snow line.",1
+K1790,none,5,2,,Gentle plateau ground; only broad snow changes between years.,1
+K4051,event,78,12,,"Large pinkish grey streaked fan covers green ground southwest of the cliffs from Y04, absent in Y03.",1
+K4178,none,9,5,,Same gullies and snow patches each year; short dark streak in Y02 spring looks like artefact.,1
+K2416,event,97,85,,"Long dark grey tongue from the centre cirque north-northwest into green valley, first seen autumn Y03.",1
+K2687,none,42,12,Y01,"Dark fan below west cliff stands out from Y03, perhaps already there in Y02; may be old talus.",1
+K4179,none,10,5,,Gully fan northeast present from Y01; rest is shadow and snow.,1
+K4017,none,35,20,,Pale fan at centre is old but gets fresh grey sediment in Y05 and Y06; probably debris flow.,1
+K4938,none,7,3,Y01,Glacier patches shrink; changes in north walls are shadow noise.,1
+K4717,none,15,8,Y02,"South wall mostly in shadow; small pale puff in Y02 winter, no new deposit seen.",1
+K4580,none,12,8,,"Hummocky landslide lobe already there in Y01, unchanged later.",1
+K1949,none,6,3,Y04 Y05,Channels and moraines same each year; only snow cover changes.,1
+K1894,none,6,3,,"Vegetated and rocky slopes unchanged; snow, cloud and shadow only.",1
+K3231,none,9,4,,Cliffs and debris-striped glacier alike each year; red patches are moving shadow.,1
+K8421,none,7,3,,Dark lava slope with recurring snow tongues; no new scar or deposit.,1
+K6811,none,7,4,Y01 Y03,Rock patches return in low-snow years at the same places.,1
+K5373,event,99,45,,"Huge red-brown rubble tongue from eastern cirque down onto main glacier in summer Y04, still visible later.",1
+K7548,none,8,4,Y02 Y05,Bare rock in Y04 follows broad snow loss; no compact tongue.,1
+K7093,none,28,25,,"Pale fresh gully scar at centre exists from Y01; possible dust puff in Y06, no larger new deposit.",1
+K2184,none,8,4,,Debris-covered ice tongues and gullies recur; red follows snow lines.,1
+K5270,none,22,12,Y01 Y06,"Striped moraines on glacier bare in Y03 and Y05; likely melt, wider rubble in Y05 uncertain.",1
+K1809,none,7,3,,"Same dirty glacier edge, fans and gullies every year.",1
+K2670,none,8,2,Y02 Y04,"Vegetated slopes unchanged; only a thin pale streak north-west in Y06, too small.",2
+K6816,none,10,6,Y04,Rubble fan at centre is there from Y01; changes follow snow cover only.,2
+K2033,none,5,2,Y01,Moraine bands and glacier unchanged; red patches are snow line and shadow edges.,2
+K8347,none,4,2,Y01,Icefall and debris-covered tongue steady; red patches are melting seasonal snow.,2
+K2640,event,92,72,Y06,"New pink-grey rubble fan north-east below the central gully from late Y03, absent in Y01 and Y02, still there later.",2
+K3591,event,58,38,Y01 Y04,Brown tongue on snow running south-west from the steep face near centre in Y02 spring; valley fan itself is old.,2
+K2055,event,55,30,,Small glacier south-east of centre turns dark in a compact downhill tongue in late Y06; could be dirty ice.,2
+K2906,none,4,2,,Glacier tongues and rock ribs unchanged; red is snow loss on rock.,2
+K9814,none,5,2,Y06,Bare rock slopes and gullies look the same every year; west part often without data.,2
+K7270,event,98,60,,"Large rubble lobe lies across the glacier south-east of centre from Y04 on, absent in Y01 to Y03.",2
+K3606,none,5,2,,Rock slopes and gullies unchanged; red and blue are terrain shadow.,2
+K1032,none,4,1,,Snow ridges and bare slopes unchanged; only seasonal snow and shadow differences.,2
+K9540,none,9,3,Y02 Y06,Steep snowy face; bare patches in Y05 follow low snow; no compact new tongue.,2
+K6263,event,72,50,Y01 Y03 Y06,"Bright pale fan with long tail and path from centre in Y04 spring, dull and smaller in Y02.",2
+K4297,none,38,22,Y01 Y02 Y05,Brown patches and a dark streak below the west notch on snow; may be recurring bare rock.,2
+K1800,none,7,3,,Pinkish scree fan and scar exist from Y01 without change.,2
+K6028,none,14,3,Y02,Dark debris in north-east cirque appears as snow melts; no coherent new deposit; much shadow.,2
+K2124,none,3,1,,Smooth ridges and gullied slopes unchanged; only snow and stripes.,2
+K3519,event,55,8,Y01,Rough dark streaks cover the clean glacier east of centre from autumn Y03 on; could be ice break-up with dirt.,2
+K8003,event,72,62,Y03,"New dark-edged notch at crest just south of centre from Y05 spring, fresh pink lane below it; shadow deeper afterwards.",2
+K7081,none,13,8,Y01 Y02 Y03,Dark south-west face bare or snowy by season; valley fan old; no clear new tongue.,2
+K8070,event,90,82,,Y06 autumn shows sharp-edged fresh brown scar cut into the glacier edge at centre with rubble running west; absent in Y05.,2
+K1958,none,5,2,Y01 Y04,"Moraine, growing lake and debris-covered glacier; no new scar or deposit.",2
+K5422,none,7,4,,Rubble gully east of centre there from Y01; slopes unchanged under cloud and shadow.,2
+K7740,none,5,2,,Debris-covered glacier and scree slopes unchanged; differences are snow.,2
+K8906,event,98,50,,Huge dark rubble sheet covers glacier stripes west and south-west of centre from Y04 autumn; clean stripes before.,2
+K2445,none,10,4,,Rock headwall and glacier edges steady; small dark streak on north glacier in Y03 too small.,2
+K2613,none,4,2,,Valley walls and gullies the same every year; blue and red are snow and stripes.,2
+K9327,none,7,3,Y01 Y03,Snowy ridge; bare rock varies with snow; dark patch in Y05 looks like cloud shadow.,2
+K1071,none,5,2,Y01,Small glaciers and scree unchanged; bare patches follow snow melt.,2
+K8567,none,5,2,,Pink debris apron north of centre there from Y01; no new lobe.,2
+K9243,none,5,2,Y01,Banded dip slope unchanged; red and blue follow snow and cloud.,2
+K2066,none,8,4,Y02 Y05 Y06,Rock face at centre mostly shaded; rubble below it already in Y01; no fresh deposit seen.,2

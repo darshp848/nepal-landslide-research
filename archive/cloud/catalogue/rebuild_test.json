@@ -1,0 +1,13 @@
+{
+ "build_exit": 0,
+ "units.csv identical byte for byte": true,
+ "observability.csv identical byte for byte": true,
+ "observations.csv identical byte for byte": true,
+ "sources.csv identical byte for byte": true,
+ "checks.csv identical byte for byte": true,
+ "same IDs": true,
+ "units": 11401,
+ "GeoPackage shapes equal": true,
+ "GeoPackage tables equal": true,
+ "note": "The GeoPackage file itself differs in bytes because it stores the time of writing."
+}

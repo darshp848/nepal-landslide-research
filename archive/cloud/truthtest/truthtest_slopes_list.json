@@ -1,0 +1,496 @@
+{
+ "slopes": [
+  {
+   "name": "Alpage de Mille",
+   "kind": "rock glacier",
+   "method": "repeated GNSS survey of marked points",
+   "source": "PERMOS Database 2025, doi 10.13093/permos-2025-01, site MIL_TGS1",
+   "period": "2014-2024",
+   "note": "outline = hull of the surveyed points that move at least 1 cm/yr, plus 50 m",
+   "lat": 46.022,
+   "lon": 7.204,
+   "frame": "088A_04321_131313",
+   "n": 5,
+   "sens": 0.8322317813566027,
+   "los": 1.578570916949967,
+   "along": 1.8967923988396278,
+   "slope": 20.167706784984194,
+   "aspect": 65.17263124318018,
+   "elev": 2384.94189453125,
+   "tree": 0.0,
+   "cells": [
+    [
+     109,
+     140
+    ],
+    [
+     109,
+     141
+    ],
+    [
+     110,
+     140
+    ],
+    [
+     110,
+     141
+    ],
+    [
+     111,
+     140
+    ]
+   ],
+   "long_pairs": 86
+  },
+  {
+   "name": "Laengschnee slope",
+   "kind": "rock slope or landslide",
+   "method": "permanent GNSS receiver LS01 and LS04",
+   "source": "Beutel et al. 2022, doi 10.1594/PANGAEA.948334",
+   "period": "2011-2013",
+   "note": "no outline published: circle of 0.04 km2",
+   "lat": 46.134,
+   "lon": 7.82,
+   "frame": "139D_04415_131313",
+   "n": 6,
+   "sens": 0.8433149888108794,
+   "los": 3.074753161765107,
+   "along": 3.646031675662113,
+   "slope": 27.947318702080143,
+   "aspect": 263.99361009368215,
+   "elev": 2842.482421875,
+   "tree": 0.0,
+   "cells": [
+    [
+     109,
+     139
+    ],
+    [
+     109,
+     140
+    ],
+    [
+     109,
+     141
+    ],
+    [
+     110,
+     139
+    ],
+    [
+     110,
+     140
+    ],
+    [
+     110,
+     141
+    ]
+   ],
+   "long_pairs": 117
+  },
+  {
+   "name": "Laengschnee ridge",
+   "kind": "rock slope or landslide",
+   "method": "permanent GNSS receiver RL01",
+   "source": "Beutel et al. 2022, doi 10.1594/PANGAEA.948334",
+   "period": "2011-2013",
+   "note": "no outline published: circle of 0.04 km2",
+   "lat": 46.137,
+   "lon": 7.82,
+   "frame": "139D_04415_131313",
+   "n": 4,
+   "sens": 0.8318815558151138,
+   "los": 7.338622509347591,
+   "along": 8.82171561329652,
+   "slope": 26.283351860940112,
+   "aspect": 294.46760461563855,
+   "elev": 2888.401123046875,
+   "tree": 0.0,
+   "cells": [
+    [
+     109,
+     140
+    ],
+    [
+     109,
+     141
+    ],
+    [
+     110,
+     140
+    ],
+    [
+     110,
+     141
+    ]
+   ],
+   "long_pairs": 117
+  },
+  {
+   "name": "Gugla ridge",
+   "kind": "rock slope or landslide",
+   "method": "permanent GNSS receiver GU02 and GU03",
+   "source": "Beutel et al. 2022, doi 10.1594/PANGAEA.948334",
+   "period": "2011-2013",
+   "note": "no outline published: circle of 0.04 km2",
+   "lat": 46.132,
+   "lon": 7.823,
+   "frame": "139D_04415_131313",
+   "n": 4,
+   "sens": 0.8979011743346541,
+   "los": 5.169162831784657,
+   "along": 5.756939604868,
+   "slope": 32.129134531103624,
+   "aspect": 276.5092034465565,
+   "elev": 3014.559814453125,
+   "tree": 0.0,
+   "cells": [
+    [
+     109,
+     140
+    ],
+    [
+     109,
+     141
+    ],
+    [
+     110,
+     140
+    ],
+    [
+     110,
+     141
+    ]
+   ],
+   "long_pairs": 117
+  },
+  {
+   "name": "Randa Grossgufer",
+   "kind": "rock slope or landslide",
+   "method": "permanent GNSS receiver RA01 and RA02",
+   "source": "Beutel et al. 2022, doi 10.1594/PANGAEA.948334",
+   "period": "2015-2021",
+   "note": "no outline published: circle of 0.04 km2",
+   "lat": 46.115,
+   "lon": 7.772,
+   "frame": "088A_04321_131313",
+   "n": 4,
+   "sens": 0.8872907202154905,
+   "los": 1.0446114423265676,
+   "along": 1.177304595356153,
+   "slope": 35.84515990116205,
+   "aspect": 110.47650515259286,
+   "elev": 2339.759033203125,
+   "tree": 0.0451388880610466,
+   "cells": [
+    [
+     110,
+     140
+    ],
+    [
+     110,
+     141
+    ],
+    [
+     111,
+     140
+    ],
+    [
+     111,
+     141
+    ]
+   ],
+   "long_pairs": 86
+  },
+  {
+   "name": "Hochmais (Gepatsch)",
+   "kind": "rockslide",
+   "method": "triangulation, total station, levelling",
+   "source": "Zangerl et al. 2010, Engineering Geology 112, 53-67",
+   "period": "1966-2004",
+   "note": "outline read off the published map; measured before the radar years; partly wooded",
+   "lat": 46.951,
+   "lon": 10.733,
+   "frame": "015A_04319_131313",
+   "n": 29,
+   "sens": 0.9797150522626863,
+   "los": 2.743202146335521,
+   "along": 2.7999999999999994,
+   "slope": 33.27494922147718,
+   "aspect": 81.06909902696313,
+   "elev": 1989.2890625,
+   "tree": 0.7037835121154785,
+   "cells": [
+    [
+     106,
+     138
+    ],
+    [
+     106,
+     139
+    ],
+    [
+     106,
+     140
+    ],
+    [
+     106,
+     141
+    ],
+    [
+     106,
+     142
+    ],
+    [
+     107,
+     138
+    ],
+    [
+     107,
+     139
+    ],
+    [
+     107,
+     140
+    ],
+    [
+     107,
+     141
+    ],
+    [
+     107,
+     142
+    ],
+    [
+     108,
+     138
+    ],
+    [
+     108,
+     139
+    ],
+    [
+     108,
+     140
+    ],
+    [
+     108,
+     141
+    ],
+    [
+     108,
+     142
+    ],
+    [
+     109,
+     139
+    ],
+    [
+     109,
+     140
+    ],
+    [
+     109,
+     141
+    ],
+    [
+     109,
+     142
+    ],
+    [
+     110,
+     139
+    ],
+    [
+     110,
+     140
+    ],
+    [
+     110,
+     141
+    ],
+    [
+     110,
+     142
+    ],
+    [
+     111,
+     140
+    ],
+    [
+     111,
+     141
+    ],
+    [
+     111,
+     142
+    ],
+    [
+     112,
+     141
+    ],
+    [
+     112,
+     142
+    ],
+    [
+     113,
+     142
+    ]
+   ],
+   "long_pairs": 105
+  },
+  {
+   "name": "Patigno",
+   "kind": "landslide",
+   "method": "permanent GNSS station",
+   "source": "Patigno landslide, Northern Apennines, abstract at researchgate.net/publication/349174646",
+   "period": "2004-2020",
+   "note": "place of the hamlet; circle of 0.13 km2, size not given; vegetated, inhabited",
+   "lat": 44.352,
+   "lon": 9.764,
+   "frame": "015A_04513_111313",
+   "n": 4,
+   "sens": 0.4461689432851997,
+   "los": 2.051143979285176,
+   "along": 4.597236114603444,
+   "slope": 8.204364597630308,
+   "aspect": 136.26829582685116,
+   "elev": 738.937255859375,
+   "tree": 0.8072916865348816,
+   "cells": [
+    [
+     109,
+     141
+    ],
+    [
+     109,
+     142
+    ],
+    [
+     110,
+     142
+    ],
+    [
+     111,
+     142
+    ]
+   ],
+   "long_pairs": 66
+  }
+ ],
+ "left_out": [
+  [
+   "Aget",
+   "066D has 2 long pairs; 088A: only 3 usable cells; 088A: only 0 usable cells; 139D: only 0 usable cells"
+  ],
+  [
+   "Murtel",
+   "015A: only 0 usable cells; 066D has 2 long pairs; 117A: only 0 usable cells; 117A: only 0 usable cells; 168D: only 0 usable cells; 168D: only 0 usable cells"
+  ],
+  [
+   "GFU Rock Glacier",
+   "015A: only 2 usable cells; 066D has 2 long pairs; 088A: only 1 usable cells; 139D: only 3 usable cells"
+  ],
+  [
+   "GFU Solifluction Lobes",
+   "015A: only 0 usable cells; 066D has 2 long pairs; 088A: only 0 usable cells; 139D: only 1 usable cells"
+  ],
+  [
+   "Grosses Gufer",
+   "015A: only 3 usable cells; 066D has 2 long pairs; 088A: only 0 usable cells; 139D: 55.3 cm/yr in the line of sight"
+  ],
+  [
+   "Gruben",
+   "015A: only 3 usable cells; 066D has 2 long pairs; 088A: 0.0 cm/yr in the line of sight; 088A: only 0 usable cells; 139D: 30.7 cm/yr in the line of sight"
+  ],
+  [
+   "HuHH1",
+   "015A: only 0 usable cells; 066D has 2 long pairs; 088A: only 0 usable cells; 139D: only 3 usable cells"
+  ],
+  [
+   "HuHH3",
+   "015A: 0.0 cm/yr in the line of sight; 066D has 2 long pairs; 088A: only 2 usable cells; 139D: 100.4 cm/yr in the line of sight"
+  ],
+  [
+   "Lapires",
+   "066D has 2 long pairs; 088A: only 0 usable cells; 088A: only 0 usable cells; 139D: only 0 usable cells"
+  ],
+  [
+   "Stabbio di Largario",
+   "015A: only 1 usable cells; 066D has 2 long pairs; 088A: only 0 usable cells; 168D: only 2 usable cells; 168D: only 2 usable cells"
+  ],
+  [
+   "Monte Prosa A",
+   "015A: only 1 usable cells; 066D has 2 long pairs; 088A: only 2 usable cells"
+  ],
+  [
+   "Monte Prosa B",
+   "015A: only 0 usable cells; 066D has 2 long pairs; 088A: only 0 usable cells"
+  ],
+  [
+   "Muragl",
+   "015A: 16.8 cm/yr in the line of sight; 066D has 2 long pairs; 117A: only 0 usable cells; 168D: 67.7 cm/yr in the line of sight; 168D: 67.7 cm/yr in the line of sight"
+  ],
+  [
+   "Becs de Bosson",
+   "015A: only 0 usable cells; 066D has 2 long pairs; 088A: 0.1 cm/yr in the line of sight; 139D: 32.7 cm/yr in the line of sight"
+  ],
+  [
+   "Piancabella",
+   "015A: only 3 usable cells; 066D has 2 long pairs; 088A: only 0 usable cells; 168D: only 0 usable cells; 168D: only 2 usable cells"
+  ],
+  [
+   "Tsarmine",
+   "015A: only 0 usable cells; 066D has 2 long pairs; 088A: -125.2 cm/yr in the line of sight; 088A: only 0 usable cells; 139D: 294.2 cm/yr in the line of sight"
+  ],
+  [
+   "Mont Gel\u00e9 B",
+   "066D has 2 long pairs; 088A: only 1 usable cells; 088A: only 0 usable cells; 139D: only 1 usable cells"
+  ],
+  [
+   "Mont Gel\u00e9 C",
+   "066D has 2 long pairs; 088A: only 3 usable cells; 088A: only 0 usable cells; 139D: only 2 usable cells"
+  ],
+  [
+   "Breithorn slope bottom",
+   "015A: only 0 usable cells; 066D has 2 long pairs; 088A: only 0 usable cells; 088A: only 0 usable cells; 139D: 19.0 cm/yr in the line of sight"
+  ],
+  [
+   "Breithorn slope middle",
+   "015A: only 2 usable cells; 066D has 2 long pairs; 088A: only 0 usable cells; 088A: only 0 usable cells; 139D: 23.8 cm/yr in the line of sight"
+  ],
+  [
+   "Breithorn slope top",
+   "015A: only 0 usable cells; 066D has 2 long pairs; 088A: only 2 usable cells; 088A: only 0 usable cells; 139D: only 1 usable cells"
+  ],
+  [
+   "Wisse Schijen",
+   "015A: only 3 usable cells; 066D has 2 long pairs; 088A: only 2 usable cells; 088A: only 0 usable cells; 139D: only 0 usable cells"
+  ],
+  [
+   "Laengschnee south",
+   "015A: only 0 usable cells; 066D has 2 long pairs; 088A: only 0 usable cells; 088A: only 0 usable cells; 139D: 22.4 cm/yr in the line of sight"
+  ],
+  [
+   "La Sal RSC",
+   "129D: 9.9 cm/yr in the line of sight"
+  ],
+  [
+   "La Sal MC",
+   "129D: 9.8 cm/yr in the line of sight"
+  ],
+  [
+   "La Sal DC-A",
+   "129D: only 0 usable cells"
+  ],
+  [
+   "La Sal DC-B",
+   "129D: only 0 usable cells"
+  ],
+  [
+   "Weissenkar",
+   "044A: only 1 usable cells; 095D: 10.1 cm/yr in the line of sight; 095D: 10.0 cm/yr in the line of sight; 117A: only 0 usable cells"
+  ]
+ ]
+}

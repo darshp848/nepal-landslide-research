@@ -1,0 +1,34 @@
+set,name,lon,lat,date,source_area_km2,volume_1e6m3,source,ref,volume_top,large,nepal,cut
+0,"Ronti, Chamoli",79.732471,30.376542,2021-02-07,0.28543426574,27,"Zhong 2024 list, doi 10.5281/zenodo.14209995",(Shugar et al. 2021),27.0,True,False,2020-02-08
+1,"Seti, Annapurna IV",84.051029,28.530416,2012-05-05,0.26089970022,10~15,"Zhong 2024 list, doi 10.5281/zenodo.14209995","(Hanisch 2013, Schwanghart et al. 2016)",15.0,True,True,2011-05-06
+2,Sakkyong,88.290547,27.640378,2015-11-01,0.087231304311,,"Zhong 2024 list, doi 10.5281/zenodo.14209995",(Zhang and Wang 2022),,False,False,2014-11-01
+3,Mo Chu,89.578027,28.123849,2015-11-01,0.094019088312,,"Zhong 2024 list, doi 10.5281/zenodo.14209995",Report by Dr. Mikhail D. Dokukin (https://twitter.com/inrushmd/status/997780618179239937),,False,False,2014-11-01
+4,Upper Kameng,92.67647,27.932072,2020-08-01,0.1609848222,,"Zhong 2024 list, doi 10.5281/zenodo.14209995",Report by AGU (https://blogs.agu.org/landslideblog/2021/11/19/the-29-october-2021-kameng-river-rock-and-ice-avalanche-in-india/),,False,False,2019-08-02
+5,"Shangchayu, Yazong",96.994005,29.053125,2018-07-01,0.20898647604,,"Zhong 2024 list, doi 10.5281/zenodo.14209995",Report by Dr. Yang's in WeChat public website (https://mp.weixin.qq.com/s/PQU-CmXDK6xWfjRzQEg0tg),,False,False,2017-07-01
+6,Tianmo gully,95.290302,29.955521,2007-09-01,0.23108531646,1,"Zhong 2024 list, doi 10.5281/zenodo.14209995","(Wei et al. 2018, Zhai 2022)",1.0,False,False,2006-09-01
+7,Azha glacier,96.775744,29.167579,2014-09-01,0.24904807432,,"Zhong 2024 list, doi 10.5281/zenodo.14209995",(Zhong 2022),,False,False,2013-09-01
+8,Xiachayu,97.494504,28.40625,2020-08-01,0.0052658499625,,"Zhong 2024 list, doi 10.5281/zenodo.14209995",(Zhong 2022),,False,False,2019-08-02
+9,Dege,99.038082,31.82763,2016-11-01,0.04366653244,,"Zhong 2024 list, doi 10.5281/zenodo.14209995",(Zhong 2022),,False,False,2015-11-02
+10,Hailuogou,101.940987,29.571044,2016-01-01,0.11454204283,,"Zhong 2024 list, doi 10.5281/zenodo.14209995",(Liu et al. 2022),,False,False,2015-01-01
+11,Yulong,100.18447,27.090639,2004-03-01,0.070360824974,2~4,"Zhong 2024 list, doi 10.5281/zenodo.14209995",(Zhang et al. 2007),4.0,False,False,2003-03-02
+12,Aru,82.243666,34.018816,2016-07-17,0.85608958554,68,"Zhong 2024 list, doi 10.5281/zenodo.14209995",(Kääb et al. 2018),68.0,True,False,2015-07-18
+13,Gayari,76.812211,35.222935,2012-04-01,0.067307979963,3.8,"Zhong 2024 list, doi 10.5281/zenodo.14209995",(Mahboob et al. 2015),3.8,False,False,2011-04-02
+14,Hunza Nagar,74.794931,36.279374,2009-04-01,0.24507250594,,"Zhong 2024 list, doi 10.5281/zenodo.14209995","(Zhu et al. 2014, Zhu et al. 2022)",,False,False,2008-04-01
+15,Siachen,77.157909,35.406231,2010-09-01,1.69174940284,109,"Zhong 2024 list, doi 10.5281/zenodo.14209995",(Coe 2020),109.0,True,False,2009-09-01
+16,Upper Naltar,74.085186,36.220482,2021-07-01,0.083409950503,14,"Zhong 2024 list, doi 10.5281/zenodo.14209995",(Gardezi et al. 2022),14.0,True,False,2020-07-01
+17,North Terong,77.341067,35.356675,2000-04-01,0.65518054372,7.6,"Zhong 2024 list, doi 10.5281/zenodo.14209995",(Bhutiyani and Mahto 2018),7.6,True,False,1999-04-02
+18,Shuraki Kapali,70.853594,38.972455,2003-09-01,0.11191177408,8~11,"Zhong 2024 list, doi 10.5281/zenodo.14209995","(Kääb et al. 2021, Leinss et al. 2021)",11.0,True,False,2002-09-01
+19,Degilmoni Poyon,70.688658,38.985107,2019-08-01,0.091220642953,8.6,"Zhong 2024 list, doi 10.5281/zenodo.14209995","(Kääb et al. 2021, Leinss et al. 2021)",8.6,False,False,2018-08-01
+20,Shikorchi,70.921248,39.016392,2001-03-01,0.025685115489,,"Zhong 2024 list, doi 10.5281/zenodo.14209995",(Leinss et al. 2021),,False,False,2000-03-01
+21,Shaklysu,70.993374,39.014638,2006-08-01,0.062156610234,,"Zhong 2024 list, doi 10.5281/zenodo.14209995",(Leinss et al. 2021),,False,False,2005-08-01
+22,Amney Machen,99.437168,34.823704,2004-01-01,0.71519543521,20~25,"Zhong 2024 list, doi 10.5281/zenodo.14209995","(Paul 2019, Kääb et al. 2021)",25.0,True,False,2003-01-01
+23,Sedongpu,94.951749,29.818611,2014-11-01,0.27437945319,50,"Zhong 2024 list, doi 10.5281/zenodo.14209995","(Yang 2019, Kääb et al. 2021, Zhao et al. 2022)",50.0,True,False,2013-11-01
+24,"Zhamunong, Yigong",94.995175,30.23354,2000-04-01,0.6683417024,91,"Zhong 2024 list, doi 10.5281/zenodo.14209995",(Delaney and Evans 2015),91.0,True,False,1999-04-02
+25,Peilong gully,94.933781,30.091611,2015-08-01,0.73442481383,,"Zhong 2024 list, doi 10.5281/zenodo.14209995","(Cheng and Wu 2011, Wang et al. 2021)",,True,False,2014-08-01
+26,Bomi,94.086453,30.272549,2017-05-01,0.18472906456,,"Zhong 2024 list, doi 10.5281/zenodo.14209995",(Zhong 2022),,False,False,2016-05-01
+27,Miyar glacier,76.754722,33.15545,2009-10-01,0.22426029492,1~2,"Zhong 2024 list, doi 10.5281/zenodo.14209995",(Zhang and Wang 2022),2.0,False,False,2008-10-01
+28,Dzhuku,77.858991,41.950232,2022-07-01,0.040460647092,2,"Zhong 2024 list, doi 10.5281/zenodo.14209995",Report by The Third Pole (https://www.thethirdpole.net/en/climate/aftermath-of-kyrgyzstans-viral-glacier-collapse/),2.0,False,False,2021-07-01
+29,Saldim Peak,87.1392,27.8131,2017-04-20,,0.3,nepalpast2_events.csv,"Byers 2019, doi 10.1007/s10346-018-1079-9",0.3,False,True,2016-04-20
+30,Nupchu,87.941064,27.774328,2022-08-16,,,nepalpast2_events.csv,"Byers 2024, doi 10.5194/tc-18-711-2024",,False,True,2021-08-16
+31,Langtang Lirung,85.527,28.288,2026-08-26,,100~120,nepalpast2_events.csv,"TASK.md point; Carla 2026, doi 10.1007/s10346-026-02886-8",120.0,True,True,2025-08-26
+32,Chamar,84.935,28.534,2026-10-10,,15~30,nepalpast2_events.csv,TASK.md point; Stimson Center report 2026,30.0,True,True,2025-10-10

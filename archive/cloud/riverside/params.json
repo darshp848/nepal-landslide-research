@@ -1,0 +1,59 @@
+{
+ "main_rule": "b",
+ "rules": {
+  "a": {
+   "band": "H",
+   "k": 17
+  },
+  "b": {
+   "band": "H",
+   "k": 8,
+   "wait": 120,
+   "hold": 0.5,
+   "smax": 4
+  },
+  "c_a": {
+   "on": "a",
+   "band": "H",
+   "k": 5
+  },
+  "c_b": {
+   "on": "b",
+   "band": "H",
+   "k": 8,
+   "wait": 120,
+   "hold": 0.5,
+   "smax": 4
+  }
+ },
+ "how_chosen": "on the tuning part only: highest share caught, averaged over the 5 tuning channels, among settings with at most 12 wet-season false alarms per station and year (mean over 6 stations); ties: fewer false alarms, then the stricter fading condition",
+ "tried": {
+  "a": 24,
+  "b": 1728,
+  "c": 16
+ },
+ "caught": "first new alarm between the start of the flow window and 5 min before the front reaches the point 10 km below the station; front speed below the station 20 m/s (cautious end) unless an arrival was observed",
+ "counted_for_the_pass_mark": "flows of evidence class A (confirmed by something other than ground shaking) with a measurable record, on the main station, main rule",
+ "false_alarm_rate": "alarms of the main rule on scored quiet days of the wet season with at least 20 measurable hours, per 365.25 measured days, mean over stations; pooled value and range given too",
+ "record_lost": "a flow whose record ends in the window is a miss unless an alarm came first; it is listed as lost",
+ "not_measurable": "flow windows with under 80 % measurable seconds, and quiet days with under 20 measurable hours, are counted apart",
+ "slow_floods": "Kennicott floods rise over 15 to 28 hours. They count, as registered; the result without them is given as well",
+ "silence_rule": {
+  "gap_s": 300,
+  "meaning": "no measurable shaking for 5 minutes rings the alarm"
+ },
+ "near_quakes": "up to 12 random catalogue earthquakes per station, M2.5+ within 100 km (USGS); does the rule ring within 10 minutes after the origin?",
+ "causes": [
+  "near earthquake: USGS catalogue M1+ within 100 km, waves fit",
+  "distant earthquake: M3+ to 1000 km, M4.5+ to 3000 km, M5.5+ anywhere, waves fit",
+  "people and machines: another alarm within 5 min of the same clock time on another day of the block",
+  "rain and high water: ERA5 rain of 10 mm in 24 h or 2 mm in 3 h before",
+  "wind: ERA5 gusts of 15 m/s or more within the hour",
+  "unknown"
+ ],
+ "verdict": {
+  "supported": "caught >= 80 %, false alarms <= 12, at least 10 flows from at least 4 channels",
+  "drop": "caught < 50 % or false alarms > 52",
+  "else_": "undecided"
+ }
+}

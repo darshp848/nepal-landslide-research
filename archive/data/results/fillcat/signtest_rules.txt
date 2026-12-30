@@ -1,0 +1,34 @@
+signtest: rules fixed before anything was computed
+==================================================
+Question: is the flagged motion real sliding, or an error that always has the same sign seen from the satellite?
+AWAY slope: a pixel where downhill points away from the satellite (view < 0). TOWARDS slope: downhill points towards it (view > 0).
+Fixed-sign error: looks downhill on AWAY and uphill on TOWARDS (or the reverse). Real sliding: downhill on both.
+
+Known before writing (posthoc.json, not blind): TOWARDS 357 km2, 407 pixels downhill, 0 uphill, about 60 pieces; AWAY 6,570 km2, 2.1 % downhill, 0.03 % uphill. 783 of the 811 finds are in AWAY looks, 7 in TOWARDS looks. Also known: 829 quiet patches, nearly all of unknown kind, median 0.22 cm/yr downhill on long pairs, 12 % clearly downhill, 4 % clearly uphill. Not known: any long-pair speed split by kind, any recall split by kind.
+Data: only what is already on disk. Blocks B03 and B04 (not trustworthy) are left out everywhere. No download.
+
+PART 1, quiet ground
+- Eligible pixel: searched in this look (|view| >= 0.3, no layover or shadow, slope >= 10 deg, not ice or water), in an ice-free unit that is not flagged in the all-years search, and more than 2 pixels from any pixel flagged in any look, by any detector, in any period, downhill or uphill.
+- Patch: the n eligible pixels of ONE kind nearest to a random start pixel; n drawn from the pixel counts of the finds that were measured on 72-96 days, cut at 20; if the patch is not compact (farthest pixel more than 1.6 x the radius of a disc of n pixels, plus 1), n is halved, down to 4, else no patch. Patches of one kind in one look do not overlap. TOWARDS: as many as fit, up to 400 in all (random choice).
+- AWAY partner: same block, same look, same n, from up to 3,000 random compact patches; the closest in height/300 m, slope/5 deg, coherence/0.08 and |view|/0.1; no partner used twice, no overlap.
+- Speeds exactly as in the pairtest: up to 24 days and 72-96 days, 300 draws of radar dates, at least 30 pairs. Clearly downhill: whole 95 % range above 0. Clearly uphill: whole range below 0.
+- Line-of-sight speed, + = towards the satellite: along-slope speed x max(|view|, 0.3), sign + for TOWARDS and - for AWAY.
+- Ranges: 2,000 draws of 0.1 degree cells, both groups together.
+- Mark on 72-96 day pairs, by the median line-of-sight speed. ERROR: both ranges leave out 0 and lie on the same side as seen from the satellite. CREEP: both ranges leave out 0 and both groups move downhill (TOWARDS +, AWAY -). CANNOT TELL: anything else.
+- Also given: split into a fixed-sign part (T+A)/2 and a downhill part (T-A)/2 of the two medians, with ranges.
+- Same table for pairs where the partner is close (all four differences below 1 unit), as a check.
+
+PART 2, finds
+- Flagged: detectors S1 and S2 of the all-years search at the unchanged thresholds (the ones the pairtest used); the fast detector adds almost nothing and has no long-pair test.
+- Pixels: by each pixel's own kind, over all looks. Clusters: connected groups of at least 4 flagged pixels in one look, kind = kind of most of its pixels; a slope found in two looks counts twice. Per 100 km2 of searched ground of that kind. All searched ground, and ice-free units only.
+- Long-pair test per cluster: its pixels of the majority kind (at least 4), unchanged speeds, control table and verdict. Pass rate = passes on 72-96 day pairs / all clusters, and / clusters measured there. Uphill clusters: sign turned round. Passes on 36-60 days are given as well.
+- Planted recall: the pairtest's own planting (reversed data, sizes 0.1, 0.25, 0.5, 1 km2, speeds 2-20 cm/yr along the slope), in every look and block, up to 40 sites on TOWARDS and 40 on AWAY ground, site and at least 80 % of the planted pixels of one kind, slope >= 10 deg. Looks weighted by their searched ground of that kind. Found plants also go through the long-pair verdict.
+- Correction for recall, q: every AWAY find is put in a class of size (edges 0.17, 0.35, 0.7 km2) and short-pair speed; q = mean over AWAY finds of recall(TOWARDS)/recall(AWAY) in its class. For real sliding the class is by along-slope speed (edges 3.5, 7 cm/yr); for a fixed-sign error by line-of-sight speed (edges 1.5, 3, 6). Classes with under 10 plants in either group use the size class alone. Recall below 0.05 counts as 0.05. For the finds that pass, recall is "found and passes".
+
+PART 3, the answer: largest share of flagged AWAY ground that can be a fixed-sign error
+- Route U (uphill finds on TOWARDS): an error of one sign that makes downhill finds on AWAY must make uphill finds on TOWARDS at the same rate per km2, times q for line-of-sight speed. Share = (uphill clusters on TOWARDS / km2) / q / (downhill clusters on AWAY / km2). Upper limit: exact Poisson, two-sided 95 % (3.69 for a count of 0). The range of q is taken at its lower 2.5 % end.
+- Route D (downhill density): if all AWAY finds were real, TOWARDS would have q x the AWAY density. Share = 1 - (TOWARDS density / q) / (AWAY density), not below 0. Range from 2,000 draws of cells and of planted sites. In pixels and in clusters; the pixel figure (ground) is the main one. Second version: AWAY ground reweighted to the TOWARDS ground's block, slope (5 deg) and height (500 m).
+- Both for all finds and for finds that pass on 72-96 day pairs.
+- Mark (finds that pass): HOLDS if the upper limits of BOTH routes are at most 25 %. DOUBTFUL if the best estimate of either route is above 50 %. Otherwise PARTLY. Route D uses the unweighted ground version.
+- Said in advance: route D blames every difference between the two kinds of slope on error, although TOWARDS slopes that can be seen are gentler (below about 21 deg), have squeezed pixels, other height layers of air, sun and snow. Route U rests on few km2. The thresholds were set so that uphill finds stay rare, but TOWARDS is only about 5 % of the ground, so they could not hide many there.
+No limit is changed after the first number. Additions are called "added later".

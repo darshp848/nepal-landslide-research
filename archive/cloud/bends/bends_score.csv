@@ -1,0 +1,81 @@
+valley,people,option,pct_of_perfect
+Trishuli,all people,"KKN alone, old assumption (3 min), range x1",58.7
+Trishuli,all people,"KKN alone, measured (32 s + 20 s feed), warn both valleys, range x1",59.0
+Trishuli,all people,"KKN alone, wait for matching (180 s + 20 s), right valley 78 % (with EVN), range x1",45.9
+Trishuli,all people,"KKN alone, wait for matching (180 s + 20 s), right valley 69 % (KKN with east, SHL: the set since October), range x1",40.3
+Trishuli,all people,"KKN alone, old assumption (3 min), range x2",76.5
+Trishuli,all people,"KKN alone, measured (32 s + 20 s feed), warn both valleys, range x2",76.9
+Trishuli,all people,"KKN alone, wait for matching (180 s + 20 s), right valley 78 % (with EVN), range x2",59.9
+Trishuli,all people,"KKN alone, wait for matching (180 s + 20 s), right valley 69 % (KKN with east, SHL: the set since October), range x2",52.5
+Trishuli,all people,"1 valley station(s), 3-min alarm",83.8
+Trishuli,all people,"1 valley station(s), 3-min alarm, plus KKN measured, sites chosen with KKN",88.9
+Trishuli,all people,"1 valley station(s), 3-min alarm, plus KKN measured, old sites kept",90.3
+Trishuli,all people,"2 valley station(s), 3-min alarm",94.7
+Trishuli,all people,"2 valley station(s), 3-min alarm, plus KKN measured, sites chosen with KKN",94.8
+Trishuli,all people,"2 valley station(s), 3-min alarm, plus KKN measured, old sites kept",95.1
+Trishuli,all people,"1 valley station(s), 1-min alarm",84.2
+Trishuli,all people,"1 valley station(s), 1-min alarm, plus KKN measured, sites chosen with KKN",89.0
+Trishuli,all people,"1 valley station(s), 1-min alarm, plus KKN measured, old sites kept",90.4
+Trishuli,all people,"2 valley station(s), 1-min alarm",95.1
+Trishuli,all people,"2 valley station(s), 1-min alarm, plus KKN measured, sites chosen with KKN",94.9
+Trishuli,all people,"2 valley station(s), 1-min alarm, plus KKN measured, old sites kept",95.3
+Trishuli,reached within 60 min,"KKN alone, old assumption (3 min), range x1",63.3
+Trishuli,reached within 60 min,"KKN alone, measured (32 s + 20 s feed), warn both valleys, range x1",67.8
+Trishuli,reached within 60 min,"KKN alone, wait for matching (180 s + 20 s), right valley 78 % (with EVN), range x1",49.0
+Trishuli,reached within 60 min,"KKN alone, wait for matching (180 s + 20 s), right valley 69 % (KKN with east, SHL: the set since October), range x1",43.0
+Trishuli,reached within 60 min,"KKN alone, old assumption (3 min), range x2",78.0
+Trishuli,reached within 60 min,"KKN alone, measured (32 s + 20 s feed), warn both valleys, range x2",83.6
+Trishuli,reached within 60 min,"KKN alone, wait for matching (180 s + 20 s), right valley 78 % (with EVN), range x2",60.4
+Trishuli,reached within 60 min,"KKN alone, wait for matching (180 s + 20 s), right valley 69 % (KKN with east, SHL: the set since October), range x2",53.0
+Trishuli,reached within 60 min,"1 valley station(s), 3-min alarm",81.5
+Trishuli,reached within 60 min,"1 valley station(s), 3-min alarm, plus KKN measured, sites chosen with KKN",92.5
+Trishuli,reached within 60 min,"1 valley station(s), 3-min alarm, plus KKN measured, old sites kept",90.5
+Trishuli,reached within 60 min,"2 valley station(s), 3-min alarm",91.0
+Trishuli,reached within 60 min,"2 valley station(s), 3-min alarm, plus KKN measured, sites chosen with KKN",96.0
+Trishuli,reached within 60 min,"2 valley station(s), 3-min alarm, plus KKN measured, old sites kept",96.3
+Trishuli,reached within 60 min,"1 valley station(s), 1-min alarm",86.9
+Trishuli,reached within 60 min,"1 valley station(s), 1-min alarm, plus KKN measured, sites chosen with KKN",94.3
+Trishuli,reached within 60 min,"1 valley station(s), 1-min alarm, plus KKN measured, old sites kept",92.2
+Trishuli,reached within 60 min,"2 valley station(s), 1-min alarm",97.0
+Trishuli,reached within 60 min,"2 valley station(s), 1-min alarm, plus KKN measured, sites chosen with KKN",98.1
+Trishuli,reached within 60 min,"2 valley station(s), 1-min alarm, plus KKN measured, old sites kept",98.4
+Budhi Gandaki,all people,"KKN alone, old assumption (3 min), range x1",57.5
+Budhi Gandaki,all people,"KKN alone, measured (32 s + 20 s feed), warn both valleys, range x1",57.7
+Budhi Gandaki,all people,"KKN alone, wait for matching (180 s + 20 s), right valley 78 % (with EVN), range x1",45.0
+Budhi Gandaki,all people,"KKN alone, wait for matching (180 s + 20 s), right valley 69 % (KKN with east, SHL: the set since October), range x1",39.5
+Budhi Gandaki,all people,"KKN alone, old assumption (3 min), range x2",71.3
+Budhi Gandaki,all people,"KKN alone, measured (32 s + 20 s feed), warn both valleys, range x2",71.6
+Budhi Gandaki,all people,"KKN alone, wait for matching (180 s + 20 s), right valley 78 % (with EVN), range x2",55.8
+Budhi Gandaki,all people,"KKN alone, wait for matching (180 s + 20 s), right valley 69 % (KKN with east, SHL: the set since October), range x2",49.0
+Budhi Gandaki,all people,"1 valley station(s), 3-min alarm",76.4
+Budhi Gandaki,all people,"1 valley station(s), 3-min alarm, plus KKN measured, sites chosen with KKN",90.4
+Budhi Gandaki,all people,"1 valley station(s), 3-min alarm, plus KKN measured, old sites kept",91.0
+Budhi Gandaki,all people,"2 valley station(s), 3-min alarm",95.7
+Budhi Gandaki,all people,"2 valley station(s), 3-min alarm, plus KKN measured, sites chosen with KKN",95.1
+Budhi Gandaki,all people,"2 valley station(s), 3-min alarm, plus KKN measured, old sites kept",96.0
+Budhi Gandaki,all people,"1 valley station(s), 1-min alarm",76.7
+Budhi Gandaki,all people,"1 valley station(s), 1-min alarm, plus KKN measured, sites chosen with KKN",90.5
+Budhi Gandaki,all people,"1 valley station(s), 1-min alarm, plus KKN measured, old sites kept",91.1
+Budhi Gandaki,all people,"2 valley station(s), 1-min alarm",96.1
+Budhi Gandaki,all people,"2 valley station(s), 1-min alarm, plus KKN measured, sites chosen with KKN",95.2
+Budhi Gandaki,all people,"2 valley station(s), 1-min alarm, plus KKN measured, old sites kept",96.1
+Budhi Gandaki,reached within 60 min,"KKN alone, old assumption (3 min), range x1",57.0
+Budhi Gandaki,reached within 60 min,"KKN alone, measured (32 s + 20 s feed), warn both valleys, range x1",61.1
+Budhi Gandaki,reached within 60 min,"KKN alone, wait for matching (180 s + 20 s), right valley 78 % (with EVN), range x1",44.1
+Budhi Gandaki,reached within 60 min,"KKN alone, wait for matching (180 s + 20 s), right valley 69 % (KKN with east, SHL: the set since October), range x1",38.7
+Budhi Gandaki,reached within 60 min,"KKN alone, old assumption (3 min), range x2",69.6
+Budhi Gandaki,reached within 60 min,"KKN alone, measured (32 s + 20 s feed), warn both valleys, range x2",74.8
+Budhi Gandaki,reached within 60 min,"KKN alone, wait for matching (180 s + 20 s), right valley 78 % (with EVN), range x2",53.8
+Budhi Gandaki,reached within 60 min,"KKN alone, wait for matching (180 s + 20 s), right valley 69 % (KKN with east, SHL: the set since October), range x2",47.2
+Budhi Gandaki,reached within 60 min,"1 valley station(s), 3-min alarm",77.2
+Budhi Gandaki,reached within 60 min,"1 valley station(s), 3-min alarm, plus KKN measured, sites chosen with KKN",90.1
+Budhi Gandaki,reached within 60 min,"1 valley station(s), 3-min alarm, plus KKN measured, old sites kept",89.8
+Budhi Gandaki,reached within 60 min,"2 valley station(s), 3-min alarm",89.3
+Budhi Gandaki,reached within 60 min,"2 valley station(s), 3-min alarm, plus KKN measured, sites chosen with KKN",94.6
+Budhi Gandaki,reached within 60 min,"2 valley station(s), 3-min alarm, plus KKN measured, old sites kept",94.2
+Budhi Gandaki,reached within 60 min,"1 valley station(s), 1-min alarm",82.7
+Budhi Gandaki,reached within 60 min,"1 valley station(s), 1-min alarm, plus KKN measured, sites chosen with KKN",91.9
+Budhi Gandaki,reached within 60 min,"1 valley station(s), 1-min alarm, plus KKN measured, old sites kept",91.7
+Budhi Gandaki,reached within 60 min,"2 valley station(s), 1-min alarm",95.1
+Budhi Gandaki,reached within 60 min,"2 valley station(s), 1-min alarm, plus KKN measured, sites chosen with KKN",96.8
+Budhi Gandaki,reached within 60 min,"2 valley station(s), 1-min alarm, plus KKN measured, old sites kept",95.6

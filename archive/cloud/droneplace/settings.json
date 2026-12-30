@@ -1,0 +1,32 @@
+{
+ "_note": "FREEZE 2: simulation, holding, flight and link settings. Tags: M measured here from open data, R reported (source), G guess.",
+ "sim": {
+  "haz":   [1.95, "R/M: 3 drone-placed units lost in about 1.54 unit-years of known life (Montserrat 290 d then dislodged; Iceland Fjallsjokull 2 <=122 d then crevasse, Breidamerkurjokull >=62 d then weak legs; Heifangtai 3 units x 31 d, no loss reported). Tiny sample: 90 % range about 0.5 to 5"],
+  "sil":   [0.67, "R: 1 of those 3 kept sending after it was knocked loose"],
+  "psucc": [0.67, "R: 6 of 9 placements held at first (China 3/6, Iceland 2/2, Montserrat needle 1/1)"],
+  "slip":  [0.08, "M: 4 single jumps > 5 cm in 150.6 station-years on slow Swiss stations = 0.027 a year, x3 for a unit not drilled in (G)"],
+  "slow":  [0.5,  "G: slow slides of a single unit per year, 1 to 20 cm a day for 1 to 10 days"],
+  "storms":[15,   "G"], "stormshare":[0.4,"G: share of slips and slides that fall on shared storm days"],
+  "tiltslip":[0.7,"G: chance that a slip also tilts the unit > 3 degrees"], "tiltslow":[0.5,"G"], "tiltloose":[0.9,"G; the Montserrat unit rolled and its tilt gave it away"],
+  "tiltslope":[0.15,"G: chance that a truly moving slope also tilts a unit, so that it is wrongly set aside; tagged boulders in Nepal did tilt (Dini 2021)"],
+  "psnow": [0.3,  "G: share of units held by the winter snowpack, December to April"],
+  "snowep":[4,    "G: creep or glide episodes a winter"], "snowlo":[2,"G mm/day"], "snowhi":[50,"G mm/day"], "snowflag":[0.8,"G: weak signal gives away a snow-covered unit"],
+  "snownoise":[1.5,"G"], "snowavail":[0.6,"G"],
+  "sig":   [9,    "R x M: 5 mm for 15-min open-sky sessions (Hamza 2023) x 1.76 (satellite geometry behind the Langtang wall, this study); same paper: 10 mm in 85 % of city sessions"],
+  "ar":    [4,    "G: slowly changing reflections, 12 h memory"], "arT":[0.5,"G"],
+  "out":   [0.03, "G: share of single fixes that are wrong by 5 to 30 cm; daily Swiss solutions: 0.04 % median, 1.9 % worst are off > 10 mm"], "outlo":[50,"G"], "outhi":[300,"G"],
+  "com":   [3,    "M: shared part of noise; station pairs with one reference correlate 0.1 to 0.43"], "reff":[2,"G: faults of the reference antenna a year (snow on it)"], "refcatch":[0.9,"G: second reference exposes it"],
+  "gapw":  [0.165,"M: median Swiss station missing 16.5 % of days December to April"], "gaps":[0.12,"M: rest of year"], "gapd":[7,"M: mean gap 7.0 days"],
+  "onpart":[0.9,  "G: chance that a unit sits on the part that moves"], "vsd":[0.3,"G"],
+  "kmin":  [2, "design: at least two units must agree"], "kfrac":[0.4,"design"], "flags":[1,"design: tilt and snow flags used"], "dirmin":[0.7,"design"], "slowch":[1,"design: second, slow test over a week"], "Ts":[40,"design mm"],
+  "glev":  [6, "R: winter speed-ups on Icelandic glaciers, almost four times the base speed; number a year G"], "theta":[35,"mark"]
+ },
+ "tuning": {"T_grid_mm":[15,20,25,30,35,40,50], "seed":101, "runs":3000, "rule":"lowest T with <= 0.5 false calls a cluster-year, the worse of clusters with and without the first-month loss"},
+ "test":   {"seed":2026, "runs_detect":20000, "runs_year":10000, "note":"W2 is judged on the worse of clusters with and without the first-month loss"},
+ "holding": {"unit_kg":2.0, "area_m2":0.05, "Cd":1.3, "rho_air":0.75, "gust":40, "lift_share":0.3, "snow_depth_m":1.0, "snow_rho":300, "K_creep":0.76, "N_glide":1.5, "width_m":0.25, "height_m":0.12, "end_effect":5,
+   "note":"snow push after the Swiss rule for avalanche structures, recalled and not looked up (G)"},
+ "flight": {"legal_wind_ms":5.14, "maker_wind_ms":12, "tmin":-20, "precip_mm_h":0.05, "lowcloud_pct":30, "hours_needed":2, "years":[2016,2025],
+   "reserve":0.30, "cold_factor":0.85, "note":"low cloud under 30 % stands in for 5 km visibility and a 450 m cloud base"},
+ "links": {"dod":0.8, "cold":0.7, "Wh_per_kg_LFP":110, "usd_per_Wh":0.5, "pv_eff":0.65, "refill_days":5, "base_Wh_day":12,
+   "note":"battery LiFePO4 in a foam box, 70 % left at -20 C (G); 12 Wh a day for two reference receivers, radio, computer, geophone (G)"}
+}

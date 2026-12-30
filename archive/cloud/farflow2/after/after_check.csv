@@ -1,0 +1,4 @@
+case_id,name,start_from,lat,lon,volume_m3,reaches_river,river_at_km,fall_m,ice_share,width_m,N_calls_long
+NL2,Vajont 1963,"Vajont dam, GeoNames",46.26724,12.3292,270000000.0,True,0.03,9.999999997489795e-05,0.0,1530.0,False
+NL3,Salkantay 2020,"Lake Salkantaycocha, INAIGEM report",-13.342531104167454,-72.56917353536137,1500000.0,True,2.7449242404917475,476.6339125000022,0.0,570.0,True
+NL4,Casita 1998,"summit moved 0.006 degree south, my guess",12.68321,-86.95761,1600000.0,True,5.100731598529188,556.4566402343755,0.0,4620.0,False

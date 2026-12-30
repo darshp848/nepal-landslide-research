@@ -1,0 +1,74 @@
+id,name,slope_id,match
+chamoli_2021,Ronti Peak north face (Chamoli disaster),,not incorporated
+aru1_2016,Aru-1 glacier detachment,AR1,"same site, window may differ"
+aru2_2016,Aru-2 glacier detachment,AR2,"same site, window may differ"
+kolka_2002,Kolka glacier / Dzhimarai-khokh (Karmadon),,not incorporated
+sedongpu_2018,Sedongpu glacier detachment (Gyala Peri),,not incorporated
+sedongpu_2021,Sedongpu ice-rock avalanche of 22 March 2021 (Gyala Peri),,not incorporated
+grandes_jorasses_2014,"Grandes Jorasses, Whymper hanging glacier (serac)",WH,"same site, window may differ"
+weisshorn_1973,Weisshorn east-face hanging glacier 1973,,not incorporated
+weisshorn_2005,Weisshorn east-face hanging glacier 2005,,not incorporated
+planpincieux_2014_2018,"Planpincieux glacier, lower right lobe",PL,"same site, window may differ"
+amney_machen_2004,Amney Machen (A'nye Maqen) glacier collapse,,not incorporated
+amney_machen_2007,Amney Machen (A'nye Maqen) glacier collapse,,not incorporated
+amney_machen_2016,Amney Machen (A'nye Maqen) glacier collapse,,not incorporated
+langtang_lirung_2026,Langtang Lirung massif / Tsangbu Ri (Kimshung) rock-ice collapse,,not incorporated
+chamar_budhi_gandaki_2026,Chamar south face rock-slope failure (Budhi Gandaki),,not incorporated
+blatten_birch_2025,Kleines Nesthorn rock failures and Birch glacier collapse (Blatten),,not incorporated
+marmolada_2022,Marmolada glacier collapse,,not incorporated
+fluchthorn_2023,Fluchthorn (Piz Fenga) summit rock-slope failure,,not incorporated
+piz_scerscen_2024,Piz Scerscen rock-ice avalanche,,not incorporated
+weissmies_trift_2017,Weissmies north-west face hanging glacier (above Trift glacier),,not incorporated
+eiger_2006,Eiger east-flank rockslide (above Lower Grindelwald glacier),,not incorporated
+piz_cengalo_2017,Piz Cengalo north-east face (Bondo),,not incorporated
+piz_cengalo_2011,"Piz Cengalo north-east face, 2011 rock avalanche",,not incorporated
+mount_meager_2010,Mount Meager (Capricorn Creek) rock slide - debris flow,,not incorporated
+joffre_peak_2019,"Joffre Peak north face (Cerise Creek), two landslides",,not incorporated
+flat_creek_2013,Flat Creek glacier detachment (St. Elias Mountains),,not incorporated
+flat_creek_2015,Flat Creek glacier detachment (St. Elias Mountains),,not incorporated
+brienz_2023,"Brienz/Brinzauls, Insel (Island) compartment",BR,"same site, window may differ"
+brienz_2024_2026,"Brienz/Brinzauls, upper scree mass ('Schutthalde oben'), second evacuation",,other period at BR
+veslemannen_2019,"Veslemannen (part of Mannen), Romsdalen",VES,"same site, window may differ"
+mannen_main,"Mannen (main instability, scenarios B and C), Romsdalen",NO3,"same site, window may differ"
+vajont_1963,"Vajont (Vaiont), Monte Toc",VA,"same site, window may differ"
+la_clapiere_1987,"La Clapiere, Saint-Etienne-de-Tinee",LC,"same site, window may differ"
+la_saxe_2013_2014,"Mont de La Saxe rockslide, Courmayeur",LS,"same site, window may differ"
+preonzo_2012,Preonzo (Alpe di Roscioro),PRE,"same site, window may differ"
+aknes,"Aknes rockslide, Storfjorden",NO4,"same site, window may differ"
+jettan_nordnes,"Jettan, Nordnesfjellet",NO1,"same site, window may differ"
+gamanjunni_3,"Gamanjunni 3, Manndalen",NO0,"same site, window may differ"
+moosfluh_2016,"Moosfluh landslide, Great Aletsch Glacier",MO,"same site, window may differ"
+randa_1991,Randa rockslides (18 April and 9 May 1991),,not incorporated
+val_pola_1987,"Val Pola (Monte Zandila), Valtellina",,not incorporated
+sechilienne,Sechilienne (Ruines de Sechilienne),SE,"same site, window may differ"
+ruinon,"Ruinon rockslide, Valfurva",,not incorporated
+cuolm_da_vi,"Cuolm da Vi, Sedrun",,not incorporated
+hochvogel,"Hochvogel summit, Allgaeu Alps",,not incorporated
+spitze_stei,"Spitze Stei, Kandersteg",,not incorporated
+turtle_mountain,"Turtle Mountain, South Peak (Frank Slide site)",TM,"same site, window may differ"
+bingham_canyon_2013,"Bingham Canyon mine, Manefay failure",,not incorporated
+svinafellsheidi,Svinafellsheidi (Svarthamrar slope) above Svinafellsjokull,,not incorporated
+tungnakvislarjokull,Tungnakvislarjokull landslide,,not incorporated
+downie_slide,"Downie Slide, Revelstoke Reservoir",,not incorporated
+barry_arm,"Barry Arm landslide (Landslide A), Prince William Sound",AK,"same site, window may differ"
+tracy_arm_2025,Tracy Arm landslide-tsunami (near South Sawyer Glacier),,not incorporated
+taan_fiord_2015,Taan Fiord (Tyndall Glacier) landslide-tsunami,,not incorporated
+karrat_nuugaatsiaq_2017,Karrat Fjord (Nuugaatsiaq) rock avalanche and tsunami,,not incorporated
+karrat_unstable_areas,"Karrat Fjord unstable areas 1, 2 and 3 (next to the 2017 scarp)",KA2,"same site, window may differ"
+dickson_fjord_2023,Dickson Fjord (Hvide Stovhorn) rockslide and tsunami,,not incorporated
+elliot_creek_2020,"Elliot Creek landslide, tsunami and outburst flood (West Grenville Glacier)",,not incorporated
+xinmo_maoxian_2017,Xinmo (Maoxian) rock avalanche,XM,"same site, window may differ"
+carla2019_openpit_2016,Undisclosed copper open-pit mine slope failure (Carla et al. 2019),,not incorporated
+baige_2018,"Baige landslide, Jinsha River (failures of 10/11 Oct and 3 Nov 2018)",,not incorporated
+shuicheng_jichang_2019,Shuicheng (Jichang town) landslide,,not incorporated
+anak_krakatau_2018,Anak Krakatau flank (sector) collapse and tsunami,,not incorporated
+mud_creek_2017,"Mud Creek landslide, Big Sur",MC,"same site, window may differ"
+achoma_2020,"Achoma landslide, Colca valley",,not incorporated
+jure_sunkoshi_2014,Jure (Sunkoshi) landslide,JU,"same site, window may differ"
+joshimath_2023,Joshimath town slope (subsidence crisis 2022-2023),,not incorporated
+guobu_laxiwa,"Guobu slope, Laxiwa hydropower station",GU,"same site, window may differ"
+lamplugh_2016,"Lamplugh rock avalanche, Glacier Bay",,not incorporated
+shuping_three_gorges,"Shuping landslide, Three Gorges Reservoir (step-like displacement)",SP,"same site, window may differ"
+mindu_jinsha,"Mindu slope, Jinsha River (about 80 km downstream of Baige)",MI,"same site, window may differ"
+humarri_hunza,"Humarri landslide, Hunza-Nagar (Karakoram)",HN3,"same site, window may differ"
+chaos_canyon_2022,"Chaos Canyon landslide, Rocky Mountain National Park",,not incorporated

@@ -1,0 +1,12 @@
+pictures 123 usable 102
+pictures in which each zone was measured [4, 30, 9, 50, 0, 0, 4, 101, 0, 101]
+scatter px, still zones [[0.071, 0.144], [0.071, 0.108], [0.13, 0.078], [0.127, 0.129]]
+scripts/real_daily.py:42: RuntimeWarning: All-NaN slice encountered
+  print("end minus start px", np.round(np.nanmedian(P[ok][-n:], 0) - np.nanmedian(P[ok][:n], 0), 2).tolist())
+end minus start px [[nan, nan], [0.05, -0.05], [nan, nan], [-0.06, -0.34], [nan, nan], [nan, nan], [-0.15, -0.26], [0.13, 0.18], [nan, nan], [0.48, 0.04]]
+pictures in which a zone was called MOVED, still: [0, 0, 0, 2] rubble: [0, 0, 0, 0, 0, 5]
+
+planted 0.54 px: found with right size and direction 5 of 8 where the zone could be measured on 3 of the 4 days; not measurable 44
+planted 0.81 px: found with right size and direction 6 of 9 where the zone could be measured on 3 of the 4 days; not measurable 43
+false 2016-07-06T1048.jpg [3] [ 0.18 -0.25] 0.77
+false 2016-07-07T1047.jpg [3] [ 0.16 -0.26] 0.77

@@ -1,0 +1,8 @@
+threshold_mm,false_calls_per_year_half_lost,false_calls_per_year_no_first_month_loss
+15,3.19427,6.22381
+20,0.93427,2.1415
+25,0.22535,0.51234
+30,0.09932,0.20651
+35,0.07329,0.15137
+40,0.06576,0.13459
+50,0.0613,0.12569

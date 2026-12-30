@@ -1,0 +1,2 @@
+test,scar_max_tfce,threshold_95,p_fwe,window_max_down,window_max_up,patches_down,patches_up,between_summer_corr
+X1 sign-flip TFCE,1707.3762,555.2109,0.0088,11322.7453,2293.3848,80,30,0.1886

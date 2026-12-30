@@ -1,0 +1,25 @@
+new j2_0 scripts/trials.py --seed 231425060 --dist 2000 --days 30 --frames 8 --branch 8,12,16,20,24
+new j2_1 scripts/trials.py --seed 169661653 --dist 3000 --days 30 --frames 8 --branch 8,12,16,20,24
+new j2_2 scripts/trials.py --seed 670800576 --dist 2000 --days 30 --frames 8 --branch 8,12,16,20,24
+new j2_3 scripts/trials.py --seed 858865741 --dist 3000 --days 30 --frames 8 --branch 8,12,16,20,24
+new j2_4 scripts/trials.py --seed 70593412 --dist 2000 --days 30 --frames 8 --branch 8,12,16,20,24
+new j2_5 scripts/trials.py --seed 181679419 --dist 3000 --days 30 --frames 8 --branch 8,12,16,20,24
+new j2_6 scripts/trials.py --seed 320259425 --dist 2000 --days 30 --frames 8 --branch 8,12,16,20,24
+new j2_7 scripts/trials.py --seed 213255385 --dist 3000 --days 30 --frames 8 --branch 8,12,16,20,24
+orig j2_0 scripts/trials.py --seed 231425060 --dist 2000 --days 30 --frames 8 --branch 8,12,16,20,24
+orig j2_1 scripts/trials.py --seed 169661653 --dist 3000 --days 30 --frames 8 --branch 8,12,16,20,24
+orig j2_2 scripts/trials.py --seed 670800576 --dist 2000 --days 30 --frames 8 --branch 8,12,16,20,24
+orig j2_3 scripts/trials.py --seed 858865741 --dist 3000 --days 30 --frames 8 --branch 8,12,16,20,24
+orig j2_4 scripts/trials.py --seed 70593412 --dist 2000 --days 30 --frames 8 --branch 8,12,16,20,24
+orig j2_5 scripts/trials.py --seed 181679419 --dist 3000 --days 30 --frames 8 --branch 8,12,16,20,24
+orig j2_6 scripts/trials.py --seed 320259425 --dist 2000 --days 30 --frames 8 --branch 8,12,16,20,24
+orig j2_7 scripts/trials.py --seed 213255385 --dist 3000 --days 30 --frames 8 --branch 8,12,16,20,24
+new hard_creep1 scripts/scenarios.py creep1 496139174
+new hard_creep5 scripts/scenarios.py creep5 349762690
+new hard_jump scripts/scenarios.py jump 639859846
+new hard_gap scripts/scenarios.py gap 210242914
+new hard_knock scripts/scenarios.py knock 859312625
+new hard_snowstart scripts/scenarios.py snowstart 291794630
+new air_0.05 scripts/trials.py --seed 34966460 --dist 3000 --days 20 --frames 5 --branch 7,10,13,16,18 --hetero 0.05
+new air_0.2 scripts/trials.py --seed 34966460 --dist 3000 --days 20 --frames 5 --branch 7,10,13,16,18 --hetero 0.2
+new air_0.4 scripts/trials.py --seed 34966460 --dist 3000 --days 20 --frames 5 --branch 7,10,13,16,18 --hetero 0.4

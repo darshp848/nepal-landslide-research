@@ -1,0 +1,2 @@
+pair,track,days,all_rg_m,all_sd,all_mdl3,all_n,all_controls,all_p,all_az_m,all_az_sd,rock_rg_m,rock_sd,rock_mdl3,rock_n,rock_controls,rock_p,rock_az_m,rock_az_sd,ice_rg_m,ice_sd,ice_mdl3,ice_n,ice_controls,ice_p,ice_az_m,ice_az_sd,scan_thr,clusters_rock,clusters_ice,src_cluster_rank,src_cluster_mean
+T121_20260807_20260819,121,12,1.668,0.045,0.136,23,75,0.013,0.06,0.25,nan,0.044,0.133,7,65,,nan,0.26,2.266,0.121,0.363,16,15,0.062,-0.71,0.29,0.251,0,1,,

@@ -1,0 +1,7 @@
+2026-12-24 17:10:03 UTC  Amendment 1, made before any score of a real stack was computed (no block result existed).
+ Frame 121D_06267: the majority of pairs carries the 'Area' label and served as reference, but the frame's own geometry file carries the 'Point' label, and the stack agrees better with the terrain one pixel to the east (correlation 0.115 against 0.062; align.py's limit for using this is 0.12). In the two other shifted frames (085A_06253, 012A_06041) the 'Point' group is the one that fits the geometry.
+ All pairs of 121D_06267 are therefore moved one more pixel east, so that phase, coherence and terrain share one grid. Nothing else changes.
+
+2026-12-24 17:48:16 UTC  Addendum to amendment 1, written after the results (text only; no data or result changed).
+ The amendment left out a third shifted frame, 121D_06067. There the 'Point' group was the reference but fitted the terrain one pixel off (correlation 0.144 one pixel to the east, 0.090 without a move), so the frozen rule itself moved the whole frame one pixel east. The 'Point' label is therefore not always the one that fits the terrain, and the argument from labels in amendment 1 is weaker than it says.
+ A direct check, made at the start of the block runs and before any result was read, supports the move of 121D_06267: with it, the coherence maps of 121D_06267 and 121D_06067 agree best with no shift between them (correlation 0.96).

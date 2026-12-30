@@ -1,0 +1,884 @@
+{
+ "_comment": "Settings for sim2.py. Built from prior.json; fixed before the run.",
+ "seed": 20261223,
+ "base": {
+  "alpha_mean": 2.0,
+  "alpha_sd": 0.2,
+  "alpha_min": 1.4,
+  "alpha_max": 3.0,
+  "_alpha": "measured: per-slope medians 1.9 (Vajont), 1.9 (Preonzo), 2.05 (Veslemannen), 2.0 (Stampa); sensor scatter within a slope about 0.1-0.3",
+  "T_median_d": 100.0,
+  "T_sigma_ln": 1.3,
+  "_T": "measured where the background was resolved: Veslemannen 14-62 d, Stampa 21-128 d, Preonzo 280-630 d",
+  "v0_median_mm_d": 0.27,
+  "v0_sigma_ln": 1.8,
+  "_v0": "from catalogue background rates of non-glacier slopes (median about 100 mm/yr, range 4 to 5000 mm/yr)",
+  "season_amp_max": 0.6,
+  "p_visible_both": 0.5,
+  "p_visible_one": 0.2,
+  "_visible": "assumed: 50 % of slopes seen from both orbit directions, 20 % from ascending only, 20 % descending only, 10 % from neither",
+  "los_min": 0.3,
+  "los_max": 0.95,
+  "episode_rate_per_yr": 0.3,
+  "episode_R_median": 3.0,
+  "episode_R_sigma_ln": 1.2,
+  "episode_decay_median_d": 30.0,
+  "_episodes": "assumed for the general creeping population; the monitored-sites scenario uses what we measured at Veslemannen 2015-18 and Preonzo 2010",
+  "grad_factor": 1.0,
+  "snow_doy": [
+   335,
+   120
+  ],
+  "monsoon_doy": [
+   152,
+   273
+  ],
+  "t_end_d": 1095.0,
+  "warmup_d": 430.0,
+  "horizon_d": 90.0,
+  "v0_max": 50.0,
+  "alias_mode": 0,
+  "hold_d": 30.0,
+  "persist_gap_d": 36.0,
+  "watch_hold_d": 180.0,
+  "bridge_d": 0.0,
+  "max_span_pairs": 4,
+  "sat_noise_mult": 1.0,
+  "fail_episodes": 1,
+  "pulse_rate_per_yr": 0.0,
+  "pulse_R_median": 5.0,
+  "pulse_R_sigma_ln": 1.0,
+  "pulse_decay_d": 10.0,
+  "pulse_bad_d": 12.0,
+  "pulse_noise_mult": 2.0,
+  "pulse_dropout": 0.5,
+  "step_rate_per_yr": 0.0,
+  "step_median_mm": 20.0,
+  "step_sigma_ln": 1.0,
+  "ice_fraction": 0.0,
+  "ice_v0_median_mm_d": 50.0,
+  "ice_v0_sigma_ln": 0.7,
+  "ground_step_d": 0.041666666666666664,
+  "_sim2": "alias_mode 0 reject, 1 lower bound known, 2 wrong cycle; hold_d alarm stays on after last evidence; persist_gap_d max gap between two confirming values; watch_hold_d watch and ground sensor kept after last satellite exceedance (outlasts the snow season); bridge_d > 0 lets pairs span missing acquisitions; fail_episodes failing slopes also have arrested episodes",
+  "_stress": "stress_creep: pulse, step and ice frequencies are invented; the true ones are unknown"
+ },
+ "scenarios": {
+  "base": {},
+  "alpha_low": {
+   "alpha_mean": 1.7
+  },
+  "alpha_high": {
+   "alpha_mean": 2.3
+  },
+  "T_short": {
+   "T_median_d": 30.0
+  },
+  "T_long": {
+   "T_median_d": 300.0
+  },
+  "v0_slow": {
+   "v0_median_mm_d": 0.05
+  },
+  "v0_fast": {
+   "v0_median_mm_d": 1.5
+  },
+  "episodes_monitored_sites": {
+   "episode_rate_per_yr": 1.0,
+   "episode_R_median": 10.0,
+   "episode_R_sigma_ln": 0.9
+  },
+  "episodes_mild": {
+   "episode_rate_per_yr": 0.1,
+   "episode_R_median": 2.0,
+   "episode_R_sigma_ln": 0.8
+  },
+  "smooth_gradient": {
+   "grad_factor": 4.0
+  },
+  "no_snow": {
+   "snow_doy": [
+    0,
+    0
+   ]
+  },
+  "alias_lower_bound": {
+   "alias_mode": 1
+  },
+  "alias_wrong_cycle": {
+   "alias_mode": 2
+  },
+  "stress_creep": {
+   "pulse_rate_per_yr": 2.0,
+   "step_rate_per_yr": 0.1,
+   "ice_fraction": 0.1
+  },
+  "long_spans": {
+   "bridge_d": 48.0,
+   "max_span_pairs": 32
+  },
+  "sat_noise_x2": {
+   "sat_noise_mult": 2.0
+  },
+  "sat_noise_half": {
+   "sat_noise_mult": 0.5
+  },
+  "fail_no_episodes": {
+   "fail_episodes": 0
+  }
+ },
+ "sensors": {
+  "S1": {
+   "wavelength_mm": 55.5,
+   "sigma_mm": 4.0,
+   "snow_dropout": 0.9,
+   "monsoon_noise_factor": 2.5,
+   "monsoon_dropout": 0.3,
+   "ot_min_mm": 500.0,
+   "ot_sigma_mm": 150.0,
+   "latency_d": 2.0
+  },
+  "NISAR": {
+   "wavelength_mm": 238.0,
+   "sigma_mm": 10.0,
+   "snow_dropout": 0.4,
+   "monsoon_noise_factor": 1.5,
+   "monsoon_dropout": 0.1,
+   "ot_min_mm": 700.0,
+   "ot_sigma_mm": 200.0,
+   "latency_d": 2.0
+  },
+  "ground": {
+   "ground": true,
+   "sigma_mm": 0.3,
+   "latency_d": 0.05
+  }
+ },
+ "configs": [
+  {
+   "name": "S1 12 d, delay 2 d",
+   "streams": [
+    {
+     "sensor": "S1",
+     "revisit_d": 12,
+     "geom": 0,
+     "offset_d": 0,
+     "latency_d": 2.0
+    },
+    {
+     "sensor": "S1",
+     "revisit_d": 12,
+     "geom": 1,
+     "offset_d": 5,
+     "latency_d": 2.0
+    }
+   ]
+  },
+  {
+   "name": "S1 6 d, delay 2 d",
+   "streams": [
+    {
+     "sensor": "S1",
+     "revisit_d": 6,
+     "geom": 0,
+     "offset_d": 0,
+     "latency_d": 2.0
+    },
+    {
+     "sensor": "S1",
+     "revisit_d": 6,
+     "geom": 1,
+     "offset_d": 2,
+     "latency_d": 2.0
+    }
+   ]
+  },
+  {
+   "name": "S1 3 d, delay 2 d",
+   "streams": [
+    {
+     "sensor": "S1",
+     "revisit_d": 3,
+     "geom": 0,
+     "offset_d": 0,
+     "latency_d": 2.0
+    },
+    {
+     "sensor": "S1",
+     "revisit_d": 3,
+     "geom": 1,
+     "offset_d": 1,
+     "latency_d": 2.0
+    }
+   ]
+  },
+  {
+   "name": "S1 1 d, delay 2 d",
+   "streams": [
+    {
+     "sensor": "S1",
+     "revisit_d": 1,
+     "geom": 0,
+     "offset_d": 0,
+     "latency_d": 2.0
+    },
+    {
+     "sensor": "S1",
+     "revisit_d": 1,
+     "geom": 1,
+     "offset_d": 0.5,
+     "latency_d": 2.0
+    }
+   ]
+  },
+  {
+   "name": "S1 12 d, delay 1 d",
+   "streams": [
+    {
+     "sensor": "S1",
+     "revisit_d": 12,
+     "geom": 0,
+     "offset_d": 0,
+     "latency_d": 1.0
+    },
+    {
+     "sensor": "S1",
+     "revisit_d": 12,
+     "geom": 1,
+     "offset_d": 5,
+     "latency_d": 1.0
+    }
+   ]
+  },
+  {
+   "name": "S1 6 d, delay 1 d",
+   "streams": [
+    {
+     "sensor": "S1",
+     "revisit_d": 6,
+     "geom": 0,
+     "offset_d": 0,
+     "latency_d": 1.0
+    },
+    {
+     "sensor": "S1",
+     "revisit_d": 6,
+     "geom": 1,
+     "offset_d": 2,
+     "latency_d": 1.0
+    }
+   ]
+  },
+  {
+   "name": "NISAR 12 d, delay 2 d",
+   "streams": [
+    {
+     "sensor": "NISAR",
+     "revisit_d": 12,
+     "geom": 0,
+     "offset_d": 3,
+     "latency_d": 2
+    },
+    {
+     "sensor": "NISAR",
+     "revisit_d": 12,
+     "geom": 1,
+     "offset_d": 9,
+     "latency_d": 2
+    }
+   ]
+  },
+  {
+   "name": "NISAR 12 d, delay 5 d",
+   "streams": [
+    {
+     "sensor": "NISAR",
+     "revisit_d": 12,
+     "geom": 0,
+     "offset_d": 3,
+     "latency_d": 5
+    },
+    {
+     "sensor": "NISAR",
+     "revisit_d": 12,
+     "geom": 1,
+     "offset_d": 9,
+     "latency_d": 5
+    }
+   ]
+  },
+  {
+   "name": "NISAR 12 d, delay 18 d",
+   "streams": [
+    {
+     "sensor": "NISAR",
+     "revisit_d": 12,
+     "geom": 0,
+     "offset_d": 3,
+     "latency_d": 18
+    },
+    {
+     "sensor": "NISAR",
+     "revisit_d": 12,
+     "geom": 1,
+     "offset_d": 9,
+     "latency_d": 18
+    }
+   ]
+  },
+  {
+   "name": "NISAR 6 d, delay 2 d",
+   "streams": [
+    {
+     "sensor": "NISAR",
+     "revisit_d": 6,
+     "geom": 0,
+     "offset_d": 0,
+     "latency_d": 2
+    },
+    {
+     "sensor": "NISAR",
+     "revisit_d": 6,
+     "geom": 1,
+     "offset_d": 2,
+     "latency_d": 2
+    }
+   ]
+  },
+  {
+   "name": "NISAR 6 d, delay 5 d",
+   "streams": [
+    {
+     "sensor": "NISAR",
+     "revisit_d": 6,
+     "geom": 0,
+     "offset_d": 0,
+     "latency_d": 5
+    },
+    {
+     "sensor": "NISAR",
+     "revisit_d": 6,
+     "geom": 1,
+     "offset_d": 2,
+     "latency_d": 5
+    }
+   ]
+  },
+  {
+   "name": "NISAR 6 d, delay 18 d",
+   "streams": [
+    {
+     "sensor": "NISAR",
+     "revisit_d": 6,
+     "geom": 0,
+     "offset_d": 0,
+     "latency_d": 18
+    },
+    {
+     "sensor": "NISAR",
+     "revisit_d": 6,
+     "geom": 1,
+     "offset_d": 2,
+     "latency_d": 18
+    }
+   ]
+  },
+  {
+   "name": "NISAR 3 d, delay 2 d",
+   "streams": [
+    {
+     "sensor": "NISAR",
+     "revisit_d": 3,
+     "geom": 0,
+     "offset_d": 0,
+     "latency_d": 2
+    },
+    {
+     "sensor": "NISAR",
+     "revisit_d": 3,
+     "geom": 1,
+     "offset_d": 1,
+     "latency_d": 2
+    }
+   ]
+  },
+  {
+   "name": "NISAR 3 d, delay 5 d",
+   "streams": [
+    {
+     "sensor": "NISAR",
+     "revisit_d": 3,
+     "geom": 0,
+     "offset_d": 0,
+     "latency_d": 5
+    },
+    {
+     "sensor": "NISAR",
+     "revisit_d": 3,
+     "geom": 1,
+     "offset_d": 1,
+     "latency_d": 5
+    }
+   ]
+  },
+  {
+   "name": "NISAR 3 d, delay 18 d",
+   "streams": [
+    {
+     "sensor": "NISAR",
+     "revisit_d": 3,
+     "geom": 0,
+     "offset_d": 0,
+     "latency_d": 18
+    },
+    {
+     "sensor": "NISAR",
+     "revisit_d": 3,
+     "geom": 1,
+     "offset_d": 1,
+     "latency_d": 18
+    }
+   ]
+  },
+  {
+   "name": "NISAR 1 d, delay 2 d",
+   "streams": [
+    {
+     "sensor": "NISAR",
+     "revisit_d": 1,
+     "geom": 0,
+     "offset_d": 0,
+     "latency_d": 2
+    },
+    {
+     "sensor": "NISAR",
+     "revisit_d": 1,
+     "geom": 1,
+     "offset_d": 0.5,
+     "latency_d": 2
+    }
+   ]
+  },
+  {
+   "name": "NISAR 1 d, delay 5 d",
+   "streams": [
+    {
+     "sensor": "NISAR",
+     "revisit_d": 1,
+     "geom": 0,
+     "offset_d": 0,
+     "latency_d": 5
+    },
+    {
+     "sensor": "NISAR",
+     "revisit_d": 1,
+     "geom": 1,
+     "offset_d": 0.5,
+     "latency_d": 5
+    }
+   ]
+  },
+  {
+   "name": "NISAR 1 d, delay 18 d",
+   "streams": [
+    {
+     "sensor": "NISAR",
+     "revisit_d": 1,
+     "geom": 0,
+     "offset_d": 0,
+     "latency_d": 18
+    },
+    {
+     "sensor": "NISAR",
+     "revisit_d": 1,
+     "geom": 1,
+     "offset_d": 0.5,
+     "latency_d": 18
+    }
+   ]
+  },
+  {
+   "name": "S1 6 d + NISAR 12 d, NISAR delay 2 d",
+   "streams": [
+    {
+     "sensor": "S1",
+     "revisit_d": 6,
+     "geom": 0,
+     "offset_d": 0,
+     "latency_d": 2.0
+    },
+    {
+     "sensor": "S1",
+     "revisit_d": 6,
+     "geom": 1,
+     "offset_d": 2,
+     "latency_d": 2.0
+    },
+    {
+     "sensor": "NISAR",
+     "revisit_d": 12,
+     "geom": 0,
+     "offset_d": 3,
+     "latency_d": 2
+    },
+    {
+     "sensor": "NISAR",
+     "revisit_d": 12,
+     "geom": 1,
+     "offset_d": 9,
+     "latency_d": 2
+    }
+   ]
+  },
+  {
+   "name": "S1 6 d + NISAR 12 d, NISAR delay 5 d",
+   "streams": [
+    {
+     "sensor": "S1",
+     "revisit_d": 6,
+     "geom": 0,
+     "offset_d": 0,
+     "latency_d": 2.0
+    },
+    {
+     "sensor": "S1",
+     "revisit_d": 6,
+     "geom": 1,
+     "offset_d": 2,
+     "latency_d": 2.0
+    },
+    {
+     "sensor": "NISAR",
+     "revisit_d": 12,
+     "geom": 0,
+     "offset_d": 3,
+     "latency_d": 5
+    },
+    {
+     "sensor": "NISAR",
+     "revisit_d": 12,
+     "geom": 1,
+     "offset_d": 9,
+     "latency_d": 5
+    }
+   ]
+  },
+  {
+   "name": "S1 6 d + NISAR 12 d, NISAR delay 18 d",
+   "streams": [
+    {
+     "sensor": "S1",
+     "revisit_d": 6,
+     "geom": 0,
+     "offset_d": 0,
+     "latency_d": 2.0
+    },
+    {
+     "sensor": "S1",
+     "revisit_d": 6,
+     "geom": 1,
+     "offset_d": 2,
+     "latency_d": 2.0
+    },
+    {
+     "sensor": "NISAR",
+     "revisit_d": 12,
+     "geom": 0,
+     "offset_d": 3,
+     "latency_d": 18
+    },
+    {
+     "sensor": "NISAR",
+     "revisit_d": 12,
+     "geom": 1,
+     "offset_d": 9,
+     "latency_d": 18
+    }
+   ]
+  },
+  {
+   "name": "Ground on every slope, daily",
+   "streams": [
+    {
+     "sensor": "ground",
+     "revisit_d": 1,
+     "geom": 0,
+     "offset_d": 0
+    }
+   ]
+  }
+ ],
+ "cue_configs": [
+  {
+   "name": "Two-tier: S1 6 d + NISAR 12 d (delay 5 d), ground after 3 d",
+   "deploy_d": 3,
+   "streams": [
+    {
+     "sensor": "S1",
+     "revisit_d": 6,
+     "geom": 0,
+     "offset_d": 0,
+     "latency_d": 2.0
+    },
+    {
+     "sensor": "S1",
+     "revisit_d": 6,
+     "geom": 1,
+     "offset_d": 2,
+     "latency_d": 2.0
+    },
+    {
+     "sensor": "NISAR",
+     "revisit_d": 12,
+     "geom": 0,
+     "offset_d": 3,
+     "latency_d": 5
+    },
+    {
+     "sensor": "NISAR",
+     "revisit_d": 12,
+     "geom": 1,
+     "offset_d": 9,
+     "latency_d": 5
+    }
+   ]
+  },
+  {
+   "name": "Two-tier: S1 6 d + NISAR 12 d (delay 5 d), ground after 14 d",
+   "deploy_d": 14,
+   "streams": [
+    {
+     "sensor": "S1",
+     "revisit_d": 6,
+     "geom": 0,
+     "offset_d": 0,
+     "latency_d": 2.0
+    },
+    {
+     "sensor": "S1",
+     "revisit_d": 6,
+     "geom": 1,
+     "offset_d": 2,
+     "latency_d": 2.0
+    },
+    {
+     "sensor": "NISAR",
+     "revisit_d": 12,
+     "geom": 0,
+     "offset_d": 3,
+     "latency_d": 5
+    },
+    {
+     "sensor": "NISAR",
+     "revisit_d": 12,
+     "geom": 1,
+     "offset_d": 9,
+     "latency_d": 5
+    }
+   ]
+  },
+  {
+   "name": "Two-tier: S1 6 d + NISAR 12 d (delay 5 d), ground after 30 d",
+   "deploy_d": 30,
+   "streams": [
+    {
+     "sensor": "S1",
+     "revisit_d": 6,
+     "geom": 0,
+     "offset_d": 0,
+     "latency_d": 2.0
+    },
+    {
+     "sensor": "S1",
+     "revisit_d": 6,
+     "geom": 1,
+     "offset_d": 2,
+     "latency_d": 2.0
+    },
+    {
+     "sensor": "NISAR",
+     "revisit_d": 12,
+     "geom": 0,
+     "offset_d": 3,
+     "latency_d": 5
+    },
+    {
+     "sensor": "NISAR",
+     "revisit_d": 12,
+     "geom": 1,
+     "offset_d": 9,
+     "latency_d": 5
+    }
+   ]
+  },
+  {
+   "name": "Two-tier: S1 6 d + NISAR 12 d (delay 2 d), ground after 14 d",
+   "deploy_d": 14,
+   "streams": [
+    {
+     "sensor": "S1",
+     "revisit_d": 6,
+     "geom": 0,
+     "offset_d": 0,
+     "latency_d": 2.0
+    },
+    {
+     "sensor": "S1",
+     "revisit_d": 6,
+     "geom": 1,
+     "offset_d": 2,
+     "latency_d": 2.0
+    },
+    {
+     "sensor": "NISAR",
+     "revisit_d": 12,
+     "geom": 0,
+     "offset_d": 3,
+     "latency_d": 2
+    },
+    {
+     "sensor": "NISAR",
+     "revisit_d": 12,
+     "geom": 1,
+     "offset_d": 9,
+     "latency_d": 2
+    }
+   ]
+  },
+  {
+   "name": "Two-tier: S1 6 d + NISAR 12 d (delay 18 d), ground after 14 d",
+   "deploy_d": 14,
+   "streams": [
+    {
+     "sensor": "S1",
+     "revisit_d": 6,
+     "geom": 0,
+     "offset_d": 0,
+     "latency_d": 2.0
+    },
+    {
+     "sensor": "S1",
+     "revisit_d": 6,
+     "geom": 1,
+     "offset_d": 2,
+     "latency_d": 2.0
+    },
+    {
+     "sensor": "NISAR",
+     "revisit_d": 12,
+     "geom": 0,
+     "offset_d": 3,
+     "latency_d": 18
+    },
+    {
+     "sensor": "NISAR",
+     "revisit_d": 12,
+     "geom": 1,
+     "offset_d": 9,
+     "latency_d": 18
+    }
+   ]
+  },
+  {
+   "name": "Two-tier: S1 12 d, ground after 14 d",
+   "deploy_d": 14,
+   "streams": [
+    {
+     "sensor": "S1",
+     "revisit_d": 12,
+     "geom": 0,
+     "offset_d": 0,
+     "latency_d": 2.0
+    },
+    {
+     "sensor": "S1",
+     "revisit_d": 12,
+     "geom": 1,
+     "offset_d": 5,
+     "latency_d": 2.0
+    }
+   ]
+  },
+  {
+   "name": "Two-tier: S1 6 d, ground after 14 d",
+   "deploy_d": 14,
+   "streams": [
+    {
+     "sensor": "S1",
+     "revisit_d": 6,
+     "geom": 0,
+     "offset_d": 0,
+     "latency_d": 2.0
+    },
+    {
+     "sensor": "S1",
+     "revisit_d": 6,
+     "geom": 1,
+     "offset_d": 2,
+     "latency_d": 2.0
+    }
+   ]
+  }
+ ],
+ "K_grid": [
+  1.05,
+  1.278,
+  1.555,
+  1.892,
+  2.303,
+  2.802,
+  3.41,
+  4.15,
+  5.05,
+  6.146,
+  7.479,
+  9.102,
+  11.076,
+  13.479,
+  16.403,
+  19.962,
+  24.292,
+  29.562,
+  35.975,
+  43.78,
+  53.277,
+  64.835,
+  78.9,
+  96.016,
+  116.846,
+  142.194,
+  173.04,
+  210.579,
+  256.261,
+  311.853,
+  379.505,
+  461.834,
+  562.022,
+  683.944,
+  832.316,
+  1012.875,
+  1232.604,
+  1500.0
+ ],
+ "Kw_grid": [
+  1.1,
+  1.5,
+  2,
+  3,
+  5,
+  8
+ ],
+ "leads_d": [
+  1,
+  3,
+  7,
+  14
+ ],
+ "far_targets_per_slope_yr": [
+  1.0,
+  0.1,
+  0.01
+ ],
+ "bootstrap_reps": 400,
+ "_evaluation": "K (and Kw) chosen on even-numbered slopes: false-alarm rate <= target, then highest mean of P(warn >= 1, 3, 7, 14 d), ties to the lower K. One setting serves all four lead times. Reported on odd-numbered slopes. 95 % intervals: slopes of both halves resampled, threshold chosen again each time.",
+ "_latency": "Sentinel-1: ESA states products within 24 h of observation; 1 d of processing assumed on top = 2 d. NISAR 5 d and 18 d measured on the August 2026 Langtang pairs, 2 d is prior.json's assumption."
+}

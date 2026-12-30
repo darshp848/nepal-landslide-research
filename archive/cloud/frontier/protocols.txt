@@ -1,0 +1,116 @@
+PROTOCOLS, track frontier. Written before any waveform amplitude, gauge record or population grid was looked at in this track.
+Written: 2026-12-24 02:03 UTC. What was known beforehand: the event times, that NK.KKN (59 km) and IO.EVN (131 km) returned data for 26 Aug 2026,
+and published statements that the collapse was recorded worldwide at long periods. So T1 is not blind to the existence of the signal.
+
+T1  "NOT AN EARTHQUAKE" ALARM FROM TWO OPEN STATIONS
+Question: can two stations whose data are already open flag a very large collapse within 3 minutes, and how often would they cry wolf?
+Data: vertical broadband records of NK.KKN and IO.EVN, gain-corrected velocity.
+Bands: LP 20-50 s; HF 1-5 Hz. Causal filters only. Each second uses only data up to that second.
+Quantities each second: LP_K, LP_E = peak |LP| in the past 60 s at KKN and EVN; HF_K = peak of the 5 s RMS of HF in the past 120 s at KKN;
+  each divided by its own noise (median of the same quantity from 65 to 5 min earlier). R = log10(LP_K / HF_K) in physical units.
+Rule: alarm when LP_K/noise >= a AND LP_E/noise >= a AND HF_K/noise >= b AND c <= R <= d. One alarm per 30 min.
+Thresholds use controls only, never a collapse:
+  c = 99th percentile of the largest R reached (while HF_K/noise >= 3) by catalogued regional earthquakes (USGS, M>=4, <=300 km), 2016-2023
+  d = 1st percentile of R at the LP peak for distant earthquakes (USGS, M>=6.5, >2000 km), 2016-2023
+  b = 3
+  a = smallest of 3,4,5,6,8,10,15,20,30 that leaves no alarm on the tuning days (random days in 2023-2024)
+  If c >= d the rule is impossible with these bands: report that as a failure.
+Test, run once with frozen thresholds:
+  controls 1: every catalogued M>=4 earthquake within 300 km from 2024-01-01 to 2026-11-30
+  controls 2: continuous days from 2025-01-01 to 2026-11-30 that were not tuning days, as many as can be fetched
+  targets: 26 Aug 2026 02:52:10 (main), 26 Aug 2026 06:00:35 (second), 10 Oct 2026 22:37:40 (Chamar)
+PASS needs all three: main collapse flagged within 180 s of its origin; false alarms on continuous days <= 12 per year (point estimate);
+  <= 2 % of regional test earthquakes flagged. The two smaller collapses are reported, not required.
+
+T2  "SILENCE" ALARM: TWO NEIGHBOURING RIVER GAUGES STOP REPORTING
+Question: how rare is it, in ordinary life, for two successive gauges on one river to fall silent together, and do they do so in real disasters?
+Data: USGS 15-min gauge-height records (open), as a stand-in; Nepal's telemetry archive is not open to us.
+Pairs: successive gauges on the same named river, 3-60 km apart, in the mountain or hill counties of North Carolina, Tennessee, Texas Hill Country,
+  Colorado and Washington, chosen by code from the site list, not by hand.
+Silence: no value for >= 45 min. Joint silence: both start within 60 min of each other.
+Control period: 2022-01-01 to 2024-08-31. Disasters: Hurricane Helene, 26-29 Sep 2024 (NC, TN); Guadalupe River, 4 Jul 2025 (TX).
+PASS: joint silence outside disasters <= 2 per pair-year (median pair), and >= 5 times rarer than single silence.
+  Reported, not required: share of pairs jointly silent in the disaster windows.
+Known weakness, stated now: the archive is back-filled, so real-time silence is more common than the archive shows. The result is a floor.
+
+T3  WHAT A MINUTE IS WORTH (a calculation, no pass mark)
+Trace the river from the collapse in the Copernicus 30 m terrain model; count WorldPop 2020 people within 1 km of the channel and <= 20 m above it;
+give each reach the reported arrival times; count people who still have >= 10 min left for an alarm at t = 1..60 min. Repeat for 10 and 30 m, 5 and 15 min.
+
+
+T4  "REPEATING SMALL QUAKES" ALARM, WITH THE CONTROL NIGHTS NOBODY HAS PUBLISHED
+Written: 2026-12-24 02:14 UTC, before any Kakani waveform was cut for small quakes in this track. Known beforehand: a peer-reviewed paper (doi 10.1785/0320260063)
+reports about 172 matches of one repeating signal in 24 days at NK.KKN, 58 km away, about 92 of them in the last 9 h, and tested no quiet period.
+Question: do ordinary nights, when no large collapse followed, also hold a repeating family this large?
+Data: NK.KKN BHZ, open. Target window: the 9 h ending 5 min before the main collapse (25 Aug 17:47 to 26 Aug 02:47 UTC).
+Second target, reported but not required: the 9 h ending 5 min before the 10 Oct 2026 collapse.
+Method, the same blind code for every window: band-pass, pick bursts, correlate all pairs of bursts, take the burst with most look-alikes, stack them,
+  slide the stack over the 9 h, count matches. The settings may be adjusted ONLY on the target window (to find the published family at all) and are then frozen.
+  That favours the idea; if it still fails, it is dead in this form.
+Controls: 200 random nights, same clock hours, 2023-07-01 to 2026-07-25 (so none in the last month before the collapse).
+PASS: at most 1 % of control nights hold a family at least as large as the target's (about 4 false alarms a year at one look a night).
+Also: the target's own stack is slid over every control night, to see whether this source was active before without a collapse.
+Miss rate for known signals: 30 copies of the target's stack are planted in quiet nights at 0.5, 1 and 2 times their real size.
+
+T4 addendum, 2026-12-24 02:15 UTC, after the target night, before any control night was opened.
+Frozen: 1-8 Hz, 25 samples/s, 22 s windows, burst threshold 2.0, look-alike correlation 0.5, two re-stackings, match level 0.35.
+Target night: 62 matches (time-reversed stack: 0), per hour 3 2 2 4 2 6 8 15 20.
+Statistic for the PASS mark: N = matches minus matches of the time-reversed stack. Target N = 62.
+Second rule, reported beside it, meant for real use: N >= 20 AND at least half of the matches in the last 3 of the 9 h. False alarms counted as nights
+  meeting it. When it would first have fired is found by sliding the 9 h window over 23-26 Aug in 30 min steps, each step using only past data.
+Same rule on trailing windows of the 10 Oct collapse: reported, not required.
+
+T1 amendment, 2026-12-24 02:19 UTC, before any target or any test-period alarm was looked at. Reason: IO.EVN has many short gaps and NK.KKN has no open data in the early years.
+1. c and d depend on Kakani alone, so they are set from every quake Kakani recorded, whether or not Everest did.
+2. A second counts as live when the past 5 min (was 15) hold no gap and at least half (was 90 %) of the past 65 min is good; noise is the median of good seconds only.
+3. Two modes are reported: both stations (the PASS mark applies to this) and Kakani alone with the same thresholds. The share of time each mode is live is reported.
+
+T1 thresholds frozen 2026-12-24 02:20 UTC, before targets were opened: {'a': 30, 'b': 3, 'c': 0.57, 'd': 1.071}. No value of a in the list left zero alarms on the tuning days with both stations
+(30 left 1 in 25.1 live days; 3 left 4). The protocol did not say what to do then; the strictest value, 30, is taken.
+From 57 regional and 73 distant quakes recorded at Kakani, 2020-2023.
+
+T1 RESULT 2026-12-24 02:20 UTC: FAIL as written. The main collapse was not flagged: its ratio R reached 0.44 (0.28 at the slow-wave peak), below c = 0.57.
+Signals were huge (95 times noise at Kakani, about 1,760 at Everest). c was set too high because it took the largest R of each past quake at any time,
+including quakes too weak to make slow waves, where R only measures background swell.
+T1b, SECOND RULE, POST HOC (written 2026-12-24 02:20 UTC, after seeing the three targets, so catching the main collapse is NOT evidence for it):
+  alarm when LP_K/noise >= 10 AND LP_E/noise >= 10 AND HF_K/noise >= 10 AND R >= c2. The upper limit d is dropped: distant quakes shake little at 1-5 Hz.
+  c2 = 99th percentile of the largest R reached by 2020-2023 regional quakes while all three signal limits hold (Kakani alone if Everest is missing).
+  Fresh test data not yet opened: the continuous days 2025-01-01 to 2026-11-30, and planted copies of the main collapse at 1, 0.3, 0.1, 0.03, 0.01 of its size.
+  Same marks: <= 12 false alarms a year; <= 2 % of 2024-2026 regional quakes flagged (these were already opened for T1, so this part is not blind).
+
+T1b frozen 2026-12-24 02:22 UTC, before any continuous test day was opened: slow >= 10 x noise at both stations, fast >= 10 x noise at Kakani, R >= 0.025.
+  Tried on past quakes and dropped: a limit on absolute fast shaking, and the contrast in fast shaking between the two stations. Neither separates distant quakes.
+  Known weakness before the test: 12 of 25 past distant M>=6.5 quakes meet the rule. So false alarms are counted twice: all of them, and those left after
+  striking out alarms that follow, within 60 min, the P-wave arrival of any quake of M>=5.5 on the USGS world list (a check a duty officer or script can make;
+  whether the list is ready within 10 min is assumed, not tested). Such a strike-out would also blind the alarm for the share of time those hours cover; that is reported.
+
+T2 correction 2026-12-24 02:24 UTC: in the first run every pair showed the same three joint silences, all at the ends of download windows (file ends, not outages).
+  The last 12 h of each window are now left out. Nothing else changed.
+  Pairs that two state boxes both picked are counted once.
+
+T4 RESULT 2026-12-24 02:33 UTC: FAIL on the PASS mark: 2 of 148 usable control nights (1.4 %) hold a family as large as the target's; both are nights when machine-like
+  noise also matches the reversed stack hundreds of times. The second rule, fixed beforehand, met 0 of 148 nights and was first true 2.6 h before the main collapse.
+  The 10 Oct collapse showed nothing.
+T4b, written 2026-12-24 02:33 UTC, before the data below were fetched. The nights test looks once a night; a real alarm looks all day. So the second rule, unchanged,
+  is slid in 30 min steps, day and night, over 150 random days between 2023-07-01 and 2026-07-25 that were not among the control nights.
+  One false alarm = one unbroken run of true windows. PASS: <= 12 false alarms a year (point estimate).
+
+T1b corrections 2026-12-24 02:33 UTC, after the first run: (1) the first P-wave travel-time formula was up to 4 min too late beyond 60 degrees, so real distant quakes were not struck
+  out; replaced by standard table values (e.g. 11.2 min at 70 degrees). (2) seconds when Kakani's noise floor is zero (dead channel) no longer count as live.
+  The first run gave 11 alarms in 92.0 live days with both stations; looked up by hand, every one of the 11 matches a quake on the USGS list (two of M5.1 and M5.4).
+
+FINAL RESULTS, 2026-12-24 02:54 UTC
+T1  FAIL (main collapse missed). T1b, post hoc rule: main collapse at 35 s; 33 false alarms in 353.0 live days = 34.1 a year (23.5-48.0); 5.2 a year (1.7-12.1) after the
+    world-list check. All 33 match a quake on the USGS list; the 5 left over are M5.1-5.4 quakes, below the M5.5 limit set beforehand. 0 of 68 nearby quakes flagged.
+T1c, exploratory only (ratio read at the slow-wave peak after a 90 s wait, limit -0.2): would catch 26 Aug main and 10 Oct; on the 114.5 live days then fetched it gave
+    14 alarms, 1 after the check. Chosen after seeing both collapses, so it is a proposal for the next blind test, not a result.
+T2  PASS on false alarms (joint silence 0.127 per pair-year, 0.074-0.204, 55 pairs, 133.7 pair-years). Disasters: 0 of 32 pairs jointly silent.
+T4  FAIL (2 of 148 nights, mark was 1 %). Second rule: 0 of 148 nights, first true 2.6 h before the main collapse, never before 10 Oct.
+T4b FAIL (5 alarms in 109.7 watch days = 16.6 a year, 5.4-38.8, mark was 12). After this the chance of working used in the ranking was lowered from 10 % to 5 %.
+
+CORRECTIONS TO THE WORDING ABOVE, 2026-12-24 02:57 UTC (no test was rerun, no number changed)
+- 10 October: Everest had no data, so every October result is Kakani alone. The two-station alarm could not have rung at any limit.
+- T1c: October is caught because the limit is lowered from 0.025 to -0.2, not because the ratio is read at its peak (it is -0.04 there). With Kakani alone, T1c gave
+  100 alarms in 476.0 live days (76.7 a year), 62 after the world-list check (47.6 a year). The 14 and 1 quoted above are for both stations.
+- T4: the two control nights over the mark are not both noisy. Noise was 166 nm/s on 24 Dec 2025 but 11 nm/s on 12 Nov 2023, below the target night's 19 nm/s.
+  What they share is that the time-reversed stack also matched hundreds of times (369 and 718).

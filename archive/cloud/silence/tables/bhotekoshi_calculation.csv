@@ -1,0 +1,7 @@
+case,assumed_km,alarm_a,alarm_b,alarm_b_no_grace
+last border reading 08:30,13,09:00,09:10,09:00
+last border reading 08:30,15,09:00,09:10,09:00
+last border reading 08:30,17,09:00,09:10,09:00
+last border reading 08:40,13,09:10,none,none
+last border reading 08:40,15,09:10,none,none
+last border reading 08:40,17,09:10,none,none

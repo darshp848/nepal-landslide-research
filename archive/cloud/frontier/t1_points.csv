@@ -1,0 +1,203 @@
+kind,key,label,stations,slow_snr,fast_snr,R,flagged
+nearby quake,R_us60008g2y,M4.3,both,11.0,545.78,-2.503,False
+nearby quake,R_us70008cld,M5.7,both,7968.35,2356.51,-0.332,True
+nearby quake,R_us70008ffi,M4,both,6.55,800.53,-2.056,False
+nearby quake,R_us70009ett,M4.9,Kakani alone,70.32,2579.39,-2.226,False
+nearby quake,R_us6000a3bl,M4.3,both,6.33,1060.29,-2.707,False
+nearby quake,R_us6000b6f4,M4.1,both,1.56,1.06,0.077,False
+nearby quake,R_us7000blkr,M4.4,both,3.53,189.81,-2.246,False
+nearby quake,R_us7000bnsh,M5.3,Kakani alone,494.91,21085.39,-1.899,False
+nearby quake,R_us7000cc8m,M4.1,Kakani alone,2.35,0.93,0.328,False
+nearby quake,R_us7000ck3c,M4.5,both,16.51,248.31,-2.042,False
+nearby quake,R_us6000crma,M4.4,both,16.51,248.31,-2.042,False
+nearby quake,R_us7000d1qk,M4.1,Kakani alone,3.2,21.78,-1.033,False
+nearby quake,R_us6000ddsr,M5,Kakani alone,119.87,1281.22,-1.575,False
+nearby quake,R_us6000ddxt,M4.5,both,5.85,1075.81,-2.596,False
+nearby quake,R_us6000decu,M5.1,Kakani alone,160.78,794.95,-1.466,False
+nearby quake,R_us6000dfsj,M4.3,Kakani alone,3.27,504.27,-2.921,False
+nearby quake,R_us7000de7r,M4.1,both,8.5,509.81,-1.873,False
+nearby quake,R_us7000djtf,M4.6,Kakani alone,11.93,12.22,-0.967,False
+nearby quake,R_us7000dy98,M4.1,Kakani alone,1.45,3.58,-0.796,False
+nearby quake,R_us7000e4aq,M5.3,both,224.96,6946.76,-1.853,False
+nearby quake,R_us7000e4bb,M4.9,both,0.68,2285.76,-1.982,False
+nearby quake,R_us7000e4ij,M4.5,both,12.19,371.43,-1.969,False
+nearby quake,R_us7000e680,M4.5,both,17.66,772.97,-1.772,False
+nearby quake,R_us7000eew5,M4.3,both,5.58,49.72,-1.784,False
+nearby quake,R_us6000eyy4,M4.5,Kakani alone,5.56,0.81,0.624,False
+nearby quake,R_us7000fc3k,M4.4,Kakani alone,2.25,403.52,-2.674,False
+nearby quake,R_us6000fscx,M4.5,both,1.98,47.92,-1.914,False
+nearby quake,R_us6000fw5g,M4.1,Kakani alone,9.52,332.45,-1.997,False
+nearby quake,R_us6000fvsc,M4.3,Kakani alone,38.87,1438.35,-1.994,False
+nearby quake,R_us6000fwqa,M4.2,Kakani alone,38.87,1438.35,-1.994,False
+nearby quake,R_us6000fwqi,M4.7,Kakani alone,11.24,458.19,-1.852,False
+nearby quake,R_us7000frkq,M5,Kakani alone,74.89,642.67,-1.288,False
+nearby quake,R_us6000gbxb,M4.2,Kakani alone,6.37,217.8,-1.845,False
+nearby quake,R_us6000gda6,M4,both,1.58,1.41,-0.191,False
+nearby quake,R_us7000g9pj,M4.4,Kakani alone,0.52,16.18,-0.275,False
+nearby quake,R_us7000gdvm,M4.1,Kakani alone,3.38,156.59,-1.997,False
+nearby quake,R_us7000h0xr,M4.2,Kakani alone,3.77,168.28,-1.476,False
+nearby quake,R_us7000hjf5,M4.6,Kakani alone,8.57,1072.28,-2.582,False
+nearby quake,R_us7000ht82,M4.3,both,14.21,4312.4,-2.947,False
+nearby quake,R_us6000i6vr,M5.1,Kakani alone,240.12,5806.7,-1.742,False
+nearby quake,R_us6000i8js,M4.4,Kakani alone,88.5,25793.21,-2.922,False
+nearby quake,R_us6000iut9,M4.9,Kakani alone,30.44,8079.15,-2.463,False
+nearby quake,R_us6000iw2g,M4.2,Kakani alone,1.31,288.47,-2.736,False
+nearby quake,R_us7000imxk,M4,both,3.13,437.4,-2.425,False
+nearby quake,R_us7000in6q,M4.2,Kakani alone,2.33,550.56,-2.548,False
+nearby quake,R_us7000j29m,M4.2,Kakani alone,1.96,1.36,-0.076,False
+nearby quake,R_us7000j29h,M4.5,Kakani alone,1.89,3.15,-0.47,False
+nearby quake,R_us7000j0hw,M4,both,1.24,0.99,0.011,False
+nearby quake,R_us7000j0i3,M4.6,both,4.72,1364.75,-2.557,False
+nearby quake,R_us6000jni5,M4,Kakani alone,1.89,235.42,-2.178,False
+nearby quake,R_us7000jgsb,M4,both,6.71,247.92,-1.81,False
+nearby quake,R_us6000k1b0,M4.5,Kakani alone,83.62,682.07,-1.701,False
+nearby quake,R_us6000k2vg,M4.3,Kakani alone,9.62,22.87,-0.926,False
+nearby quake,R_us6000k9zr,M4.3,Kakani alone,7.36,359.59,-2.639,False
+nearby quake,R_us7000kpar,M4.3,Kakani alone,3.93,1330.87,-2.841,False
+nearby quake,R_us6000le2i,M4.4,Kakani alone,0.58,34.67,-1.139,False
+nearby quake,R_us6000m0uh,M4.6,both,3.99,931.6,-2.327,False
+nearby quake,R_us6000m2c9,M4.1,both,1.92,1.28,0.046,False
+nearby quake,R_us6000m2cb,M4.5,both,3.32,259.97,-2.042,False
+nearby quake,R_us6000m2d1,M4.2,both,4.8,0.98,0.565,False
+nearby quake,R_us7000m1ln,M4.4,Kakani alone,13.28,374.35,-1.683,False
+nearby quake,R_us6000n167,M4.4,both,1.24,8.67,0.016,False
+nearby quake,R_us7000mydx,M4.1,both,2.02,1.08,0.636,False
+nearby quake,R_us7000mz4d,M4.5,both,3.88,0.95,0.811,False
+nearby quake,R_us7000mzz2,M4.4,Kakani alone,2.46,29.62,-0.802,False
+nearby quake,R_us6000nhxg,M4.3,Kakani alone,2.13,27.8,-0.951,False
+nearby quake,R_us6000nj06,M4.5,both,7.2,270.92,-1.643,False
+nearby quake,R_us6000nns9,M4.1,both,1.55,1.0,0.909,False
+nearby quake,R_us7000nmwq,M4.3,Kakani alone,1.79,1.11,0.737,False
+nearby quake,R_us7000npee,M4,both,2.06,3.78,0.485,False
+nearby quake,R_us7000nrbv,M4.4,Kakani alone,1.8,1.98,-0.179,False
+nearby quake,R_us7000nzxt,M4.3,Kakani alone,1.08,482.01,-1.816,False
+nearby quake,R_us6000pk9g,M4.4,both,1.97,4.04,0.76,False
+nearby quake,R_us6000pkbz,M4.1,both,2.46,1.15,0.959,False
+nearby quake,R_us6000pkc3,M4.9,both,5.68,658.4,-1.42,False
+nearby quake,R_us6000pkch,M4,both,1.23,30.06,-0.893,False
+nearby quake,R_us6000pky9,M4.8,both,15.53,1059.21,-1.089,False
+nearby quake,R_us6000pkyi,M4.6,both,4.8,412.51,-1.615,False
+nearby quake,R_us6000pl3u,M4.5,both,2.97,6.85,0.463,False
+nearby quake,R_us7000p9v7,M4.4,both,2.97,6.85,0.463,False
+nearby quake,R_us6000plbf,M5,both,7.8,1952.51,-1.49,False
+nearby quake,R_us6000plca,M4.8,both,3.1,831.28,-1.437,False
+nearby quake,R_us6000plkg,M4.2,both,1.76,199.22,-1.502,False
+nearby quake,R_us6000plzm,M4.6,both,2.4,436.7,-1.629,False
+nearby quake,R_us6000pmj5,M4.8,both,3.55,513.12,-1.82,False
+nearby quake,R_us7000parm,M4.2,both,2.87,175.58,-1.498,False
+nearby quake,R_us7000pcg9,M4.3,both,5.46,0.67,1.378,False
+nearby quake,R_us7000pe20,M4.8,Kakani alone,2.26,2.33,0.402,False
+nearby quake,R_us7000pf75,M4.9,both,6.66,255.64,-1.176,False
+nearby quake,R_us6000pvwf,M5,both,70.14,13301.86,-1.471,False
+nearby quake,R_us6000pxlv,M5,Kakani alone,37.41,2081.02,-1.484,False
+nearby quake,R_us6000pzcx,M4.1,Kakani alone,1.15,133.3,-1.862,False
+nearby quake,R_us6000pxpf,M4,Kakani alone,2.13,9.74,-0.079,False
+nearby quake,R_us6000pzsi,M4.4,Kakani alone,2.4,4.28,0.843,False
+nearby quake,R_us6000py3e,M4.1,both,2.71,163.11,-1.487,False
+nearby quake,R_us6000pyj5,M4.3,Kakani alone,1.79,0.95,0.865,False
+nearby quake,R_us7000pmqt,M4.4,both,3.36,553.05,-2.042,False
+nearby quake,R_us7000ppd4,M4.3,both,2.9,634.86,-1.645,False
+nearby quake,R_us6000q6rl,M4.4,both,1.62,1.12,0.929,False
+nearby quake,R_us6000q522,M4.2,both,1.72,0.96,0.949,False
+nearby quake,R_us6000q5cj,M4.3,both,2.83,235.11,-1.398,False
+nearby quake,R_us6000q6bv,M4.2,both,1.73,3.76,0.624,False
+nearby quake,R_us6000q7gc,M4.2,Kakani alone,2.38,1.7,0.824,False
+nearby quake,R_us7000pvip,M4.4,Kakani alone,1.58,273.3,-1.892,False
+nearby quake,R_us7000pyq7,M5.5,both,58.44,3472.85,-0.726,False
+nearby quake,R_us7000q057,M4.3,both,2.53,144.62,-1.283,False
+nearby quake,R_us7000q10f,M4.4,both,2.4,1.04,1.013,False
+nearby quake,R_us6000s6si,M4.6,both,4.29,16.68,0.16,False
+nearby quake,R_us6000s6t5,M4.4,both,6.36,1.1,1.732,False
+nearby quake,R_us6000s757,M4.6,both,3.13,0.93,1.375,False
+nearby quake,R_us7000s00k,M4.2,both,2.2,0.86,1.291,False
+nearby quake,R_us7000s0ec,M4.8,both,1.51,3.41,0.643,False
+nearby quake,R_us7000s0fm,M4.3,Kakani alone,2.04,66.86,-0.95,False
+nearby quake,R_us6000sfsn,M4.5,both,2.25,16.37,-0.44,False
+nearby quake,R_us7000s8h7,M4.5,both,1.79,1.08,1.919,False
+nearby quake,R_us7000s8hk,M4.4,both,1.65,1.57,1.755,False
+nearby quake,R_us7000s99r,M4.3,both,2.18,0.92,1.797,False
+nearby quake,R_us7000t1s3,M4.5,both,2.05,1.07,1.023,False
+nearby quake,R_us6000tinm,M4,both,2.12,1.11,1.364,False
+nearby quake,R_us6000tn6q,M4.3,both,1.66,2.42,1.011,False
+nearby quake,R_us7000tfur,M4.9,both,1.79,2198.47,-2.162,False
+nearby quake,R_us6000u4em,M4.2,both,5.9,219.78,-1.604,False
+nearby quake,R_us6000u45b,M4.5,both,1.85,0.72,1.547,False
+nearby quake,R_us6000u4p1,M4.3,Kakani alone,2.24,754.47,-2.486,False
+nearby quake,R_us7000txpk,M4.6,Kakani alone,8.16,2334.35,-2.475,False
+nearby quake,R_us6000ud3i,M5.3,Kakani alone,103.44,4450.81,-2.104,False
+distant quake,F_us6000kpls,,Kakani alone,531.6,1.23,1.99,False
+distant quake,F_us6000kd0n,,both,12.13,0.81,2.883,True
+distant quake,F_us7000i8ui,,Kakani alone,2128.79,1.01,3.092,True
+distant quake,F_us6000h48e,,Kakani alone,5945.07,2.16,3.316,True
+distant quake,F_us7000jwhe,,both,57.16,0.98,1.182,False
+distant quake,F_us70008fi4,,both,19406.48,1.03,4.055,True
+distant quake,F_us7000djz6,,Kakani alone,3642.13,2.26,2.639,True
+distant quake,F_us6000k6mg,,both,14.16,1.15,2.48,False
+distant quake,F_us7000gyj0,,Kakani alone,9.76,0.94,2.469,False
+distant quake,F_us6000lp12,,Kakani alone,71.15,0.94,2.643,True
+distant quake,F_us7000k3n3,,both,5.32,1.45,1.295,False
+distant quake,F_us7000asvb,,both,81.8,0.66,4.137,True
+distant quake,F_us7000krjx,,Kakani alone,3158.12,27.73,1.667,True
+distant quake,F_us6000jlm1,,both,20860.56,5.44,3.323,True
+distant quake,F_us700098qd,,both,221.97,0.9,2.924,True
+distant quake,F_us7000l7si,,Kakani alone,19.31,0.7,1.929,False
+distant quake,F_ak0219neiszm,,Kakani alone,37.29,0.61,3.996,True
+distant quake,F_nn00725272,,both,27.14,1.0,2.426,False
+distant quake,F_us7000lfxx,,Kakani alone,685.77,1.07,3.023,True
+distant quake,F_us6000gc2a,,both,14641.08,1.13,3.706,True
+distant quake,F_us6000bgvu,,both,3807.06,0.92,4.071,True
+distant quake,F_us7000ip8h,,both,177.02,1.01,1.89,False
+distant quake,F_us7000gawk,,Kakani alone,6.33,0.75,2.589,False
+distant quake,F_us7000bf3k,,both,37.48,1.44,2.078,False
+distant quake,F_us7000iqpn,,Kakani alone,5696.3,0.95,3.449,True
+distant quake,F_us7000eeq4,,Kakani alone,18.92,0.9,2.134,False
+distant quake,F_us7000l9h2,,Kakani alone,1472.38,1.12,3.15,True
+distant quake,F_us7000ingi,,Kakani alone,9.32,1.95,1.371,True
+distant quake,F_us6000fr0b,,Kakani alone,387.51,1.46,2.45,True
+distant quake,F_us6000lqf9,,both,965.7,0.86,2.782,True
+distant quake,F_us6000ip57,,Kakani alone,49.02,0.72,2.343,False
+distant quake,F_us6000i5rd,,Kakani alone,2834.36,1.09,2.978,True
+distant quake,F_us7000jvl3,,both,16870.03,2.68,3.11,True
+distant quake,F_us7000gbu4,,Kakani alone,2663.21,0.94,2.856,True
+distant quake,F_us6000i1wg,,Kakani alone,95.57,0.96,1.794,False
+distant quake,F_us7000fszl,,Kakani alone,1733.53,1.21,3.01,True
+distant quake,F_us7000g7lx,,Kakani alone,1471.17,8.3,2.446,True
+distant quake,F_us6000k49j,,Kakani alone,731.04,0.82,2.509,True
+distant quake,F_us6000h6nr,,Kakani alone,106.48,1.46,3.174,False
+distant quake,F_us7000kufc,,Kakani alone,11.87,0.91,2.803,True
+distant quake,F_us7000dfq2,,both,5.33,0.91,2.316,False
+distant quake,F_us6000h6ne,,Kakani alone,16.0,0.93,2.185,False
+distant quake,F_us7000dz5t,,Kakani alone,5318.83,1.03,3.089,True
+distant quake,F_us7000gavu,,Kakani alone,36.95,0.95,2.822,True
+distant quake,F_us6000ldqf,,Kakani alone,27.67,2.06,2.098,False
+distant quake,F_us6000k587,,Kakani alone,9.74,1.51,0.783,False
+distant quake,F_us7000j5x2,,both,52.56,0.87,1.875,True
+distant quake,F_us6000iasi,,Kakani alone,15.46,1.21,2.046,False
+distant quake,F_us7000dfk3,,both,7.06,0.63,3.109,False
+distant quake,F_us6000f4ly,,Kakani alone,15.81,0.71,3.683,True
+distant quake,F_us6000kdcu,,Kakani alone,13.07,1.05,2.382,False
+distant quake,F_us6000m05c,,Kakani alone,619.34,4.1,2.111,True
+distant quake,F_us7000gg3w,,Kakani alone,16.91,1.24,1.624,False
+distant quake,F_us6000hf75,,Kakani alone,41.09,1.02,1.608,False
+distant quake,F_us6000bgbr,,both,2074.59,1.01,2.865,True
+distant quake,F_us6000exs5,,Kakani alone,19.52,0.99,2.583,True
+distant quake,F_us7000ip0l,,both,1161.97,1.23,2.606,False
+distant quake,F_us7000k8qh,,Kakani alone,814.33,3.4,1.928,True
+distant quake,F_us7000e4aw,,both,151.91,0.63,1.942,False
+distant quake,F_us6000kdmq,,Kakani alone,618.13,0.77,2.515,False
+distant quake,F_us7000gaqu,,Kakani alone,62.71,1.06,2.175,True
+distant quake,F_us7000jl3s,,Kakani alone,151.23,0.78,1.68,False
+distant quake,F_us6000bgvl,,both,3807.06,0.91,4.071,True
+distant quake,F_us6000c9hg,,Kakani alone,41.58,7.79,2.972,True
+distant quake,F_us6000iitd,,Kakani alone,8.3,0.67,2.953,True
+distant quake,F_us6000kdce,,Kakani alone,13.07,1.05,2.382,True
+distant quake,F_us6000ldqd,,Kakani alone,27.67,2.06,2.098,False
+distant quake,F_us7000aj3w,,both,467.77,4.01,2.01,True
+distant quake,F_us6000h519,,Kakani alone,8418.75,0.97,3.88,True
+distant quake,F_us7000e2ec,,Kakani alone,467.96,0.76,2.355,False
+distant quake,F_us6000f6wt,,Kakani alone,60.08,0.81,2.579,True
+distant quake,F_us6000jllz,,both,20653.92,5.44,3.323,True
+distant quake,F_us70008z89,,Kakani alone,397.14,1.29,1.958,True
+collapse,T1_main,"26 Aug, main",both,92.48,296.64,0.276,True
+collapse,T2_second,"26 Aug, second",both,2.79,2.07,0.478,False
+collapse,T3_chamar,10 Oct,Kakani alone,108.99,52.97,-0.045,False

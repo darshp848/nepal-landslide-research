@@ -1,0 +1,28 @@
+icefoot freeze
+2026-12-24T16:04:31Z
+Fixed before any outline later than a slope's own starting outline was joined to it for a result.
+Told openly: a first trial of the code on made-up end outlines (15:52-15:58 UTC) opened real middle outlines for the 'against itself' windows. Its files were deleted unread; cases, like slopes and rules had been drawn before it and were not changed.
+57b1c635b34871ebc7e9fcc59ad89921b0c44b06c358fa49a559c830d7037432  frozen/RULES.md
+b14b8842fcd084dd2891d205fb8c7cec3b10b44b16c0713e209d5fede32716f2  frozen/cases.csv
+093c0bd6f998502f5e2a60538b0447f852259dc3d0ada341c3c89f3916a7fced  frozen/like_slopes.parquet
+a233e9b607e79ca8b469292a2bbfd6e4c9f7a61729a7e51de2b739f8581d28a9  frozen/decoys.parquet
+8afa71836ced53fdfbe55768df602a34d9416a98d3c390cfab843eb3faac503d  frozen/decoy_like_slopes.parquet
+e1b48b37813aa7bf91d4978df6fca0bf4b70f4773d6edda26354f035d4ba6b27  frozen/eye_key.csv
+8790d90147fdfb024224d5d4a9506c71a61def4cf99821ca602f377e14910dbd  code/h1_hillsides.py
+d16e5afe8bceb93f845a28507bc3f157d35f6b223451e95cfba79271d2306527  code/icelib.py
+e9a0aa2d7135117dcd7dc258ceaaec2520f7764c721910f579067f73e073b199  code/s1_prep.py
+a8a67b7d391a483b109430b22167736dd0790c571e7bfcf5268c79c0764c8291  code/s2_freeze.py
+3ef966ec546e12fedacd92efa787ef8ab58261cd3eb54d898ce274a3147fc174  code/s3_measure.py
+6cb3751838776b6d840459406cf0f21ce60097e2eb379f049826976e181cdf7d  code/s4_tests.py
+254eab8cbf42d3598e344b0b01389b818772846d3e7bc0477487d1189659f19e  code/s5_pictures.py
+6a7ffd1dda4bae15c48e833e83a69d693c4b4325447cfbb5436ad0a29d2ce0b3  code/s6_eye.py
+44ed3ba94eb2b49740dc542fb43d7e22d6affd2bb22792a310550ba4ef6593ef  ./work/pkt/cases.csv
+43606c807540a9af19730072c26da80a1d605ed4752c346afd46337cdcdb305a  ./work/pkt/ground.parquet
+28d935f66f6bbaf8ae798ccffaae6052612b3214a8544eb6d7b735eca5ec4983  ./work/pkt/TASK.md
+
+Readings by eye fixed, before the key, the outlines or any result were looked at:
+2026-12-24T16:08:12Z
+6d73b8735d88e0939a0540d5c8b091361d5d63d9de213d4b1c064423bf93cd88  tables/eye_reads.csv
+
+Finished:
+2026-12-24T16:15:47Z

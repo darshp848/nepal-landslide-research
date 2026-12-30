@@ -1,0 +1,302 @@
+# SIMULATED collapses added to REAL background, network hiclimb2003, 2003 months [7, 8]. Rule v1 95ac1e84c1ac9755. 
+window,volume_mm3,seed,stations,true_log_force,found,in_time,delay_s,error_km,r90_km,inside_r90,index,log_force,withdrawn,reason
+2003-07-16T20:41:56Z,3,100000,8,10.0,False,False,,,,,,,False,signal on too few stations
+2003-07-16T20:41:56Z,10,101000,8,10.68,True,True,70.0,8.3,81.0,True,-2.17,10.51,False,
+2003-07-16T20:41:56Z,30,102000,8,11.22,True,True,44.0,10.0,111.6,True,-2.86,10.84,False,
+2003-07-16T20:41:56Z,100,103000,8,11.65,True,True,34.0,15.0,24.8,True,-1.57,11.04,False,
+2003-07-16T20:41:56Z,300,104000,8,12.2,True,True,60.0,80.1,89.4,True,-2.96,11.5,False,
+2003-07-05T20:39:34Z,3,100001,8,10.33,False,False,,,,,,,False,"only 2 stations agree on time, 3 needed; long-period push on 2 stations, 3 needed; position too uncertain (216 km); grew too slowly (298 s): looks like passing waves"
+2003-07-05T20:39:34Z,10,101001,8,10.75,True,True,56.0,7.7,99.9,True,-1.66,10.51,False,
+2003-07-05T20:39:34Z,30,102001,8,11.22,True,True,36.0,8.4,22.2,True,-2.33,10.89,False,
+2003-07-05T20:39:34Z,100,103001,8,11.85,True,True,56.0,22.3,77.6,True,-2.62,11.7,False,
+2003-07-05T20:39:34Z,300,104001,8,12.21,True,True,32.0,16.5,24.8,True,-2.16,11.61,False,
+2003-07-10T09:13:09Z,3,100002,8,9.9,False,False,,,,,,,False,signal on too few stations
+2003-07-10T09:13:09Z,10,101002,8,10.82,True,True,41.0,4.7,56.6,True,-2.03,10.7,False,
+2003-07-10T09:13:09Z,30,102002,8,11.27,True,True,41.0,19.5,56.6,True,-2.11,11.06,False,
+2003-07-10T09:13:09Z,100,103002,8,12.0,True,True,37.0,18.9,24.8,True,-2.86,11.61,False,
+2003-07-10T09:13:09Z,300,104002,8,12.22,True,True,87.0,7.1,137.5,True,-2.3,11.89,False,
+2003-07-26T08:54:41Z,3,100003,8,10.25,True,True,69.0,37.7,138.0,True,-2.9,10.94,False,
+2003-07-26T08:54:41Z,10,101003,8,10.65,False,False,,,,,,,False,probably outside the watched region (inside: 1%); position too uncertain (891 km); grew too slowly (382 s): looks like passing waves; too much short-period shaking for a collapse (index -1.1): looks like an earthquake
+2003-07-26T08:54:41Z,30,102003,8,11.17,False,False,,,,,,,False,"only 2 stations agree on time, 3 needed; long-period push on 2 stations, 3 needed; short-period shaking on 0 stations, 2 needed: looks like a distant earthquake; probably outside the watched region (inside: 1%); position too uncertain (755 km); grew too slowly (220 s): looks like passing waves"
+2003-07-26T08:54:41Z,100,103003,8,12.01,True,True,39.0,5.4,45.8,True,-3.13,11.79,False,
+2003-07-26T08:54:41Z,300,104003,8,12.09,True,True,39.0,47.6,45.8,False,-2.36,11.37,False,
+2003-08-18T00:36:01Z,3,100004,8,10.52,False,False,,,,,,,False,signal on too few stations
+2003-08-18T00:36:01Z,10,101004,8,10.58,True,True,55.0,20.0,105.4,True,-2.48,10.57,False,
+2003-08-18T00:36:01Z,30,102004,8,11.06,False,False,,,,,,,False,probably outside the watched region (inside: 0%); position too uncertain (249 km); grew too slowly (270 s): looks like passing waves
+2003-08-18T00:36:01Z,100,103004,8,11.88,True,True,49.0,9.5,89.5,True,-3.31,12.18,False,
+2003-08-18T00:36:01Z,300,104004,8,12.02,True,True,35.0,10.2,35.1,True,-1.9,11.39,False,
+2003-08-24T11:43:10Z,3,100005,8,10.17,True,True,90.0,5.3,139.3,True,-2.86,10.57,False,
+2003-08-24T11:43:10Z,10,101005,8,10.59,True,True,86.0,8.0,91.7,True,-1.98,10.56,False,
+2003-08-24T11:43:10Z,30,102005,8,11.07,True,True,36.0,5.6,15.7,True,-1.99,10.69,False,
+2003-08-24T11:43:10Z,100,103005,8,11.66,True,True,110.0,94.1,115.7,True,-2.35,11.58,False,
+2003-08-24T11:43:10Z,300,104005,8,12.38,True,True,36.0,11.8,35.1,True,-2.95,12.08,False,
+2003-08-11T17:10:13Z,3,100006,8,10.19,False,False,,,,,,,False,signal on too few stations
+2003-08-11T17:10:13Z,10,101006,8,10.58,True,True,67.0,30.6,55.6,True,-3.09,10.6,False,
+2003-08-11T17:10:13Z,30,102006,8,11.18,True,True,47.0,19.8,140.6,True,-2.86,11.35,False,
+2003-08-11T17:10:13Z,100,103006,8,11.75,True,True,57.0,14.9,64.8,True,-3.03,11.9,False,
+2003-08-11T17:10:13Z,300,104006,8,11.92,True,True,37.0,36.5,56.6,True,-2.93,11.28,False,
+2003-07-10T09:52:34Z,3,100007,8,10.0,False,False,,,,,,,False,signal on too few stations
+2003-07-10T09:52:34Z,10,101007,8,10.5,False,False,,,,,,,False,"long-period push on 2 stations, 3 needed; grew too slowly (254 s): looks like passing waves; push too weak"
+2003-07-10T09:52:34Z,30,102007,8,11.39,True,True,56.0,6.2,56.7,True,-3.55,11.51,False,
+2003-07-10T09:52:34Z,100,103007,8,11.49,True,True,36.0,4.4,15.7,True,-2.65,11.23,False,
+2003-07-10T09:52:34Z,300,104007,8,11.94,True,True,56.0,61.8,70.3,True,-2.26,11.32,False,
+2003-08-05T08:46:44Z,3,100008,8,10.13,False,False,,,,,,,False,signal on too few stations
+2003-08-05T08:46:44Z,10,101008,8,10.61,False,False,,,,,,,False,signal on too few stations
+2003-08-05T08:46:44Z,30,102008,8,11.18,True,True,42.0,19.9,56.6,True,-2.73,10.93,False,
+2003-08-05T08:46:44Z,100,103008,8,11.49,True,True,42.0,7.1,45.7,True,-2.55,11.0,False,
+2003-08-05T08:46:44Z,300,104008,8,11.88,True,True,32.0,3.3,15.7,True,-2.16,11.09,False,
+2003-08-07T05:42:45Z,3,100009,8,10.02,True,True,65.0,23.1,44.5,True,-2.17,10.5,False,
+2003-08-07T05:42:45Z,10,101009,8,10.65,False,False,,,,,,,False,probably outside the watched region (inside: 2%); position too uncertain (1078 km); grew too slowly (399 s): looks like passing waves; too much short-period shaking for a collapse (index -1.1): looks like an earthquake
+2003-08-07T05:42:45Z,30,102009,8,11.09,False,False,,,,,,,False,probably outside the watched region (inside: 6%); position too uncertain (1060 km); grew too slowly (342 s): looks like passing waves; too much short-period shaking for a collapse (index -1.4): looks like an earthquake
+2003-08-07T05:42:45Z,100,103009,8,11.65,True,True,75.0,19.0,137.5,True,-2.35,11.31,False,
+2003-08-07T05:42:45Z,300,104009,8,12.06,False,False,,,,,,,False,probably outside the watched region (inside: 0%); grew too slowly (263 s): looks like passing waves; too much short-period shaking for a collapse (index -0.1): looks like an earthquake
+2003-07-24T06:06:24Z,3,100010,8,10.29,False,False,,,,,,,False,"long-period push on 2 stations, 3 needed; position too uncertain (204 km); grew too slowly (275 s): looks like passing waves"
+2003-07-24T06:06:24Z,10,101010,8,10.74,True,True,46.0,8.3,45.8,True,-1.73,10.92,False,
+2003-07-24T06:06:24Z,30,102010,8,11.16,True,True,36.0,4.3,24.9,True,-2.47,10.86,False,
+2003-07-24T06:06:24Z,100,103010,8,11.58,True,True,42.0,9.3,22.2,True,-2.8,11.33,False,
+2003-07-24T06:06:24Z,300,104010,8,12.07,True,True,36.0,19.0,40.1,True,-2.79,11.27,False,
+2003-07-16T21:21:30Z,3,100011,8,9.95,False,False,,,,,,,False,signal on too few stations
+2003-07-16T21:21:30Z,10,101011,8,10.49,False,False,,,,,,,False,probably outside the watched region (inside: 0%); position too uncertain (1017 km); grew too slowly (391 s): looks like passing waves; too much short-period shaking for a collapse (index -0.4): looks like an earthquake
+2003-07-16T21:21:30Z,30,102011,8,10.94,True,True,86.0,2.2,44.4,True,-1.99,10.62,False,
+2003-07-16T21:21:30Z,100,103011,8,11.52,True,True,46.0,7.2,35.1,True,-2.72,11.21,False,
+2003-07-16T21:21:30Z,300,104011,8,12.04,True,True,40.0,7.6,70.3,True,-2.64,11.71,False,
+2003-08-30T15:47:04Z,3,100012,8,10.14,False,False,,,,,,,False,"long-period push on 2 stations, 3 needed; position too uncertain (236 km); grew too slowly (239 s): looks like passing waves; push too weak"
+2003-08-30T15:47:04Z,10,101012,8,10.79,False,False,,,,,,,False,"short-period shaking on 1 stations, 2 needed: looks like a distant earthquake; probably outside the watched region (inside: 27%); position too uncertain (321 km); grew too slowly (284 s): looks like passing waves"
+2003-08-30T15:47:04Z,30,102012,8,11.01,True,True,82.0,63.5,67.5,True,-2.38,10.97,False,
+2003-08-30T15:47:04Z,100,103012,8,11.41,True,True,36.0,9.2,22.2,True,-2.87,10.97,False,
+2003-08-30T15:47:04Z,300,104012,8,12.01,True,True,46.0,11.3,78.4,True,-2.0,11.55,False,
+2003-07-17T06:01:48Z,3,100013,8,10.22,False,False,,,,,,,False,"short-period shaking on 1 stations, 2 needed: looks like a distant earthquake; position too uncertain (337 km); grew too slowly (268 s): looks like passing waves"
+2003-07-17T06:01:48Z,10,101013,8,10.96,True,True,48.0,10.8,70.3,True,-2.97,11.03,False,
+2003-07-17T06:01:48Z,30,102013,8,10.75,True,True,48.0,3.2,15.7,True,-2.21,10.58,False,
+2003-07-17T06:01:48Z,100,103013,8,11.73,True,True,38.0,15.4,44.4,True,-2.87,11.4,False,
+2003-07-17T06:01:48Z,300,104013,8,11.94,True,True,38.0,4.2,22.2,True,-2.83,11.46,False,
+2003-08-05T21:07:22Z,3,100014,8,10.18,False,False,,,,,,,False,probably outside the watched region (inside: 47%); position too uncertain (303 km); grew too slowly (269 s): looks like passing waves
+2003-08-05T21:07:22Z,10,101014,8,10.83,True,True,54.0,6.1,135.0,True,-3.57,11.16,False,
+2003-08-05T21:07:22Z,30,102014,8,11.12,True,True,44.0,6.3,15.7,True,-1.72,10.75,False,
+2003-08-05T21:07:22Z,100,103014,8,11.82,True,True,38.0,27.8,40.0,True,-1.95,11.09,False,
+2003-08-05T21:07:22Z,300,104014,8,12.36,True,True,58.0,2.2,24.8,True,-2.27,12.25,False,
+2003-07-16T02:31:24Z,3,100015,8,10.2,False,False,,,,,,,False,signal on too few stations
+2003-07-16T02:31:24Z,10,101015,8,10.6,False,False,,,,,,,False,signal on too few stations
+2003-07-16T02:31:24Z,30,102015,8,11.37,True,True,62.0,17.3,95.0,True,-3.55,11.29,False,
+2003-07-16T02:31:24Z,100,103015,8,11.69,True,True,56.0,6.2,78.5,True,-3.54,11.39,False,
+2003-07-16T02:31:24Z,300,104015,8,11.99,True,True,42.0,15.8,44.4,True,-2.96,11.44,False,
+2003-07-20T16:54:52Z,3,100016,8,10.27,True,True,58.0,22.4,148.0,True,-2.45,10.68,False,
+2003-07-20T16:54:52Z,10,101016,8,10.57,True,True,48.0,17.6,35.1,True,-3.07,10.59,False,
+2003-07-20T16:54:52Z,30,102016,8,11.09,True,True,48.0,11.1,45.8,True,-1.75,10.8,False,
+2003-07-20T16:54:52Z,100,103016,8,11.75,True,True,34.0,28.5,35.1,True,-2.24,11.15,False,
+2003-07-20T16:54:52Z,300,104016,8,12.26,True,True,34.0,7.4,33.4,True,-2.07,11.91,False,
+2003-07-20T19:58:36Z,3,100017,8,10.27,False,False,,,,,,,False,signal on too few stations
+2003-07-20T19:58:36Z,10,101017,8,10.87,True,True,40.0,9.5,49.7,True,-3.01,10.91,False,
+2003-07-20T19:58:36Z,30,102017,8,11.0,True,True,64.0,4.5,66.7,True,-1.77,10.59,False,
+2003-07-20T19:58:36Z,100,103017,8,11.62,True,True,40.0,4.8,22.2,True,-2.54,11.29,False,
+2003-07-20T19:58:36Z,300,104017,8,12.14,False,False,,,,,,,False,probably outside the watched region (inside: 0%); position too uncertain (1005 km); grew too slowly (201 s): looks like passing waves
+2003-07-02T11:30:41Z,3,100018,8,9.94,False,False,,,,,,,False,signal on too few stations
+2003-07-02T11:30:41Z,10,101018,8,10.91,True,True,49.0,53.5,105.0,True,-2.85,10.88,False,
+2003-07-02T11:30:41Z,30,102018,8,11.26,True,True,59.0,18.9,78.3,True,-2.52,11.4,False,
+2003-07-02T11:30:41Z,100,103018,8,11.85,True,True,45.0,19.2,45.7,True,-3.04,11.83,False,
+2003-07-02T11:30:41Z,300,104018,8,12.22,True,True,39.0,8.3,44.3,True,-3.02,11.94,False,
+2003-08-15T01:21:28Z,3,100019,8,9.95,False,False,,,,,,,False,signal on too few stations
+2003-08-15T01:21:28Z,10,101019,8,10.73,True,True,42.0,19.1,31.5,True,-2.72,10.86,False,
+2003-08-15T01:21:28Z,30,102019,8,11.11,True,True,42.0,30.4,55.6,True,-2.76,11.04,False,
+2003-08-15T01:21:28Z,100,103019,8,11.69,True,True,38.0,9.0,24.8,True,-2.51,11.34,False,
+2003-08-15T01:21:28Z,300,104019,8,12.35,True,True,38.0,8.4,35.1,True,-2.69,11.99,False,
+2003-07-20T18:34:06Z,3,100020,8,10.09,False,False,,,,,,,False,signal on too few stations
+2003-07-20T18:34:06Z,10,101020,8,10.55,False,False,,,,,,,False,"long-period push on 2 stations, 3 needed; probably outside the watched region (inside: 29%); position too uncertain (502 km); grew too slowly (290 s): looks like passing waves"
+2003-07-20T18:34:06Z,30,102020,8,11.24,True,True,42.0,23.5,74.5,True,-2.4,11.1,False,
+2003-07-20T18:34:06Z,100,103020,8,11.6,True,True,40.0,10.3,56.6,True,-2.81,10.9,False,
+2003-07-20T18:34:06Z,300,104020,8,12.05,True,True,34.0,10.0,33.3,True,-2.03,11.45,False,
+2003-07-19T05:39:52Z,3,100021,8,10.04,False,False,,,,,,,False,"long-period push on 2 stations, 3 needed; grew too slowly (207 s): looks like passing waves"
+2003-07-19T05:39:52Z,10,101021,8,10.47,False,False,,,,,,,False,"only 2 stations agree on time, 3 needed; no long-period push; grew too slowly (133 s): looks like passing waves"
+2003-07-19T05:39:52Z,30,102021,8,11.32,True,True,64.0,0.6,80.8,True,-2.92,11.14,False,
+2003-07-19T05:39:52Z,100,103021,8,11.68,True,True,38.0,7.9,45.7,True,-1.81,11.81,False,
+2003-07-19T05:39:52Z,300,104021,8,12.1,True,True,38.0,3.4,11.1,True,-2.81,11.5,False,
+2003-07-27T11:05:44Z,3,100022,8,10.23,False,False,,,,,,,False,signal on too few stations
+2003-07-27T11:05:44Z,10,101022,8,10.51,False,False,,,,,,,False,signal on too few stations
+2003-07-27T11:05:44Z,30,102022,8,11.36,True,True,56.0,4.1,137.5,True,-2.52,11.41,False,
+2003-07-27T11:05:44Z,100,103022,8,11.67,True,True,42.0,11.4,35.1,True,-2.22,11.59,False,
+2003-07-27T11:05:44Z,300,104022,8,11.99,True,True,42.0,26.1,47.2,True,-2.99,11.49,False,
+2003-08-16T16:23:58Z,3,100023,8,10.34,False,False,,,,,,,False,"short-period shaking on 1 stations, 2 needed: looks like a distant earthquake; probably outside the watched region (inside: 13%); position too uncertain (213 km); grew too slowly (281 s): looks like passing waves"
+2003-08-16T16:23:58Z,10,101023,8,10.82,True,True,32.0,7.7,33.4,True,-2.25,10.69,False,
+2003-08-16T16:23:58Z,30,102023,8,10.91,True,True,78.0,32.8,84.7,True,-2.53,10.7,False,
+2003-08-16T16:23:58Z,100,103023,8,11.66,True,True,72.0,55.2,56.6,True,-2.68,11.35,False,
+2003-08-16T16:23:58Z,300,104023,8,12.36,True,True,38.0,30.2,33.4,True,-2.53,11.72,False,
+2003-07-05T17:50:59Z,3,100024,8,10.03,False,False,,,,,,,False,signal on too few stations
+2003-07-05T17:50:59Z,10,101024,8,10.68,True,True,61.0,8.8,66.7,True,-2.27,10.61,False,
+2003-07-05T17:50:59Z,30,102024,8,10.81,False,False,,,,,,,False,probably outside the watched region (inside: 11%); position too uncertain (1273 km); grew too slowly (250 s): looks like passing waves
+2003-07-05T17:50:59Z,100,103024,8,11.34,False,False,,,,,,,False,probably outside the watched region (inside: 10%); position too uncertain (1264 km); grew too slowly (261 s): looks like passing waves; too much short-period shaking for a collapse (index -0.8): looks like an earthquake; push too weak
+2003-07-05T17:50:59Z,300,104024,8,12.13,True,True,41.0,10.1,55.4,True,-2.07,11.97,False,
+2003-07-22T17:08:28Z,3,100025,8,9.99,False,False,,,,,,,False,signal on too few stations
+2003-07-22T17:08:28Z,10,101025,8,10.69,True,True,48.0,2.2,56.6,True,-1.64,10.89,False,
+2003-07-22T17:08:28Z,30,102025,8,11.55,True,True,32.0,4.3,15.7,True,-3.02,11.71,False,
+2003-07-22T17:08:28Z,100,103025,8,11.77,True,True,48.0,5.3,56.6,True,-2.62,11.66,False,
+2003-07-22T17:08:28Z,300,104025,8,11.96,True,True,38.0,11.8,35.1,True,-2.97,11.35,False,
+2003-08-06T17:28:25Z,3,100026,8,10.18,True,True,55.0,5.8,102.4,True,-3.15,10.53,False,
+2003-08-06T17:28:25Z,10,101026,8,10.45,True,True,81.0,13.6,89.6,True,-2.67,10.61,False,
+2003-08-06T17:28:25Z,30,102026,8,11.06,False,False,,,,,,,False,signal on too few stations
+2003-08-06T17:28:25Z,100,103026,8,11.63,False,False,,,,,,,False,signal on too few stations
+2003-08-06T17:28:25Z,300,104026,8,12.33,False,False,,,,,,,False,"only 2 stations agree on time, 3 needed; long-period push on 2 stations, 3 needed; probably outside the watched region (inside: 0%); position too uncertain (220 km); grew too slowly (264 s): looks like passing waves; too much short-period shaking for a collapse (index -1.3): looks like an earthquake"
+2003-07-06T01:46:34Z,3,100027,8,10.05,False,False,,,,,,,False,signal on too few stations
+2003-07-06T01:46:34Z,10,101027,8,10.8,True,True,42.0,21.3,49.8,True,-2.53,11.01,False,
+2003-07-06T01:46:34Z,30,102027,8,11.09,True,True,42.0,11.0,59.8,True,-1.56,10.72,False,
+2003-07-06T01:46:34Z,100,103027,8,11.62,True,True,42.0,22.5,44.4,True,-2.36,11.39,False,
+2003-07-06T01:46:34Z,300,104027,8,11.95,True,True,32.0,30.0,24.9,False,-2.61,11.35,False,
+2003-07-27T18:45:25Z,3,100028,8,9.95,False,False,,,,,,,False,signal on too few stations
+2003-07-27T18:45:25Z,10,101028,8,10.68,True,True,51.0,14.3,78.5,True,-3.01,10.88,False,
+2003-07-27T18:45:25Z,30,102028,8,11.23,True,True,35.0,18.5,45.7,True,-3.09,11.07,False,
+2003-07-27T18:45:25Z,100,103028,8,11.56,True,True,81.0,7.8,119.7,True,-2.17,11.39,False,
+2003-07-27T18:45:25Z,300,104028,8,12.24,True,True,35.0,13.4,33.2,True,-2.56,11.68,False,
+2003-08-28T10:16:38Z,3,100029,8,10.04,False,False,,,,,,,False,signal on too few stations
+2003-08-28T10:16:38Z,10,101029,8,11.1,True,True,42.0,7.5,22.2,True,-2.44,11.07,False,
+2003-08-28T10:16:38Z,30,102029,8,11.02,True,True,52.0,78.7,78.7,False,-2.01,11.12,False,
+2003-08-28T10:16:38Z,100,103029,8,11.87,True,True,52.0,4.1,70.1,True,-2.3,11.76,False,
+2003-08-28T10:16:38Z,300,104029,8,12.25,True,True,38.0,6.5,31.4,True,-3.38,11.72,False,
+2003-08-09T00:09:16Z,3,100030,8,9.84,False,False,,,,,,,False,signal on too few stations
+2003-08-09T00:09:16Z,10,101030,8,10.78,True,True,54.0,2.1,102.4,True,-2.61,10.56,False,
+2003-08-09T00:09:16Z,30,102030,8,11.3,True,True,34.0,8.0,24.9,True,-2.62,11.38,False,
+2003-08-09T00:09:16Z,100,103030,8,11.7,True,True,34.0,5.6,22.2,True,-2.75,11.25,False,
+2003-08-09T00:09:16Z,300,104030,8,12.25,True,True,34.0,12.7,15.7,True,-3.05,11.52,False,
+2003-08-21T15:40:41Z,3,100031,8,10.2,False,False,,,,,,,False,signal on too few stations
+2003-08-21T15:40:41Z,10,101031,8,10.71,False,False,,,,,,,False,signal on too few stations
+2003-08-21T15:40:41Z,30,102031,8,11.16,False,False,,,,,,,False,signal on too few stations
+2003-08-21T15:40:41Z,100,103031,8,11.73,True,True,45.0,3.5,33.3,True,-2.24,11.46,False,
+2003-08-21T15:40:41Z,300,104031,8,11.94,True,True,59.0,8.7,35.1,True,-3.35,11.31,False,
+2003-07-26T06:08:19Z,3,100032,8,9.87,False,False,,,,,,,False,signal on too few stations
+2003-07-26T06:08:19Z,10,101032,8,10.7,False,False,,,,,,,False,signal on too few stations
+2003-07-26T06:08:19Z,30,102032,8,10.9,False,False,,,,,,,False,signal on too few stations
+2003-07-26T06:08:19Z,100,103032,8,11.58,True,True,37.0,35.3,35.1,False,-2.61,11.16,False,
+2003-07-26T06:08:19Z,300,104032,8,12.23,True,True,57.0,14.8,105.4,True,-3.24,12.2,False,
+2003-07-07T13:55:24Z,3,100033,8,10.2,False,False,,,,,,,False,"long-period push on 2 stations, 3 needed; grew too slowly (256 s): looks like passing waves"
+2003-07-07T13:55:24Z,10,101033,8,10.8,True,True,46.0,6.9,45.8,True,-2.51,10.72,False,
+2003-07-07T13:55:24Z,30,102033,8,11.17,True,True,52.0,17.3,114.6,True,-2.65,11.01,False,
+2003-07-07T13:55:24Z,100,103033,8,11.36,True,True,36.0,12.6,24.9,True,-1.77,10.94,False,
+2003-07-07T13:55:24Z,300,104033,8,12.23,True,True,36.0,19.7,40.1,True,-2.16,11.75,False,
+2003-08-25T20:59:12Z,3,100034,8,10.27,True,True,68.0,25.1,105.4,True,-2.69,10.56,False,
+2003-08-25T20:59:12Z,10,101034,8,10.49,False,False,,,,,,,False,probably outside the watched region (inside: 5%); position too uncertain (685 km); grew too slowly (326 s): looks like passing waves; too much short-period shaking for a collapse (index -0.8): looks like an earthquake
+2003-08-25T20:59:12Z,30,102034,8,11.33,True,True,38.0,34.9,45.8,True,-2.55,11.05,False,
+2003-08-25T20:59:12Z,100,103034,8,11.7,True,True,74.0,11.4,78.5,True,-2.95,11.73,False,
+2003-08-25T20:59:12Z,300,104034,8,12.33,True,True,28.0,9.9,15.7,True,-1.65,11.5,False,
+2003-08-05T10:30:05Z,3,100035,8,10.22,False,False,,,,,,,False,"short-period shaking on 1 stations, 2 needed: looks like a distant earthquake; position too uncertain (330 km); grew too slowly (272 s): looks like passing waves"
+2003-08-05T10:30:05Z,10,101035,8,10.9,True,True,55.0,19.8,148.2,True,-2.19,11.09,False,
+2003-08-05T10:30:05Z,30,102035,8,11.02,True,True,65.0,8.9,105.4,True,-1.93,10.8,False,
+2003-08-05T10:30:05Z,100,103035,8,11.95,True,True,31.0,10.2,24.9,True,-2.5,11.77,False,
+2003-08-05T10:30:05Z,300,104035,8,12.14,True,True,75.0,11.4,88.7,True,-2.1,11.8,False,
+2003-07-28T09:12:21Z,3,100036,8,9.9,False,False,,,,,,,False,signal on too few stations
+2003-07-28T09:12:21Z,10,101036,8,10.59,True,True,79.0,8.3,145.2,True,-2.81,10.62,False,
+2003-07-28T09:12:21Z,30,102036,8,11.26,True,True,45.0,6.9,78.4,True,-2.33,11.53,False,
+2003-07-28T09:12:21Z,100,103036,8,11.43,False,False,,,,,,,False,probably outside the watched region (inside: 6%); position too uncertain (1354 km); grew too slowly (257 s): looks like passing waves
+2003-07-28T09:12:21Z,300,104036,8,12.34,True,True,39.0,19.6,24.9,True,-3.03,12.16,False,
+2003-08-19T00:32:00Z,3,100037,8,10.16,True,True,56.0,41.0,111.9,True,-2.39,10.71,False,
+2003-08-19T00:32:00Z,10,101037,8,10.34,False,False,,,,,,,False,"only 1 stations agree on time, 3 needed; long-period push on 2 stations, 3 needed; short-period shaking on 1 stations, 2 needed: looks like a distant earthquake; probably outside the watched region (inside: 1%); position too uncertain (1255 km); grew too slowly (318 s): looks like passing waves"
+2003-08-19T00:32:00Z,30,102037,8,10.98,False,False,,,,,,,False,"only 2 stations agree on time, 3 needed; long-period push on 2 stations, 3 needed; probably outside the watched region (inside: 5%); position too uncertain (1328 km); grew too slowly (299 s): looks like passing waves"
+2003-08-19T00:32:00Z,100,103037,8,11.83,True,True,46.0,15.6,55.5,True,-2.37,11.89,False,
+2003-08-19T00:32:00Z,300,104037,8,12.3,True,True,70.0,11.6,89.4,True,-2.96,12.17,False,
+2003-07-21T20:00:57Z,3,100038,8,10.29,False,False,,,,,,,False,signal on too few stations
+2003-07-21T20:00:57Z,10,101038,8,10.61,False,False,,,,,,,False,"only 2 stations agree on time, 3 needed; long-period push on 2 stations, 3 needed; probably outside the watched region (inside: 3%); position too uncertain (887 km); grew too slowly (357 s): looks like passing waves"
+2003-07-21T20:00:57Z,30,102038,8,11.1,True,True,83.0,7.0,102.1,True,-1.92,10.9,False,
+2003-07-21T20:00:57Z,100,103038,8,11.55,True,True,39.0,10.2,15.7,True,-1.84,11.0,False,
+2003-07-21T20:00:57Z,300,104038,8,12.21,True,True,39.0,20.2,59.7,True,-2.85,11.38,False,
+2003-08-26T19:17:05Z,3,100039,8,10.15,False,False,,,,,,,False,signal on too few stations
+2003-08-26T19:17:05Z,10,101039,8,10.79,True,True,45.0,10.4,45.8,True,-2.66,10.94,False,
+2003-08-26T19:17:05Z,30,102039,8,11.08,True,True,55.0,64.3,67.5,True,-3.3,10.9,False,
+2003-08-26T19:17:05Z,100,103039,8,11.77,False,False,,,,,,,False,probably outside the watched region (inside: 0%); position too uncertain (257 km); grew too slowly (252 s): looks like passing waves; too much short-period shaking for a collapse (index -1.2): looks like an earthquake
+2003-08-26T19:17:05Z,300,104039,8,12.1,False,False,,,,,,,False,probably outside the watched region (inside: 0%); position too uncertain (1337 km); grew too slowly (362 s): looks like passing waves; too much short-period shaking for a collapse (index -0.6): looks like an earthquake
+2003-07-21T05:20:51Z,3,100040,8,9.95,False,False,,,,,,,False,signal on too few stations
+2003-07-21T05:20:51Z,10,101040,8,10.88,True,True,55.0,18.5,140.4,True,-2.24,11.23,False,
+2003-07-21T05:20:51Z,30,102040,8,10.98,False,False,,,,,,,False,"long-period push on 2 stations, 3 needed"
+2003-07-21T05:20:51Z,100,103040,8,11.29,False,False,,,,,,,False,"long-period push on 2 stations, 3 needed; probably outside the watched region (inside: 8%); grew too slowly (267 s): looks like passing waves"
+2003-07-21T05:20:51Z,300,104040,8,11.95,True,True,39.0,7.6,22.2,True,-2.43,11.5,False,
+2003-08-24T04:36:35Z,3,100041,8,10.34,True,True,45.0,14.5,84.6,True,-1.64,10.76,False,
+2003-08-24T04:36:35Z,10,101041,8,10.62,False,False,,,,,,,False,probably outside the watched region (inside: 0%); position too uncertain (730 km); grew too slowly (314 s): looks like passing waves; too much short-period shaking for a collapse (index -0.7): looks like an earthquake
+2003-08-24T04:36:35Z,30,102041,8,11.26,True,True,47.0,66.2,81.0,True,-3.03,11.28,False,
+2003-08-24T04:36:35Z,100,103041,8,11.65,True,True,51.0,30.4,74.6,True,-2.83,11.37,False,
+2003-08-24T04:36:35Z,300,104041,8,12.26,True,True,71.0,7.0,45.8,True,-2.2,12.12,False,
+2003-08-26T01:21:57Z,3,100042,8,10.31,False,False,,,,,,,False,probably outside the watched region (inside: 47%); position too uncertain (467 km); grew too slowly (277 s): looks like passing waves
+2003-08-26T01:21:57Z,10,101042,8,10.6,False,False,,,,,,,False,probably outside the watched region (inside: 10%); position too uncertain (399 km); grew too slowly (267 s): looks like passing waves
+2003-08-26T01:21:57Z,30,102042,8,11.35,True,True,43.0,17.3,100.5,True,-2.85,10.84,False,
+2003-08-26T01:21:57Z,100,103042,8,11.41,False,False,,,,,,,False,probably outside the watched region (inside: 0%); position too uncertain (184 km); grew too slowly (262 s): looks like passing waves; too much short-period shaking for a collapse (index -1.4): looks like an earthquake
+2003-08-26T01:21:57Z,300,104042,8,11.78,True,True,43.0,18.2,66.6,True,-2.73,11.32,False,
+2003-08-26T03:34:57Z,3,100043,8,9.93,False,False,,,,,,,False,signal on too few stations
+2003-08-26T03:34:57Z,10,101043,8,10.69,True,True,73.0,36.4,70.1,True,-3.39,11.0,False,
+2003-08-26T03:34:57Z,30,102043,8,10.98,True,True,43.0,16.1,44.4,True,-2.9,10.83,False,
+2003-08-26T03:34:57Z,100,103043,8,11.65,True,True,29.0,3.1,24.9,True,-1.66,11.1,False,
+2003-08-26T03:34:57Z,300,104043,8,12.25,True,True,39.0,23.2,22.2,False,-2.89,11.8,False,
+2003-07-12T06:53:52Z,3,100044,8,9.97,False,False,,,,,,,False,signal on too few stations
+2003-07-12T06:53:52Z,10,101044,8,10.66,False,False,,,,,,,False,"only 2 stations agree on time, 3 needed; long-period push on 2 stations, 3 needed; short-period shaking on 1 stations, 2 needed: looks like a distant earthquake; probably outside the watched region (inside: 11%); grew too slowly (158 s): looks like passing waves; push too weak"
+2003-07-12T06:53:52Z,30,102044,8,11.18,True,True,48.0,9.2,130.3,True,-2.42,10.75,False,
+2003-07-12T06:53:52Z,100,103044,8,11.68,True,True,48.0,19.0,45.7,True,-2.32,11.16,False,
+2003-07-12T06:53:52Z,300,104044,8,12.04,True,True,78.0,13.9,99.5,True,-2.62,11.85,False,
+2003-07-22T03:53:20Z,3,100045,8,10.01,False,False,,,,,,,False,"only 2 stations agree on time, 3 needed; no long-period push; grew too slowly (159 s): looks like passing waves"
+2003-07-22T03:53:20Z,10,101045,8,10.63,False,False,,,,,,,False,no long-period push; position too uncertain (183 km); grew too slowly (149 s): looks like passing waves
+2003-07-22T03:53:20Z,30,102045,8,11.42,True,True,50.0,34.1,56.7,True,-2.41,11.27,False,
+2003-07-22T03:53:20Z,100,103045,8,11.6,False,False,,,,,,,False,probably outside the watched region (inside: 1%); position too uncertain (1244 km); grew too slowly (376 s): looks like passing waves; too much short-period shaking for a collapse (index -0.8): looks like an earthquake
+2003-07-22T03:53:20Z,300,104045,8,12.19,True,True,40.0,17.1,45.7,True,-2.93,11.69,False,
+2003-08-13T00:07:37Z,3,100046,8,9.96,False,False,,,,,,,False,signal on too few stations
+2003-08-13T00:07:37Z,10,101046,8,10.52,False,False,,,,,,,False,"only 2 stations agree on time, 3 needed; long-period push on 2 stations, 3 needed; probably outside the watched region (inside: 2%); position too uncertain (1192 km); grew too slowly (396 s): looks like passing waves; too much short-period shaking for a collapse (index -0.2): looks like an earthquake"
+2003-08-13T00:07:37Z,30,102046,8,11.11,True,True,33.0,6.6,15.7,True,-2.57,10.85,False,
+2003-08-13T00:07:37Z,100,103046,8,11.62,True,True,69.0,28.4,100.5,True,-3.42,11.18,False,
+2003-08-13T00:07:37Z,300,104046,8,12.18,True,True,33.0,1.2,11.1,True,-2.9,11.57,False,
+2003-08-09T09:10:21Z,3,100047,8,10.31,False,False,,,,,,,False,probably outside the watched region (inside: 6%); position too uncertain (169 km); grew too slowly (266 s): looks like passing waves
+2003-08-09T09:10:21Z,10,101047,8,10.73,True,True,49.0,14.2,102.5,True,-3.35,10.81,False,
+2003-08-09T09:10:21Z,30,102047,8,11.24,True,True,45.0,12.3,55.5,True,-3.11,10.83,False,
+2003-08-09T09:10:21Z,100,103047,8,11.61,True,True,59.0,34.7,99.8,True,-2.58,11.13,False,
+2003-08-09T09:10:21Z,300,104047,8,12.21,True,True,39.0,4.4,91.7,True,-2.42,11.82,False,
+2003-08-04T13:47:20Z,3,100048,8,10.16,False,False,,,,,,,False,signal on too few stations
+2003-08-04T13:47:20Z,10,101048,8,10.54,False,False,,,,,,,False,signal on too few stations
+2003-08-04T13:47:20Z,30,102048,8,11.1,True,True,76.0,26.8,137.4,True,-2.58,11.14,False,
+2003-08-04T13:47:20Z,100,103048,8,11.64,True,True,40.0,5.5,49.7,True,-2.72,11.28,False,
+2003-08-04T13:47:20Z,300,104048,8,11.77,True,True,46.0,24.8,24.9,True,-2.57,11.3,False,
+2003-08-12T15:47:43Z,3,100049,8,10.0,False,False,,,,,,,False,signal on too few stations
+2003-08-12T15:47:43Z,10,101049,8,10.65,True,True,73.0,23.1,84.7,True,-2.7,10.59,False,
+2003-08-12T15:47:43Z,30,102049,8,11.1,True,True,47.0,8.3,45.7,True,-2.27,10.75,False,
+2003-08-12T15:47:43Z,100,103049,8,11.74,True,True,47.0,5.2,44.5,True,-2.22,11.26,False,
+2003-08-12T15:47:43Z,300,104049,8,12.24,True,True,37.0,17.6,33.3,True,-2.94,11.87,False,
+2003-08-21T09:23:28Z,3,100050,8,10.06,False,False,,,,,,,False,"short-period shaking on 1 stations, 2 needed: looks like a distant earthquake; position too uncertain (323 km); grew too slowly (272 s): looks like passing waves; push too weak"
+2003-08-21T09:23:28Z,10,101050,8,10.68,True,True,42.0,3.1,11.1,True,-1.67,10.56,False,
+2003-08-21T09:23:28Z,30,102050,8,11.29,True,True,48.0,24.1,56.6,True,-3.13,11.11,False,
+2003-08-21T09:23:28Z,100,103050,8,11.72,True,True,38.0,26.7,44.3,True,-1.9,11.41,False,
+2003-08-21T09:23:28Z,300,104050,8,11.92,True,True,48.0,13.8,67.5,True,-2.53,11.55,False,
+2003-08-27T13:45:59Z,3,100051,8,10.57,True,True,47.0,6.8,67.5,True,-3.24,10.7,False,
+2003-08-27T13:45:59Z,10,101051,8,10.57,True,True,117.0,10.2,67.5,True,-2.1,10.52,False,
+2003-08-27T13:45:59Z,30,102051,8,11.13,False,False,,,,,,,False,grew too slowly (271 s): looks like passing waves; too much short-period shaking for a collapse (index -1.1): looks like an earthquake
+2003-08-27T13:45:59Z,100,103051,8,11.72,True,True,47.0,9.7,67.5,True,-2.43,11.55,False,
+2003-08-27T13:45:59Z,300,104051,8,12.06,True,True,31.0,11.0,15.7,True,-2.19,11.07,False,
+2003-07-26T07:26:37Z,3,100052,8,10.02,False,False,,,,,,,False,signal on too few stations
+2003-07-26T07:26:37Z,10,101052,8,11.07,True,True,43.0,6.8,44.4,True,-2.64,11.43,False,
+2003-07-26T07:26:37Z,30,102052,8,11.1,True,True,89.0,3.7,102.5,True,-1.7,11.11,False,
+2003-07-26T07:26:37Z,100,103052,8,11.58,True,True,43.0,34.1,66.5,True,-3.3,11.49,False,
+2003-07-26T07:26:37Z,300,104052,8,12.0,True,True,33.0,1.7,15.7,True,-2.85,11.55,False,
+2003-08-17T04:16:30Z,3,100053,8,9.98,False,False,,,,,,,False,"long-period push on 2 stations, 3 needed; grew too slowly (191 s): looks like passing waves; too much short-period shaking for a collapse (index -1.3): looks like an earthquake; push too weak"
+2003-08-17T04:16:30Z,10,101053,8,10.54,False,False,,,,,,,False,probably outside the watched region (inside: 16%); position too uncertain (1260 km); grew too slowly (276 s): looks like passing waves; too much short-period shaking for a collapse (index -1.4): looks like an earthquake; push too weak
+2003-08-17T04:16:30Z,30,102053,8,10.98,False,False,,,,,,,False,"long-period push on 1 stations, 3 needed; grew too slowly (279 s): looks like passing waves"
+2003-08-17T04:16:30Z,100,103053,8,11.74,True,True,36.0,33.5,33.3,False,-1.97,11.21,False,
+2003-08-17T04:16:30Z,300,104053,8,12.37,True,True,56.0,7.9,102.5,True,-3.0,12.49,False,
+2003-08-31T05:17:48Z,3,100054,8,10.27,False,False,,,,,,,False,"long-period push on 1 stations, 3 needed; probably outside the watched region (inside: 11%); grew too slowly (157 s): looks like passing waves; too much short-period shaking for a collapse (index -1.5): looks like an earthquake; push too weak"
+2003-08-31T05:17:48Z,10,101054,8,10.77,True,True,42.0,31.8,146.1,True,-2.33,10.81,False,
+2003-08-31T05:17:48Z,30,102054,8,11.11,True,True,58.0,6.4,133.5,True,-1.94,11.03,False,
+2003-08-31T05:17:48Z,100,103054,8,11.69,True,True,38.0,21.0,40.1,True,-3.11,11.18,False,
+2003-08-31T05:17:48Z,300,104054,8,12.16,False,False,,,,,,,False,probably outside the watched region (inside: 0%); grew too slowly (262 s): looks like passing waves; too much short-period shaking for a collapse (index -0.9): looks like an earthquake
+2003-07-08T01:35:38Z,3,100055,8,10.37,False,False,,,,,,,False,signal on too few stations
+2003-07-08T01:35:38Z,10,101055,8,10.61,True,True,58.0,67.0,113.4,True,-2.82,10.82,False,
+2003-07-08T01:35:38Z,30,102055,8,11.27,True,True,38.0,12.6,24.9,True,-2.06,10.9,False,
+2003-07-08T01:35:38Z,100,103055,8,11.47,False,False,,,,,,,False,probably outside the watched region (inside: 0%); position too uncertain (1274 km); grew too slowly (260 s): looks like passing waves; too much short-period shaking for a collapse (index -0.9): looks like an earthquake
+2003-07-08T01:35:38Z,300,104055,8,12.17,True,True,52.0,22.1,70.2,True,-2.73,12.03,False,
+2003-08-08T16:37:09Z,3,100056,8,10.32,False,False,,,,,,,False,"short-period shaking on 1 stations, 2 needed: looks like a distant earthquake; probably outside the watched region (inside: 24%); position too uncertain (747 km)"
+2003-08-08T16:37:09Z,10,101056,8,10.79,True,True,41.0,48.6,55.5,True,-2.2,10.57,False,
+2003-08-08T16:37:09Z,30,102056,8,11.02,False,False,,,,,,,False,"only 2 stations agree on time, 3 needed; long-period push on 2 stations, 3 needed; probably outside the watched region (inside: 28%); position too uncertain (1418 km); grew too slowly (260 s): looks like passing waves; push too weak"
+2003-08-08T16:37:09Z,100,103056,8,11.73,True,True,57.0,20.6,126.8,True,-1.93,11.42,False,
+2003-08-08T16:37:09Z,300,104056,8,12.15,False,False,,,,,,,False,probably outside the watched region (inside: 0%); position too uncertain (1151 km); grew too slowly (346 s): looks like passing waves; too much short-period shaking for a collapse (index -0.7): looks like an earthquake
+2003-07-22T02:48:08Z,3,100057,8,10.11,False,False,,,,,,,False,signal on too few stations
+2003-07-22T02:48:08Z,10,101057,8,10.69,True,True,58.0,1.5,35.1,True,-1.79,10.65,False,
+2003-07-22T02:48:08Z,30,102057,8,11.48,True,True,48.0,6.6,111.4,True,-2.65,11.66,False,
+2003-07-22T02:48:08Z,100,103057,8,11.75,True,True,48.0,15.7,77.7,True,-2.59,11.12,False,
+2003-07-22T02:48:08Z,300,104057,8,12.37,True,True,32.0,24.4,22.2,False,-2.38,11.59,False,
+2003-07-12T09:10:00Z,3,100058,8,10.02,False,False,,,,,,,False,signal on too few stations
+2003-07-12T09:10:00Z,10,101058,8,10.54,False,False,,,,,,,False,position too uncertain (178 km); grew too slowly (271 s): looks like passing waves; too much short-period shaking for a collapse (index -1.2): looks like an earthquake
+2003-07-12T09:10:00Z,30,102058,8,11.14,True,True,60.0,13.5,111.0,True,-2.37,11.21,False,
+2003-07-12T09:10:00Z,100,103058,8,12.06,True,True,30.0,19.7,24.8,True,-2.41,11.36,False,
+2003-07-12T09:10:00Z,300,104058,8,11.84,False,False,,,,,,,False,probably outside the watched region (inside: 0%); grew too slowly (251 s): looks like passing waves; too much short-period shaking for a collapse (index -1.5): looks like an earthquake
+2003-07-21T09:55:45Z,3,100059,8,10.01,False,False,,,,,,,False,"long-period push on 2 stations, 3 needed; probably outside the watched region (inside: 16%); position too uncertain (557 km); grew too slowly (258 s): looks like passing waves"
+2003-07-21T09:55:45Z,10,101059,8,10.55,True,True,55.0,6.1,105.4,True,-2.42,10.8,False,
+2003-07-21T09:55:45Z,30,102059,8,11.28,True,True,45.0,36.8,80.9,True,-3.22,11.23,False,
+2003-07-21T09:55:45Z,100,103059,8,11.65,True,True,35.0,20.3,40.1,True,-1.83,11.19,False,
+2003-07-21T09:55:45Z,300,104059,8,11.94,False,False,,,,,,,False,"long-period push on 1 stations, 3 needed; probably outside the watched region (inside: 0%); position too uncertain (1009 km); grew too slowly (253 s): looks like passing waves"

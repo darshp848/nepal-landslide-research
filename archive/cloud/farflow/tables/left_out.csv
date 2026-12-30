@@ -1,0 +1,1257 @@
+list,id,name,country,date,kind,volume_m3,area_m2,used_as,reason
+collapses.csv,hma-29,"Bualtar glacier basin, Gilgit-Baltistan",Pakistan,1890-01-01,rock,?,?,S09,in the case table
+collapses.csv,gf-eu-205,Rhone-1900,Switzerland,1900-07-21,ice,?,?,,"ice, not rock"
+collapses.csv,hma-53-2,"Zhamunong Gully, Yigong Township, Bomi County, Linzhi City, Tibet",China,1900-01-01,mixed,?,?,,size not known
+collapses.csv,gf-as-74,Kolka-1902,Russia,1902-07-03,ice,100000000,?,,"ice, not rock"
+collapses.csv,gf-eu-125,Griaz-1903,France,1903-05-13,ice,?,?,,"ice, not rock"
+collapses.csv,gf-eu-72,Bourgeat-1904,France,1904-03-07,ice,?,?,,"ice, not rock"
+collapses.csv,gf-eu-71,Bourgeat-1905,France,1905-03-18,ice,250000,?,,"ice, not rock"
+collapses.csv,gf-eu-124,Griaz-1905,France,1905-03-19,ice,650000,?,,"ice, not rock"
+collapses.csv,gf-eu-70,Bourgeat-1905,France,1905-05-05,ice,250000,?,,"ice, not rock"
+collapses.csv,gf-na-50,Fallen Glacier,United States,1905-07-04,ice,?,?,,"ice, not rock"
+collapses.csv,gf-eu-235,Taconnaz-1906,France,1906-12-24,ice,?,?,,"ice, not rock"
+collapses.csv,gf-eu-234,Taconnaz-1909,France,1909-12-26,ice,350000,?,,"ice, not rock"
+collapses.csv,gf-eu-69,Bourgeat-1910,France,1910-11-09,ice,2200000,?,,"ice, not rock"
+collapses.csv,hma-46,"Usoi, Rushon",Tajikistan,1911-02-01,rock,2200000000,?,S19,in the case table
+collapses.csv,hma-48,"Sarez village, Rushon District, Gorno-Badakhshan",Tajikistan,1911-02-01,rock,2200000000,?,S19,in the case table
+collapses.csv,gf-eu-68,Bourgeat-1913,France,1913-01-18,ice,92000,?,,"ice, not rock"
+collapses.csv,gf-sn-24,Mt. Huascarán Northe-1917,Peru,1917-01-22,ice,?,?,,"ice, not rock"
+collapses.csv,gf-eu-204,Rhone-1918,Switzerland,1918-08-01,ice,?,?,,"ice, not rock"
+collapses.csv,gf-eu-49,Bis-1918,Switzerland,1918-12-25,ice,?,?,,"ice, not rock"
+collapses.csv,gf-eu-169,Nest-1919,Switzerland,1919-01-01,ice,?,?,,"ice, not rock"
+collapses.csv,gf-eu-88,Fall-1919,Switzerland,1919-01-01,ice,?,?,,"ice, not rock"
+collapses.csv,gf-eu-212,Rosenalui-1920,Switzerland,1920-01-01,ice,?,?,,"ice, not rock"
+collapses.csv,gf-eu-17,Belvedere-1921,Italy,1921-01-01,ice,?,?,,"ice, not rock"
+collapses.csv,gf-eu-222,Stuefestei-1922,Switzerland,1922-08-02,ice,?,?,,"ice, not rock"
+collapses.csv,gf-eu-257,Unterer Grindelwald-1922,Switzerland,1922-01-01,ice,?,?,,"ice, not rock"
+collapses.csv,gf-eu-146,Gutz-1924,Switzerland,1924-09-19,ice,?,?,,"ice, not rock"
+collapses.csv,gf-eu-145,Gutz-1927,Switzerland,1927-06-01,ice,?,?,,"ice, not rock"
+collapses.csv,gf-eu-25,Bider-1928,Switzerland,1928-01-01,ice,?,?,,"ice, not rock"
+collapses.csv,gf-eu-181,Pierredar-1930,Switzerland,1930-01-01,ice,?,?,,"ice, not rock"
+collapses.csv,gf-eu-245,Tribolazione-1930,Italy,1930-01-01,ice,?,?,,"ice, not rock"
+collapses.csv,gf-as-106,Lulang,China,1931-01-01,ice,?,?,,"ice, not rock"
+collapses.csv,gf-eu-78,Coupe di Money-1931,Italy,1931-01-01,ice,?,?,,"ice, not rock"
+collapses.csv,gf-eu-148,Hochalmkees-1932,Austria,1932-10-12,ice,?,?,,"ice, not rock"
+collapses.csv,gf-eu-211,Rosenalui-1932,Switzerland,1932-01-01,ice,?,?,,"ice, not rock"
+collapses.csv,gf-eu-113,Freney-1933,Italy,1933-08-08,ice,?,?,,"ice, not rock"
+collapses.csv,gf-eu-244,Tribolazione-1933,Italy,1933-01-01,ice,?,?,,"ice, not rock"
+collapses.csv,gf-eu-203,Rhone-1934,Switzerland,1934-07-17,ice,?,?,,"ice, not rock"
+collapses.csv,gf-eu-14,Balmhorn-1934,Switzerland,1934-01-01,ice,?,?,,"ice, not rock"
+collapses.csv,gf-eu-225,Superiore di Patrì-1934,Italy,1934-01-01,ice,?,?,,"ice, not rock"
+collapses.csv,gf-eu-144,Gutz-1935,Switzerland,1935-05-04,ice,?,?,,"ice, not rock"
+collapses.csv,gf-as-77,Taraco Lake,China,1935-08-28,ice,?,?,,"ice, not rock"
+collapses.csv,gf-eu-161,Loibinbach-1935,Switzerland,1935-08-01,ice,?,?,,"ice, not rock"
+collapses.csv,gf-eu-166,Montarso-1935,Italy,1935-01-01,ice,?,?,,"ice, not rock"
+collapses.csv,gf-eu-269,Grosselendkees-1937,Austria,1937-03-14,ice,?,?,,"ice, not rock"
+collapses.csv,gf-eu-95,Festi-1937,Switzerland,1937-09-03,ice,?,?,,"ice, not rock"
+collapses.csv,gf-sn-40,Laguna Pacllash,Peru,1938-01-20,ice,?,?,,"ice, not rock"
+collapses.csv,gf-eu-158,Huefi-1938,Switzerland,1938-08-17,ice,310000,?,,"ice, not rock"
+collapses.csv,gf-eu-221,Stuefestei-1939,Switzerland,1939-08-07,ice,?,?,,"ice, not rock"
+collapses.csv,gf-as-55,Qubixiama-Cho Lake,China,1940-07-10,ice,?,?,,"ice, not rock"
+collapses.csv,gf-eu-202,Rhone-1941,Switzerland,1941-07-23,ice,?,?,,"ice, not rock"
+collapses.csv,gf-sn-5,Laguna Palcacocha-1941,Peru,1941-12-13,ice,?,?,,"ice, not rock"
+collapses.csv,gf-eu-224,Superiore di Patri-1941,Italy,1941-01-01,ice,?,?,,"ice, not rock"
+collapses.csv,gf-sn-15,Laguna Riticocha-1942,Peru,1942-01-01,ice,?,?,,"ice, not rock"
+collapses.csv,gf-sn-26,Mt. Huantsan,Peru,1945-01-17,ice,1000000,?,,"ice, not rock"
+collapses.csv,gf-eu-64,Bockkar Kees-1945,Austria,1945-07-26,ice,5000000,?,,"ice, not rock"
+collapses.csv,gf-eu-94,Festi-1945,Switzerland,1945-01-01,ice,?,?,,"ice, not rock"
+collapses.csv,gf-eu-48,Bis-1946,Switzerland,1946-01-02,ice,?,?,,"ice, not rock"
+collapses.csv,gf-as-75,Kogutai,Russia,1946-01-01,ice,1000000,?,,"ice, not rock"
+collapses.csv,gf-eu-201,Rhone-1947,Switzerland,1947-08-09,ice,?,?,,"ice, not rock"
+collapses.csv,gf-eu-220,Sillere-1948,Switzerland,1948-06-11,ice,?,?,,"ice, not rock"
+collapses.csv,gf-eu-210,Rosenalui-1948,Switzerland,1948-01-01,ice,?,?,,"ice, not rock"
+collapses.csv,gf-eu-280,Glacier du Tour,France,1949-08-14,ice,500000,?,,"ice, not rock"
+collapses.csv,gf-na-47,South Macoun Lake,Canada,?,ice,?,?,,"ice, not rock"
+collapses.csv,gf-as-46,Zelongnong-1950,China,1950-08-15,ice,?,?,,"ice, not rock"
+collapses.csv,gf-sn-8,Laguna Jancarurish,Peru,1950-10-20,ice,3500000,?,,"ice, not rock"
+collapses.csv,gf-sn-7,Laguna Artesoncocha / Laguna Paron-July,Peru,1951-07-17,ice,5000000,?,,"ice, not rock"
+collapses.csv,gf-sn-6,Laguna Artesoncocha / Laguna Paron-October,Peru,1951-10-29,ice,?,?,,"ice, not rock"
+collapses.csv,gf-eu-47,Bis-1952,Switzerland,1952-02-18,ice,?,?,,"ice, not rock"
+collapses.csv,gf-eu-268,The Whymper Serac-1952,Italy,1952-12-21,ice,1000000,?,,"ice, not rock"
+collapses.csv,hma-16,"Guxiang Gully, Bomi County, Linzhi City, Tibet",China,1953-07-01,mixed,11000000,?,C02,in the case table
+collapses.csv,gf-sn-30,Laguna Tullpacocha-1954,Peru,1954-06-18,ice,?,?,,"ice, not rock"
+collapses.csv,gf-as-80,Sangwang Co Lake,China,1954-07-16,ice,?,?,,"ice, not rock"
+collapses.csv,gf-eu-46,Bis-1955,Switzerland,1955-01-14,ice,?,?,,"ice, not rock"
+collapses.csv,gf-eu-216,Salarno-1955,Italy,1955-01-01,ice,?,?,,"ice, not rock"
+collapses.csv,gf-eu-112,Freney-1956,Italy,1956-06-25,ice,300000,?,,"ice, not rock"
+collapses.csv,gf-eu-160,Lex Blanche-1956,Italy,1956-08-09,ice,?,?,,"ice, not rock"
+collapses.csv,gf-eu-63,Bockkar Kees-1956,Austria,1956-08-15,ice,1000000,?,,"ice, not rock"
+collapses.csv,gf-eu-143,Gutz-1957,Switzerland,1957-08-01,ice,?,?,,"ice, not rock"
+collapses.csv,gf-eu-215,Salarno-1957,Italy,1957-09-05,ice,?,?,,"ice, not rock"
+collapses.csv,gf-as-95,Tarina (Tariana) Tsho,Bhutan,1957-01-01,ice,?,?,,"ice, not rock"
+collapses.csv,gf-sn-29,Laguna Tullpacocha-1959,Peru,1959-12-08,ice,?,?,,"ice, not rock"
+collapses.csv,gf-eu-24,Bider-1959,Switzerland,1959-01-01,ice,?,?,,"ice, not rock"
+collapses.csv,gf-na-28,"Illiamna Volcano, Red-1960",United States,1960-01-01,mixed,?,?,,size not known
+collapses.csv,gf-sn-23,Mt. Huascarán Northe-1962,Peru,1962-01-10,ice,3000000,?,L07,in the case table
+collapses.csv,gf-eu-45,Bis-1963,Switzerland,1963-01-13,ice,?,?,,"ice, not rock"
+collapses.csv,gf-as-94,Tiptola-1963,Nepal,1963-01-01,ice,?,?,,"ice, not rock"
+collapses.csv,gf-eu-62,Bockkar Kees-1964,Austria,1964-07-21,ice,2500000,?,,"ice, not rock"
+collapses.csv,gf-as-105,Longda Tsho,China,1964-08-25,ice,?,?,,"ice, not rock"
+collapses.csv,gf-as-61,Gelhaipuco Lake,Nepal,1964-09-21,ice,?,?,,"ice, not rock"
+collapses.csv,gf-as-57,Damenhai-Cho Lake-1964,China,1964-09-26,ice,?,?,,"ice, not rock"
+collapses.csv,gf-eu-4,Allalin-1965,Switzerland,1965-08-30,ice,2000000,?,,"ice, not rock"
+collapses.csv,gf-eu-147,Hangfirn-1965,Switzerland,1965-09-19,ice,?,?,,"ice, not rock"
+collapses.csv,gf-sn-25,Laguna Tumarina,Peru,1965-12-19,ice,?,?,,"ice, not rock"
+collapses.csv,gf-eu-279,Reinvikisen-1966,Norway,1966-03-20,ice,?,?,,"ice, not rock"
+collapses.csv,gf-eu-13,Balmhorn-August 1966,Switzerland,1966-08-27,ice,?,?,,"ice, not rock"
+collapses.csv,gf-eu-243,Tournelon Blanc-1966,Switzerland,1966-08-01,ice,30000,?,,"ice, not rock"
+collapses.csv,gf-na-45,Mt. Broken Top,United States,1966-10-07,ice,?,?,,"ice, not rock"
+collapses.csv,gf-as-100,Upper Chokham Tsho,Bhutan,?,ice,?,?,,"ice, not rock"
+collapses.csv,gf-as-101,Upper Shegong Tsho,Bhutan,?,ice,?,?,,"ice, not rock"
+collapses.csv,gf-as-102,Upper Jiejiu Tsho,Bhutan,?,ice,?,?,,"ice, not rock"
+collapses.csv,gf-as-103,Jichudrake North 2,Bhutan,?,ice,?,?,,"ice, not rock"
+collapses.csv,gf-as-117,Cuoalong,China,1955-01-01,ice,?,?,,"ice, not rock"
+collapses.csv,gf-as-98,Jhomohari South,Bhutan,?,ice,?,?,,"ice, not rock"
+collapses.csv,gf-as-99,GLOF-1966,Bhutan,?,ice,?,?,,"ice, not rock"
+collapses.csv,gf-eu-105,Fletschhorn-1966,Switzerland,1966-01-01,ice,1036000,?,,"ice, not rock"
+collapses.csv,gf-eu-12,Balmhorn-1966,Switzerland,1966-01-11,ice,?,?,,"ice, not rock"
+collapses.csv,gf-eu-81,Dolent-1966,Switzerland,1966-01-01,ice,?,?,,"ice, not rock"
+collapses.csv,gf-na-48,Patience Mountain,Canada,1922-01-01,ice,?,?,,"ice, not rock"
+collapses.csv,gf-eu-219,Sillere-1967,Switzerland,1967-05-12,ice,?,?,,"ice, not rock"
+collapses.csv,gf-eu-61,Bockkar Kees-1967,Austria,1967-08-21,ice,2000000,?,,"ice, not rock"
+collapses.csv,gf-eu-142,Gutz-1967,Switzerland,1967-08-31,ice,?,?,,"ice, not rock"
+collapses.csv,gf-eu-80,Dolent-1967,Switzerland,1967-01-01,ice,?,?,,"ice, not rock"
+collapses.csv,gf-as-56,Damenhai-Cho Lake-1968,China,1968-08-15,ice,?,?,,"ice, not rock"
+collapses.csv,gf-as-83,Ayaco Lake-1968,China,1968-08-15,ice,?,?,,"ice, not rock"
+collapses.csv,gf-as-93,Tiptola-1968,Nepal,1968-01-01,ice,?,?,,"ice, not rock"
+collapses.csv,gf-eu-23,Bider-1968,Switzerland,1968-01-01,ice,?,?,,"ice, not rock"
+collapses.csv,gf-eu-120,Silberhorn-1969,Switzerland,1969-01-03,ice,?,?,,"ice, not rock"
+collapses.csv,gf-eu-117,Giesen-1969,Switzerland,1969-01-06,ice,?,?,,"ice, not rock"
+collapses.csv,gf-as-82,Ayaco Lake-1969,China,1969-08-17,ice,?,?,,"ice, not rock"
+collapses.csv,gf-eu-103,Fletschhorn-1969,Switzerland,1969-01-01,ice,601000,?,,"ice, not rock"
+collapses.csv,gf-eu-104,Fletschhorn-1969 (2),Switzerland,1969-01-01,ice,548000,?,,"ice, not rock"
+collapses.csv,gf-eu-214,Salarno-1969,Italy,1969-01-01,ice,?,?,,"ice, not rock"
+collapses.csv,gf-sn-28,Laguna Huntay,Peru,1969-01-01,ice,?,?,,"ice, not rock"
+collapses.csv,gf-as-26,Mt. Everest-1970,Nepal,1970-04-05,ice,?,?,,"ice, not rock"
+collapses.csv,gf-as-81,Ayaco Lake-1970,China,1970-08-18,ice,?,?,,"ice, not rock"
+collapses.csv,gf-eu-134,Mönch-Süd-1970,Switzerland,1970-09-21,ice,79000,?,,"ice, not rock"
+collapses.csv,gf-as-107,GLOF-1970,China,1970-01-01,ice,?,?,,"ice, not rock"
+collapses.csv,gf-eu-141,Gutz-1970,Switzerland,1970-01-01,ice,?,?,,"ice, not rock"
+collapses.csv,gf-eu-172,Oberer Grindelwald-1970,Switzerland,1970-01-01,ice,?,?,,"ice, not rock"
+collapses.csv,gf-eu-22,Bider-1970,Switzerland,1970-01-01,ice,?,?,,"ice, not rock"
+collapses.csv,gf-sn-17,"Mt. Huandoy, Llanganuco Lakes",Peru,1970-01-01,ice,?,?,,"ice, not rock"
+collapses.csv,gf-eu-209,Rosenalui-1971,Switzerland,1971-05-05,ice,100000,?,,"ice, not rock"
+collapses.csv,gf-eu-60,Bockkar Kees-1971,Austria,1971-07-02,ice,2500000,?,,"ice, not rock"
+collapses.csv,gf-eu-111,Freney-1971,Italy,1971-11-01,ice,?,?,,"ice, not rock"
+collapses.csv,gf-eu-53,Brunegg-1971,Switzerland,1971-01-01,ice,300000,?,,"ice, not rock"
+collapses.csv,gf-as-58,Poge-Cho Lake,China,1972-07-23,ice,?,?,,"ice, not rock"
+collapses.csv,gf-eu-115,Gamchi-1972,Switzerland,1972-01-01,ice,600000,?,,"ice, not rock"
+collapses.csv,gf-eu-44,Bis (Weisshorn)-1973,Switzerland,1973-07-14,ice,130000,?,,"ice, not rock"
+collapses.csv,gf-as-10,Shuraki Kapali-1971/1973 (Sk-73),Tajikistan,1973-08-01,mixed,?,?,,size not known
+collapses.csv,gf-eu-11,Balmhorn-1973,Switzerland,1973-09-12,ice,2000000,?,,"ice, not rock"
+collapses.csv,gf-as-44,Sedongpu Gully-1968/1974,China,1973-12-01,ice,?,?,,"ice, not rock"
+collapses.csv,gf-eu-101,Fletschhorn-1973,Switzerland,1973-01-01,ice,656000,?,,"ice, not rock"
+collapses.csv,gf-eu-102,Fletschhorn-1973 (2),Switzerland,1973-01-01,ice,243000,?,,"ice, not rock"
+collapses.csv,gf-eu-140,Gutz-1973,Switzerland,1973-01-01,ice,?,?,,"ice, not rock"
+collapses.csv,gf-eu-21,Bider-1973,Switzerland,1973-01-01,ice,?,?,,"ice, not rock"
+collapses.csv,gf-eu-51,Breitlouwenen-1974,Switzerland,1974-06-22,ice,?,?,,"ice, not rock"
+collapses.csv,gf-as-121,Dehdal-July 1974,Tajikistan,1974-07-01,ice,?,?,,"ice, not rock"
+collapses.csv,gf-as-120,Dehdal-August 1974,Tajikistan,1974-08-13,ice,2000000,?,,"ice, not rock"
+collapses.csv,gf-eu-133,Mönch-Süd-1974,Switzerland,1974-09-11,ice,?,?,,"ice, not rock"
+collapses.csv,gf-eu-110,Freney-1974,Italy,1974-11-01,ice,100000,?,,"ice, not rock"
+collapses.csv,gf-as-96,A lake in Jangothang,Bhutan,1966-01-01,ice,?,?,,"ice, not rock"
+collapses.csv,gf-eu-139,Gutz-1975,Switzerland,1975-04-02,ice,?,?,,"ice, not rock"
+collapses.csv,gf-eu-132,Mönch-Süd-1975,Switzerland,1975-09-23,ice,?,?,,"ice, not rock"
+collapses.csv,gf-eu-114,Fuori di Zai-1975,Italy,1975-09-01,ice,?,?,,"ice, not rock"
+collapses.csv,gf-na-8,Bain Brook,Canada,1975-06-01,ice,100000,?,,"ice, not rock"
+collapses.csv,gf-eu-59,Bockkar Kees-1975,Austria,1975-10-07,ice,2500000,?,,"ice, not rock"
+collapses.csv,gf-eu-10,Balmhorn-1975,Switzerland,1975-01-01,ice,380000,?,,"ice, not rock"
+collapses.csv,gf-eu-155,Hochfirn-1976,Switzerland,1976-06-12,ice,370000,?,,"ice, not rock"
+collapses.csv,gf-eu-242,Tournelon Blanc-1976,Switzerland,1976-06-13,ice,?,?,,"ice, not rock"
+collapses.csv,gf-eu-93,Festi-1976,Switzerland,1976-08-22,ice,?,?,,"ice, not rock"
+collapses.csv,gf-eu-100,Fletschhorn-1976,Switzerland,1976-01-01,ice,850000,?,,"ice, not rock"
+collapses.csv,gf-eu-52,Brunegg-1976,Switzerland,1976-01-01,ice,276000,?,,"ice, not rock"
+collapses.csv,hma-50-4,"Sedongpu Gully, Pai Township, Milin County, Linzhi City, Tibet",China,1977-06-01,mixed,?,?,,size not known
+collapses.csv,usgs-105,Mount Baker,United States,1977-07-14T04:19:55,ice,300000,?,,"ice, not rock"
+collapses.csv,gf-eu-43,Bis (Weisshorn)-1977,Switzerland,1977-07-20,ice,1500000,?,,"ice, not rock"
+collapses.csv,gf-eu-200,Pleureur-1977,Switzerland,1977-07-01,ice,?,?,,"ice, not rock"
+collapses.csv,gf-eu-226,Torrent de Merdenson-1977,Switzerland,1977-07-01,ice,?,?,,"ice, not rock"
+collapses.csv,gf-eu-58,Bockkar Kees-1977,Austria,1977-08-26,ice,400000,?,,"ice, not rock"
+collapses.csv,gf-eu-213,Rosim-1977,Italy,1977-01-01,ice,?,?,,"ice, not rock"
+collapses.csv,gf-eu-77,Corbassiere-1977,Switzerland,1977-01-01,ice,?,?,,"ice, not rock"
+collapses.csv,gf-eu-154,Hochfirn-1978,Switzerland,1978-09-01,ice,?,?,,"ice, not rock"
+collapses.csv,gf-eu-123,Grandes Murailles-1978,Italy,1978-01-01,ice,?,?,,"ice, not rock"
+collapses.csv,gf-eu-20,Bider-1978,Switzerland,1978-01-01,ice,?,?,,"ice, not rock"
+collapses.csv,gf-eu-76,Corbassiere-1978,Switzerland,1978-01-01,ice,?,?,,"ice, not rock"
+collapses.csv,gf-na-27,"Illiamna Volcano, Red-1978",United States,1978-01-01,ice,?,?,,"ice, not rock"
+collapses.csv,gf-eu-9,Balmhorn-1979,Switzerland,1979-09-12,ice,420000,?,,"ice, not rock"
+collapses.csv,gf-eu-57,Bockkar Kees-1979,Austria,1979-10-05,ice,3000000,?,,"ice, not rock"
+collapses.csv,gf-eu-19,Bider-1979,Switzerland,1979-01-01,ice,?,?,,"ice, not rock"
+collapses.csv,gf-eu-74,Clariden-1979,Switzerland,1979-01-01,ice,200000,?,,"ice, not rock"
+collapses.csv,gf-eu-99,Fletschhorn-1979,Switzerland,1979-01-01,ice,1163000,?,,"ice, not rock"
+collapses.csv,gf-eu-42,Bis (Weisshorn)-1980,Switzerland,1980-02-05,ice,?,?,,"ice, not rock"
+collapses.csv,gf-sn-12,Aparejo,Chile,1980-03-01,ice,7200000,?,,"ice, not rock"
+collapses.csv,usgs-6,Mount St Helens,United States,1980-05-18T15:32:11,rock,2500000000,60000000,L14,in the case table
+collapses.csv,gf-eu-131,Mönch-Süd-1980,Switzerland,1980-08-13,ice,?,?,,"ice, not rock"
+collapses.csv,gf-na-26,"Illiamna Volcano, Red-1980",United States,1980-08-01,ice,28000000,?,,"ice, not rock"
+collapses.csv,gf-eu-122,Grandes Murailles-1980,Italy,1980-01-01,ice,?,?,,"ice, not rock"
+collapses.csv,gf-eu-152,Hochfirn-February 1981,Switzerland,1981-02-20,ice,?,?,,"ice, not rock"
+collapses.csv,gf-as-59,Zari-Cho Lake,China,1981-06-24,ice,?,?,,"ice, not rock"
+collapses.csv,gf-na-6,Mt. Baker Volcano-1983,United States,1981-07-03,ice,350000,?,,"ice, not rock"
+collapses.csv,gf-as-51,Cirenmaco (Zhangzangbo) Lake,China,1981-07-11,ice,?,?,,"ice, not rock"
+collapses.csv,gf-eu-153,Hochfirn-1981,Switzerland,1981-01-01,ice,?,?,,"ice, not rock"
+collapses.csv,gf-eu-157,Hohbalm-1981,Switzerland,1981-01-01,ice,?,?,,"ice, not rock"
+collapses.csv,gf-eu-75,Corbassiere-1981,Switzerland,1981-01-01,ice,?,?,,"ice, not rock"
+collapses.csv,gf-eu-106,Flirscher Ferner-1982,Austria,1982-02-09,ice,500000,?,,"ice, not rock"
+collapses.csv,gf-eu-168,Nest-1982,Switzerland,1982-02-01,ice,15000,?,,"ice, not rock"
+collapses.csv,gf-eu-130,Mönch-Süd-1982,Switzerland,1982-05-05,ice,?,?,,"ice, not rock"
+collapses.csv,gf-eu-87,Eiger-1982,Switzerland,1982-05-01,ice,275000,?,,"ice, not rock"
+collapses.csv,gf-eu-156,Hohbalm-1982,Switzerland,1982-06-01,ice,?,?,,"ice, not rock"
+collapses.csv,gf-as-63,Jinco Lake,Nepal,1982-08-27,ice,?,?,,"ice, not rock"
+collapses.csv,gf-sn-39,Laguna Milluacocha,Peru,1982-08-31,ice,?,?,,"ice, not rock"
+collapses.csv,gf-as-25,Mt. Everest-1982,Nepal,1982-09-02,ice,?,?,,"ice, not rock"
+collapses.csv,gf-eu-171,Oberer Grindelwald-1982,Switzerland,1982-09-05,ice,?,?,,"ice, not rock"
+collapses.csv,gf-as-89,Tushinskiy Glacier,Kazakhstan,1982-09-08,ice,?,?,,"ice, not rock"
+collapses.csv,gf-eu-118,Silberhorn-1982,Switzerland,1982-11-06,ice,?,?,,"ice, not rock"
+collapses.csv,gf-eu-119,Silberhorn-1982,Switzerland,1982-01-01,ice,?,?,,"ice, not rock"
+collapses.csv,gf-eu-27,Biferten-1982,Switzerland,1982-01-01,ice,?,?,,"ice, not rock"
+collapses.csv,gf-eu-129,Mönch-Süd-1983,Switzerland,1983-05-10,ice,60000,?,,"ice, not rock"
+collapses.csv,gf-eu-250,Tschierva-1983,Switzerland,1983-05-12,ice,?,?,,"ice, not rock"
+collapses.csv,gf-eu-249,Tschierva-1983,Switzerland,1983-06-15,ice,?,?,,"ice, not rock"
+collapses.csv,gf-na-49,Marvine Glacier,United States,1983-07-15,ice,3000000,?,,"ice, not rock"
+collapses.csv,gf-na-46,Nostetuko Lake-1983,Canada,1983-07-19,ice,?,?,,"ice, not rock"
+collapses.csv,gf-na-25,"Illiamna Volcano, Red-1983",United States,1983-07-01,ice,?,?,,"ice, not rock"
+collapses.csv,hma-55,"Peilong Gully, Bayi District, Linzhi City, Tibet",China,1983-07-01,mixed,?,?,C05,in the case table
+collapses.csv,gf-eu-256,Unterer Grindelwald-1983,Switzerland,1983-09-03,ice,?,?,,"ice, not rock"
+collapses.csv,gf-eu-56,Bockkar Kees-1983,Austria,1983-09-15,ice,500000,?,,"ice, not rock"
+collapses.csv,gf-eu-208,Rosenalui-1983,Switzerland,1983-09-19,ice,?,?,,"ice, not rock"
+collapses.csv,gf-eu-79,d'Epicoune-1983,Switzerland,1983-09-01,ice,?,?,,"ice, not rock"
+collapses.csv,gf-eu-26,Biferten-1983,Switzerland,1983-01-01,ice,?,?,,"ice, not rock"
+collapses.csv,gf-eu-8,Balmhorn-1983,Switzerland,1983-01-01,ice,1000000,?,,"ice, not rock"
+collapses.csv,gf-eu-98,Fletschhorn-1983,Switzerland,1983-01-01,ice,660000,?,,"ice, not rock"
+collapses.csv,gf-sn-46,Soler Glacier-1984,Chile,1984-01-01,ice,?,?,,"ice, not rock"
+collapses.csv,gf-eu-67,Bourgeat-1984,France,1984-02-09,ice,?,?,,"ice, not rock"
+collapses.csv,gf-eu-127,Mönch-Süd-February 1984,Switzerland,1984-02-10,ice,60000,?,,"ice, not rock"
+collapses.csv,gf-eu-233,Taconnaz-1984,France,1984-02-15,ice,?,?,,"ice, not rock"
+collapses.csv,gf-eu-128,Mönch-Süd-July 1984,Switzerland,1984-07-05,ice,340000,?,,"ice, not rock"
+collapses.csv,stelias-1,"Saint Elias Mountains, rock avalanche 1",United States,1983-06-07,rock,?,830253,STE001,in the case table
+collapses.csv,stelias-2,"Saint Elias Mountains, rock avalanche 2",United States,1984-06-17,rock,?,410183,STE002,in the case table
+collapses.csv,hma-56,"Peilong Gully, Bayi District, Linzhi City, Tibet",China,1984-07-01,mixed,?,?,C06,in the case table
+collapses.csv,glacierbay-9,"Glacier Bay, rock avalanche 18",United States,?,rock,?,1661120,GLB018,in the case table
+collapses.csv,gf-as-24,Mt. Everest-1984,Nepal,1984-01-01,ice,?,?,,"ice, not rock"
+collapses.csv,glacierbay-21,"Glacier Bay, rock avalanche 17",United States,1985-05-21,rock,?,3736290,GLB017,in the case table
+collapses.csv,hma-54-2,"Peilong Gully, Bayi District, Linzhi City, Tibet",China,1985-06-01,rock,?,?,C07,in the case table
+collapses.csv,stelias-3,"Saint Elias Mountains, rock avalanche 3",United States,1985-06-29,rock,?,291251,STE003,in the case table
+collapses.csv,stelias-4,"Saint Elias Mountains, rock avalanche 4",United States,1985-06-29,rock,?,1424830,STE004,in the case table
+collapses.csv,gf-as-53,Dig Tsho Lake-1985,Nepal,1985-08-04,ice,10000,?,,"ice, not rock"
+collapses.csv,gf-eu-7,Balmhorn-1985,Switzerland,1985-10-06,ice,?,?,,"ice, not rock"
+collapses.csv,gf-sn-45,Soler Glacier-1985,Chile,1985-11-12,ice,?,?,,"ice, not rock"
+collapses.csv,gf-eu-116,Giesen-1986,Switzerland,1986-01-01,ice,?,?,,"ice, not rock"
+collapses.csv,gf-eu-41,Bis (Weisshorn)-1986,Switzerland,1986-02-04,ice,?,?,,"ice, not rock"
+collapses.csv,gf-eu-180,Palon della Mare-1986,Italy,1986-02-16,ice,?,?,,"ice, not rock"
+collapses.csv,stelias-5,"Saint Elias Mountains, rock avalanche 5",United States,1986-05-06,rock,?,276042,STE005,in the case table
+collapses.csv,glacierbay-10,"Glacier Bay, rock avalanche 15",United States,1985-10-12,rock,?,1431030,GLB015,in the case table
+collapses.csv,hma-54-3,"Peilong Gully, Bayi District, Linzhi City, Tibet",China,1986-06-01,rock,?,?,C07,in the case table
+collapses.csv,chugach-11,"Chugach Mountains, rock avalanche 11",United States,1986-06-26,rock,?,162609,CHU011,in the case table
+collapses.csv,stelias-6,"Saint Elias Mountains, rock avalanche 6",United States,1986-06-16,rock,?,446351,STE006,in the case table
+collapses.csv,stelias-7,"Saint Elias Mountains, rock avalanche 7",United States,1986-06-16,rock,?,422160,STE007,in the case table
+collapses.csv,stelias-8,"Saint Elias Mountains, rock avalanche 8",United States,1986-06-30,rock,?,1345930,STE008,in the case table
+collapses.csv,glacierbay-14,"Glacier Bay, rock avalanche 16",United States,1986-07-04,rock,?,680974,GLB016,in the case table
+collapses.csv,glacierbay-2,"Glacier Bay, rock avalanche 14",United States,1986-07-04,rock,?,284614,GLB014,in the case table
+collapses.csv,gf-eu-270,Baklibreen-1986,Norway,1986-07-27,ice,250000,?,,"ice, not rock"
+collapses.csv,gf-eu-275,Nigardsbreen-1986,Norway,1986-07-01,ice,?,?,,"ice, not rock"
+collapses.csv,hma-30,"Bualtar glacier basin, Gilgit-Baltistan",Pakistan,1986-07-01,rock,20000000,?,S08,in the case table
+collapses.csv,chugach-10,"Chugach Mountains, rock avalanche 10",United States,1986-08-13,rock,?,215004,CHU010,in the case table
+collapses.csv,stelias-9,"Saint Elias Mountains, rock avalanche 9",United States,1986-06-30,rock,?,2207530,STE009,in the case table
+collapses.csv,stelias-10,"Saint Elias Mountains, rock avalanche 10",United States,1987-07-05,rock,?,558046,STE010,in the case table
+collapses.csv,stelias-11,"Saint Elias Mountains, rock avalanche 11",United States,1987-07-28,rock,?,448828,STE011,in the case table
+collapses.csv,stelias-12,"Saint Elias Mountains, rock avalanche 12",United States,1987-07-28,rock,?,461403,STE012,in the case table
+collapses.csv,gf-eu-276,Frokosttindbreen-1987,Norway,1987-01-01,ice,?,?,,"ice, not rock"
+collapses.csv,gf-eu-278,Fonndalsbreen-1987,Norway,1987-01-01,ice,300000,?,,"ice, not rock"
+collapses.csv,gf-eu-232,Taconnaz-February 1988,France,1988-02-26,ice,?,?,,"ice, not rock"
+collapses.csv,gf-eu-231,Taconnaz-March 1988,France,1988-03-20,ice,400000,?,,"ice, not rock"
+collapses.csv,stelias-16,"Saint Elias Mountains, rock avalanche 16",United States,1987-08-29,rock,?,159556,STE016,in the case table
+collapses.csv,stelias-15,"Saint Elias Mountains, rock avalanche 15",United States,1988-05-04,rock,?,678352,STE015,in the case table
+collapses.csv,stelias-17,"Saint Elias Mountains, rock avalanche 17",United States,1987-08-29,rock,?,1062100,STE017,in the case table
+collapses.csv,stelias-18,"Saint Elias Mountains, rock avalanche 18",United States,1988-05-04,rock,?,167480,STE018,in the case table
+collapses.csv,glacierbay-18,"Glacier Bay, rock avalanche 13",United States,1988-04-20,rock,?,360030,GLB013,in the case table
+collapses.csv,gf-as-60,Mitui-Cho Lake,China,1988-07-14,ice,?,?,,"ice, not rock"
+collapses.csv,stelias-13,"Saint Elias Mountains, rock avalanche 13",United States,1988-06-27,rock,?,195102,STE013,in the case table
+collapses.csv,gf-as-76,Tsambagarav,Mongolia,1988-08-09,ice,6000000,?,,"ice, not rock"
+collapses.csv,stelias-14,"Saint Elias Mountains, rock avalanche 14",United States,1988-07-23,rock,?,1456080,STE014,in the case table
+collapses.csv,gf-eu-138,Gutz-1988,Switzerland,1988-01-01,ice,?,?,,"ice, not rock"
+collapses.csv,gf-sn-32,Laguna del Cerro Largo,Chile,1989-03-01,ice,?,?,,"ice, not rock"
+collapses.csv,stelias-19,"Saint Elias Mountains, rock avalanche 19",United States,1989-03-20,rock,?,3223190,STE019,in the case table
+collapses.csv,stelias-20,"Saint Elias Mountains, rock avalanche 20",United States,1989-04-21,rock,?,296697,STE020,in the case table
+collapses.csv,stelias-22,"Saint Elias Mountains, rock avalanche 22",United States,1989-03-20,rock,?,1251960,STE022,in the case table
+collapses.csv,stelias-24,"Saint Elias Mountains, rock avalanche 24",United States,1989-03-20,rock,?,436975,STE024,in the case table
+collapses.csv,chugach-12,"Chugach Mountains, rock avalanche 12",United States,1989-06-26,rock,?,870767,CHU012,in the case table
+collapses.csv,chugach-14,"Chugach Mountains, rock avalanche 14",United States,1989-06-26,rock,?,221246,CHU014,in the case table
+collapses.csv,gf-eu-223,Superiore di Coolidge-1989,Italy,1989-07-06,ice,200000,?,,"ice, not rock"
+collapses.csv,stelias-21,"Saint Elias Mountains, rock avalanche 21",United States,1989-03-20,rock,?,572456,STE021,in the case table
+collapses.csv,stelias-23,"Saint Elias Mountains, rock avalanche 23",United States,1989-06-08,rock,?,511760,STE023,in the case table
+collapses.csv,usgs-121,"Russell Cliff 1, Mount Rainier",United States,1989-08-16T17:06:19,rock,?,?,,size not known
+collapses.csv,usgs-122,"Russell Cliff 2, Mount Rainier",United States,1989-08-16T17:14:09,rock,?,?,,size not known
+collapses.csv,usgs-123,"Russell Cliff 3, Mount Rainier",United States,1989-08-16T17:15:23,rock,?,?,,size not known
+collapses.csv,usgs-106,"Russell Cliff main, Mount Rainier",United States,1989-08-16T17:21:12,rock,300000,15000,,below 0.5 million m3 and 0.1 km2
+collapses.csv,gf-eu-97,Fletschhorn-1989,Switzerland,1989-10-01,ice,10000,?,,"ice, not rock"
+collapses.csv,gf-eu-230,Taconnaz-1990,France,1990-02-17,ice,1000000,?,,"ice, not rock"
+collapses.csv,stelias-25,"Saint Elias Mountains, rock avalanche 25",United States,1990-04-08,rock,?,653957,STE025,in the case table
+collapses.csv,stelias-26,"Saint Elias Mountains, rock avalanche 26",United States,1990-05-26,rock,?,278797,STE026,in the case table
+collapses.csv,gf-as-64,Lenin Peak,Kyrgyzstan–Tajikistan,1990-07-13,ice,?,?,,"ice, not rock"
+collapses.csv,stelias-28,"Saint Elias Mountains, rock avalanche 28",United States,1990-05-26,rock,?,578086,STE028,in the case table
+collapses.csv,stelias-27,"Saint Elias Mountains, rock avalanche 27",United States,1990-07-20,rock,?,261691,STE027,in the case table
+collapses.csv,gf-eu-86,Eiger-1990,Switzerland,1990-08-20,ice,100000,?,,"ice, not rock"
+collapses.csv,hma-54-4,"Peilong Gully, Bayi District, Linzhi City, Tibet",China,1989-01-01,rock,?,?,,size not known
+collapses.csv,stelias-29,"Saint Elias Mountains, rock avalanche 29",United States,1991-03-24,rock,?,338340,STE029,in the case table
+collapses.csv,stelias-30,"Saint Elias Mountains, rock avalanche 30",United States,1991-05-04,rock,?,253403,STE030,in the case table
+collapses.csv,chugach-3,"Chugach Mountains, rock avalanche 3",United States,1989-08-20,rock,?,297128,,nothing found on where the run ended
+collapses.csv,gf-as-62,Chubung Lake,Nepal,1991-07-12,ice,?,?,,"ice, not rock"
+collapses.csv,gf-sn-16,Laguna 513,Peru,1991-01-01,ice,?,?,,"ice, not rock"
+collapses.csv,stelias-36,"Saint Elias Mountains, rock avalanche 36",United States,1992-04-04,rock,?,2017520,STE036,in the case table
+collapses.csv,stelias-31,"Saint Elias Mountains, rock avalanche 31",United States,1992-05-22,rock,?,558271,STE031,in the case table
+collapses.csv,stelias-37,"Saint Elias Mountains, rock avalanche 37",United States,1992-05-22,rock,?,169212,STE037,in the case table
+collapses.csv,chugach-2,"Chugach Mountains, rock avalanche 2",United States,1991-06-15,rock,?,356716,CHU002,in the case table
+collapses.csv,stelias-35,"Saint Elias Mountains, rock avalanche 35",United States,1992-07-02,rock,?,223626,STE035,in the case table
+collapses.csv,stelias-33,"Saint Elias Mountains, rock avalanche 33",United States,1992-07-25,rock,?,4359870,STE033,in the case table
+collapses.csv,stelias-34,"Saint Elias Mountains, rock avalanche 34",United States,1992-07-02,rock,?,1068650,STE034,in the case table
+collapses.csv,stelias-32,"Saint Elias Mountains, rock avalanche 32",United States,1992-07-02,rock,?,473791,STE032,in the case table
+collapses.csv,gf-eu-255,Unterer Grindelwald-1992,Switzerland,1992-08-11,ice,?,?,,"ice, not rock"
+collapses.csv,usgs-126,"Russell Cliff, Mount Rainier",United States,1992-10-23T15:58:36,rock,75000,?,,below 0.5 million m3 and 0.1 km2
+collapses.csv,gf-as-104,Langbu Co,China,1992-09-01,ice,?,?,,"ice, not rock"
+collapses.csv,hma-35,"Chillinji Glacier, Gilgit-Baltistan",Pakistan,1991-01-01,rock,?,?,S13,in the case table
+collapses.csv,stelias-43,"Saint Elias Mountains, rock avalanche 43",United States,1992-10-13,rock,?,1492820,STE043,in the case table
+collapses.csv,gf-eu-179,Palon della Mare-1993,Italy,1993-03-01,ice,?,?,,"ice, not rock"
+collapses.csv,gf-na-39,Mt. Sanford-1993,United States,1993-04-01,mixed,?,?,,size not known
+collapses.csv,stelias-38,"Saint Elias Mountains, rock avalanche 38",United States,1993-05-16,rock,?,245030,STE038,in the case table
+collapses.csv,chugach-4,"Chugach Mountains, rock avalanche 4",United States,1993-01-03,rock,?,312193,CHU004,in the case table
+collapses.csv,chugach-75,"Chugach Mountains, rock avalanche 75",United States,1993-01-03,rock,?,507574,CHU075,in the case table
+collapses.csv,gf-as-78,Ama Dablam Lake,Nepal,1993-07-02,ice,?,?,,"ice, not rock"
+collapses.csv,stelias-39,"Saint Elias Mountains, rock avalanche 39",United States,1993-06-01,rock,?,244239,STE039,in the case table
+collapses.csv,stelias-40,"Saint Elias Mountains, rock avalanche 40",United States,1993-06-01,rock,?,829181,STE040,in the case table
+collapses.csv,chugach-31,"Chugach Mountains, rock avalanche 31",United States,1993-01-03,rock,?,225549,CHU031,in the case table
+collapses.csv,chugach-33,"Chugach Mountains, rock avalanche 33",United States,1993-01-03,rock,?,514737,CHU033,in the case table
+collapses.csv,chugach-37,"Chugach Mountains, rock avalanche 37",United States,1993-06-28,rock,?,156451,CHU037,in the case table
+collapses.csv,gf-eu-55,Bockkar Kees-1993,Austria,1993-07-19,ice,2000000,?,,"ice, not rock"
+collapses.csv,gf-eu-267,The Whymper Serac-1993,Italy,1993-08-02,ice,?,?,,"ice, not rock"
+collapses.csv,stelias-41,"Saint Elias Mountains, rock avalanche 41",United States,1993-07-12,rock,?,162369,STE041,in the case table
+collapses.csv,stelias-42,"Saint Elias Mountains, rock avalanche 42",United States,1993-07-12,rock,?,219431,STE042,in the case table
+collapses.csv,gf-eu-31,Birch-1993,Switzerland,1993-12-18,ice,40000,?,,"ice, not rock"
+collapses.csv,gf-eu-66,Bourgeat-1993,France,1993-12-26,ice,150000,?,,"ice, not rock"
+collapses.csv,gf-eu-92,Fee-1994,Switzerland,1994-01-02,ice,?,?,,"ice, not rock"
+collapses.csv,gf-eu-254,Unterer Grindelwald-1994,Switzerland,1994-05-02,ice,?,?,,"ice, not rock"
+collapses.csv,gf-sn-31,Mt. Nevado Del Huila,Colombia,1994-06-06,mixed,?,?,,size not known
+collapses.csv,stelias-45,"Saint Elias Mountains, rock avalanche 45",United States,1994-04-26,rock,?,3430500,STE045,in the case table
+collapses.csv,stelias-46,"Saint Elias Mountains, rock avalanche 46",United States,1994-04-26,rock,?,435973,STE046,in the case table
+collapses.csv,stelias-47,"Saint Elias Mountains, rock avalanche 47",United States,1994-04-26,rock,?,130093,STE047,in the case table
+collapses.csv,stelias-50,"Saint Elias Mountains, rock avalanche 50",United States,1994-04-26,rock,?,428554,STE050,in the case table
+collapses.csv,chugach-77,"Chugach Mountains, rock avalanche 77",United States,1993-07-14,rock,?,1058750,CHU077,in the case table
+collapses.csv,gf-na-24,"Illiamna Volcano, Red-1994",United States,1994-06-30,mixed,16500000,?,,nothing found on where the run ended
+collapses.csv,gf-sn-11,Mt. Tinguiririca Volcano-1994,Chile,1994-06-27,ice,5000000,?,,"ice, not rock"
+collapses.csv,gf-as-18,Shuraki Kapali-1994 (Sk-94),Tajikistan,1994-07-06,mixed,?,?,,size not known
+collapses.csv,chugach-76,"Chugach Mountains, rock avalanche 76",United States,1994-06-23,rock,?,464802,CHU076,in the case table
+collapses.csv,stelias-44,"Saint Elias Mountains, rock avalanche 44",United States,1994-06-13,rock,?,285182,STE044,in the case table
+collapses.csv,stelias-48,"Saint Elias Mountains, rock avalanche 48",United States,1994-07-08,rock,?,261282,STE048,in the case table
+collapses.csv,glacierbay-20,"Glacier Bay, rock avalanche 12",United States,1994-06-15,rock,?,318481,GLB012,in the case table
+collapses.csv,chugach-78,"Chugach Mountains, rock avalanche 78",United States,1994-07-27,rock,?,276797,CHU078,in the case table
+collapses.csv,chugach-93,"Chugach Mountains, rock avalanche 93",United States,1994-06-23,rock,?,125534,CHU093,in the case table
+collapses.csv,glacierbay-19,"Glacier Bay, rock avalanche 11",United States,1994-06-15,rock,?,1523140,GLB011,in the case table
+collapses.csv,gf-eu-274,Nigardsbreen-1994,Norway,1994-08-12,ice,?,?,,"ice, not rock"
+collapses.csv,stelias-49,"Saint Elias Mountains, rock avalanche 49",United States,1994-07-31,rock,?,149766,STE049,in the case table
+collapses.csv,chugach-79,"Chugach Mountains, rock avalanche 79",United States,1994-08-10,rock,?,271545,CHU079,in the case table
+collapses.csv,gf-na-38,Mt. Sanford-1994,United States,1994-09-30,mixed,?,?,,size not known
+collapses.csv,glacierbay-25,"Glacier Bay, rock avalanche 21",United States,1995-04-24,rock,?,160564,GLB021,in the case table
+collapses.csv,stelias-51,"Saint Elias Mountains, rock avalanche 51",United States,1995-04-29,rock,?,1698460,STE051,in the case table
+collapses.csv,stelias-59,"Saint Elias Mountains, rock avalanche 59",United States,1995-04-29,rock,?,496276,STE059,in the case table
+collapses.csv,glacierbay-1,"Glacier Bay, rock avalanche 9",United States,1995-05-01,rock,?,114020,GLB009,in the case table
+collapses.csv,glacierbay-17,"Glacier Bay, rock avalanche 10",United States,1995-05-01,rock,?,150772,GLB010,in the case table
+collapses.csv,stelias-53,"Saint Elias Mountains, rock avalanche 53",United States,1995-06-09,rock,?,429856,STE053,in the case table
+collapses.csv,stelias-55,"Saint Elias Mountains, rock avalanche 55",United States,1995-06-09,rock,?,824964,STE055,in the case table
+collapses.csv,chugach-32,"Chugach Mountains, rock avalanche 32",United States,1994-09-27,rock,?,268937,CHU032,in the case table
+collapses.csv,chugach-5,"Chugach Mountains, rock avalanche 5",United States,1995-06-12,rock,?,208218,CHU005,in the case table
+collapses.csv,chugach-80,"Chugach Mountains, rock avalanche 80",United States,1995-07-21,rock,?,443491,CHU080,in the case table
+collapses.csv,stelias-52,"Saint Elias Mountains, rock avalanche 52",United States,1995-07-09,rock,?,953776,STE052,in the case table
+collapses.csv,stelias-54,"Saint Elias Mountains, rock avalanche 54",United States,1995-07-09,rock,?,114528,STE054,in the case table
+collapses.csv,stelias-56,"Saint Elias Mountains, rock avalanche 56",United States,1995-07-09,rock,?,439900,STE056,in the case table
+collapses.csv,stelias-57,"Saint Elias Mountains, rock avalanche 57",United States,1995-04-29,rock,?,1743990,STE057,in the case table
+collapses.csv,stelias-58,"Saint Elias Mountains, rock avalanche 58",United States,1995-06-09,rock,?,426004,STE058,in the case table
+collapses.csv,stelias-60,"Saint Elias Mountains, rock avalanche 60",United States,1995-06-09,rock,?,316190,STE060,in the case table
+collapses.csv,stelias-61,"Saint Elias Mountains, rock avalanche 61",United States,1995-06-09,rock,?,170585,STE061,in the case table
+collapses.csv,gf-as-109,Zana Co,China,1995-01-01,ice,?,?,,"ice, not rock"
+collapses.csv,gf-eu-174,Orientale della Rasica-1995,Italy,1995-01-01,ice,?,?,,"ice, not rock"
+collapses.csv,stelias-62,"Saint Elias Mountains, rock avalanche 62",United States,1996-05-01,rock,?,778542,STE062,in the case table
+collapses.csv,stelias-63,"Saint Elias Mountains, rock avalanche 63",United States,1996-06-02,rock,?,1317490,STE063,in the case table
+collapses.csv,gf-sn-38,Laguna Sisaypampa-1996,Peru,1996-07-12,ice,?,?,,"ice, not rock"
+collapses.csv,gf-eu-266,The Whymper Serac-1996,Italy,1996-07-01,ice,?,?,,"ice, not rock"
+collapses.csv,gf-eu-165,Miage-1996,Italy,1996-08-09,ice,16000,?,,"ice, not rock"
+collapses.csv,gf-eu-137,Gutz-1996,Switzerland,1996-09-05,ice,300000,?,,"ice, not rock"
+collapses.csv,stelias-64,"Saint Elias Mountains, rock avalanche 64",United States,1996-07-04,rock,?,454268,STE064,in the case table
+collapses.csv,stelias-65,"Saint Elias Mountains, rock avalanche 65",United States,1996-07-04,rock,?,201235,STE065,in the case table
+collapses.csv,gf-eu-173,Orientale della Rasica-1996,Italy,1996-09-01,ice,?,?,,"ice, not rock"
+collapses.csv,gf-as-116,Zhalonggabu,China,1995-01-01,ice,?,?,,"ice, not rock"
+collapses.csv,gf-eu-265,The Whymper Serac-1997,Italy,1997-01-24,ice,30000,?,,"ice, not rock"
+collapses.csv,gf-na-23,"Illiamna Volcano, Red-1997",United States,1997-05-19,ice,14000000,?,,"ice, not rock"
+collapses.csv,stelias-67,"Saint Elias Mountains, rock avalanche 67",United States,1997-05-27,rock,?,671556,STE067,in the case table
+collapses.csv,stelias-69,"Saint Elias Mountains, rock avalanche 69",United States,1997-05-27,rock,?,277508,STE069,in the case table
+collapses.csv,gf-na-5,Mt. Baker Volcano-1997,United States,1997-07-14,ice,300000,?,,"ice, not rock"
+collapses.csv,gf-eu-241,Tournelon Blanc-1997,Switzerland,1997-07-01,ice,?,?,,"ice, not rock"
+collapses.csv,chugach-113,"Chugach Mountains, rock avalanche 113",United States,1997-07-03,rock,?,246087,CHU113,in the case table
+collapses.csv,gf-na-9,Diadem Glacier,Canada,1997-08-12,ice,6000000,?,,"ice, not rock"
+collapses.csv,gf-eu-91,Fee-1997,Switzerland,1997-07-01,ice,?,?,,"ice, not rock"
+collapses.csv,stelias-66,"Saint Elias Mountains, rock avalanche 66",United States,1997-06-30,rock,?,135893,STE066,in the case table
+collapses.csv,stelias-68,"Saint Elias Mountains, rock avalanche 68",United States,1997-06-30,rock,?,711619,STE068,in the case table
+collapses.csv,gf-na-37,Mt. Sanford-1997,United States,1997-09-30,mixed,?,?,,size not known
+collapses.csv,usgs-7,Mount Adams,United States,1997-10-20T07:31:22,mixed,3600000,?,U007,in the case table
+collapses.csv,usgs-9,Mount Adams,United States,1997-10-24T14:29:03,rock,?,?,U007,in the case table
+collapses.csv,gf-as-92,Kongyangmi La Tsho,India,1997-01-04,ice,?,?,,"ice, not rock"
+collapses.csv,gf-sn-22,Mt. Huascarán Northe-1997,Peru,1997-12-10,mixed,?,?,,size not known
+collapses.csv,usgs-285,Montserrat,Montserrat,1997-12-26T07:02:40,earth,46000000,10000000,,"soil, moraine or not a slope failure"
+collapses.csv,gf-sn-37,Laguna Sisaypampa-1998,Peru,1998-02-27,ice,?,?,,"ice, not rock"
+collapses.csv,gf-sn-36,Laguna Sisaypampa-March 1998,Peru,1998-03-12,ice,?,?,,"ice, not rock"
+collapses.csv,gf-eu-199,Planpincieux-1998,Italy,1998-05-30,ice,250000,?,,"ice, not rock"
+collapses.csv,gf-eu-264,The Whymper Serac-1998,Italy,1998-06-01,ice,150000,?,,"ice, not rock"
+collapses.csv,stelias-76,"Saint Elias Mountains, rock avalanche 76",United States,1998-06-01,rock,?,1049030,STE076,in the case table
+collapses.csv,stelias-74,"Saint Elias Mountains, rock avalanche 74",United States,1998-06-01,rock,?,352193,STE074,in the case table
+collapses.csv,gf-eu-240,Tournelon Blanc-1998,Switzerland,1998-07-01,ice,?,?,,"ice, not rock"
+collapses.csv,stelias-72,"Saint Elias Mountains, rock avalanche 72",United States,1998-06-24,rock,?,345437,STE072,in the case table
+collapses.csv,stelias-73,"Saint Elias Mountains, rock avalanche 73",United States,1998-06-24,rock,?,609404,STE073,in the case table
+collapses.csv,stelias-75,"Saint Elias Mountains, rock avalanche 75",United States,1998-07-01,rock,?,275683,STE075,in the case table
+collapses.csv,gf-as-54,Tam Pokhari Lake,Nepal,1998-09-03,ice,?,?,,"ice, not rock"
+collapses.csv,stelias-70,"Saint Elias Mountains, rock avalanche 70",United States,1998-07-01,rock,?,619147,STE070,in the case table
+collapses.csv,stelias-71,"Saint Elias Mountains, rock avalanche 71",United States,1998-08-04,rock,?,409952,STE071,in the case table
+collapses.csv,gf-sn-35,Laguna Sisaypampa-November 1998,Peru,1998-11-22,ice,?,?,,"ice, not rock"
+collapses.csv,gf-as-31,Mustang-1998,Nepal,1998-01-01,ice,?,?,,"ice, not rock"
+collapses.csv,gf-as-97,Gangri Tsho,Bhutan,1998-01-01,ice,?,?,,"ice, not rock"
+collapses.csv,gf-eu-229,Taconnaz-1999,France,1999-02-11,ice,750000,?,,"ice, not rock"
+collapses.csv,stelias-80,"Saint Elias Mountains, rock avalanche 80",United States,1998-10-30,rock,?,904055,STE080,in the case table
+collapses.csv,gf-eu-40,Bis (Weisshorn)-1999,Switzerland,1999-03-01,ice,?,?,,"ice, not rock"
+collapses.csv,gf-eu-218,Sillere-1999,Switzerland,1999-06-11,ice,100000,?,,"ice, not rock"
+collapses.csv,gf-eu-121,Gorner-1999,Switzerland,1999-06-20,ice,?,?,,"ice, not rock"
+collapses.csv,stelias-79,"Saint Elias Mountains, rock avalanche 79",United States,1999-07-13,rock,?,317667,STE079,in the case table
+collapses.csv,chugach-16,"Chugach Mountains, rock avalanche 16",United States,1999-06-23,rock,?,176582,CHU016,in the case table
+collapses.csv,chugach-27,"Chugach Mountains, rock avalanche 27",United States,1995-07-21,rock,?,177827,CHU032,in the case table
+collapses.csv,chugach-81,"Chugach Mountains, rock avalanche 81",United States,1999-06-23,rock,?,512814,CHU081,in the case table
+collapses.csv,chugach-82,"Chugach Mountains, rock avalanche 82",United States,1999-06-23,rock,?,454848,CHU082,in the case table
+collapses.csv,chugach-94,"Chugach Mountains, rock avalanche 94",United States,1995-07-21,rock,?,324288,,nothing found on where the run ended
+collapses.csv,chugach-95,"Chugach Mountains, rock avalanche 95",United States,1995-07-21,rock,?,111079,,nothing found on where the run ended
+collapses.csv,gf-eu-136,Gutz-1999,Switzerland,1999-08-14,ice,30000,?,,"ice, not rock"
+collapses.csv,stelias-77,"Saint Elias Mountains, rock avalanche 77",United States,1999-07-13,rock,?,794048,STE077,in the case table
+collapses.csv,stelias-78,"Saint Elias Mountains, rock avalanche 78",United States,1999-07-22,rock,?,1711280,STE078,in the case table
+collapses.csv,gf-eu-178,Palon della Mare-1999,Italy,1999-10-23,ice,?,?,,"ice, not rock"
+collapses.csv,gf-eu-3,Allalin-1999,Switzerland,1999-10-31,ice,160000,?,,"ice, not rock"
+collapses.csv,gf-eu-18,Bider-1999,Switzerland,1999-11-04,ice,?,?,,"ice, not rock"
+collapses.csv,gf-eu-30,Birch-1999,Switzerland,1999-12-29,ice,1000,?,,"ice, not rock"
+collapses.csv,usgs-85,Middle Brother,United States,2000-02-22T16:34:48,rock,17477,?,,below 0.5 million m3 and 0.1 km2
+collapses.csv,usgs-270,"Yìgòng, Tibet",China,2000-04-09T12:00:00,rock,300000000,18900000,W01,in the case table
+collapses.csv,hma-36,"North Terong Glacier, Ladakh, Kashmir",Pakistan and India,2000-04-01,rock,7600000,?,S14,in the case table
+collapses.csv,stelias-81,"Saint Elias Mountains, rock avalanche 81",United States,2000-05-20,rock,?,172376,STE081,in the case table
+collapses.csv,glacierbay-22,"Glacier Bay, rock avalanche 8",United States,2000-05-31,rock,?,260613,GLB008,in the case table
+collapses.csv,chugach-17,"Chugach Mountains, rock avalanche 17",United States,2000-06-15,rock,?,224274,CHU017,in the case table
+collapses.csv,chugach-20,"Chugach Mountains, rock avalanche 20",United States,2000-07-03,rock,?,161860,CHU020,in the case table
+collapses.csv,gf-eu-2,Allalin-2000,Switzerland,2000-07-31,ice,1000000,?,,"ice, not rock"
+collapses.csv,chugach-34,"Chugach Mountains, rock avalanche 34",United States,2000-07-26,rock,?,237641,CHU034,in the case table
+collapses.csv,gf-eu-183,Pizzo Torrone Est-2000,Italy,2000-08-11,ice,?,?,,"ice, not rock"
+collapses.csv,stelias-82,"Saint Elias Mountains, rock avalanche 82",United States,2000-07-07,rock,?,979671,STE082,in the case table
+collapses.csv,gf-sn-44,Lake C_093,Peru,2000-09-03,ice,?,?,,"ice, not rock"
+collapses.csv,usgs-348,"Paatuut, Greenland",Greenland,2000-11-21T18:04:30,rock,90000000,?,,falls into the sea or a crater lake: no river
+collapses.csv,gf-as-34,Kunlun Shan-K1,China,2000-01-01,ice,150000,?,,"ice, not rock"
+collapses.csv,gf-na-22,"Illiamna Volcano, Red-2000",United States,2000-01-01,mixed,?,?,,size not known
+collapses.csv,hma-42-1,"Shikorchi detachment, Tajikabad",Tajikistan,2001-03-01,mixed,?,?,,size not known
+collapses.csv,stelias-90,"Saint Elias Mountains, rock avalanche 90",United States,2001-03-20,rock,?,2379830,STE090,in the case table
+collapses.csv,gf-as-35,Kunlun Shan-K2,China,2000-10-01,ice,1000000,?,,"ice, not rock"
+collapses.csv,stelias-83,"Saint Elias Mountains, rock avalanche 83",United States,2001-04-21,rock,?,341432,STE083,in the case table
+collapses.csv,chugach-18,"Chugach Mountains, rock avalanche 18",United States,2001-06-02,rock,?,152903,CHU018,in the case table
+collapses.csv,stelias-84,"Saint Elias Mountains, rock avalanche 84",United States,2001-06-08,rock,?,935647,STE084,in the case table
+collapses.csv,chugach-28,"Chugach Mountains, rock avalanche 28",United States,2001-06-02,rock,?,126678,CHU028,in the case table
+collapses.csv,stelias-86,"Saint Elias Mountains, rock avalanche 86",United States,2001-06-24,rock,?,939651,STE086,in the case table
+collapses.csv,stelias-89,"Saint Elias Mountains, rock avalanche 89",United States,2001-07-01,rock,?,183578,STE089,in the case table
+collapses.csv,stelias-91,"Saint Elias Mountains, rock avalanche 91",United States,2001-07-01,rock,?,326110,STE091,in the case table
+collapses.csv,stelias-92,"Saint Elias Mountains, rock avalanche 92",United States,2001-07-01,rock,?,588261,STE092,in the case table
+collapses.csv,stelias-85,"Saint Elias Mountains, rock avalanche 85",United States,2001-06-24,rock,?,576845,STE085,in the case table
+collapses.csv,stelias-87,"Saint Elias Mountains, rock avalanche 87",United States,2001-07-17,rock,?,530586,STE087,in the case table
+collapses.csv,stelias-88,"Saint Elias Mountains, rock avalanche 88",United States,2001-07-19,rock,?,188186,STE088,in the case table
+collapses.csv,gf-eu-273,Nigardsbreen-2001,Norway,2001-08-16,ice,?,?,,"ice, not rock"
+collapses.csv,gf-eu-85,Eiger-2001,Switzerland,2001-08-01,ice,?,?,,"ice, not rock"
+collapses.csv,gf-sn-27,Mt. Vallunaraju,Peru,2001-11-18,ice,?,?,,"ice, not rock"
+collapses.csv,gf-eu-16,Belvedere-1999,Italy,1999-01-01,ice,?,?,,"ice, not rock"
+collapses.csv,gf-eu-217,Sillere-2001,Switzerland,2001-01-01,ice,?,?,,"ice, not rock"
+collapses.csv,gf-as-38,Kunlun Shan-B3,China,2001-01-10,ice,700000,?,,"ice, not rock"
+collapses.csv,gf-as-39,Kunlun Shan-B4,China,2001-01-10,ice,1100000,?,,"ice, not rock"
+collapses.csv,gf-as-36,Kunlun Shan-B1,China,2001-10-01,ice,500000,?,,"ice, not rock"
+collapses.csv,gf-as-37,Kunlun Shan-B2,China,2001-10-01,ice,1100000,?,,"ice, not rock"
+collapses.csv,stelias-97,"Saint Elias Mountains, rock avalanche 97",United States,2002-05-17,rock,?,147685,STE097,in the case table
+collapses.csv,usgs-236,"Tavanasa, Switzerland",Switzerland,2002-06-06T08:36:58,rock,90000,?,,below 0.5 million m3 and 0.1 km2
+collapses.csv,chugach-21,"Chugach Mountains, rock avalanche 21",United States,2002-06-14,rock,?,126150,CHU021,in the case table
+collapses.csv,chugach-22,"Chugach Mountains, rock avalanche 22",United States,2002-06-14,rock,?,756371,CHU022,in the case table
+collapses.csv,chugach-23,"Chugach Mountains, rock avalanche 23",United States,2002-06-14,rock,?,259403,CHU023,in the case table
+collapses.csv,usgs-255,"Vicosoprano, Switzerland",Switzerland,2002-07-13T13:02:23,rock,50000,?,,below 0.5 million m3 and 0.1 km2
+collapses.csv,stelias-96,"Saint Elias Mountains, rock avalanche 96",United States,2002-05-26,rock,?,124860,STE096,in the case table
+collapses.csv,stelias-98,"Saint Elias Mountains, rock avalanche 98",United States,2002-05-26,rock,?,203232,STE098,in the case table
+collapses.csv,chugach-24,"Chugach Mountains, rock avalanche 24",United States,2002-07-07,rock,?,446491,CHU024,in the case table
+collapses.csv,stelias-94,"Saint Elias Mountains, rock avalanche 94",United States,2002-07-13,rock,?,803667,STE094,in the case table
+collapses.csv,stelias-95,"Saint Elias Mountains, rock avalanche 95",United States,2002-07-13,rock,?,247068,STE095,in the case table
+collapses.csv,stelias-93,"Saint Elias Mountains, rock avalanche 93",United States,2002-07-13,rock,?,595340,STE093,in the case table
+collapses.csv,gf-eu-177,Palon della Mare-2002,Italy,2002-08-25,ice,80000,?,,"ice, not rock"
+collapses.csv,gf-eu-109,Frébouge-2002,Italy,2002-09-18,ice,100000,?,,"ice, not rock"
+collapses.csv,gf-as-73,Kolka-2002,Russia,2002-09-20,ice,130000000,?,L04,in the case table
+collapses.csv,usgs-234,"Medji, Switzerland",Switzerland,2002-11-21T14:20:49,rock,70000,?,,below 0.5 million m3 and 0.1 km2
+collapses.csv,gf-as-110,Jialong Co,China,2002-01-01,ice,?,?,,"ice, not rock"
+collapses.csv,gf-as-111,Dega Co,China,2002-01-01,ice,?,?,,"ice, not rock"
+collapses.csv,gf-as-91,Dareco South,China,2002-01-01,ice,?,?,,"ice, not rock"
+collapses.csv,gf-sn-4,Laguna Palcacocha-2003,Peru,2003-03-01,ice,?,?,,"ice, not rock"
+collapses.csv,gf-eu-54,Bockkarkees-2003,Austria,2003-06-26,ice,500000,?,,"ice, not rock"
+collapses.csv,gf-eu-170,Oberer Grindelwald-2003,Switzerland,2003-07-14,ice,?,?,,"ice, not rock"
+collapses.csv,gf-eu-108,Frebouge-2003,Italy,2003-07-17,ice,?,?,,"ice, not rock"
+collapses.csv,chugach-38,"Chugach Mountains, rock avalanche 38",United States,2003-07-04,rock,?,193983,CHU038,in the case table
+collapses.csv,chugach-6,"Chugach Mountains, rock avalanche 6",United States,2003-07-04,rock,?,249692,CHU006,in the case table
+collapses.csv,stelias-101,"Saint Elias Mountains, rock avalanche 101",United States,2003-05-20,rock,?,145603,STE101,in the case table
+collapses.csv,stelias-102,"Saint Elias Mountains, rock avalanche 102",United States,2003-05-20,rock,?,853944,STE102,in the case table
+collapses.csv,stelias-103,"Saint Elias Mountains, rock avalanche 103",United States,2003-05-20,rock,?,809029,STE103,in the case table
+collapses.csv,usgs-54,"Red Glacier, Iliamna",United States,2003-07-25T10:20:37,ice,16000000,?,U057,in the case table
+collapses.csv,stelias-99,"Saint Elias Mountains, rock avalanche 99",United States,2003-07-24,rock,?,884020,STE099,in the case table
+collapses.csv,stelias-100,"Saint Elias Mountains, rock avalanche 100",United States,2003-07-24,rock,?,439979,STE100,in the case table
+collapses.csv,chugach-51,"Chugach Mountains, rock avalanche 51",United States,2003-08-05,rock,?,250245,CHU051,in the case table
+collapses.csv,gf-as-13,Shuraki Kapali-2003 (Sk-03),Tajikistan,2003-09-01,ice,3000000,?,,"ice, not rock"
+collapses.csv,gf-sn-20,Mt. Huandoy-2003,Peru,2003-10-14,ice,?,?,,"ice, not rock"
+collapses.csv,gf-as-32,Mustang-2003,Nepal,2003-01-01,ice,?,?,,"ice, not rock"
+collapses.csv,gf-eu-90,Fee-2003,Switzerland,2003-01-01,ice,?,?,,"ice, not rock"
+collapses.csv,gf-as-7,Amney Machen-2004,China,2004-01-26,ice,20000000,?,S06,in the case table
+collapses.csv,usgs-55,"Umbrella Glacier, Iliamna",United States,2004-02-09T21:47:54,ice,3500000,?,U057,in the case table
+collapses.csv,hma-22-1,"Yulong Mountain, Lijiang City, Yunnan",China,2004-03-01,mixed,?,?,S04,in the case table
+collapses.csv,gf-eu-159,Lex Blanche-2004,Italy,2004-05-10,ice,?,?,,"ice, not rock"
+collapses.csv,chugach-96,"Chugach Mountains, rock avalanche 96",United States,2004-05-26,rock,?,104952,CHU096,in the case table
+collapses.csv,chugach-19,"Chugach Mountains, rock avalanche 19",United States,2004-06-03,rock,?,236726,CHU019,in the case table
+collapses.csv,stelias-105,"Saint Elias Mountains, rock avalanche 105",United States,2004-05-31,rock,?,307782,STE105,in the case table
+collapses.csv,stelias-107,"Saint Elias Mountains, rock avalanche 107",United States,2004-05-31,rock,?,648055,STE107,in the case table
+collapses.csv,stelias-108,"Saint Elias Mountains, rock avalanche 108",United States,2004-05-23,rock,?,158644,STE108,in the case table
+collapses.csv,chugach-35,"Chugach Mountains, rock avalanche 35",United States,2004-05-26,rock,?,358346,CHU035,in the case table
+collapses.csv,chugach-39,"Chugach Mountains, rock avalanche 39",United States,2004-06-20,rock,?,176886,CHU039,in the case table
+collapses.csv,chugach-83,"Chugach Mountains, rock avalanche 83",United States,2004-05-26,rock,?,174433,CHU083,in the case table
+collapses.csv,stelias-106,"Saint Elias Mountains, rock avalanche 106",United States,2004-06-25,rock,?,387084,STE106,in the case table
+collapses.csv,chugach-25,"Chugach Mountains, rock avalanche 25",United States,2004-06-26,rock,?,248988,CHU025,in the case table
+collapses.csv,chugach-29,"Chugach Mountains, rock avalanche 29",United States,2004-06-03,rock,?,211675,CHU029,in the case table
+collapses.csv,chugach-61,"Chugach Mountains, rock avalanche 61",United States,2004-06-28,rock,?,114014,CHU061,in the case table
+collapses.csv,chugach-97,"Chugach Mountains, rock avalanche 97",United States,2004-06-26,rock,?,111940,CHU097,in the case table
+collapses.csv,stelias-104,"Saint Elias Mountains, rock avalanche 104",United States,2004-07-11,rock,?,500052,STE104,in the case table
+collapses.csv,chugach-7,"Chugach Mountains, rock avalanche 7",United States,2004-07-13,rock,?,403297,CHU007,in the case table
+collapses.csv,gf-eu-50,Bluemlisalp-2004,Switzerland,2004-08-16,ice,130000,?,,"ice, not rock"
+collapses.csv,gf-as-69,Irik Glacier-2004,Russia,2004-08-01,ice,?,?,,"ice, not rock"
+collapses.csv,usgs-56,"Umbrella Glacier, Iliamna",United States,2004-09-08T10:19:03,mixed,130000,?,U057,in the case table
+collapses.csv,usgs-57,"Lateral Glacier, Iliamna",United States,2004-09-10T11:36:15,mixed,5000000,?,U057,in the case table
+collapses.csv,usgs-237,"Thurwieser, Italy",Italy,2004-09-18T11:43:24,rock,2000000,?,U237,in the case table
+collapses.csv,gf-as-17,Shuraki Kapali-2004 (Sk-04),Tajikistan,2004-09-02,ice,?,?,,"ice, not rock"
+collapses.csv,gf-as-90,Oubuguoco Upper,China,2003-01-01,ice,?,?,,"ice, not rock"
+collapses.csv,gf-eu-151,Hochfirn-2005,Switzerland,2005-01-30,ice,?,?,,"ice, not rock"
+collapses.csv,gf-eu-39,Bis (Weisshorn)-2005,Switzerland,2005-03-23,ice,460000,?,,"ice, not rock"
+collapses.csv,hma-22-2,"Yulong Mountain, Lijiang City, Yunnan",China,2005-04-01,mixed,?,?,S04,in the case table
+collapses.csv,usgs-51,South Twin 1,United States,2005-05-15T13:46:16,rock,91000,1100000,U051,in the case table
+collapses.csv,usgs-66,South Twin 2,United States,2005-05-15T14:19:33,rock,130000,?,U051,in the case table
+collapses.csv,usgs-67,South Twin 3,United States,2005-05-15T15:48:07,rock,42000,?,U051,in the case table
+collapses.csv,usgs-68,South Twin 4,United States,2005-05-15T15:51:48,rock,37000,?,U051,in the case table
+collapses.csv,usgs-69,South Twin 5,United States,2005-05-15T16:01:05,rock,62000,?,U051,in the case table
+collapses.csv,usgs-70,South Twin 6,United States,2005-05-15T17:07:14,rock,52000,?,U051,in the case table
+collapses.csv,usgs-71,South Twin 7,United States,2005-05-15T17:11:41,rock,160000,?,U051,in the case table
+collapses.csv,usgs-72,South Twin 8,United States,2005-05-15T18:15:25,rock,44000,?,U051,in the case table
+collapses.csv,stelias-117,"Saint Elias Mountains, rock avalanche 117",United States,2005-05-18,rock,?,195575,STE117,in the case table
+collapses.csv,stelias-112,"Saint Elias Mountains, rock avalanche 112",United States,2005-05-18,rock,?,229842,STE112,in the case table
+collapses.csv,chugach-40,"Chugach Mountains, rock avalanche 40",United States,2005-06-14,rock,?,148445,CHU040,in the case table
+collapses.csv,usgs-256,"Aiguille Dru 1, France",France,2005-06-30T01:23:05,rock,265000,?,,below 0.5 million m3 and 0.1 km2
+collapses.csv,stelias-109,"Saint Elias Mountains, rock avalanche 109",United States,2005-06-11,rock,?,744331,STE109,in the case table
+collapses.csv,chugach-99,"Chugach Mountains, rock avalanche 99",United States,2005-06-14,rock,?,307809,CHU099,in the case table
+collapses.csv,stelias-110,"Saint Elias Mountains, rock avalanche 110",United States,2005-07-05,rock,?,438509,STE110,in the case table
+collapses.csv,stelias-114,"Saint Elias Mountains, rock avalanche 114",United States,2005-07-05,rock,?,1070270,STE114,in the case table
+collapses.csv,chugach-98,"Chugach Mountains, rock avalanche 98",United States,2005-07-09,rock,?,167485,CHU098,in the case table
+collapses.csv,stelias-111,"Saint Elias Mountains, rock avalanche 111",United States,2005-07-22,rock,?,751707,STE111,in the case table
+collapses.csv,stelias-113,"Saint Elias Mountains, rock avalanche 113",United States,2005-07-22,rock,?,206388,STE113,in the case table
+collapses.csv,stelias-116,"Saint Elias Mountains, rock avalanche 116",United States,2005-07-05,rock,?,655103,STE116,in the case table
+collapses.csv,usgs-304,"Monte Rosa, Italy",Italy,2005-08-25T02:36:11,ice,1400000,1100000,,"ice, not rock"
+collapses.csv,chugach-13,"Chugach Mountains, rock avalanche 13",United States,2005-08-16,rock,?,433761,CHU013,in the case table
+collapses.csv,stelias-115,"Saint Elias Mountains, rock avalanche 115",United States,2005-08-14,rock,?,1675430,STE115,in the case table
+collapses.csv,stelias-118,"Saint Elias Mountains, rock avalanche 118",United States,2005-08-14,rock,?,178638,STE118,in the case table
+collapses.csv,usgs-23,Mount Steller,United States,2005-09-14T19:59:38,mixed,50000000,?,U023,in the case table
+collapses.csv,gf-eu-198,Planpincieux-2005,Italy,2005-11-01,ice,25000,?,,"ice, not rock"
+collapses.csv,chugach-41,"Chugach Mountains, rock avalanche 41",United States,2006-04-30,rock,?,138476,CHU041,in the case table
+collapses.csv,usgs-10,Mount St Helens,United States,2006-05-29T16:08:08,rock,75000,?,,below 0.5 million m3 and 0.1 km2
+collapses.csv,stelias-123,"Saint Elias Mountains, rock avalanche 123",United States,2006-04-19,rock,?,687256,STE123,in the case table
+collapses.csv,stelias-124,"Saint Elias Mountains, rock avalanche 124",United States,2006-04-19,rock,?,446384,STE124,in the case table
+collapses.csv,stelias-121,"Saint Elias Mountains, rock avalanche 121",United States,2006-05-29,rock,?,244241,STE121,in the case table
+collapses.csv,glacierbay-12,"Glacier Bay, rock avalanche 7",United States,2006-06-09,rock,?,693190,GLB007,in the case table
+collapses.csv,chugach-100,"Chugach Mountains, rock avalanche 100",United States,2006-06-02,rock,?,252631,CHU100,in the case table
+collapses.csv,usgs-238,"Eiger 1, Switzerland",Switzerland,2006-07-13T17:25:55,rock,85000,?,,below 0.5 million m3 and 0.1 km2
+collapses.csv,usgs-239,"Eiger 2, Switzerland",Switzerland,2006-07-13T17:39:30,rock,20000,?,,below 0.5 million m3 and 0.1 km2
+collapses.csv,stelias-120,"Saint Elias Mountains, rock avalanche 120",United States,2006-06-14,rock,?,143593,STE120,in the case table
+collapses.csv,usgs-77,Mount Baker,United States,2006-07-25T22:13:20,mixed,500000,?,,nothing found on where the run ended
+collapses.csv,usgs-240,"Eiger 3, Switzerland",Switzerland,2006-07-26T19:04:22,rock,1000,?,,below 0.5 million m3 and 0.1 km2
+collapses.csv,usgs-102,Half Dome,United States,2006-07-28T01:45:16,rock,735,?,,below 0.5 million m3 and 0.1 km2
+collapses.csv,stelias-119,"Saint Elias Mountains, rock avalanche 119",United States,2006-07-17,rock,?,436140,STE119,in the case table
+collapses.csv,stelias-122,"Saint Elias Mountains, rock avalanche 122",United States,2006-06-30,rock,?,428226,STE122,in the case table
+collapses.csv,gf-eu-176,Palon della Mare-2006,Italy,2006-08-21,mixed,80000,?,,below 0.5 million m3 and 0.1 km2
+collapses.csv,gf-as-20,Shaklysu-2006 (Sha-06),Tajikistan,2006-08-16,mixed,?,?,,size not known
+collapses.csv,gf-as-12,Shuraki Kapali-2006 (Sk-06),Tajikistan,2006-08-21,ice,?,?,,"ice, not rock"
+collapses.csv,chugach-92,"Chugach Mountains, rock avalanche 92",United States,2006-08-29,rock,?,904511,CHU092,in the case table
+collapses.csv,gf-as-27,Mt. Ama Dabam,Nepal,2006-11-13,ice,?,?,,"ice, not rock"
+collapses.csv,gf-as-23,Mt. Everest-2006,Nepal,2006-01-01,ice,?,?,,"ice, not rock"
+collapses.csv,gf-sn-9,Mt. Las Tórtolas,Chile,2006-01-01,mixed,?,?,,size not known
+collapses.csv,gf-sn-10,Mt. Tinguiririca Volcano-2007,Chile,2006-12-29,ice,14000000,?,,"ice, not rock"
+collapses.csv,gf-eu-38,Bis-January 2007,Switzerland,2007-01-24,ice,?,?,,"ice, not rock"
+collapses.csv,gf-eu-37,Bis (Weisshorn)-February 2007,Switzerland,2007-02-28,ice,?,?,,"ice, not rock"
+collapses.csv,gf-sn-13,Las Leñas,Argentina,2007-03-05,ice,4000000,?,,"ice, not rock"
+collapses.csv,usgs-235,"Monte Rosa, Italy",Italy,2007-04-21T07:24:09,rock,300000,?,,below 0.5 million m3 and 0.1 km2
+collapses.csv,chugach-8,"Chugach Mountains, rock avalanche 8",United States,2007-06-13,rock,?,165620,CHU008,in the case table
+collapses.csv,gf-eu-277,Austerdalsisen-2007,Norway,2007-07-18,ice,?,?,,"ice, not rock"
+collapses.csv,stelias-125,"Saint Elias Mountains, rock avalanche 125",United States,2007-06-10,rock,?,653325,STE125,in the case table
+collapses.csv,stelias-126,"Saint Elias Mountains, rock avalanche 126",United States,2007-06-10,rock,?,842940,STE126,in the case table
+collapses.csv,stelias-128,"Saint Elias Mountains, rock avalanche 128",United States,2007-06-10,rock,?,301443,STE128,in the case table
+collapses.csv,stelias-129,"Saint Elias Mountains, rock avalanche 129",United States,2007-06-10,rock,?,479880,STE129,in the case table
+collapses.csv,usgs-44,Mount Steele 1,Canada,2007-07-22T20:26:07,ice,3000000,?,U022,in the case table
+collapses.csv,usgs-22,Mount Steele 2,Canada,2007-07-25T00:58:35,mixed,54000000,?,U022,in the case table
+collapses.csv,stelias-127,"Saint Elias Mountains, rock avalanche 127",United States,2007-07-19,rock,?,695595,STE127,in the case table
+collapses.csv,usgs-243,"Kärpf 1, Switzerland",Switzerland,2007-09-29T13:02:42,rock,3000,?,,below 0.5 million m3 and 0.1 km2
+collapses.csv,usgs-244,"Kärpf 2, Switzerland",Switzerland,2007-09-29T13:15:55,rock,16000,?,,below 0.5 million m3 and 0.1 km2
+collapses.csv,gf-as-6,Amney Machen-2007,China,2007-09-01,ice,?,?,,"ice, not rock"
+collapses.csv,hma-15-1,"Tianmo Gully, Bomi County, Linzhi City, Tibet",China,2007-09-01,mixed,?,?,C01,in the case table
+collapses.csv,usgs-205,"Einserkofel, Italy",Italy,2007-10-12T07:39:24,rock,60000,?,,below 0.5 million m3 and 0.1 km2
+collapses.csv,usgs-24,Chehalis Lake,Canada,2007-12-05T03:02:39,earth,880000,250000,L13,in the case table
+collapses.csv,usgs-87,Middle Brother,United States,2007-12-19T00:00:21,rock,30,?,,below 0.5 million m3 and 0.1 km2
+collapses.csv,usgs-88,Middle Brother,United States,2007-12-19T00:20:34,rock,15,?,,below 0.5 million m3 and 0.1 km2
+collapses.csv,usgs-89,Middle Brother,United States,2007-12-19T01:42:25,rock,10,?,,below 0.5 million m3 and 0.1 km2
+collapses.csv,usgs-90,Middle Brother,United States,2007-12-19T23:28:19,rock,8,?,,below 0.5 million m3 and 0.1 km2
+collapses.csv,gf-eu-253,Tza de Tzan-2007,Italy,2007-01-01,ice,?,?,,"ice, not rock"
+collapses.csv,usgs-91,Middle Brother,United States,2008-01-05T02:33:10,rock,20,?,,below 0.5 million m3 and 0.1 km2
+collapses.csv,gf-as-87,Pasu Glacier-January 2008,Pakistan,2008-01-06,ice,?,?,,"ice, not rock"
+collapses.csv,usgs-92,Middle Brother,United States,2008-01-08T18:17:03,rock,10,?,,below 0.5 million m3 and 0.1 km2
+collapses.csv,usgs-93,Middle Brother,United States,2008-02-28T23:55:31,rock,15,?,,below 0.5 million m3 and 0.1 km2
+collapses.csv,gf-eu-29,Birch-2008,Switzerland,2008-03-22,ice,?,?,,"ice, not rock"
+collapses.csv,gf-as-88,Pasu Glacier-April 2008,Pakistan,2008-04-01,ice,?,?,,"ice, not rock"
+collapses.csv,chugach-0,"Chugach Mountains, rock avalanche 0",United States,2008-05-06,rock,?,2266960,CHU000,in the case table
+collapses.csv,stelias-131,"Saint Elias Mountains, rock avalanche 131",United States,2008-05-09,rock,?,117156,STE131,in the case table
+collapses.csv,stelias-132,"Saint Elias Mountains, rock avalanche 132",United States,2008-05-25,rock,?,308524,STE132,in the case table
+collapses.csv,stelias-134,"Saint Elias Mountains, rock avalanche 134",United States,2008-05-27,rock,?,685357,STE134,in the case table
+collapses.csv,usgs-8,Mount Adams,United States,2008-08-01T14:42:38,mixed,1700000,880000,U008,in the case table
+collapses.csv,usgs-250,"Kärpf 3, Switzerland",Switzerland,2008-08-16T12:11:32,rock,3000,?,,below 0.5 million m3 and 0.1 km2
+collapses.csv,usgs-242,"Eiger 4, Switzerland",Switzerland,2008-08-18T10:14:57,rock,46000,?,,below 0.5 million m3 and 0.1 km2
+collapses.csv,usgs-241,"Eiger 5, Switzerland",Switzerland,2008-08-18T12:18:58,rock,4000,?,,below 0.5 million m3 and 0.1 km2
+collapses.csv,stelias-130,"Saint Elias Mountains, rock avalanche 130",United States,2008-07-14,rock,?,246808,STE130,in the case table
+collapses.csv,stelias-133,"Saint Elias Mountains, rock avalanche 133",United States,2008-07-14,rock,?,714333,STE133,in the case table
+collapses.csv,stelias-135,"Saint Elias Mountains, rock avalanche 135",United States,2008-07-14,rock,?,465917,STE135,in the case table
+collapses.csv,usgs-99,Glacier Point,United States,2008-10-08T13:55:34,rock,4530,?,,below 0.5 million m3 and 0.1 km2
+collapses.csv,usgs-94,Middle Brother,United States,2008-12-15T10:24:07,rock,10,?,,below 0.5 million m3 and 0.1 km2
+collapses.csv,usgs-95,Middle Brother,United States,2008-12-21T05:33:16,rock,5,?,,below 0.5 million m3 and 0.1 km2
+collapses.csv,usgs-96,Middle Brother,United States,2009-01-15T05:21:40,rock,5,?,,below 0.5 million m3 and 0.1 km2
+collapses.csv,usgs-97,Eagle Canyon,United States,2009-01-17T21:54:15,rock,200,?,,below 0.5 million m3 and 0.1 km2
+collapses.csv,usgs-74,Ahwiyah Point,United States,2009-03-28T12:26:01,rock,46700,120000,U074,in the case table
+collapses.csv,gf-as-86,China-Pakistan Highway,Pakistan,2009-04-18,ice,?,?,S10,in the case table
+collapses.csv,usgs-257,"Formazza 1, Italy",Italy,2009-04-19T09:05:31,rock,175000,?,,below 0.5 million m3 and 0.1 km2
+collapses.csv,usgs-261,"Formazza 2, Italy",Italy,2009-04-19T21:36:02,rock,90000,?,,below 0.5 million m3 and 0.1 km2
+collapses.csv,usgs-258,"Formazza 3, Italy",Italy,2009-04-19T21:43:55,rock,180000,?,,below 0.5 million m3 and 0.1 km2
+collapses.csv,hma-41,"Shikorchi detachment, Tajikabad",Tajikistan,2009-04-01,mixed,?,?,,size not known
+collapses.csv,gf-eu-126,Mönch-Süd-2009,Switzerland,2009-05-24,ice,50000,?,,"ice, not rock"
+collapses.csv,stelias-142,"Saint Elias Mountains, rock avalanche 142",United States,2009-05-05,rock,?,792545,STE142,in the case table
+collapses.csv,chugach-15,"Chugach Mountains, rock avalanche 15",United States,2009-05-24,rock,?,183348,CHU015,in the case table
+collapses.csv,chugach-30,"Chugach Mountains, rock avalanche 30",United States,2009-05-24,rock,?,246631,CHU030,in the case table
+collapses.csv,chugach-9,"Chugach Mountains, rock avalanche 9",United States,2009-06-09,rock,?,395427,CHU009,in the case table
+collapses.csv,stelias-136,"Saint Elias Mountains, rock avalanche 136",United States,2009-06-06,rock,?,141310,STE136,in the case table
+collapses.csv,stelias-137,"Saint Elias Mountains, rock avalanche 137",United States,2009-06-06,rock,?,574502,STE137,in the case table
+collapses.csv,stelias-139,"Saint Elias Mountains, rock avalanche 139",United States,2009-06-06,rock,?,557181,STE139,in the case table
+collapses.csv,comcat-usp000gz2k,"1 km NW of Palisade, Colorado",United States,2009-07-09T11:44:18,?,?,?,,size not known
+collapses.csv,chugach-101,"Chugach Mountains, rock avalanche 101",United States,2009-07-02,rock,?,136162,CHU101,in the case table
+collapses.csv,stelias-138,"Saint Elias Mountains, rock avalanche 138",United States,2009-07-08,rock,?,367946,STE138,in the case table
+collapses.csv,stelias-140,"Saint Elias Mountains, rock avalanche 140",United States,2009-07-08,rock,?,188642,STE140,in the case table
+collapses.csv,stelias-141,"Saint Elias Mountains, rock avalanche 141",United States,2009-07-08,rock,?,163291,STE141,in the case table
+collapses.csv,chugach-1,"Chugach Mountains, rock avalanche 1",United States,2009-07-11,rock,?,1023790,CHU001,in the case table
+collapses.csv,chugach-102,"Chugach Mountains, rock avalanche 102",United States,2009-07-11,rock,?,349374,CHU102,in the case table
+collapses.csv,chugach-26,"Chugach Mountains, rock avalanche 26",United States,2009-07-11,rock,?,371254,CHU026,in the case table
+collapses.csv,usgs-268,"Hsiaolin, Taiwan",Taiwan,2009-08-08T22:16:16,earth,25000000,1090000,L16,in the case table
+collapses.csv,usgs-275,"Butangbunasi, Taiwan",Taiwan,2009-08-10T11:05:56,?,83800000,?,C09,in the case table
+collapses.csv,gf-eu-182,Pizzo Torrone Est-2009,Italy,2009-08-20,ice,?,?,,"ice, not rock"
+collapses.csv,gf-eu-89,Fee-2009,Switzerland,2009-09-15,ice,300000,?,,"ice, not rock"
+collapses.csv,usgs-33,Nile Valley western failure,United States,2009-10-11T14:36:42,rock,130000,82000,U034,in the case table
+collapses.csv,usgs-34,Nile Valley eastern failure,United States,2009-10-11T16:44:27,rock,960000,230000,U034,in the case table
+collapses.csv,usgs-254,"Val Canaria, Switzerland",Switzerland,2009-10-27T06:29:41,rock,398000,?,,below 0.5 million m3 and 0.1 km2
+collapses.csv,hma-59,"Miyar glacier, Lahaul And Spiti Districts, Himachal Pradesh",India,2009-10-01,rock,?,?,S17,in the case table
+collapses.csv,gf-sn-41,Keara Village,Bolivia,2009-11-03,ice,?,?,,"ice, not rock"
+collapses.csv,gf-as-112,Cuoga,China,2009-01-01,ice,?,?,,"ice, not rock"
+collapses.csv,usgs-269,"Hunza-Attabad, Pakistan",Pakistan,2010-01-04T08:36:54,?,45000000,?,S20,in the case table
+collapses.csv,gf-as-67,Terskol Glacier-2010,Russia,2010-02-01,ice,?,?,,"ice, not rock"
+collapses.csv,gf-na-36,Mt. Sanford-March 2010,United States,2010-03-23,mixed,?,?,,size not known
+collapses.csv,stelias-151,"Saint Elias Mountains, rock avalanche 151",United States,2010-03-20,rock,?,345452,STE151,in the case table
+collapses.csv,stelias-143,"Saint Elias Mountains, rock avalanche 143",United States,2010-05-17,rock,?,594030,STE143,in the case table
+collapses.csv,stelias-150,"Saint Elias Mountains, rock avalanche 150",United States,2010-05-17,rock,?,373870,STE150,in the case table
+collapses.csv,chugach-50,"Chugach Mountains, rock avalanche 50",United States,2010-06-05,rock,?,247333,CHU050,in the case table
+collapses.csv,gf-eu-263,The Whymper Serac-2010,Italy,2010-06-24,ice,70000,?,,"ice, not rock"
+collapses.csv,usgs-188,Sheemahant Glacier,Canada,2010-07-09T07:34:35,rock,3800000,3000000,U188,in the case table
+collapses.csv,gf-eu-162,Lys-2010,Italy,2010-07-29,ice,?,?,,"ice, not rock"
+collapses.csv,hma-15-2,"Tianmo Gully, Bomi County, Linzhi City, Tibet",China,2010-07-01,mixed,?,?,,size not known
+collapses.csv,gf-eu-258,Vedretta Alta dell’Ortles-2010,Italy,2010-08-01,ice,?,?,,"ice, not rock"
+collapses.csv,stelias-144,"Saint Elias Mountains, rock avalanche 144",United States,2010-06-09,rock,?,145115,STE144,in the case table
+collapses.csv,stelias-146,"Saint Elias Mountains, rock avalanche 146",United States,2010-06-09,rock,?,144239,STE146,in the case table
+collapses.csv,stelias-147,"Saint Elias Mountains, rock avalanche 147",United States,2010-06-09,rock,?,164429,STE147,in the case table
+collapses.csv,stelias-148,"Saint Elias Mountains, rock avalanche 148",United States,2010-06-09,rock,?,683105,STE148,in the case table
+collapses.csv,usgs-11,Mount Meager main,Canada,2010-08-06T10:27:35,rock,48500000,9700000,L10,in the case table
+collapses.csv,usgs-42,Mount Meager secondary,Canada,2010-08-06T10:34:17,?,300000,?,L10,in the case table
+collapses.csv,gf-eu-228,Taconnaz-2010,France,2010-08-11,ice,280000,?,,"ice, not rock"
+collapses.csv,usgs-131,East Crillon,United States,2010-08-12T16:42:38,rock,1200000,740000,U131,in the case table
+collapses.csv,gf-as-16,Shuraki Kapali-2010 (Sk-10),Tajikistan,2010-08-27,mixed,?,?,,size not known
+collapses.csv,usgs-251,"Kärpf 4, Switzerland",Switzerland,2010-09-12T10:54:02,rock,3000,?,,below 0.5 million m3 and 0.1 km2
+collapses.csv,usgs-271,Siachen Glacier,India,2010-09-12T20:37:29,rock,109000000,?,S11,in the case table
+collapses.csv,stelias-145,"Saint Elias Mountains, rock avalanche 145",United States,2010-08-21,rock,?,265928,STE145,in the case table
+collapses.csv,stelias-149,"Saint Elias Mountains, rock avalanche 149",United States,2010-08-04,rock,?,368779,STE149,in the case table
+collapses.csv,chugach-36,"Chugach Mountains, rock avalanche 36",United States,2010-08-31,rock,?,175310,CHU036,in the case table
+collapses.csv,chugach-42,"Chugach Mountains, rock avalanche 42",United States,2010-08-31,rock,?,145978,CHU042,in the case table
+collapses.csv,hma-15-3,"Tianmo Gully, Bomi County, Linzhi City, Tibet",China,2010-09-01,mixed,?,?,,size not known
+collapses.csv,gf-sn-14,Laguna Riticocha-2010,Peru,2010-10-17,ice,?,?,,"ice, not rock"
+collapses.csv,gf-na-35,Mt. Sanford-October 2010,United States,2010-10-20,mixed,?,?,,size not known
+collapses.csv,gf-eu-150,Hochfirn-2011,Switzerland,2011-02-17,ice,500000,?,,"ice, not rock"
+collapses.csv,gf-sn-19,Mt. Huandoy-2011,Peru,2011-02-27,ice,?,?,,"ice, not rock"
+collapses.csv,usgs-206,"Kalkkögel, Austria",Austria,2011-05-06T05:22:05,rock,1000,?,,below 0.5 million m3 and 0.1 km2
+collapses.csv,comcat-nc71591175,"14 km NE of Mount Shasta, California",United States,2011-06-24T14:14:53,?,?,?,,size not known
+collapses.csv,usgs-83,Nisqually 1,United States,2011-06-24T16:40:54,mixed,68000,?,C11,in the case table
+collapses.csv,usgs-25,Nisqually 2,United States,2011-06-25T15:20:42,mixed,37000,550000,C11,in the case table
+collapses.csv,usgs-26,Nisqually 3,United States,2011-06-25T23:04:05,mixed,110000,?,C11,in the case table
+collapses.csv,usgs-27,Nisqually 4,United States,2011-06-26T01:28:51,mixed,37000,?,C11,in the case table
+collapses.csv,usgs-28,Nisqually 5,United States,2011-06-27T18:56:46,mixed,160000,?,C11,in the case table
+collapses.csv,usgs-118,Nisqually 6,United States,2011-06-29T03:42:04,mixed,12000,?,C11,in the case table
+collapses.csv,usgs-29,Nisqually 7,United States,2011-07-01T23:30:05,mixed,160000,?,C11,in the case table
+collapses.csv,usgs-119,Nisqually 8,United States,2011-07-02T16:25:36,mixed,16000,?,C11,in the case table
+collapses.csv,usgs-30,Nisqually 9,United States,2011-07-03T00:07:31,mixed,15000,?,C11,in the case table
+collapses.csv,usgs-120,Nisqually 10,United States,2011-07-06T22:23:27,mixed,71000,?,C11,in the case table
+collapses.csv,stelias-152,"Saint Elias Mountains, rock avalanche 152",United States,2011-05-27,rock,?,264841,STE152,in the case table
+collapses.csv,stelias-153,"Saint Elias Mountains, rock avalanche 153",United States,2011-05-27,rock,?,173405,STE153,in the case table
+collapses.csv,stelias-154,"Saint Elias Mountains, rock avalanche 154",United States,2011-05-27,rock,?,129817,STE154,in the case table
+collapses.csv,stelias-155,"Saint Elias Mountains, rock avalanche 155",United States,2011-05-27,rock,?,193213,STE155,in the case table
+collapses.csv,usgs-248,"Pilier Bonatti 1, France",France,2011-09-11T08:15:01,rock,?,?,,size not known
+collapses.csv,usgs-249,"Pilier Bonatti 2, France",France,2011-09-11T11:25:13,rock,?,?,,size not known
+collapses.csv,comcat-nc71670391,"7 km NNE of Mount Shasta, California",United States,2011-10-23T09:56:51,?,?,?,,size not known
+collapses.csv,usgs-207,"Piz Cengalo 1, Switzerland",Switzerland,2011-12-27T17:25:22,rock,1500000,?,U207,in the case table
+collapses.csv,gf-eu-36,Bis-January 2012,Switzerland,2012-01-05,ice,?,?,,"ice, not rock"
+collapses.csv,comcat-nc71716236,"13 km NE of Mount Shasta, California",United States,2012-01-11T06:50:02,?,?,?,,size not known
+collapses.csv,gf-eu-84,Eiger-2012,Switzerland,2012-01-28,ice,?,?,,"ice, not rock"
+collapses.csv,usgs-208,"Hochwand, Austria",Austria,2012-03-22T22:53:25,rock,150000,?,,below 0.5 million m3 and 0.1 km2
+collapses.csv,gf-as-33,Gayari Military Base,Pakistan,2012-04-07,mixed,3800000,?,S07,in the case table
+collapses.csv,hma-26,"Gayari military base, Ghanche District, Gilgit-Baltistan",Pakistan,2012-04-01,ice,3800000,?,S07,in the case table
+collapses.csv,usgs-209,"Gamsgrube, Austria",Austria,2012-05-01T18:26:46,rock,4500,?,,below 0.5 million m3 and 0.1 km2
+collapses.csv,gf-eu-227,Taconnaz-2012,France,2012-05-07,ice,270000,?,,"ice, not rock"
+collapses.csv,usgs-210,"Preonzo, Switzerland",Switzerland,2012-05-15T02:45:29,rock,210000,?,,below 0.5 million m3 and 0.1 km2
+collapses.csv,comcat-nc71789591,"24 km E of McCloud, California",United States,2012-05-20T03:07:27,?,?,?,,size not known
+collapses.csv,usgs-187,Hubbard Glacier,United States,2012-05-21T14:25:32,rock,9000000,4600000,U187,in the case table
+collapses.csv,comcat-nc71796701,"1 km NNE of Dunsmuir, California",United States,2012-05-30T18:26:24,?,?,?,,size not known
+collapses.csv,hma-5,"Seti Khola Valley, Pokhara City, Gandaki",Nepal,2012-05-01,mixed,?,?,L02,in the case table
+collapses.csv,comcat-nc71798001,"12 km ESE of Carrick, California",United States,2012-06-05T21:48:01,?,?,?,,size not known
+collapses.csv,usgs-19,Mount Lituya main,United States,2012-06-11T22:24:00,mixed,13000000,7900000,U019,in the case table
+collapses.csv,usgs-41,Mount Lituya secondary,United States,2012-06-11T22:30:03,?,?,?,U019,in the case table
+collapses.csv,gf-eu-164,Miage-2012,Italy,2012-06-17,ice,?,?,,"ice, not rock"
+collapses.csv,stelias-157,"Saint Elias Mountains, rock avalanche 157",United States,2012-06-06,rock,?,203161,STE157,in the case table
+collapses.csv,stelias-158,"Saint Elias Mountains, rock avalanche 158",United States,2012-06-06,rock,?,531708,STE158,in the case table
+collapses.csv,stelias-160,"Saint Elias Mountains, rock avalanche 160",United States,2012-06-06,rock,?,498771,STE160,in the case table
+collapses.csv,chugach-103,"Chugach Mountains, rock avalanche 103",United States,2012-06-18,rock,?,455663,CHU103,in the case table
+collapses.csv,stelias-156,"Saint Elias Mountains, rock avalanche 156",United States,2012-06-22,rock,?,858544,STE156,in the case table
+collapses.csv,stelias-159,"Saint Elias Mountains, rock avalanche 159",United States,2012-06-22,rock,?,1477430,STE159,in the case table
+collapses.csv,usgs-108,Mount Adams,United States,2012-07-25T04:29:56,earth,370000,510000,,"soil, moraine or not a slope failure"
+collapses.csv,gf-na-51,Ghost Glacier,Canada,2012-08-10,ice,700000,?,,"ice, not rock"
+collapses.csv,comcat-nc71838340,"14 km E of Carrick, California",United States,2012-09-05T06:39:41,?,?,?,,size not known
+collapses.csv,usgs-48,Iliamna,United States,2012-10-13T04:16:16,mixed,?,?,,size not known
+collapses.csv,comcat-nc71878840,"12 km NE of Mount Shasta, California",United States,2012-11-07T13:18:15,?,?,?,,size not known
+collapses.csv,usgs-211,"Regitzer Spitz, Switzerland",Switzerland,2012-11-25T11:29:00,rock,180,?,,below 0.5 million m3 and 0.1 km2
+collapses.csv,gf-eu-35,Bis-December 2012,Switzerland,2012-12-12,ice,?,?,,"ice, not rock"
+collapses.csv,gf-eu-206,Vedretta di Ries Occidentale-2012,Italy,2012-01-01,ice,?,?,,"ice, not rock"
+collapses.csv,gf-eu-252,Tza de Tzan-2012,Italy,2012-01-01,ice,?,?,,"ice, not rock"
+collapses.csv,usgs-277,"Mount Haast, New Zealand",New Zealand,2013-01-21T01:08:28,rock,2000000,?,U277,in the case table
+collapses.csv,usgs-47,Iliamna,United States,2013-02-02T13:55:50,ice,5600000,3000000,U050,in the case table
+collapses.csv,gf-eu-34,Bis (Weisshorn)-2013,Switzerland,2013-02-21,ice,250000,?,,"ice, not rock"
+collapses.csv,usgs-20,Bingham Canyon Mine 1,United States,2013-04-11T03:30:24,rock,30000000,1800000,,"open-pit mine wall, not a natural slope"
+collapses.csv,usgs-21,Bingham Canyon Mine 2,United States,2013-04-11T05:04:58,rock,22000000,1800000,,"open-pit mine wall, not a natural slope"
+collapses.csv,usgs-288,Redoubt Lake,United States,2013-05-12T19:04:43,?,160000,91000,,below 0.5 million m3 and 0.1 km2
+collapses.csv,usgs-53,Mount Baker,United States,2013-05-31T09:54:26,earth,60000,200000,,"soil, moraine or not a slope failure"
+collapses.csv,stelias-164,"Saint Elias Mountains, rock avalanche 164",United States,2013-04-14,rock,?,757464,STE164,in the case table
+collapses.csv,stelias-167,"Saint Elias Mountains, rock avalanche 167",United States,2013-04-14,rock,?,112769,STE167,in the case table
+collapses.csv,stelias-169,"Saint Elias Mountains, rock avalanche 169",United States,2013-04-14,rock,?,143537,STE169,in the case table
+collapses.csv,chugach-58,"Chugach Mountains, rock avalanche 58",United States,2013-05-27,rock,?,183358,CHU058,in the case table
+collapses.csv,usgs-130,Johns Hopkins Glacier,United States,2013-06-14T12:48:18,rock,?,595000,U130,in the case table
+collapses.csv,chugach-74,"Chugach Mountains, rock avalanche 74",United States,2013-06-11,rock,?,442860,CHU074,in the case table
+collapses.csv,gf-as-79,Ranzerio Lake,China,2013-07-05,ice,8000000,?,,"ice, not rock"
+collapses.csv,stelias-162,"Saint Elias Mountains, rock avalanche 162",United States,2013-06-17,rock,?,1182960,STE162,in the case table
+collapses.csv,stelias-163,"Saint Elias Mountains, rock avalanche 163",United States,2013-06-17,rock,?,961777,STE163,in the case table
+collapses.csv,stelias-166,"Saint Elias Mountains, rock avalanche 166",United States,2013-06-17,rock,?,455884,STE166,in the case table
+collapses.csv,comcat-nc72029580,"14 km E of McCloud, California",United States,2013-07-17T05:04:22,?,?,?,,size not known
+collapses.csv,usgs-186,Wrangell Mountains,United States,2013-07-25T10:14:56,rock,2600000,820000,U186,in the case table
+collapses.csv,usgs-117,Mount Sulzer 1,United States,2013-08-05T18:59:36,rock,9000000,?,U117,in the case table
+collapses.csv,stelias-165,"Saint Elias Mountains, rock avalanche 165",United States,2013-08-11,rock,?,971159,STE165,in the case table
+collapses.csv,stelias-168,"Saint Elias Mountains, rock avalanche 168",United States,2013-08-11,rock,?,896953,STE168,in the case table
+collapses.csv,usgs-110,Mount Sulzer 2,United States,2013-08-22T06:07:56,mixed,?,?,U117,in the case table
+collapses.csv,comcat-nc72064001,"13 km W of Mammoth Lakes, California",United States,2013-09-05T06:46:21,?,?,?,,size not known
+collapses.csv,comcat-nc72077511,"6 km NNE of McCloud, California",United States,2013-09-27T01:27:26,?,?,?,,size not known
+collapses.csv,usgs-76,Mount Baker,United States,2013-10-21T22:11:50,ice,?,?,,"ice, not rock"
+collapses.csv,usgs-45,Iliamna,United States,2013-11-05T16:32:03,mixed,?,?,U050,in the case table
+collapses.csv,comcat-nc72108101,"7 km NNE of McCloud, California",United States,2013-11-15T03:31:51,?,?,?,,size not known
+collapses.csv,comcat-nc72116130,"8 km NE of McCloud, California",United States,2013-12-05T18:09:34,?,?,?,,size not known
+collapses.csv,gf-eu-73,Cevedale-2013,Italy,2013-01-01,ice,?,?,,"ice, not rock"
+collapses.csv,usgs-46,Iliamna,United States,2014-01-28T12:10:43,ice,?,?,U050,in the case table
+collapses.csv,usgs-18,Mount La Perouse,United States,2014-02-16T14:24:44,mixed,14000000,6500000,U018,in the case table
+collapses.csv,usgs-82,Mount Rainier,United States,2014-02-25T13:39:24,ice,?,?,,"ice, not rock"
+collapses.csv,gf-na-34,Mt. Sanford-2014,United States,2014-02-25,ice,?,?,,"ice, not rock"
+collapses.csv,usgs-308,"San Leo 1, Italy",Italy,2014-02-27T16:56:34,rock,110000,?,,below 0.5 million m3 and 0.1 km2
+collapses.csv,usgs-309,"San Leo 2, Italy",Italy,2014-02-27T16:58:06,rock,190000,60000,,below 0.5 million m3 and 0.1 km2
+collapses.csv,usgs-12,Oso main,United States,2014-03-22T17:37:25,earth,8300000,980000,,"soil, moraine or not a slope failure"
+collapses.csv,usgs-58,Oso secondary,United States,2014-03-22T17:41:51,earth,50000,?,,"soil, moraine or not a slope failure"
+collapses.csv,gf-as-22,Mt. Everest-2014,Nepal,2014-04-18,ice,?,?,,"ice, not rock"
+collapses.csv,usgs-107,Oso scarp failure,United States,2014-04-25T22:41:01,earth,800,?,,"soil, moraine or not a slope failure"
+collapses.csv,usgs-31,West Salt Creek precursor,United States,2014-05-25T13:18:52,?,586000,?,U013,in the case table
+collapses.csv,usgs-13,West Salt Creek main,United States,2014-05-25T23:43:40,rock,54500000,2300000,U013,in the case table
+collapses.csv,gf-sn-42,Lake B_013,Peru,2008-01-06,ice,?,?,,"ice, not rock"
+collapses.csv,stelias-173,"Saint Elias Mountains, rock avalanche 173",United States,2014-05-12,rock,?,361714,STE173,in the case table
+collapses.csv,stelias-176,"Saint Elias Mountains, rock avalanche 176",United States,2014-05-18,rock,?,788754,STE176,in the case table
+collapses.csv,stelias-177,"Saint Elias Mountains, rock avalanche 177",United States,2014-05-12,rock,?,481423,STE177,in the case table
+collapses.csv,gf-eu-197,Planpincieux-2014,Italy,2014-06-01,ice,?,?,,"ice, not rock"
+collapses.csv,usgs-230,"Lienzer Dolomiten, Austria",Austria,2014-07-13T09:34:22,rock,?,?,,size not known
+collapses.csv,stelias-170,"Saint Elias Mountains, rock avalanche 170",United States,2014-06-04,rock,?,2106030,STE170,in the case table
+collapses.csv,stelias-175,"Saint Elias Mountains, rock avalanche 175",United States,2014-07-01,rock,?,483609,STE175,in the case table
+collapses.csv,stelias-178,"Saint Elias Mountains, rock avalanche 178",United States,2014-06-04,rock,?,128634,STE178,in the case table
+collapses.csv,usgs-50,Iliamna,United States,2014-07-20T15:58:16,mixed,150000,330000,U050,in the case table
+collapses.csv,usgs-272,Askja Caldera,Iceland,2014-07-21T23:24:04,rock,20000000,?,,falls into the sea or a crater lake: no river
+collapses.csv,gf-eu-272,Nigardsbreen-2014,Norway,2014-08-10,ice,?,?,,"ice, not rock"
+collapses.csv,chugach-84,"Chugach Mountains, rock avalanche 84",United States,2014-08-02,rock,?,220289,CHU084,in the case table
+collapses.csv,stelias-171,"Saint Elias Mountains, rock avalanche 171",United States,2014-07-22,rock,?,767098,STE171,in the case table
+collapses.csv,stelias-172,"Saint Elias Mountains, rock avalanche 172",United States,2014-07-22,rock,?,672966,STE172,in the case table
+collapses.csv,stelias-174,"Saint Elias Mountains, rock avalanche 174",United States,2014-07-22,rock,?,431591,STE174,in the case table
+collapses.csv,gf-sn-43,Lake B_018,Peru,2014-06-01,ice,?,?,,"ice, not rock"
+collapses.csv,gf-eu-262,The Whymper Serac-2014,Italy,2014-09-23,ice,150000,?,,"ice, not rock"
+collapses.csv,hma-18,"Azha Glacier, ShangChayu Township, Chayu County, Linzhi City, Tibet",China,2014-09-01,rock,?,?,S03,in the case table
+collapses.csv,usgs-49,Iliamna,United States,2014-10-03T03:16:44,rock,?,?,U050,in the case table
+collapses.csv,usgs-306,"Antelao, Italy",Italy,2014-11-12T12:14:09,rock,680000,?,U306,in the case table
+collapses.csv,usgs-231,"Trins, Austria",Austria,2014-11-24T16:27:20,rock,?,?,,size not known
+collapses.csv,usgs-232,"Stubaital, Austria",Austria,2014-11-25T02:48:39,rock,?,?,,size not known
+collapses.csv,gf-as-43,Sedongpu Gully-2014,China,2014-11-01,ice,?,?,,"ice, not rock"
+collapses.csv,gf-as-113,Nalongzangbu,China,2014-01-01,ice,?,?,,"ice, not rock"
+collapses.csv,usgs-212,"Dobratsch, Austria",Austria,2015-01-16T19:22:51,rock,6000,50000,,below 0.5 million m3 and 0.1 km2
+collapses.csv,usgs-189,Orville-Wilbur,United States,2015-03-07T19:19:07,rock,?,3600220,GLB002,in the case table
+collapses.csv,usgs-60,Mount Shasta,United States,2015-03-31T01:20:14,?,27000,37000,,below 0.5 million m3 and 0.1 km2
+collapses.csv,gf-as-21,Everest Basecamp,Nepal,2015-04-25,ice,14380000,?,,"ice, not rock"
+collapses.csv,gf-as-29,Langtang,Nepal,2015-04-25,mixed,14380000,?,S01,in the case table
+collapses.csv,gf-as-52,Dig Tsho Lake-2015,Nepal,2015-04-25,ice,?,?,,"ice, not rock"
+collapses.csv,stelias-185,"Saint Elias Mountains, rock avalanche 185",United States,2015-05-06,rock,?,218620,STE185,in the case table
+collapses.csv,glacierbay-23,"Glacier Bay, rock avalanche 19",United States,2015-05-01,rock,?,640130,GLB019,in the case table
+collapses.csv,comcat-nc72468836,"13 km N of McCloud, California",United States,2015-06-16T11:46:12,?,?,?,,size not known
+collapses.csv,chugach-43,"Chugach Mountains, rock avalanche 43",United States,2015-05-16,rock,?,411763,CHU043,in the case table
+collapses.csv,chugach-44,"Chugach Mountains, rock avalanche 44",United States,2015-05-25,rock,?,257841,CHU044,in the case table
+collapses.csv,chugach-45,"Chugach Mountains, rock avalanche 45",United States,2015-05-16,rock,?,162539,CHU045,in the case table
+collapses.csv,chugach-46,"Chugach Mountains, rock avalanche 46",United States,2015-05-25,rock,?,362761,CHU046,in the case table
+collapses.csv,stelias-179,"Saint Elias Mountains, rock avalanche 179",United States,2015-05-22,rock,?,313133,STE179,in the case table
+collapses.csv,stelias-180,"Saint Elias Mountains, rock avalanche 180",United States,2015-06-14,rock,?,598931,STE180,in the case table
+collapses.csv,stelias-186,"Saint Elias Mountains, rock avalanche 186",United States,2015-05-22,rock,?,329028,STE186,in the case table
+collapses.csv,stelias-189,"Saint Elias Mountains, rock avalanche 189",United States,2015-06-14,rock,?,450669,STE189,in the case table
+collapses.csv,usgs-98,Redoubt,United States,2015-06-29T02:51:55,mixed,1130000,760000,U098,in the case table
+collapses.csv,chugach-73,"Chugach Mountains, rock avalanche 73",United States,2015-06-17,rock,?,183961,CHU073,in the case table
+collapses.csv,glacierbay-11,"Glacier Bay, rock avalanche 1",United States,2015-05-24,rock,?,1274670,GLB001,in the case table
+collapses.csv,gf-eu-6,Balmhorn-2015,Switzerland,2015-07-09,ice,?,?,,"ice, not rock"
+collapses.csv,stelias-181,"Saint Elias Mountains, rock avalanche 181",United States,2015-06-23,rock,?,141794,STE181,in the case table
+collapses.csv,stelias-182,"Saint Elias Mountains, rock avalanche 182",United States,2015-06-23,rock,?,1274180,STE182,in the case table
+collapses.csv,stelias-187,"Saint Elias Mountains, rock avalanche 187",United States,2015-06-23,rock,?,256096,STE187,in the case table
+collapses.csv,usgs-111,Mount Sulzer 3,United States,2015-07-31T01:25:03,mixed,18850000,?,U111,in the case table
+collapses.csv,usgs-112,Mount Sulzer 3 secondary,United States,2015-07-31T01:32:39,mixed,?,?,U111,in the case table
+collapses.csv,usgs-113,Mount Sulzer 4,United States,2015-07-31T01:57:08,mixed,?,?,U111,in the case table
+collapses.csv,gf-eu-196,Planpincieux-2015,Italy,2015-08-14,ice,15000,?,,"ice, not rock"
+collapses.csv,usgs-36,Mount Rainier,United States,2015-08-19T18:49:50,rock,?,?,,size not known
+collapses.csv,hma-54-1,"Peilong Gully, Bayi District, Linzhi City, Tibet",China,2015-08-01,rock,?,?,,size not known
+collapses.csv,stelias-183,"Saint Elias Mountains, rock avalanche 183",United States,2015-08-03,rock,?,178764,STE183,in the case table
+collapses.csv,stelias-184,"Saint Elias Mountains, rock avalanche 184",United States,2015-08-03,rock,?,1618830,STE184,in the case table
+collapses.csv,gf-eu-135,Gutz-2015,Switzerland,2015-09-12,ice,?,?,,"ice, not rock"
+collapses.csv,usgs-213,"Sölden, Austria",Austria,2015-10-02T15:59:00,rock,150000,?,,below 0.5 million m3 and 0.1 km2
+collapses.csv,usgs-43,Mount Steele,Canada,2015-10-12T02:01:41,rock,20000000,?,U043,in the case table
+collapses.csv,usgs-59,Taan Fjord,United States,2015-10-18T05:18:36,rock,76000000,1700000,STE188,in the case table
+collapses.csv,usgs-303,"Mel de la Niva, Switzerland",Switzerland,2015-10-19T07:23:51,rock,1750,?,,below 0.5 million m3 and 0.1 km2
+collapses.csv,hma-6,"Sakkyong, Sikkim",India,2015-11-01,mixed,?,?,,size not known
+collapses.csv,gf-sn-34,Laguna Sisaypampa-2015,Peru,2015-01-01,ice,?,?,,"ice, not rock"
+collapses.csv,hma-7,"Mo Chu River valley, Gasa",Bhutan,2015-11-01,mixed,?,?,,size not known
+collapses.csv,usgs-233,"Val Strem, Switzerland",Switzerland,2016-03-14T19:02:53,rock,200000,?,,below 0.5 million m3 and 0.1 km2
+collapses.csv,usgs-214,"Mellental, Austria",Austria,2016-03-25T17:14:00,rock,?,?,,size not known
+collapses.csv,usgs-245,"Mont Granier 1, France",France,2016-04-28T01:03:43,rock,10000,?,,below 0.5 million m3 and 0.1 km2
+collapses.csv,usgs-246,"Mont Granier 2, France",France,2016-04-29T19:40:07,rock,10000,?,,below 0.5 million m3 and 0.1 km2
+collapses.csv,usgs-247,"Mont Granier 3, France",France,2016-04-30T05:47:14,rock,10000,?,,below 0.5 million m3 and 0.1 km2
+collapses.csv,usgs-260,"Mont Granier 4, France",France,2016-05-07T06:32:26,rock,50000,?,,below 0.5 million m3 and 0.1 km2
+collapses.csv,stelias-200,"Saint Elias Mountains, rock avalanche 200",United States,2016-05-08,rock,?,197266,STE200,in the case table
+collapses.csv,glacierbay-28,"Glacier Bay, rock avalanche 24",United States,2016-05-10,rock,?,711347,GLB024,in the case table
+collapses.csv,usgs-75,"Red Glacier, Iliamna",United States,2016-05-22T07:57:34,mixed,16000000,8600000,U075,in the case table
+collapses.csv,usgs-65,Mount Baker,United States,2016-05-25T21:00:13,mixed,810000,870000,U065,in the case table
+collapses.csv,stelias-194,"Saint Elias Mountains, rock avalanche 194",United States,2016-05-08,rock,?,1482040,STE194,in the case table
+collapses.csv,usgs-134,Takhinsha Mountains,United States,2016-05-28T15:27:56,rock,600000,1700000,U134,in the case table
+collapses.csv,usgs-133,East Crillon,United States,2016-05-30T10:16:28,rock,120000,240000,GLB022,in the case table
+collapses.csv,stelias-190,"Saint Elias Mountains, rock avalanche 190",United States,2016-05-15,rock,?,417694,STE190,in the case table
+collapses.csv,stelias-202,"Saint Elias Mountains, rock avalanche 202",United States,2016-05-15,rock,?,553134,STE202,in the case table
+collapses.csv,stelias-203,"Saint Elias Mountains, rock avalanche 203",United States,2016-05-15,rock,?,600689,STE203,in the case table
+collapses.csv,stelias-197,"Saint Elias Mountains, rock avalanche 197",United States,2016-05-08,rock,?,193408,STE197,in the case table
+collapses.csv,chugach-60,"Chugach Mountains, rock avalanche 60",United States,2016-05-27,rock,?,160646,CHU060,in the case table
+collapses.csv,gf-eu-149,Hochfirn-2016,Switzerland,2016-06-26,ice,?,?,,"ice, not rock"
+collapses.csv,glacierbay-27,"Glacier Bay, rock avalanche 23",United States,2016-05-26,rock,?,245178,GLB023,in the case table
+collapses.csv,usgs-81,Lamplugh Glacier main,United States,2016-06-28T16:20:48,rock,64900000,22000000,GLB020,in the case table
+collapses.csv,usgs-336,Lamplugh Glacier secondary,United States,2016-06-28T18:21:14,rock,1900000,3400000,U336,in the case table
+collapses.csv,chugach-104,"Chugach Mountains, rock avalanche 104",United States,2016-06-21,rock,?,157815,CHU104,in the case table
+collapses.csv,gf-sn-33,Laguna Sisaypampa-2016,Peru,2015-01-07,mixed,?,?,,size not known
+collapses.csv,stelias-195,"Saint Elias Mountains, rock avalanche 195",United States,2016-06-09,rock,?,372097,STE195,in the case table
+collapses.csv,stelias-198,"Saint Elias Mountains, rock avalanche 198",United States,2016-06-09,rock,?,223133,STE198,in the case table
+collapses.csv,stelias-201,"Saint Elias Mountains, rock avalanche 201",United States,2016-06-09,rock,?,141642,STE201,in the case table
+collapses.csv,chugach-107,"Chugach Mountains, rock avalanche 107",United States,2016-06-21,rock,?,299668,CHU107,in the case table
+collapses.csv,chugach-108,"Chugach Mountains, rock avalanche 108",United States,2016-06-21,rock,?,300089,CHU108,in the case table
+collapses.csv,gf-as-2,Aru-1,China,2016-07-17,ice,68000000,?,,"ice, not rock"
+collapses.csv,gf-as-11,Shuraki Kapali-2016a (Sk-16a),Tajikistan,2016-07-14,ice,?,?,C08,in the case table
+collapses.csv,gf-eu-248,Triolet-2016,Italy,2016-07-25,ice,?,?,,"ice, not rock"
+collapses.csv,chugach-105,"Chugach Mountains, rock avalanche 105",United States,2016-07-14,rock,?,280518,CHU105,in the case table
+collapses.csv,chugach-47,"Chugach Mountains, rock avalanche 47",United States,2016-07-14,rock,?,301832,CHU047,in the case table
+collapses.csv,usgs-115,Mount Sulzer 5,United States,2016-08-10T19:27:40,mixed,5000000,?,U111,in the case table
+collapses.csv,gf-eu-195,Planpincieux-2016,Italy,2016-08-14,ice,30000,?,,"ice, not rock"
+collapses.csv,usgs-215,"Kleine Gaisl, Italy",Italy,2016-08-19T21:56:55,rock,650000,?,C12,in the case table
+collapses.csv,stelias-191,"Saint Elias Mountains, rock avalanche 191",United States,2016-07-19,rock,?,965797,STE191,in the case table
+collapses.csv,stelias-192,"Saint Elias Mountains, rock avalanche 192",United States,2016-07-19,rock,?,322843,STE192,in the case table
+collapses.csv,stelias-193,"Saint Elias Mountains, rock avalanche 193",United States,2016-07-19,rock,?,435373,STE193,in the case table
+collapses.csv,stelias-196,"Saint Elias Mountains, rock avalanche 196",United States,2016-07-11,rock,?,291110,STE196,in the case table
+collapses.csv,stelias-199,"Saint Elias Mountains, rock avalanche 199",United States,2016-07-19,rock,?,659756,STE199,in the case table
+collapses.csv,gf-eu-83,Eiger-2016,Switzerland,2016-08-25,ice,15000,?,,"ice, not rock"
+collapses.csv,gf-as-15,Shuraki Kapali-2016b (Sk-16b),Tajikistan,2016-08-28,mixed,?,?,C08,in the case table
+collapses.csv,chugach-59,"Chugach Mountains, rock avalanche 59",United States,2016-07-23,rock,?,326368,CHU059,in the case table
+collapses.csv,chugach-106,"Chugach Mountains, rock avalanche 106",United States,2016-07-30,rock,?,205386,CHU106,in the case table
+collapses.csv,chugach-85,"Chugach Mountains, rock avalanche 85",United States,2016-07-14,rock,?,628490,CHU085,in the case table
+collapses.csv,gf-as-3,Aru-2,China,2016-09-21,ice,83000000,?,,"ice, not rock"
+collapses.csv,gf-as-5,Amney Machen-2016,China,2016-10-04,ice,?,?,,"ice, not rock"
+collapses.csv,gf-as-85,Ronti Peak,India,2016-09-19,ice,15000000,?,,"ice, not rock"
+collapses.csv,hma-20,"Dege County, Ganzi Prefecture, Sichuan",China,2016-11-01,mixed,?,?,,size not known
+collapses.csv,usgs-145,Cowee Creek,United States,2016-12-30T18:27:12,rock,542000,340000,L15,in the case table
+collapses.csv,gf-as-66,Terskol Glacier-2017,Russia,2017-01-01,ice,?,?,,"ice, not rock"
+collapses.csv,usgs-216,"Zwölferkofel, Italy",Italy,2017-02-21T09:36:36,rock,?,?,,size not known
+collapses.csv,usgs-159,Iliamna,United States,2017-03-06T23:26:27,ice,?,?,U075,in the case table
+collapses.csv,gf-eu-175,Palon della Mare-2017,Italy,2017-04-01,ice,50000,?,,"ice, not rock"
+collapses.csv,gf-eu-82,Eiger-2017,Switzerland,2017-05-29,ice,100000,?,,"ice, not rock"
+collapses.csv,usgs-252,"Saint Auban, France",France,2017-05-30T18:52:05,?,?,?,,size not known
+collapses.csv,gf-sn-3,Laguna Palcacocha-2017,Peru,2017-05-01,ice,?,?,,"ice, not rock"
+collapses.csv,hma-57,"Bomi County, Linzhi City, Tibet",China,2017-05-01,rock,?,?,S05,in the case table
+collapses.csv,usgs-4,"Nuugaatsiaq, Greenland",Greenland,2017-06-17T23:39:12,?,43000000,2400000,,falls into the sea or a crater lake: no river
+collapses.csv,usgs-273,"Xinmo Village, China",China,2017-06-23T21:39:16,rock,13000000,1600000,U273,in the case table
+collapses.csv,usgs-204,"Grand Darray, Switzerland",Switzerland,2017-06-28T03:48:24,?,?,?,,size not known
+collapses.csv,hma-42-2,"Shikorchi detachment, Tajikabad",Tajikistan,2017-06-01,mixed,?,?,,size not known
+collapses.csv,gf-as-9,Shuraki Kapali-2017 (Sk-17),Tajikistan,2017-07-10,ice,8800000,?,C08,in the case table
+collapses.csv,stelias-205,"Saint Elias Mountains, rock avalanche 205",United States,2017-05-27,rock,?,305058,STE205,in the case table
+collapses.csv,chugach-109,"Chugach Mountains, rock avalanche 109",United States,2017-07-09,rock,?,729608,CHU109,in the case table
+collapses.csv,chugach-110,"Chugach Mountains, rock avalanche 110",United States,2017-07-17,rock,?,349787,CHU110,in the case table
+collapses.csv,usgs-127,Lucia Glacier,United States,2017-07-22T20:56:30,rock,3000000,1130000,U127,in the case table
+collapses.csv,gf-eu-194,Planpincieux-1 August 2017,Italy,2017-08-01,ice,40000,?,,"ice, not rock"
+collapses.csv,chugach-111,"Chugach Mountains, rock avalanche 111",United States,2017-07-09,rock,?,234024,CHU111,in the case table
+collapses.csv,usgs-203,"Pas du Rif, France",France,2017-08-08T02:58:56,?,?,?,,size not known
+collapses.csv,chugach-48,"Chugach Mountains, rock avalanche 48",United States,2017-08-09,rock,?,1426350,CHU048,in the case table
+collapses.csv,gf-eu-239,Toula-2017,Italy,2017-08-22,ice,300000,?,,"ice, not rock"
+collapses.csv,usgs-192,"Piz Cengalo 2, Switzerland",Switzerland,2017-08-23T07:30:16,mixed,3000000,?,U192,in the case table
+collapses.csv,usgs-217,"Piz Cengalo 3, Switzerland",Switzerland,2017-08-23T09:03:54,?,?,?,U192,in the case table
+collapses.csv,usgs-218,"Piz Cengalo 4, Switzerland",Switzerland,2017-08-23T09:36:17,?,?,?,U192,in the case table
+collapses.csv,gf-eu-193,Planpincieux-29 August 2017,Italy,2017-08-29,ice,60000,?,,"ice, not rock"
+collapses.csv,gf-eu-247,Trift-2017,Switzerland,2017-09-10,ice,150000,?,,"ice, not rock"
+collapses.csv,chugach-115,"Chugach Mountains, rock avalanche 115",United States,2017-08-05,rock,?,295537,CHU115,in the case table
+collapses.csv,usgs-219,"Piz Piot, Switzerland",Switzerland,2017-09-15T20:04:22,?,?,?,,size not known
+collapses.csv,usgs-202,"Eperon Tournier, France",France,2017-09-29T03:09:11,rock,75000,?,,below 0.5 million m3 and 0.1 km2
+collapses.csv,gf-eu-192,Planpincieux-October 2017,Italy,2017-10-10,ice,20000,?,,"ice, not rock"
+collapses.csv,usgs-220,"Großes Wiesbachhorn 1, Austria",Austria,2017-10-19T20:42:12,?,?,?,,size not known
+collapses.csv,usgs-221,"Großes Wiesbachhorn 2, Austria",Austria,2017-10-20T02:25:13,?,?,?,,size not known
+collapses.csv,hma-50-1,"Sedongpu Gully, Pai Township, Milin County, Linzhi City, Tibet",China,2017-10-01,mixed,?,?,W03,in the case table
+collapses.csv,usgs-201,"Callian, France",France,2017-11-05T02:28:39,?,?,?,,size not known
+collapses.csv,usgs-200,"Dent du Ratier, France",France,2017-12-02T12:05:07,?,?,?,,size not known
+collapses.csv,usgs-267,"Villa Santa Lucía, Chile",Chile,2017-12-16T12:02:13,rock,7200000,4800000,L09,in the case table
+collapses.csv,gf-as-42,Sedongpu Gully-2017,China,2017-12-21,ice,?,?,W03,in the case table
+collapses.csv,usgs-222,"Vals, Austria",Austria,2017-12-24T17:12:07,rock,?,?,,size not known
+collapses.csv,gf-eu-33,Bis (Weisshorn)-2018,Switzerland,2018-01-20,ice,?,?,,"ice, not rock"
+collapses.csv,usgs-223,"Rudach, Austria",Austria,2018-02-12T20:02:35,?,?,?,,size not known
+collapses.csv,usgs-199,"Saint Sauveur, France",France,2018-02-17T21:06:34,?,?,?,,size not known
+collapses.csv,usgs-198,"Maitz, France",France,2018-03-13T05:49:38,?,?,?,,size not known
+collapses.csv,gf-as-48,Hailuogou-2018,China,2018-04-03,mixed,?,?,,size not known
+collapses.csv,usgs-224,"Eck, Austria",Austria,2018-05-07T04:18:44,?,?,?,,size not known
+collapses.csv,usgs-197,"Heuvieres, France",France,2018-06-01T05:57:25,?,?,?,,size not known
+collapses.csv,stelias-213,"Saint Elias Mountains, rock avalanche 213",United States,2018-05-06,rock,?,107173,STE213,in the case table
+collapses.csv,gf-as-68,Irik Glacier-2018,Russia,2018-06-01,ice,?,?,,"ice, not rock"
+collapses.csv,stelias-212,"Saint Elias Mountains, rock avalanche 212",United States,2018-06-08,rock,?,424380,STE212,in the case table
+collapses.csv,stelias-206,"Saint Elias Mountains, rock avalanche 206",United States,2018-06-08,rock,?,1098200,STE206,in the case table
+collapses.csv,usgs-312,"Fagraskógarfjall, Iceland",Iceland,2018-07-07T05:16:51,?,13500000,1500000,,"failed in an old landslide deposit, not rock"
+collapses.csv,usgs-128,"Ingraham Glacier, Mount Rainier",United States,2018-07-07T05:38:14,ice,80000,40000,,"ice, not rock"
+collapses.csv,usgs-160,"Red Glacier, Iliamna",United States,2018-07-11T00:24:06,ice,2460000,1400000,U149,in the case table
+collapses.csv,stelias-209,"Saint Elias Mountains, rock avalanche 209",United States,2018-07-03,rock,?,784018,STE209,in the case table
+collapses.csv,stelias-210,"Saint Elias Mountains, rock avalanche 210",United States,2018-07-03,rock,?,137998,STE210,in the case table
+collapses.csv,stelias-214,"Saint Elias Mountains, rock avalanche 214",United States,2018-07-03,rock,?,187027,STE214,in the case table
+collapses.csv,hma-14,"Yazong Village, ShangChayu Township, Chayu County, Linzhi City, Tibet",China,2018-07-01,rock,?,?,W06,in the case table
+collapses.csv,gf-na-13,"Illiamna Volcano, Red-August 2018",United States,2018-08-01,mixed,?,?,U149,in the case table
+collapses.csv,gf-eu-271,Nigardsbreen-2018,Norway,2018-08-05,ice,?,?,,"ice, not rock"
+collapses.csv,usgs-193,"Glacier Carre, France",France,2018-08-07T04:08:48,?,?,?,,size not known
+collapses.csv,chugach-49,"Chugach Mountains, rock avalanche 49",United States,2018-08-01,rock,?,203520,CHU049,in the case table
+collapses.csv,chugach-86,"Chugach Mountains, rock avalanche 86",United States,2018-08-09,rock,?,220250,CHU086,in the case table
+collapses.csv,usgs-156,"White Salmon Glacier, Mount Adams",United States,2018-08-28T16:00:49,ice,20000,20000,,"ice, not rock"
+collapses.csv,chugach-87,"Chugach Mountains, rock avalanche 87",United States,2018-08-29,rock,?,255766,CHU087,in the case table
+collapses.csv,gf-eu-191,Planpincieux-August 2018,Italy,2018-08-01,ice,?,?,,"ice, not rock"
+collapses.csv,stelias-207,"Saint Elias Mountains, rock avalanche 207",United States,2018-07-01,rock,?,1237760,STE207,in the case table
+collapses.csv,stelias-208,"Saint Elias Mountains, rock avalanche 208",United States,2018-07-24,rock,?,263021,STE208,in the case table
+collapses.csv,stelias-211,"Saint Elias Mountains, rock avalanche 211",United States,2018-07-01,rock,?,189469,STE211,in the case table
+collapses.csv,gf-eu-96,Fletschhorn-2018,Switzerland,2018-09-01,ice,?,?,,"ice, not rock"
+collapses.csv,usgs-274,"Baige, Tibet",China,2018-10-10T14:09:36,rock,24500000,?,W02,in the case table
+collapses.csv,gf-eu-107,Forni-2018,Italy,2018-10-01,ice,?,?,,"ice, not rock"
+collapses.csv,gf-as-70,Bodorku glacier,Russia,2018-01-07,ice,?,?,,"ice, not rock"
+collapses.csv,gf-eu-190,Planpincieux-October 2018,Italy,2018-10-23,ice,15000,?,,"ice, not rock"
+collapses.csv,gf-as-41,Sedongpu Gully-2018,China,2018-10-17,ice,130000000,?,W03,in the case table
+collapses.csv,usgs-152,Anak Krakatau,Indonesia,2018-12-22T13:56:11,rock,150000000,?,,falls into the sea or a crater lake: no river
+collapses.csv,gf-as-65,Garabashi Glacier,Russia,2019-02-13,ice,?,?,,"ice, not rock"
+collapses.csv,usgs-225,"Fluela Wisshorn, Switzerland",Switzerland,2019-03-18T23:00:33,rock,?,?,,size not known
+collapses.csv,usgs-161,"Umbrella Glacier, Iliamna",United States,2019-03-26T18:00:44,rock,310000,370000,U161,in the case table
+collapses.csv,usgs-147,Mount Joffre 1,Canada,2019-05-13T14:39:55,rock,1900000,?,U147,in the case table
+collapses.csv,usgs-148,Mount Joffre 2,Canada,2019-05-16T16:03:02,rock,3100000,?,U148,in the case table
+collapses.csv,chugach-52,"Chugach Mountains, rock avalanche 52",United States,2019-04-30,rock,?,197035,CHU052,in the case table
+collapses.csv,stelias-215,"Saint Elias Mountains, rock avalanche 215",United States,2019-05-01,rock,?,163275,STE215,in the case table
+collapses.csv,usgs-149,"Red Glacier, Iliamna",United States,2019-06-21T00:03:12,mixed,11000000,?,U149,in the case table
+collapses.csv,chugach-53,"Chugach Mountains, rock avalanche 53",United States,2019-06-19,rock,?,600632,CHU053,in the case table
+collapses.csv,gf-as-14,Shuraki Kapali-2019 (Sk-2019),Tajikistan,2019-06-21,mixed,?,?,,size not known
+collapses.csv,stelias-217,"Saint Elias Mountains, rock avalanche 217",United States,2019-05-01,rock,?,320953,STE217,in the case table
+collapses.csv,stelias-218,"Saint Elias Mountains, rock avalanche 218",United States,2019-05-01,rock,?,301270,STE218,in the case table
+collapses.csv,gf-eu-246,Trift-2019,Switzerland,2019-07-02,ice,100000,?,,"ice, not rock"
+collapses.csv,stelias-216,"Saint Elias Mountains, rock avalanche 216",United States,2019-06-27,rock,?,464774,STE216,in the case table
+collapses.csv,gf-as-19,Shaklysu-2019 (Sha-19),Tajikistan,2019-07-06,mixed,?,?,,size not known
+collapses.csv,gf-sn-18,Mt. Huandoy-2019,Peru,2019-07-08,ice,?,?,,"ice, not rock"
+collapses.csv,usgs-181,Mount Spurr,United States,2019-07-15T16:32:09,ice,835000,2300000,,"ice, not rock"
+collapses.csv,gf-as-4,Amney Machen-2019,China,2019-07-09,ice,?,?,,"ice, not rock"
+collapses.csv,chugach-54,"Chugach Mountains, rock avalanche 54",United States,2019-07-10,rock,?,255120,CHU054,in the case table
+collapses.csv,chugach-57,"Chugach Mountains, rock avalanche 57",United States,2019-07-07,rock,?,451847,CHU057,in the case table
+collapses.csv,chugach-114,"Chugach Mountains, rock avalanche 114",United States,2019-07-24,rock,?,1072750,CHU114,in the case table
+collapses.csv,gf-eu-189,Planpincieux-July 2019,Italy,2019-07-01,ice,?,?,,"ice, not rock"
+collapses.csv,gf-as-8,Degilmoni Poyon-2019 (Dp-19),Tajikistan,2019-08-03,ice,8600000,?,S16,in the case table
+collapses.csv,chugach-55,"Chugach Mountains, rock avalanche 55",United States,2019-07-31,rock,?,240552,CHU055,in the case table
+collapses.csv,chugach-56,"Chugach Mountains, rock avalanche 56",United States,2019-07-31,rock,?,227881,CHU056,in the case table
+collapses.csv,chugach-112,"Chugach Mountains, rock avalanche 112",United States,2019-08-19,rock,?,467650,CHU112,in the case table
+collapses.csv,stelias-219,"Saint Elias Mountains, rock avalanche 219",United States,2019-07-04,rock,?,425652,STE219,in the case table
+collapses.csv,stelias-220,"Saint Elias Mountains, rock avalanche 220",United States,2019-07-04,rock,?,423698,STE220,in the case table
+collapses.csv,usgs-262,"Cable Mountain, Zion National Park",United States,2019-08-24T23:48:20,rock,12000,?,,below 0.5 million m3 and 0.1 km2
+collapses.csv,gf-eu-188,Planpincieux-August 2019,Italy,2019-08-01,ice,?,?,,"ice, not rock"
+collapses.csv,veslemannen-2019,"Veslemannen, Romsdal",Norway,2019-09-05,rock,54000,?,,below 0.5 million m3 and 0.1 km2
+collapses.csv,usgs-196,"Le Sert, France",France,2019-09-25T19:33:14,?,?,?,,size not known
+collapses.csv,usgs-259,Isanotski,United States,2019-09-27T03:10:52,?,?,?,,size not known
+collapses.csv,usgs-226,"Karteis 1, Austria",Austria,2019-10-24T18:14:04,rock,?,?,,size not known
+collapses.csv,usgs-227,"Karteis 2, Austria",Austria,2019-10-24T19:41:14,rock,?,?,,size not known
+collapses.csv,hma-52-2,"Sedongpu Gully, Pai Township, Milin County, Linzhi City, Tibet",China,2019-10-01,mixed,?,?,W03,in the case table
+collapses.csv,gf-eu-32,Bis (Weisshorn)-2019,Switzerland,2019-12-18,ice,50000,?,,"ice, not rock"
+collapses.csv,gf-as-115,Thorthormi-2019,Bhutan,2019-01-01,ice,?,?,,"ice, not rock"
+collapses.csv,usgs-194,"Vange, France",France,2020-02-02T11:31:13,rock,90000,?,,below 0.5 million m3 and 0.1 km2
+collapses.csv,gf-eu-65,Brenva-2020,Italy,2020-02-08,ice,120000,?,,"ice, not rock"
+collapses.csv,usgs-228,"Ebnit, Austria",Austria,2020-03-18T21:16:41,?,?,?,,size not known
+collapses.csv,chugach-62,"Chugach Mountains, rock avalanche 62",United States,2020-05-29,rock,?,405783,CHU062,in the case table
+collapses.csv,gf-eu-187,Planpincieux-June 2020,Italy,2020-06-01,ice,?,?,,"ice, not rock"
+collapses.csv,chugach-64,"Chugach Mountains, rock avalanche 64",United States,2020-07-04,rock,?,199928,CHU064,in the case table
+collapses.csv,chugach-89,"Chugach Mountains, rock avalanche 89",United States,2020-07-02,rock,?,158815,CHU089,in the case table
+collapses.csv,usgs-177,"Liberty Cap Glacier, Mount Rainier",United States,2020-07-16T04:26:03,mixed,100000,280000,,nothing found on where the run ended
+collapses.csv,gf-eu-238,Todifirn-2020,Switzerland,2020-07-19,ice,?,?,,"ice, not rock"
+collapses.csv,chugach-90,"Chugach Mountains, rock avalanche 90",United States,2020-07-18,rock,?,182499,CHU090,in the case table
+collapses.csv,gf-eu-186,Planpincieux-July 2020,Italy,2020-07-01,ice,?,?,,"ice, not rock"
+collapses.csv,gf-eu-251,Turtmann-2020,Switzerland,2020-08-06,ice,?,?,,"ice, not rock"
+collapses.csv,usgs-229,"Dorn, Austria",Austria,2020-08-08T00:39:46,rock,?,?,,size not known
+collapses.csv,chugach-63,"Chugach Mountains, rock avalanche 63",United States,2020-08-04,rock,?,1094830,CHU063,in the case table
+collapses.csv,chugach-88,"Chugach Mountains, rock avalanche 88",United States,2020-08-04,rock,?,2078050,CHU088,in the case table
+collapses.csv,gf-eu-5,Arlen-2020,Switzerland,2020-08-26,ice,200000,?,,"ice, not rock"
+collapses.csv,gf-eu-185,Planpincieux-August 2020,Italy,2020-08-01,ice,?,?,,"ice, not rock"
+collapses.csv,hma-19,"XiaChayu Township, Chayu County, Linzhi City, Tibet",China,2020-08-01,rock,?,?,,size not known
+collapses.csv,hma-9,Upper Kameng River,India and China,2020-08-01,rock,?,?,S02,in the case table
+collapses.csv,usgs-166,Barry Arm,United States,2020-10-05T05:02:51,rock,650000,286700,U166,in the case table
+collapses.csv,usgs-283,Barry Arm,United States,2020-10-17T21:18:00,mixed,370000,1000000,U283,in the case table
+collapses.csv,gf-eu-260,The Whymper Serac-October 2020,Italy,2020-10-18,ice,20000,?,,"ice, not rock"
+collapses.csv,gf-eu-259,The Whymper Serac-November 2020,Italy,2020-11-12,ice,20000,?,,"ice, not rock"
+collapses.csv,usgs-151,Elliot Creek 1,Canada,2020-11-28T14:52:56,rock,18600000,?,L11,in the case table
+collapses.csv,usgs-163,Mount Spurr,United States,2020-12-10T20:52:26,?,?,?,,size not known
+collapses.csv,usgs-191,"Grand Tabuc, France",France,2020-12-20T06:55:48,rock,?,?,,size not known
+collapses.csv,usgs-150,Taku River,Canada,2020-12-24T19:50:18,rock,600000,1700000,U150,in the case table
+collapses.csv,gf-as-45,Zelongnong-2020,China,2020-01-01,ice,1140000,?,,"ice, not rock"
+collapses.csv,gf-as-123,Annapurna II,Nepal,2021-01-12,ice,?,?,,"ice, not rock"
+collapses.csv,hma-3,"Ronti Gad, Rishiganga, and Dhauliganga valleys, Chamoli, Uttarakhand",India,2021-02-01,mixed,27000000,?,L01,in the case table
+collapses.csv,gf-as-40,Sedongpu Gully-2021,China,2021-03-22,mixed,50000000,?,C04,in the case table
+collapses.csv,usgs-195,"Montfort Isere, France",France,2021-04-06T23:41:24,rock,?,?,,size not known
+collapses.csv,usgs-164,Mount Spurr,United States,2021-04-07T13:22:06,mixed,?,?,,size not known
+collapses.csv,usgs-253,"Lünersee, Austria",Austria,2021-05-17T19:38:13,rock,30000,?,,below 0.5 million m3 and 0.1 km2
+collapses.csv,usgs-153,Kennecott Mine,United States,2021-05-31T14:40:56,rock,1300000,350000,,"open-pit mine wall, not a natural slope"
+collapses.csv,usgs-338,"Assapaat, Greenland",Greenland,2021-06-13T07:04:28,earth,6900000,?,,"soil, moraine or not a slope failure"
+collapses.csv,usgs-165,Mount Spurr,United States,2021-06-14T14:12:43,?,?,?,,size not known
+collapses.csv,usgs-265,"Black Dyke, Stawamus Chief",Canada,2021-07-27T07:30:09,rock,3300,11000,,below 0.5 million m3 and 0.1 km2
+collapses.csv,hma-34,"Upper Naltar valley, Gilgit District, Gilgit-Baltistan",Pakistan,2021-07-01,rock,14000000,?,S12,in the case table
+collapses.csv,gf-na-10,"Illiamna Volcano, Red-2021",United States,2021-08-05,mixed,?,?,,size not known
+collapses.csv,usgs-190,Barry Arm,United States,2021-08-09T07:45:40,mixed,530000,650000,U190,in the case table
+collapses.csv,usgs-290,"Nisqually, Mount Rainier 1",United States,2021-09-13T17:16:07,ice,?,?,,"ice, not rock"
+collapses.csv,usgs-291,"Nisqually, Mount Rainier 2",United States,2021-09-13T17:46:36,ice,?,?,,"ice, not rock"
+collapses.csv,usgs-264,"Zodiac Wall, Stawamus Chief",Canada,2021-09-20T08:28:56,rock,2500,21000,,below 0.5 million m3 and 0.1 km2
+collapses.csv,hma-8,Upper Kameng River,India and China,2021-10-01,mixed,?,?,L03,in the case table
+collapses.csv,gf-as-30,Kobang,Nepal,2021-11-14,ice,?,?,,"ice, not rock"
+collapses.csv,hma-21-1,"Hailuogou Glacier, Moxi Township, Luding County, Ganzi Prefecture, Sichuan",China,2021-11-01,ice,?,?,,"ice, not rock"
+collapses.csv,usgs-266,Lowell Point,United States,2022-05-08T03:39:08,rock,76500,?,,below 0.5 million m3 and 0.1 km2
+collapses.csv,sedongpu-2022-05-14,"Sedongpu valley, alarm station",China,2022-05-14,mixed,?,?,,size not known
+collapses.csv,chugach-70,"Chugach Mountains, rock avalanche 70",United States,2022-05-21,rock,?,176253,CHU070,in the case table
+collapses.csv,sedongpu-2022-06-02,"Sedongpu valley, alarm station",China,2022-06-02,-,-,-,,not a collapse (false warning)
+collapses.csv,chugach-66,"Chugach Mountains, rock avalanche 66",United States,2022-06-06,rock,?,478136,CHU066,in the case table
+collapses.csv,gf-eu-184,Planpincieux-2022,Italy,2022-06-23,ice,4000,?,,"ice, not rock"
+collapses.csv,chugach-67,"Chugach Mountains, rock avalanche 67",United States,2022-06-12,rock,?,144138,CHU067,in the case table
+collapses.csv,usgs-287,"Chaos Canyon, Rocky Mountain National Park",United States,2022-06-28T22:33:44,earth,2130000,154000,,"soil, moraine or not a slope failure"
+collapses.csv,sedongpu-2022-07-01,"Sedongpu valley, alarm station",China,2022-07-01,mixed,?,?,,size not known
+collapses.csv,gf-eu-163,Marmolada-2022,Italy,2022-07-03,ice,65000,?,,"ice, not rock"
+collapses.csv,gf-as-28,Dzhuku Pass,Kyrgyzstan,2022-07-08,ice,2000000,?,S18,in the case table
+collapses.csv,chugach-65,"Chugach Mountains, rock avalanche 65",United States,2022-07-14,rock,?,240769,CHU065,in the case table
+collapses.csv,sedongpu-2022-08-07,"Sedongpu valley, alarm station",China,2022-08-07,mixed,?,?,,size not known
+collapses.csv,sedongpu-2022-08-11,"Sedongpu valley, alarm station",China,2022-08-11,mixed,?,?,,size not known
+collapses.csv,gf-as-84,Nupchu,Nepal,2022-08-16,ice,1000000,?,,"ice, not rock"
+collapses.csv,usgs-284,Ecstall River,Canada,2022-09-01T18:03:15,mixed,10000000,5800000,L12,in the case table
+collapses.csv,usgs-296,Mount St Helens 1,United States,2022-09-01T20:45:53,rock,?,?,,size not known
+collapses.csv,usgs-297,Mount St Helens 2,United States,2022-09-01T20:54:21,rock,?,?,,size not known
+collapses.csv,usgs-298,Mount St Helens,United States,2022-09-03T20:52:15,rock,?,?,,size not known
+collapses.csv,gf-as-47,Hailuogou-2022,China,2022-09-01,mixed,?,?,,size not known
+collapses.csv,sedongpu-2022-09-09,"Sedongpu valley, alarm station",China,2022-09-09,mixed,?,?,,size not known
+collapses.csv,usgs-294,Ellsworth Glacier,United States,2022-09-15T05:01:34,rock,2100000,950000,U294,in the case table
+collapses.csv,usgs-286,Lamplugh Glacier,United States,2022-09-17T18:10:18,rock,14000000,7300000,U286,in the case table
+collapses.csv,sedongpu-2022-09-19,"Sedongpu valley, alarm station",China,2022-09-19,mixed,?,?,,size not known
+collapses.csv,sedongpu-2022-09-24,"Sedongpu valley, alarm station",China,2022-09-24,mixed,?,?,,size not known
+collapses.csv,sedongpu-2022-10-01,"Sedongpu valley, alarm station",China,2022-10-01,-,-,-,,not a collapse (false warning)
+collapses.csv,usgs-289,"Steel Cliffs, Mount Hood",United States,2022-10-11T21:44:50,rock,?,?,,size not known
+collapses.csv,sedongpu-2022-10-20,"Sedongpu valley, alarm station",China,2022-10-20,mixed,?,?,,size not known
+collapses.csv,gf-as-50,Manaslu-2022,Nepal,2022-10-01,ice,?,?,,"ice, not rock"
+collapses.csv,gf-as-125,Bukadaban East,China,2022-11-01,ice,40000000,?,,"ice, not rock"
+collapses.csv,sedongpu-2022-11-02,"Sedongpu valley, alarm station",China,2022-11-02,mixed,?,?,,size not known
+collapses.csv,sedongpu-2022-11-10,"Sedongpu valley, alarm station",China,2022-11-10,-,-,-,,not a collapse (false warning)
+collapses.csv,usgs-299,Snowpatch Spire,Canada,2022-12-22T10:18:34,rock,23000,60000,,below 0.5 million m3 and 0.1 km2
+collapses.csv,usgs-300,El Capitan,United States,2023-02-20T19:40:59,rock,1595,?,,below 0.5 million m3 and 0.1 km2
+collapses.csv,usgs-301,"Kandersteg, Switzerland",Switzerland,2023-02-23T15:29:32,rock,18000,?,,below 0.5 million m3 and 0.1 km2
+collapses.csv,usgs-323,"South Coldwater, Mount St Helens",United States,2023-05-15T03:29:10,earth,234000,370000,,"soil, moraine or not a slope failure"
+collapses.csv,usgs-332,"Willis Wall, Mount Rainier",United States,2023-05-28T17:18:38,ice,?,?,,"ice, not rock"
+collapses.csv,usgs-352,"Red Glacier, Iliamna",United States,2023-06-06T01:13:02,mixed,12000000,7700000,U352,in the case table
+collapses.csv,usgs-321,"Flüchthorn, Austria",Austria,2023-06-11T13:28:29,rock,1000000,900000,C10,in the case table
+collapses.csv,usgs-307,"Brienz-Brinzauls, Switzerland",Switzerland,2023-06-15T21:37:42,rock,2000000,?,U307,in the case table
+collapses.csv,gf-sn-21,Mt. Huascarán Northe-2023,Peru,2023-06-20,ice,?,?,,"ice, not rock"
+collapses.csv,chugach-69,"Chugach Mountains, rock avalanche 69",United States,2023-07-14,rock,?,447593,CHU069,in the case table
+collapses.csv,usgs-324,"Gwalpeten, Switzerland",Switzerland,2023-07-30T13:58:27,rock,480000,160000,U324,in the case table
+collapses.csv,chugach-71,"Chugach Mountains, rock avalanche 71",United States,2023-08-01,rock,?,201613,CHU071,in the case table
+collapses.csv,usgs-310,"Tbilisa Glacier-Shovi 1, Georgia",Georgia,2023-08-03T10:56:53,mixed,1200000,510000,L05,in the case table
+collapses.csv,chugach-68,"Chugach Mountains, rock avalanche 68",United States,2023-08-05,rock,?,213238,CHU068,in the case table
+collapses.csv,comcat-ak023brp07sr,"67 km N of Yakutat, Alaska",United States,2023-09-13T19:19:29,?,?,?,,size not known
+collapses.csv,usgs-325,"Peters Dome, Denali National Park",United States,2023-09-14T02:06:38,mixed,6100000,1500000,U325,in the case table
+collapses.csv,usgs-322,"Dickson Fjord, Greenland",Greenland,2023-09-16T12:35:45,mixed,25500000,?,,falls into the sea or a crater lake: no river
+collapses.csv,chugach-91,"Chugach Mountains, rock avalanche 91",United States,2023-09-05,rock,?,308356,CHU091,in the case table
+collapses.csv,usgs-347,"Sikkim 1, India",India,2023-10-03T16:42:37,?,14700000,?,,"moraine, not rock"
+collapses.csv,gf-as-124,Bukadaban East,China,2023-09-28,ice,10000000,?,,"ice, not rock"
+collapses.csv,usgs-353,"Weeping Rock, Zion National Park",United States,2023-11-14T22:38:37,rock,1596,?,,below 0.5 million m3 and 0.1 km2
+collapses.csv,gf-as-114,Thorthormi-2023,Bhutan,2023-01-01,ice,?,?,,"ice, not rock"
+collapses.csv,gf-sn-2,Laguna Palcacocha-2024,Peru,2024-01-23,ice,200000,?,,"ice, not rock"
+collapses.csv,usgs-327,"Nisqually, Mount Rainier",United States,2024-02-10T20:03:23,ice,?,?,,"ice, not rock"
+collapses.csv,gf-as-49,Manaslu-2024,Nepal,2024-04-21,ice,?,?,,"ice, not rock"
+collapses.csv,comcat-ak0245xotymz,"73 km NNW of Yakutat, Alaska",United States,2024-05-08T21:00:41,?,?,?,,size not known
+collapses.csv,comcat-ak02493pl0ty,"105 km NNW of Yakutat, Alaska",United States,2024-07-16T15:41:05,?,?,?,,size not known
+collapses.csv,comcat-ak02498o14wa,"120 km NNW of Yakutat, Alaska",United States,2024-07-19T15:13:42,?,?,?,,size not known
+collapses.csv,chugach-116,"Chugach Mountains, rock avalanche 116",United States,2024-07-24,rock,?,493548,CHU116,in the case table
+collapses.csv,usgs-326,Pedersen Glacier Lagoon,United States,2024-08-07T12:54:42,?,4600000,450000,C13,in the case table
+collapses.csv,chugach-117,"Chugach Mountains, rock avalanche 117",United States,2024-08-12,rock,?,585494,CHU117,in the case table
+collapses.csv,comcat-ak024asss6ov,"49 km SSE of Glacier View, Alaska",United States,2024-08-22T09:22:05,?,?,?,,size not known
+collapses.csv,comcat-ak024bcm54l9,"41 km WSW of Ferry, Alaska",United States,2024-09-03T07:39:05,?,?,?,,size not known
+collapses.csv,comcat-ak024be8jrxr,"46 km SE of Denali National Park, Alaska",United States,2024-09-04T05:49:17,?,?,?,,size not known
+collapses.csv,comcat-ak024bmkg2t4,"57 km NE of Whittier, Alaska",United States,2024-09-09T09:20:40,?,?,?,,size not known
+collapses.csv,comcat-ak024bpqz126,"92 km SSE of Chitina, Alaska",United States,2024-09-11T01:56:44,?,?,?,,size not known
+collapses.csv,comcat-ak024c4si23u,"33 km NNE of Whittier, Alaska",United States,2024-09-20T11:12:45,?,?,?,,size not known
+collapses.csv,comcat-ak024c4srp18,"48 km NNE of Whittier, Alaska",United States,2024-09-20T11:57:35,?,?,?,,size not known
+collapses.csv,comcat-ak024c4srowg,"33 km NNE of Whittier, Alaska",United States,2024-09-20T11:57:39,?,?,?,,size not known
+collapses.csv,comcat-ak024c4t1z72,"33 km NNE of Whittier, Alaska",United States,2024-09-20T12:05:38,?,?,?,,size not known
+collapses.csv,comcat-ak024c4t2d0y,"33 km NNE of Whittier, Alaska",United States,2024-09-20T12:07:14,?,?,?,,size not known
+collapses.csv,comcat-ak024c4t453w,"33 km NNE of Whittier, Alaska",United States,2024-09-20T12:15:48,?,?,?,,size not known
+collapses.csv,comcat-ak024cerpx6x,"117 km NW of Yakutat, Alaska",United States,2024-09-26T14:47:36,?,?,?,,size not known
+collapses.csv,comcat-ak024crv79rk,"71 km SE of Denali National Park, Alaska",United States,2024-10-04T06:37:44,?,?,?,,size not known
+collapses.csv,comcat-ak024dd9e0q7,"68 km SE of Denali National Park, Alaska",United States,2024-10-17T00:00:13,?,?,?,,size not known
+collapses.csv,comcat-ak024dk9elcz,"50 km N of Petersville, Alaska",United States,2024-10-21T23:29:13,?,?,?,,size not known
+collapses.csv,comcat-ak024dsf0zxk,"54 km SSE of Denali National Park, Alaska",United States,2024-10-26T16:46:40,?,?,?,,size not known
+collapses.csv,comcat-ak024eafvvcg,"49 km S of Glacier View, Alaska",United States,2024-11-06T06:29:56,?,?,?,,size not known
+collapses.csv,comcat-ak024eiqrnnn,"54 km WSW of Nabesna, Alaska",United States,2024-11-11T08:30:42,?,?,?,,size not known
+collapses.csv,usgs-341,Grand Canyon,United States,2024-11-12T16:38:44,rock,11000,58000,,below 0.5 million m3 and 0.1 km2
+collapses.csv,usgs-339,Lake Roosevelt 1,United States,2024-11-17T15:42:54,?,350000,?,,below 0.5 million m3 and 0.1 km2
+collapses.csv,usgs-340,Lake Roosevelt 2,United States,2024-11-18T00:12:45,?,750000,?,,"terrace sediments, not rock (guessed)"
+collapses.csv,comcat-ak024gefpudw,"45 km ESE of Knik River, Alaska",United States,2024-12-22T01:44:38,?,?,?,,size not known
+collapses.csv,comcat-ak0251vv37w5,"122 km SE of McCarthy, Alaska",United States,2025-02-10T03:45:21,?,?,?,,size not known
+collapses.csv,usgs-349,"Blatten, Switzerland",Switzerland,2025-05-28T13:23:58,mixed,9570000,2940000,U349,in the case table
+collapses.csv,comcat-nc75197146,"5 km W of Mammoth Lakes, CA",United States,2025-06-18T09:19:36,?,?,?,,size not known
+collapses.csv,usgs-351,"Matai'an, Taiwan",Taiwan,2025-07-21T09:53:58,rock,308000000,2685000,W04,in the case table
+collapses.csv,usgs-350,"Tracy Arm, Alaska",United States,2025-08-10T13:26:26,rock,63500000,?,,falls into the sea or a crater lake: no river
+collapses.csv,comcat-ak025b2lf1oq,"51 km SSE of Glacier View, Alaska",United States,2025-08-29T01:51:18,?,?,?,,size not known
+collapses.csv,comcat-ak025b5whi2h,"43 km SSE of Glacier View, Alaska",United States,2025-08-31T01:50:08,?,?,?,,size not known
+collapses.csv,comcat-av93777348,"67 km NE of Nikolski, Alaska",United States,2025-09-18T21:49:18,?,?,?,,size not known
+collapses.csv,gf-as-119,Dehdal-September 2025,Tajikistan,2025-09-17,ice,?,?,,"ice, not rock"
+collapses.csv,comcat-ak025cd75yay,"38 km NNW of Petersville, Alaska",United States,2025-09-26T19:48:33,?,?,?,,size not known
+collapses.csv,gf-as-118,Dehdal-October 2025,Tajikistan,2025-10-25,ice,2000000,?,,"ice, not rock"
+collapses.csv,gf-as-122,Ultar,Pakistan,2025-11-25,ice,?,?,,"ice, not rock"
+collapses.csv,comcat-ak2026clcfgj,"124 km NNW of Yakutat, Alaska",United States,2026-02-04T08:48:21,?,?,?,,size not known
+collapses.csv,comcat-aka2026pktbyv,"121 km NNW of Yakutat, Alaska",United States,2026-08-05T23:09:52,?,?,?,,size not known
+collapses.csv,comcat-aka2026ppssfl,"67 km WNW of Happy Valley, Alaska",United States,2026-08-08T15:56:57,?,?,?,,size not known
+collapses.csv,comcat-aka2026qtfwub,"47 km SSE of Glacier View, Alaska",United States,2026-08-24T15:21:42,?,?,?,,size not known
+collapses.csv,comcat-us7000tbwb,"Tsangbu Ri (Langtang Lirung massif), Nepal",Nepal,2026-08-26T02:52:10,mixed,100000000,?,,"2026 Nepal event: kept out, reported last"
+collapses.csv,comcat-us7000tc90,"62 km NW of Kodāri̇̄, Nepal",Nepal,2026-08-26T06:00:35,?,?,?,,"2026 Nepal event: kept out, reported last"
+collapses.csv,comcat-aka2026rfsxme,"59 km NW of Paxson, Alaska",United States,2026-08-31T09:48:31,?,?,?,,size not known
+collapses.csv,comcat-aka2026stplyl,"20 km N of Four Mile Road, Alaska",United States,2026-09-21T23:50:41,?,?,?,,size not known
+collapses.csv,comcat-us6000u1j7,"Chamar, Budhi Gandaki, Nepal",Nepal,2026-10-10T22:38:58,?,?,?,,"2026 Nepal event: kept out, reported last"
+collapses.csv,comcat-us6000u1j8,"121 km NNW of Yakutat, Alaska",United States,2026-10-11T08:00:12,?,?,?,,size not known
+collapses.csv,comcat-aka2026vlfnsg,"115 km NW of Yakutat, Alaska",United States,2026-10-29T16:27:58,?,?,?,,size not known
+collapses.csv,comcat-aka2026wmsecv,"60 km W of Happy Valley, Alaska",United States,2026-11-13T13:37:09,?,?,?,,size not known
+collapses.csv,comcat-aka2026xupvun,"29 km NE of McCarthy, Alaska",United States,2026-12-01T22:15:30,?,?,?,,size not known
+AaronMcDougall2019,,Zymoetz 2002,,,rock,,,,source point not given in anything I could open (supplement and case papers closed)
+AaronMcDougall2019,,Crammont 2008,,,rock,,,,source point not given in anything I could open (supplement and case papers closed)
+AaronMcDougall2019,,Six des Eaux Froides 1946,,,rock,,,,source point not given in anything I could open (supplement and case papers closed)
+AaronMcDougall2019,,Nomash River 1999,,,rock,,,,source point not given in anything I could open (supplement and case papers closed)
+AaronMcDougall2019,,Sherman Glacier 1964,,,rock,,,,source point not given in anything I could open (supplement and case papers closed)
+AaronMcDougall2019,,Thurwieser 2004,,,rock,,,U237,in the case table
+AaronMcDougall2019,,McAuley Creek 2002,,,rock,,,,source point not given in anything I could open (supplement and case papers closed)
+AaronMcDougall2019,,Val Pola 1987,,,rock,,,,source point not given in anything I could open (supplement and case papers closed)
+AaronMcDougall2019,,Avalanche Lake,,,rock,,,,prehistoric
+AaronMcDougall2019,,Goldau 1806,,,rock,,,,source point not given in anything I could open (supplement and case papers closed)
+AaronMcDougall2019,,Mystery Creek,,,rock,,,,prehistoric
+AaronMcDougall2019,,Turnoff Creek 1992,,,rock,,,,source point not given in anything I could open (supplement and case papers closed)
+AaronMcDougall2019,,Madison Canyon 1959,,,rock,,,,source point not given in anything I could open (supplement and case papers closed)
+AaronMcDougall2019,,Chisca,,,rock,,,,prehistoric
+AaronMcDougall2019,,Hope 1965,,,rock,,,,source point not given in anything I could open (supplement and case papers closed)
+AaronMcDougall2019,,West Salt Creek 2014,,,rock,,,U013,in the case table
+AaronMcDougall2019,,Frank 1903,,,rock,,,,source point not given in anything I could open (supplement and case papers closed)
+AaronMcDougall2019,,Guinsaugon 2006,,,rock,,,,source point not given in anything I could open (supplement and case papers closed)
+AaronMcDougall2019,,Bingham Canyon 2013 (two),,,rock,,,,open-pit mine wall
+AaronMcDougall2019,,Sentinel,,,rock,,,,prehistoric
+AaronMcDougall2019,,Daubensee,,,rock,,,,prehistoric
+AaronMcDougall2019,,Rinderhorn,,,rock,,,,prehistoric
+AaronMcDougall2019,,Rautispitz,,,rock,,,,prehistoric
+AaronMcDougall2019,,Platten,,,rock,,,,prehistoric
+AaronMcDougall2019,,Chehalis 2007,,,rock,,,L13,in the case table
+AaronMcDougall2019,,"Martin River (seven, 1964)",,,rock,,,,source point not given in anything I could open (supplement and case papers closed)
+AaronMcDougall2019,,"Steller, Bering (1964)",,,rock,,,,source point not given in anything I could open (supplement and case papers closed)
+AaronMcDougall2019,,Becca di Luseney 1952,,,rock,,,,source point not given in anything I could open (supplement and case papers closed)
+AaronMcDougall2019,,Eperon de la Brenva 1997,,,rock,,,,source point not given in anything I could open (supplement and case papers closed)
+AaronMcDougall2019,,Black Rapids east and west 2002,,,rock,,,,source point not given in anything I could open (supplement and case papers closed)
+AaronMcDougall2019,,Iliamna Red Glacier,,,rock,,,,source point not given in anything I could open (supplement and case papers closed)
+AaronMcDougall2019,,Mount Munday 1997,,,rock,,,,source point not given in anything I could open (supplement and case papers closed)
+AaronMcDougall2019,,Huascaran 1970,,,rock,,,L06,in the case table
+AaronMcDougall2019,,Kolka 2002,,,rock,,,L04,in the case table
+AaronMcDougall2019,,Mount Meager 2010,,,rock,,,L10,in the case table
+AaronMcDougall2019,,Mount Steele 2007,,,rock,,,U022,in the case table
+Schneider2011/Christen,,Harold Price 2002,,,,,,,source point not given in anything I could open
+Schneider2011/Christen,,Howson II 1999,,,,,,,source point not given in anything I could open
+Schneider2011/Christen,,Devastation Glacier 1975,,,,,,,source point not given in anything I could open
+Schneider2011/Christen,,North Creek 1986,,,,,,,source point not given in anything I could open
+Schneider2011/Christen,,Kshwan 1992,,,,,,,source point not given in anything I could open
+Schneider2011/Christen,,Tsar Mountain 2000,,,,,,,source point not given in anything I could open
+Schneider2011/Christen,,Black Rapids middle 2002,,,,,,,source point not given in anything I could open
+Schneider2011/Christen,,West Fork Glacier 2002 (two),,,,,,,source point not given in anything I could open
+Schneider2011/Christen,,McGinnis Peak 2002 (two),,,,,,,source point not given in anything I could open
+Schneider2011/Christen,,Mount Miller 2008,,,,,,,source point not given in anything I could open
+Schneider2011/Christen,,Mount Steller North 2008 (two),,,,,,,source point not given in anything I could open
+Schneider2011/Christen,,Hitchcock Hills 1983,,,,,,,source point not given in anything I could open
+Schneider2011/Christen,,Lyell Glacier 1975,,,,,,,source point not given in anything I could open
+Schneider2011/Christen,,Mount Cook 1991,,,,,,,source point not given in anything I could open
+Schneider2011/Christen,,Mount Cook 2014,,,,,,,source point not given in anything I could open
+Schneider2011/Christen,,Mount Fletcher 1992 (two),,,,,,,source point not given in anything I could open
+Schneider2011/Christen,,Mount Adams NZ 1999,,,,,,,source point not given in anything I could open
+Schneider2011/Christen,,Wanganui River 2013,,,,,,,source point not given in anything I could open
+Schneider2011/Christen,,Beelzebub 1984,,,,,,,source point not given in anything I could open
+Schneider2011/Christen,,Vanch valley 2002,,,,,,,source point not given in anything I could open
+Schneider2011/Christen,,Tatsunokuchi 2011,,,,,,,too small
+Schneider2011/Christen,,Tinguiririca 2007,,,,,,,"glacier detachment, ice"
+Schneider2011/Christen,,Iliamna Red Glacier 1980-2008 (five),,,,,,,source point not given in anything I could open
+Zhong2024,,Sakkyong 2015,,,,,,,size not known; source below 0.1 km2
+Zhong2024,,Mo Chu 2015,,,,,,,size not known; source below 0.1 km2
+Zhong2024,,Luanshibao,,,,,,,prehistoric
+Zhong2024,,Xiachayu 2020,,,,,,,too small
+Zhong2024,,Dege 2016,,,,,,,too small
+Zhong2024,,Hailuogou,,,,,,,"ice, not rock"
+Zhong2024,,Nyixoi Chongco,,,,,,,prehistoric
+Zhong2024,,Barpu (two),,,,,,,prehistoric
+Zhong2024,,Aru (two),,,,,,,"ice, not rock"
+Zhong2024,,Kunlun (four),,,,,,,"ice, not rock"
+Zhong2024,,Tagarma,,,,,,,undated
+Zhong2024,,Shikorchi (two rows),,,,,,,too small or size not known
+Zhong2024,,Shaklysu,,,,,,,too small or size not known
+Zhong2024,,Komansu,,,,,,,prehistoric
+Zhong2024,,Iymek,,,,,,,prehistoric
+Zhong2024,,Shugnan,,,,,,,undated
+Zhong2024,,Usoi and Sarez,,,,,,,one event listed twice; used once as S19
+Zhong2024,,Zhamunong 1900,,,,,,,size not known
+Zhong2024,,Zelongnong 1950,,,,,,,size not known
+Zhong2024,,Toktogul,,,,,,,prehistoric
+Zhong2024,,Aktara,,,,,,,prehistoric
+Kharismalatri2025,,"188 landslides, Table S1",,,,,,,"the publisher server was down (HTTP 503) all through the work, so the table was never seen"

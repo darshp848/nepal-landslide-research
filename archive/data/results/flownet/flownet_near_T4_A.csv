@@ -1,0 +1,7 @@
+valley,case,sensors,greedy,best_rule,best_rule_value,gain_pct,gain_low,gain_high,greedy_pct_of_perfect
+A,near people: stream posts,5,2586.0544,R4 side-valley mouths,1602.4647,61.379803,44.53739,83.831024,56.233223
+A,near people: stream posts,10,3216.9888,R4 side-valley mouths,1649.7145,95.00276,75.23209,123.64479,69.95276
+A,near people: stream posts,20,3611.5786,R4 side-valley mouths,1805.0266,100.08452,81.97203,124.917076,78.533035
+A,near people: posts added to distant seismic,5,3578.5098,R4 side-valley mouths,3100.84,15.404522,12.012043,20.15664,77.81396
+A,near people: posts added to distant seismic,10,3771.642,R4 side-valley mouths,3119.352,20.911074,16.562338,26.919847,82.01359
+A,near people: posts added to distant seismic,20,3937.762,R4 side-valley mouths,3206.064,22.822308,18.306284,28.806246,85.625824

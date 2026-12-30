@@ -1,0 +1,186 @@
+{
+ "settings": {
+  "layer": "layer2",
+  "ring_inner_m": 500,
+  "ring_outer_m": 1500,
+  "max_abs_offset_m": 30,
+  "min_cells": 8,
+  "min_valid_fraction": 0.3,
+  "max_cell_scatter_cm": 30,
+  "control_radius_m": 10000,
+  "control_count": 200,
+  "min_controls": 30,
+  "smear_m": 240,
+  "error_floor_cm": 10,
+  "flag_floor_cm": 20,
+  "flag_times_error": 1.25,
+  "min_sensitivity": 0.3
+ },
+ "runs": {
+  "M1 50 cm range": {
+   "trials": 500,
+   "first_seed": 1000000,
+   "measured": 488,
+   "median_error_cm": 17.0,
+   "true_value_within_error": 468,
+   "flagged": 470,
+   "found": 456,
+   "found_percent": 91.2,
+   "median_reading_cm": 48.5,
+   "interval_95_percent": [
+    88.4,
+    93.4
+   ],
+   "passed": true
+  },
+  "M2 50 cm along track": {
+   "trials": 500,
+   "first_seed": 1010000,
+   "measured": 493,
+   "median_error_cm": 16.4,
+   "true_value_within_error": 469,
+   "flagged": 470,
+   "found": 454,
+   "found_percent": 90.8,
+   "median_reading_cm": 48.9,
+   "interval_95_percent": [
+    87.9,
+    93.0
+   ],
+   "passed": true
+  },
+  "M3 nothing moved": {
+   "trials": 1000,
+   "first_seed": 1020000,
+   "measured": 986,
+   "median_error_cm": 16.0,
+   "true_value_within_error": 955,
+   "files_flagged": 7,
+   "files_flagged_percent": 0.7,
+   "measured_in_both_directions": 986,
+   "interval_95_percent": [
+    0.3,
+    1.4
+   ],
+   "passed": true
+  },
+  "20 cm range": {
+   "trials": 300,
+   "first_seed": 1030000,
+   "measured": 297,
+   "median_error_cm": 16.9,
+   "true_value_within_error": 291,
+   "flagged": 84,
+   "found": 84,
+   "found_percent": 28.0,
+   "median_reading_cm": 18.7,
+   "interval_95_percent": [
+    23.2,
+    33.3
+   ]
+  },
+  "30 cm range": {
+   "trials": 300,
+   "first_seed": 1040000,
+   "measured": 294,
+   "median_error_cm": 16.1,
+   "true_value_within_error": 289,
+   "flagged": 230,
+   "found": 229,
+   "found_percent": 76.3,
+   "median_reading_cm": 29.0,
+   "interval_95_percent": [
+    71.2,
+    80.8
+   ]
+  },
+  "50 cm range, noise x2": {
+   "trials": 300,
+   "first_seed": 1050000,
+   "measured": 237,
+   "median_error_cm": 31.7,
+   "true_value_within_error": 228,
+   "flagged": 167,
+   "found": 163,
+   "found_percent": 54.3,
+   "median_reading_cm": 50.1,
+   "interval_95_percent": [
+    48.7,
+    59.9
+   ]
+  },
+  "nothing moved, noise x2": {
+   "trials": 300,
+   "first_seed": 1060000,
+   "measured": 230,
+   "median_error_cm": 31.8,
+   "true_value_within_error": 225,
+   "files_flagged": 1,
+   "files_flagged_percent": 0.3,
+   "measured_in_both_directions": 185,
+   "interval_95_percent": [
+    0.1,
+    1.9
+   ]
+  },
+  "50 cm range, area three times noisier": {
+   "trials": 300,
+   "first_seed": 1070000,
+   "measured": 90,
+   "median_error_cm": 28.1,
+   "true_value_within_error": 83,
+   "flagged": 68,
+   "found": 64,
+   "found_percent": 21.3,
+   "median_reading_cm": 49.8,
+   "interval_95_percent": [
+    17.1,
+    26.3
+   ]
+  },
+  "nothing moved, area three times noisier": {
+   "trials": 300,
+   "first_seed": 1080000,
+   "measured": 87,
+   "median_error_cm": 26.5,
+   "true_value_within_error": 81,
+   "files_flagged": 6,
+   "files_flagged_percent": 2.0,
+   "measured_in_both_directions": 64,
+   "interval_95_percent": [
+    0.9,
+    4.3
+   ]
+  },
+  "50 cm range, window 400 m and stated so": {
+   "trials": 300,
+   "first_seed": 1090000,
+   "measured": 295,
+   "median_error_cm": 20.0,
+   "true_value_within_error": 289,
+   "flagged": 261,
+   "found": 256,
+   "found_percent": 85.3,
+   "median_reading_cm": 49.4,
+   "interval_95_percent": [
+    80.9,
+    88.9
+   ]
+  },
+  "50 cm range, window 400 m but file states 240 m": {
+   "trials": 300,
+   "first_seed": 1100000,
+   "measured": 296,
+   "median_error_cm": 17.6,
+   "true_value_within_error": 268,
+   "flagged": 273,
+   "found": 251,
+   "found_percent": 83.7,
+   "median_reading_cm": 44.5,
+   "interval_95_percent": [
+    79.1,
+    87.4
+   ]
+  }
+ }
+}

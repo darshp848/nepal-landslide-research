@@ -1,0 +1,29 @@
+PROTOCOL PART 1: CASE SELECTION. Track failvscreep. Written before any coherence, phase, velocity or time series of any candidate was read.
+Read so far: candidate names, places, dates, types, sizes, USGS outlines, LiCSAR frame footprints and lists of pair names.
+The 26 August 2026 Nepal failure (window already opened in track insar) is excluded; it is the reason for the study.
+
+CANDIDATES  All events in (a) the packet's failures.csv, (b) USGS Seismogenic Landslides v4 (10.5066/P90VGCSK), (c) the High Mountain Asia rock/ice
+avalanche inventory (10.5281/zenodo.10458200), (d) the global glacier failure database (10.5281/zenodo.19477908), (e) a short list of large
+failures added from the literature. From (b) and (d): dated 2015-2025 and at least 0.5 million m3 or 0.05 km2 of source area. From (c): dated 2015-2025.
+
+STEPS, applied in this order; the first step failed is the recorded reason.
+ S0 natural slope failure, one entry per slope. Dropped: mines and other engineered slopes; later failures of the same slope within the same episode;
+    where one slope failed in several years, the failure with the most pairs in its last year is kept.
+ S1 date known to the month (first day of the month used if the day is unknown), 2015-2025.
+ S2 size: source >= 0.05 km2 or volume >= 0.5 million m3 (published, or measured on the outline from S4 if unpublished).
+    -> events passing S0-S2 are the DENOMINATOR for "what open Sentinel-1 products can see".
+ S3 archive: at least one LiCSAR frame covers the source and holds, before the cut-off, >= 100 pairs of <= 96 days (the frozen rule needs 100 usable
+    pairs per pixel) AND >= 20 of them with their second image in the last 365 days before the cut-off.
+ S4 place: a source outline from USGS, or drawn here on Sentinel-2/Landsat images before and after the failure (no radar), or, failing that, from a published
+    map or coordinates good to about 200 m. Otherwise dropped as "place not certain"; counted separately, not as unseen.
+ S5 geometry: in at least one S3 frame, >= 25 % of the outline pixels are out of layover and shadow with |sensitivity to downslope motion| >= 0.3.
+ S6 coverage (frozen definition of MEASURABLE): >= 25 % of the outline pixels have >= 100 usable pairs (phase non-zero, coherence >= 0.25, broken loops
+    removed) before the cut-off in a frame passing S5 at that pixel, and at least 4 such pixels. Only counts of usable pairs are looked at for this step.
+ S7 at least 10 matched controls (Part 2).
+CUT-OFF  second image at least 14 days before the failure date.
+VISIBLE = passes S3, S5 and S6. NOT SEEN = fails S3, S5 or S6.
+
+LABELS  material: rock (source mainly bedrock, including rock avalanches that picked up ice), ice (glacier detachment or ice avalanche),
+        soil/debris (including moraine and old landslide deposits), volcanic flank. Rock is the MAIN GROUP.
+        trigger: rain, snowmelt, earthquake, other/none reported.
+Labels, dates and outlines may be corrected from sources until Part 2 is frozen, not after.

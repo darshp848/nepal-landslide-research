@@ -1,0 +1,18 @@
+{
+ "points": 187,
+ "unreadable": 113,
+ "agreement": 0.839572192513369,
+ "collapse": 0.8695652173913043,
+ "like": 0.8105263157894737,
+ "difference": 0.05903890160183067,
+ "pass": true,
+ "agreement_start": 0.8959537572254336,
+ "collapse_eye_ice_outline_none": 0.043478260869565216,
+ "collapse_eye_none_outline_ice": 0.08695652173913043,
+ "like_eye_ice_outline_none": 0.11578947368421053,
+ "like_eye_none_outline_ice": 0.07368421052631578,
+ "collapse_points_lost_by_eye": 0.04918032786885246,
+ "collapse_points_lost_in_outlines": 0.01639344262295082,
+ "like_points_lost_by_eye": 0.0,
+ "like_points_lost_in_outlines": 0.06756756756756757
+}

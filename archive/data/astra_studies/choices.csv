@@ -1,0 +1,549 @@
+study,choice changed,result,verdict changed or not
+farflow,"equal pooled threshold, Alaska-Yukon","caught 0.0000/1, false 121.8000/355",descriptive
+farflow,"equal pooled threshold, Alps","caught 0.0000/0, false 7.0000/7",descriptive
+farflow,"equal pooled threshold, Andes","caught 3.0000/3, false 0.0000/0",descriptive
+farflow,"equal pooled threshold, Caucasus","caught 1.0000/2, false 0.0000/0",descriptive
+farflow,"equal pooled threshold, Himalaya","caught 3.0000/3, false 3.0000/3",descriptive
+farflow,"equal pooled threshold, Karakoram-Pamir-Tien Shan","caught 0.0000/0, false 12.0000/13",descriptive
+farflow,"equal pooled threshold, New Zealand","caught 0.0000/0, false 0.0000/1",descriptive
+farflow,"equal pooled threshold, SE Tibet-Hengduan","caught 0.0000/0, false 5.0000/5",descriptive
+farflow,"equal pooled threshold, Taiwan","caught 1.0000/1, false 0.0000/0",descriptive
+farflow,"equal pooled threshold, W Canada-W USA","caught 5.0000/5, false 8.0000/8",descriptive
+oldphotos2,hit assapaat_2021,"speed 0.378, reported 5/95 -0.045 0.679, detection limit 0.659",pair ranges cannot be verified
+oldphotos2,hit bureya_2018,"speed 0.436, reported 5/95 -0.423 0.975, detection limit 0.595",pair ranges cannot be verified
+oldphotos2,hit chaos_2022,"speed 1.347, reported 5/95 0.119 1.998, detection limit 0.339",pair ranges cannot be verified
+oldphotos2,hit butangbunasi_2009,"speed 0.664, reported 5/95 0.334 1.023, detection limit 0.294",pair ranges cannot be verified
+oldphotos2,hit sikkim_2023,"speed 1.086, reported 5/95 0.802 1.315, detection limit 0.524",pair ranges cannot be verified
+oldphotos2,hit jure_2014,"speed 0.464, reported 5/95 -0.411 0.893, detection limit 0.515",pair ranges cannot be verified
+oldphotos2,hit taan_2015,"speed 2.71, reported 5/95 1.607 4.134, detection limit 0.602",pair ranges cannot be verified
+oldphotos2,hit brienz_2023,"speed 1.531, reported 5/95 1.167 2.039, detection limit 0.556",pair ranges cannot be verified
+oldphotos2,null independent continuous exchangeable ranks floor,"expected hits 2.475, P(>=8) 0.002730",null sensitivity
+oldphotos2,null independent continuous exchangeable ranks ceil,"expected hits 1.976, P(>=8) 0.000648",null sensitivity
+slopehistory,B reader 1 none despite >half bad,0,descriptive
+slopehistory,B reader 2 none despite >half bad,0,descriptive
+slopehistory,T reader 1 none despite >half bad,0,descriptive
+slopehistory,T reader 2 none despite >half bad,0,descriptive
+slopehistory,C reader 1 none despite >half bad,0,descriptive
+slopehistory,C reader 2 none despite >half bad,0,descriptive
+slopehistory,K reader 1 none despite >half bad,0,descriptive
+slopehistory,K reader 2 none despite >half bad,0,descriptive
+landform,CHU thinning radius 500 m,"38 before control-count screen, 9 repeats",full ranks unavailable
+landform,CHU thinning radius 1500 m,"27 before control-count screen, 20 repeats",full ranks unavailable
+landform,CHU thinning radius 2000 m,"25 before control-count screen, 22 repeats",full ranks unavailable
+landform,GLBA thinning radius 500 m,"25 before control-count screen, 1 repeats",full ranks unavailable
+landform,GLBA thinning radius 1500 m,"21 before control-count screen, 5 repeats",full ranks unavailable
+landform,GLBA thinning radius 2000 m,"19 before control-count screen, 7 repeats",full ranks unavailable
+landform,STE thinning radius 500 m,"35 before control-count screen, 7 repeats",full ranks unavailable
+landform,STE thinning radius 1500 m,"28 before control-count screen, 14 repeats",full ranks unavailable
+landform,STE thinning radius 2000 m,"26 before control-count screen, 16 repeats",full ranks unavailable
+farflow,main fit training threshold all,hit 14/15 0.933333 0.680515 0.998314 false 247/392 0.630102 0.580195 0.678028,descriptive
+farflow,main fit training threshold outsiders,hit 14/15 0.933333 0.680515 0.998314 false 46/53 0.867925 0.746632 0.94521,descriptive
+farflow,pooled cutoff ties >0.7837837837837838,caught 13/15 false 145/392,"no, training false still fails, gain uncertainty retained for fractional comparison"
+farflow,pooled cutoff ties >=0.7837837837837838,caught 13/15 false 159/392,"no, training false still fails, gain uncertainty retained for fractional comparison"
+farflow,survey unique places greedy chronological 0.5km,0/191 0 0 0.0191282,survey upper bound only
+farflow,survey unique places greedy chronological 1km,0/155 0 0 0.0235183,survey upper bound only
+farflow,survey unique places greedy chronological 2km,0/119 0 0 0.0305234,survey upper bound only
+farflow,survey unique places greedy chronological 4km,0/78 0 0 0.0461924,survey upper bound only
+farflow,Zhong bounds among chosen 34 only,0.0882353 0.441176,"scenarios, no population rate"
+oldphotos2,"main: new failures, W10, above own like slopes 95th percentile",8/39 0.205128 0.0929639 0.364644,"no, undecided"
+oldphotos2,stricter: also above the smallest visible creep,5/39 0.128205 0.0429683 0.274299,"yes, drop"
+oldphotos2,kind: rock,4/25 0.16 0.0453795 0.360828,"yes, drop"
+oldphotos2,kind: soil and debris,4/14 0.285714 0.0838893 0.581035,"no, undecided"
+oldphotos2,size_class: 5 million m3 or more,6/23 0.26087 0.102286 0.484052,"no, undecided"
+oldphotos2,size_class: under 5 million m3,2/16 0.125 0.0155136 0.383476,"yes, drop"
+oldphotos2,ground: bare rock,1/9 0.111111 0.00280914 0.482497,"yes, drop"
+oldphotos2,ground: debris,4/5 0.8 0.283582 0.994949,"no, undecided"
+oldphotos2,ground: vegetation,3/25 0.12 0.0254654 0.31219,"yes, drop"
+oldphotos2,one storm cluster in Japan counted once,8/35 0.228571 0.10421 0.401363,"no, undecided"
+oldphotos2,only failures with 50 or more like slopes measured,8/39 0.205128 0.0929639 0.364644,"no, undecided"
+oldphotos2,only published or packet outlines,3/16 0.1875 0.0404737 0.456457,"yes, drop"
+oldphotos2,motion or an old slide known before,4/12 0.333333 0.0992461 0.651124,"no, undecided"
+oldphotos2,no motion known before (as far as found),4/27 0.148148 0.0418874 0.337311,"yes, drop"
+oldphotos2,"earthquake failures, apart",1/5 0.2 0.00505076 0.716418,"no, undecided"
+oldphotos2,prevalence 0.0001,watched per catch 2438.26,descriptive
+oldphotos2,prevalence 0.001,watched per catch 244.51,descriptive
+oldphotos2,prevalence 0.01,watched per catch 25.13,descriptive
+oldphotos2,known-motion correction retain South Lhonak,5/28 0.178571 0.0606429 0.368933,"yes, drop"
+oldphotos2,all including earthquakes,9/44 0.204545 0.0980432 0.353045,"no, undecided"
+oldphotos2,paired earlier only,2/19 0.105263 0.0130122 0.331377,"yes, drop"
+oldphotos2,paired recent only,6/19 0.315789 0.125761 0.565502,"no, undecided"
+oldphotos2,percentile 0.9 linear,13/39 0.333333 0.190881 0.502172,"no, undecided"
+oldphotos2,percentile 0.9 higher,12/39 0.307692 0.170196 0.475691,"no, undecided"
+oldphotos2,percentile 0.9 lower,13/39 0.333333 0.190881 0.502172,"no, undecided"
+oldphotos2,percentile 0.925 linear,11/39 0.282051 0.150014 0.448736,"no, undecided"
+oldphotos2,percentile 0.925 higher,10/39 0.25641 0.130377 0.421274,"no, undecided"
+oldphotos2,percentile 0.925 lower,11/39 0.282051 0.150014 0.448736,"no, undecided"
+oldphotos2,percentile 0.95 linear,8/39 0.205128 0.0929639 0.364644,"no, undecided"
+oldphotos2,percentile 0.95 higher,8/39 0.205128 0.0929639 0.364644,"no, undecided"
+oldphotos2,percentile 0.95 lower,8/39 0.205128 0.0929639 0.364644,"no, undecided"
+oldphotos2,percentile 0.975 linear,8/39 0.205128 0.0929639 0.364644,"no, undecided"
+oldphotos2,percentile 0.975 higher,7/39 0.179487 0.0753505 0.33535,"yes, drop"
+oldphotos2,percentile 0.975 lower,8/39 0.205128 0.0929639 0.364644,"no, undecided"
+oldphotos2,percentile 0.99 linear,7/39 0.179487 0.0753505 0.33535,"yes, drop"
+oldphotos2,percentile 0.99 higher,6/39 0.153846 0.0586243 0.30528,"yes, drop"
+oldphotos2,percentile 0.99 lower,7/39 0.179487 0.0753505 0.33535,"yes, drop"
+oldphotos2,empirical >=95% ties weight 0,8/39 0.205128 0.0929639 0.364644,"no, undecided"
+oldphotos2,empirical >=95% ties weight 0.5,8/39 0.205128 0.0929639 0.364644,"no, undecided"
+oldphotos2,empirical >=95% ties weight 1,8/39 0.205128 0.0929639 0.364644,"no, undecided"
+oldphotos2,visibility <= 0.5,2/13 0.153846 0.0192067 0.454471,"yes, drop"
+oldphotos2,visibility <= 0.75,8/36 0.222222 0.101151 0.391518,"no, undecided"
+oldphotos2,visibility <= 1.25,10/43 0.232558 0.117554 0.386308,"no, undecided"
+oldphotos2,visibility <= 1.5,10/45 0.222222 0.112046 0.370888,"no, undecided"
+oldphotos2,visibility <= 2,11/48 0.229167 0.12033 0.37312,"no, undecided"
+oldphotos2,only original match tolerance <= 1,7/34 0.205882 0.0870213 0.378978,"no, undecided"
+oldphotos2,only original match tolerance <= 1.3,7/36 0.194444 0.0819436 0.360248,"yes, drop"
+oldphotos2,only original match tolerance <= 1.6,7/37 0.189189 0.0796211 0.351552,"yes, drop"
+oldphotos2,min controls 60,7/38 0.184211 0.0774269 0.343262,"yes, drop"
+oldphotos2,min controls 70,7/36 0.194444 0.0819436 0.360248,"yes, drop"
+oldphotos2,min controls 80,6/27 0.222222 0.0862169 0.422583,"no, undecided"
+oldphotos2,before 2013,1/13 0.0769231 0.00194563 0.360297,"yes, drop"
+oldphotos2,2013 onward,7/26 0.269231 0.115732 0.477875,"no, undecided"
+oldphotos2,known volume,7/26 0.269231 0.115732 0.477875,"no, undecided"
+oldphotos2,no mapped ice,7/35 0.2 0.084406 0.369379,"no, undecided"
+oldphotos2,no debris,4/34 0.117647 0.0330017 0.274503,"yes, drop"
+oldphotos2,omit storm,8/34 0.235294 0.107462 0.411708,"no, undecided"
+oldphotos2,width >300 m,6/30 0.2 0.0771355 0.385667,"no, undecided"
+oldphotos2,only no previous evidence found,1/18 0.0555556 0.00140556 0.272944,"yes, drop"
+oldphotos2,bound if all 13 missing = 0,8/52 0.153846 0.0688392 0.280811,"yes, drop"
+oldphotos2,bound if all 13 missing = 1,21/52 0.403846 0.27006 0.548984,"yes, useful"
+oldphotos2,omit one hit,7/38 0.184211 0.0774269 0.343262,"yes, drop"
+oldphotos2,omit one miss,8/38 0.210526 0.0955411 0.373188,"no, undecided"
+oldphotos2,LC08 reported ranks only >95,5/22 0.227273 0.0782063 0.453704,"no, undecided"
+oldphotos2,LE07 reported ranks only >95,7/36 0.194444 0.0819436 0.360248,"yes, drop"
+oldphotos2,S2 reported ranks only >95,3/17 0.176471 0.0379851 0.434318,"yes, drop"
+oldphotos2,"controls 0-15 km, keep initial visibility, min 30",8/34 0.235294 0.107462 0.411708,"no, undecided"
+oldphotos2,"controls 0-20 km, keep initial visibility, min 30",8/39 0.205128 0.0929639 0.364644,"no, undecided"
+oldphotos2,"controls 5-25 km, keep initial visibility, min 30",9/39 0.230769 0.111337 0.393262,"no, undecided"
+oldphotos2,"controls 10-25 km, keep initial visibility, min 30",9/37 0.243243 0.117725 0.411992,"no, undecided"
+oldphotos2,redraw new terrain or refit image windows,unselected matches and pixels missing,cannot tell
+slopehistory,A agreement,"75/80, kappa 0.8855",descriptive
+slopehistory,A actual image gaps <=60,29/33 0.878788 0.717984 0.965967,descriptive
+slopehistory,A actual image gaps >60,4/7 0.571429 0.184052 0.901012,descriptive
+slopehistory,"A distance km among found, mean available reader distance per event",0.05 0.15 1.5,descriptive
+slopehistory,A joint cutoff 30,overall large false 0.875 0.8 0.138889,"yes, exploratory (A only)"
+slopehistory,A joint cutoff 40,overall large false 0.85 0.8 0.0833333,"no, pass (A only)"
+slopehistory,A joint cutoff 50,overall large false 0.825 0.8 0.0277778,"no, pass (A only)"
+slopehistory,A joint cutoff 50.01,overall large false 0.825 0.8 0.0277778,"no, pass (A only)"
+slopehistory,A joint cutoff 60,overall large false 0.75 0.8 0,"no, pass (A only)"
+slopehistory,A joint cutoff 70,overall large false 0.625 0.6 0,"yes, exploratory (A only)"
+slopehistory,A joint cutoff 80,overall large false 0.475 0.4 0,"yes, exploratory (A only)"
+slopehistory,T agreement,"29/32, kappa 0.8411",descriptive
+slopehistory,K agreement,"63/66, kappa 0.8736",descriptive
+slopehistory,B agreement,"129/132, kappa 0.8475",descriptive
+slopehistory,case coverage,"years, program, single, reader1/2 bad 843 798 766 113 124",descriptive
+slopehistory,like coverage,"years, program, single, reader1/2 bad 2529 2421 2311 338 383",descriptive
+slopehistory,MAIN: within 2 km,"2/33 vs 4/96, OR 95% 1.22474 0.164732 6.47713, 6 informative","no, undecided"
+slopehistory,within 500 m,"1/33 vs 0/96, OR 95% inf 0.171646 inf, 1 informative","no, undecided"
+slopehistory,"largest cases only, 2 km","0/13 vs 0/38, OR 95% nan nan nan, 0 informative","no, undecided"
+slopehistory,"without debris-covered ice, 2 km","2/30 vs 4/87, OR 95% 1.22474 0.164732 6.47713, 6 informative","no, undecided"
+slopehistory,"Nepal only, 2 km","0/5 vs 0/15, OR 95% nan nan nan, 0 informative","no, undecided"
+slopehistory,"reader 1 alone, 2 km","2/33 vs 5/96, OR 95% 1 0.133026 5.39875, 6 informative","no, undecided"
+slopehistory,"reader 2 alone, 2 km","4/33 vs 4/96, OR 95% 2.63746 0.610147 11.3304, 8 informative","no, undecided"
+slopehistory,"cannot counted as history, 2 km","2/33 vs 7/99, OR 95% 0.820714 0.103603 4.22775, 7 informative","no, undecided"
+slopehistory,"cannot counted as none, 2 km","2/33 vs 4/99, OR 95% 1.5 0.208007 7.6842, 6 informative","no, undecided"
+slopehistory,joint cutoff 25,"5/33 vs 6/96, OR 95% 2.43303 0.657383 8.94736, 10 informative","no, undecided"
+slopehistory,joint cutoff 30,"4/33 vs 5/96, OR 95% 2.30278 0.524462 10.033, 8 informative","no, undecided"
+slopehistory,joint cutoff 40,"4/33 vs 4/96, OR 95% 2.63746 0.610147 11.3304, 8 informative","no, undecided"
+slopehistory,joint cutoff 45,"3/33 vs 4/96, OR 95% 1.92116 0.368549 8.90588, 7 informative","no, undecided"
+slopehistory,joint cutoff 50.01,"2/33 vs 4/96, OR 95% 1.22474 0.164732 6.47713, 6 informative","no, undecided"
+slopehistory,joint cutoff 55,"2/33 vs 4/96, OR 95% 1.22474 0.164732 6.47713, 6 informative","no, undecided"
+slopehistory,joint cutoff 60,"1/33 vs 4/96, OR 95% 0.568729 0.0283188 4.03343, 5 informative","no, undecided"
+slopehistory,joint cutoff 65,"1/33 vs 3/96, OR 95% 0.720759 0.0344307 5.95778, 4 informative","no, undecided"
+slopehistory,joint cutoff 70,"1/33 vs 2/96, OR 95% 1 0.0443093 11.1586, 3 informative","no, undecided"
+slopehistory,joint cutoff 75,"0/33 vs 2/96, OR 95% 0 0 4.83795, 2 informative","no, undecided"
+slopehistory,single cutoff 50,"2/33 vs 4/96, OR 95% 1.22474 0.164732 6.47713, 6 informative","no, undecided"
+slopehistory,single cutoff 60,"2/33 vs 4/96, OR 95% 1.22474 0.164732 6.47713, 6 informative","no, undecided"
+slopehistory,single cutoff 80,"2/33 vs 4/96, OR 95% 1.22474 0.164732 6.47713, 6 informative","no, undecided"
+slopehistory,single cutoff 90,"2/33 vs 4/96, OR 95% 1.22474 0.164732 6.47713, 6 informative","no, undecided"
+slopehistory,min reader p>=50,"2/33 vs 4/96, OR 95% 1.22474 0.164732 6.47713, 6 informative","no, undecided"
+slopehistory,max reader p>=50,"4/33 vs 5/96, OR 95% 2.30278 0.524462 10.033, 8 informative","no, undecided"
+slopehistory,control km 5 to 15,"2/25 vs 4/40, OR 95% 0.732051 0.0991825 3.88688, 6 informative","no, undecided"
+slopehistory,control km 5 to 20,"2/26 vs 4/48, OR 95% 0.732051 0.0991825 3.88688, 6 informative","no, undecided"
+slopehistory,control km 5 to 30,"2/33 vs 4/75, OR 95% 1.06777 0.144451 5.6348, 6 informative","no, undecided"
+slopehistory,control km 10 to 40,"1/32 vs 0/65, OR 95% inf 0.171646 inf, 1 informative","no, undecided"
+slopehistory,control km 15 to 40,"1/28 vs 0/56, OR 95% inf 0.171646 inf, 1 informative","no, undecided"
+slopehistory,control km 20 to 40,"1/26 vs 0/48, OR 95% inf 0.171646 inf, 1 informative","no, undecided"
+slopehistory,1 closest matches on mismatch score,"2/33 vs 2/33, OR 95% 1 0.12004 8.33056, 4 informative","no, undecided"
+slopehistory,2 closest matches on mismatch score,"2/33 vs 3/64, OR 95% 1.1547 0.149962 7.06983, 5 informative","no, undecided"
+slopehistory,rock difference <= 0 (99/99),"2/33 vs 4/96, OR 95% 1.22474 0.164732 6.47713, 6 informative","no, undecided"
+slopehistory,slope difference <= 4 (93/99),"2/33 vs 3/92, OR 95% 1.59067 0.201697 9.93927, 5 informative","no, undecided"
+slopehistory,elev difference <= 250 (92/99),"2/32 vs 2/89, OR 95% 2.30278 0.263115 19.903, 4 informative","no, undecided"
+slopehistory,ice difference <= 0.1 (93/99),"2/33 vs 3/90, OR 95% 1.25733 0.157648 8.03183, 5 informative","no, undecided"
+slopehistory,scenes difference <= 50 (94/99),"2/32 vs 4/91, OR 95% 1.14248 0.154036 6.04163, 6 informative","no, undecided"
+slopehistory,pre-2026,"2/31 vs 4/90, OR 95% 1.22474 0.164732 6.47713, 6 informative","no, undecided"
+slopehistory,exclude two off-source points,"2/31 vs 4/90, OR 95% 1.22474 0.164732 6.47713, 6 informative","no, undecided"
+slopehistory,source >=.1 km2 known,"1/18 vs 1/51, OR 95% 1.73205 0.0639857 46.8855, 2 informative","no, undecided"
+slopehistory,at least 20 calendar years,"2/25 vs 3/73, OR 95% 1.59067 0.201697 9.93927, 5 informative","no, undecided"
+slopehistory,remove recent decade of failures,"0/21 vs 4/62, OR 95% 0 0 1.84911, 4 informative","yes, does not help"
+slopehistory,exclude Nepal,"2/28 vs 4/81, OR 95% 1.22474 0.164732 6.47713, 6 informative","no, undecided"
+slopehistory,low end volume for large,"0/12 vs 0/35, OR 95% nan nan nan, 0 informative","no, undecided"
+slopehistory,complete sets only,"1/31 vs 4/93, OR 95% 0.75 0.0383657 5.06944, 5 informative","no, undecided"
+slopehistory,remove overlapping sets,"1/26 vs 4/76, OR 95% 0.568729 0.0283188 4.03343, 5 informative","no, undecided"
+slopehistory,approximate Himalaya alone,"1/10 vs 2/28, OR 95% 1 0.0443093 11.1586, 3 informative","no, undecided"
+slopehistory,omit approximate Himalaya,"1/23 vs 2/68, OR 95% 1.5 0.0697597 15.6544, 3 informative","no, undecided"
+slopehistory,approximate Hengduan alone,"0/7 vs 2/21, OR 95% 0 0 4.83795, 2 informative","no, undecided"
+slopehistory,omit approximate Hengduan,"2/26 vs 2/75, OR 95% 2.30278 0.263115 19.903, 4 informative","no, undecided"
+slopehistory,approximate Karakoram alone,"0/5 vs 0/15, OR 95% nan nan nan, 0 informative","no, undecided"
+slopehistory,omit approximate Karakoram,"2/28 vs 4/81, OR 95% 1.22474 0.164732 6.47713, 6 informative","no, undecided"
+slopehistory,approximate SE Tibet alone,"0/5 vs 0/14, OR 95% nan nan nan, 0 informative","no, undecided"
+slopehistory,omit approximate SE Tibet,"2/28 vs 4/82, OR 95% 1.22474 0.164732 6.47713, 6 informative","no, undecided"
+slopehistory,approximate Pamir alone,"1/4 vs 0/12, OR 95% inf 0.514939 inf, 1 informative","no, undecided"
+slopehistory,omit approximate Pamir,"1/29 vs 4/84, OR 95% 0.568729 0.0283188 4.03343, 5 informative","no, undecided"
+slopehistory,approximate inner Tibet alone,"0/1 vs 0/3, OR 95% nan nan nan, 0 informative","no, undecided"
+slopehistory,omit approximate inner Tibet,"2/32 vs 4/93, OR 95% 1.22474 0.164732 6.47713, 6 informative","no, undecided"
+slopehistory,approximate Tien Shan alone,"0/1 vs 0/3, OR 95% nan nan nan, 0 informative","no, undecided"
+slopehistory,omit approximate Tien Shan,"2/32 vs 4/93, OR 95% 1.22474 0.164732 6.47713, 6 informative","no, undecided"
+slopehistory,listed-event max p proxy 1 km last 50 years,"2/33 vs 3/96, OR 95% 1.59067 0.201697 9.93927, 5 informative","no, undecided"
+slopehistory,listed-event max p proxy 1.5 km last 50 years,"2/33 vs 4/96, OR 95% 1.22474 0.164732 6.47713, 6 informative","no, undecided"
+slopehistory,listed-event max p proxy 2 km last 10 years,"1/33 vs 1/96, OR 95% 3 0.118745 75.7925, 2 informative","no, undecided"
+slopehistory,listed-event max p proxy 2 km last 15 years,"2/33 vs 2/96, OR 95% 2.30278 0.263115 19.903, 4 informative","no, undecided"
+slopehistory,listed-event max p proxy 2 km last 20 years,"2/33 vs 3/96, OR 95% 1.59067 0.201697 9.93927, 5 informative","no, undecided"
+slopehistory,listed-event max p proxy 2 km last 50 years,"2/33 vs 4/96, OR 95% 1.22474 0.164732 6.47713, 6 informative","no, undecided"
+slopehistory,C agreement,"8/8, kappa nan",descriptive
+landform,E40 decoys CHU,7/76 0.0921053 0.0378381 0.180608,descriptive
+landform,E40 decoys GLBA,3/58 0.0517241 0.0107965 0.143805,descriptive
+landform,E40 decoys STE,4/66 0.0606061 0.0167582 0.147968,descriptive
+landform,E40 cases CHU,1/30 0.0333333 0.000843571 0.172169,descriptive
+landform,E40 cases GLBA,1/22 0.0454545 0.00115015 0.228444,descriptive
+landform,E40 cases STE,0/31 0 0 0.112189,descriptive
+landform,E30,"2/83 block95 0 0.0571429, decoys 14/200","no, drop"
+landform,E35,"2/83 block95 0 0.0543478, decoys 18/200","yes, void"
+landform,E40,"2/83 block95 0 0.0543478, decoys 14/200","no, drop"
+landform,E45,"2/83 block95 0 0.0579752, decoys 13/200","no, drop"
+landform,rank >= 0.9,"5/83 block95 0.0153846 0.105882, decoys 30/200","yes, void"
+landform,rank >= 0.925,"3/83 block95 0 0.0705882, decoys 20/200","yes, void"
+landform,rank >= 0.94,"3/83 block95 0 0.0705882, decoys 20/200","yes, void"
+landform,rank >= 0.96,"2/83 block95 0 0.0543478, decoys 14/200","no, drop"
+landform,rank >= 0.975,"1/83 block95 0 0.0361446, decoys 9/200","no, drop"
+landform,rank >= 0.98,"1/83 block95 0 0.0361446, decoys 9/200","no, drop"
+landform,rank >= 0.99,"1/83 block95 0 0.0361446, decoys 3/200","no, drop"
+landform,tie weight 0.5,"2/83 block95 0 0.0543478, decoys 14/200","no, drop"
+landform,tie weight 1,"2/83 block95 0 0.0543478, decoys 14/200","no, drop"
+landform,strict >95%,"2/83 block95 0 0.0543478, decoys 14/200","no, drop"
+landform,decoy cap 0.05,"2/83 block95 0 0.0543478, decoys 14/200","yes, void"
+landform,decoy cap 0.07,"2/83 block95 0 0.0543478, decoys 14/200","no, drop"
+landform,decoy cap 0.1,"2/83 block95 0 0.0543478, decoys 14/200","no, drop"
+landform,omit STE,"2/52 block95 0 0.0819672, decoys 10/134","no, drop"
+landform,STE alone,"0/31 block95 0 0, decoys 4/66","no, drop"
+landform,omit GLBA,"1/61 block95 0 0.0491803, decoys 11/142","no, drop"
+landform,GLBA alone,"1/22 block95 0 0.103448, decoys 3/58","no, drop"
+landform,omit CHU,"1/53 block95 0 0.0526316, decoys 7/124","no, drop"
+landform,CHU alone,"1/30 block95 0 0.0909091, decoys 7/76","yes, void"
+landform,first=True at 500m (pooled decoy check),"1/58 block95 0 0.0508475, decoys 14/200","no, drop"
+landform,first=False at 500m (pooled decoy check),"1/25 block95 0 0.0909091, decoys 14/200","no, drop"
+landform,first=True at 1000m (pooled decoy check),"1/51 block95 0 0.0566038, decoys 14/200","no, drop"
+landform,first=False at 1000m (pooled decoy check),"1/32 block95 0 0.0810811, decoys 14/200","no, drop"
+landform,first=True at 2000m (pooled decoy check),"1/35 block95 0 0.0810811, decoys 14/200","no, drop"
+landform,first=False at 2000m (pooled decoy check),"1/48 block95 0 0.0535714, decoys 14/200","no, drop"
+landform,restrict to windows <= 1.5x,"0/20 block95 0 0, decoys 3/65","no, drop"
+landform,restrict to windows <= 2x,"0/56 block95 0 0, decoys 10/152","no, drop"
+landform,restrict to windows <= 2.5x,"1/68 block95 0 0.0454545, decoys 13/182","no, drop"
+landform,restrict to windows <= 3x,"1/76 block95 0 0.04, decoys 14/195","no, drop"
+landform,area >= 0.25,"1/58 block95 0 0.0491803, decoys 10/144","no, drop"
+landform,area >= 0.5,"0/24 block95 0 0, decoys 4/61","no, drop"
+landform,area >= 1,"0/12 block95 0 0, decoys 2/32","no, drop"
+landform,50 controls,"2/82 block95 0 0.0555556, decoys 14/198","no, drop"
+landform,">=95% patch known, original decoy check","2/73 block95 0 0.0641026, decoys 14/200","no, drop"
+landform,5 km blocks original x y,"2/83 block95 0 0.0595238, decoys 14/200","no, drop"
+landform,20 km blocks original x y,"2/83 block95 0 0.0555556, decoys 14/200","no, drop"
+landform,40 km blocks original x y,"2/83 block95 0 0.0517241, decoys 14/200","no, drop"
+landform,rock/ice match only (original decoy check),"3/83 block95 0 0.0697674, decoys 14/200","no, drop"
+landform,"second matching set, new controls or alternative exclusions with no scores","no second-set decoys, control scores or excluded-case scores",full remeasurement cannot be told
+landform,B pool events instead of regions,gain -0.02410,"no, 23/83 below 30%"
+farflow,main,"15/392 long/short, catch path/size/list 0.866667 0.733333 0.123343, train catch/false 0.933333 0.630102, gain vs best 0.133333 -0.133333 0.4","no, undecided"
+farflow,main Alaska-Yukon,training threshold hit 1/1 1 0.025 1 false 211/355 0.594366 0.541268 0.645876,descriptive
+farflow,main Alps,training threshold hit 0/0 false 7/7 1 0.590384 1,descriptive
+farflow,main Andes,training threshold hit 3/3 1 0.292402 1 false 0/0,descriptive
+farflow,main Caucasus,training threshold hit 1/2 0.5 0.0125791 0.987421 false 0/0,descriptive
+farflow,main Himalaya,training threshold hit 3/3 1 0.292402 1 false 3/3 1 0.292402 1,descriptive
+farflow,main Karakoram-Pamir-Tien Shan,training threshold hit 0/0 false 13/13 1 0.752947 1,descriptive
+farflow,main New Zealand,training threshold hit 0/0 false 0/1 0 0 0.975,descriptive
+farflow,main SE Tibet-Hengduan,training threshold hit 0/0 false 5/5 1 0.478176 1,descriptive
+farflow,main Taiwan,training threshold hit 1/1 1 0.025 1 false 0/0,descriptive
+farflow,main W Canada-W USA,training threshold hit 5/5 1 0.478176 1 false 8/8 1 0.630583 1,descriptive
+farflow,without Alaskan surveys,"15/53 long/short, catch path/size/list 0.36 0.4 0.371667, train catch/false 0.733333 0.622642, gain vs best -0.04 -0.466667 0.481342","no, undecided"
+farflow,without Alaskan surveys Alaska-Yukon,training threshold hit 1/1 1 0.025 1 false 10/16 0.625 0.354346 0.848016,descriptive
+farflow,without Alaskan surveys Alps,training threshold hit 0/0 false 4/7 0.571429 0.184052 0.901012,descriptive
+farflow,without Alaskan surveys Andes,training threshold hit 2/3 0.666667 0.0942993 0.991596 false 0/0,descriptive
+farflow,without Alaskan surveys Caucasus,training threshold hit 1/2 0.5 0.0125791 0.987421 false 0/0,descriptive
+farflow,without Alaskan surveys Himalaya,training threshold hit 2/3 0.666667 0.0942993 0.991596 false 1/3 0.333333 0.00840376 0.905701,descriptive
+farflow,without Alaskan surveys Karakoram-Pamir-Tien Shan,training threshold hit 0/0 false 10/13 0.769231 0.461868 0.949619,descriptive
+farflow,without Alaskan surveys New Zealand,training threshold hit 0/0 false 0/1 0 0 0.975,descriptive
+farflow,without Alaskan surveys SE Tibet-Hengduan,training threshold hit 0/0 false 3/5 0.6 0.146633 0.947255,descriptive
+farflow,without Alaskan surveys Taiwan,training threshold hit 1/1 1 0.025 1 false 0/0,descriptive
+farflow,without Alaskan surveys W Canada-W USA,training threshold hit 4/5 0.8 0.283582 0.994949 false 5/8 0.625 0.244863 0.914767,descriptive
+farflow,without 2 weak long cases,"13/392 long/short, catch path/size/list 1 0.769231 0.142319, train catch/false 1 0.153061, gain vs best 0.230769 0 0.461538","no, undecided (gate fails)"
+farflow,as frozen (with Huascaran 1962),"16/392 long/short, catch path/size/list 0.875 0.8125 0.115634, train catch/false 0.875 0.47449, gain vs best 0.0625 -0.133333 0.3125","no, undecided"
+farflow,"as frozen, without Alaskan surveys","16/53 long/short, catch path/size/list 0.325 0.25 0.410938, train catch/false 0.5 0.603774, gain vs best -0.0859375 -0.444542 0.4","no, undecided"
+farflow,river within 20 km,"15/246 long/short, catch path/size/list 0.8 0.733333 0.133198, train catch/false 0.933333 0.654472, gain vs best 0.0666667 -0.2 0.333333","no, undecided"
+farflow,false budget 0.3,"15/392 long/short, catch path/size/list 0.866667 0.733333 0.0925074, train catch/false 0.866667 0.461735, gain vs best 0.133333 -0.133333 0.4","no, undecided"
+farflow,false budget 0.35,"15/392 long/short, catch path/size/list 0.866667 0.733333 0.107925, train catch/false 0.933333 0.538265, gain vs best 0.133333 -0.133333 0.4","no, undecided"
+farflow,false budget 0.45,"15/392 long/short, catch path/size/list 0.866667 0.733333 0.138761, train catch/false 0.933333 0.757653, gain vs best 0.133333 -0.133333 0.4","no, undecided"
+farflow,false budget 0.5,"15/392 long/short, catch path/size/list 0.9 0.866667 0.154179, train catch/false 0.933333 0.82398, gain vs best 0.0333333 -0.142675 0.266667","no, undecided"
+farflow,region intervals for marks,"15/392 long/short, catch path/size/list 0.866667 0.733333 0.123343, train catch/false 0.933333 0.630102, gain vs best 0.133333 -0.666667 0.285924","no, undecided"
+farflow,include rank .60,"15/392 long/short, catch path/size/list 0.866667 0.733333 0.123343, train catch/false 0.933333 0.630102, gain vs best 0.133333 -0.133333 0.4","no, undecided"
+farflow,ties low in training,"15/392 long/short, catch path/size/list 0.866667 0.733333 0.123343, train catch/false 0.933333 0.602041, gain vs best 0.133333 -0.133333 0.4","no, undecided"
+farflow,ties high in training,"15/392 long/short, catch path/size/list 0.866667 0.733333 0.222411, train catch/false 0.933333 0.630102, gain vs best 0.133333 -0.133333 0.4","no, undecided"
+farflow,river within 10 km,"15/126 long/short, catch path/size/list 0.666667 0.733333 0.161928, train catch/false 1 0.666667, gain vs best -0.0666667 -0.4 0.2","no, undecided"
+farflow,wide,"21/392 long/short, catch path/size/list 0.952381 0.714286 0.0881023, train catch/false 0.952381 0.352041, gain vs best 0.238095 0.047619 0.428571","yes, useful"
+farflow,omit width,"15/392 long/short, catch path/size/list 0.8 0.733333 0.123343, train catch/false 0.866667 0.630102, gain vs best 0.0666667 -0.133333 0.266667","no, undecided"
+farflow,angle 1 km,"15/392 long/short, catch path/size/list 0.88625 0.733333 0.123343, train catch/false 0.866667 0.22449, gain vs best 0.152917 -0.0946889 0.411558","no, undecided"
+farflow,2 features max,"15/392 long/short, catch path/size/list 0.8 0.733333 0.123343, train catch/false 0.933333 0.627551, gain vs best 0.0666667 -0.2 0.4","no, undecided"
+farflow,ridge C=.1,"15/392 long/short, catch path/size/list 0.933333 0.733333 0.123343, train catch/false 0.933333 0.239796, gain vs best 0.2 0 0.4","no, undecided"
+farflow,ridge C=10,"15/392 long/short, catch path/size/list 0.866667 0.733333 0.123343, train catch/false 0.933333 0.630102, gain vs best 0.133333 -0.133333 0.4","no, undecided"
+farflow,fold median,"15/392 long/short, catch path/size/list 0.866667 0.733333 0.123343, train catch/false 0.933333 0.630102, gain vs best 0.133333 -0.133333 0.4","no, undecided"
+farflow,require 5 km reach,"15/386 long/short, catch path/size/list 0.866667 0.733333 0.123644, train catch/false 0.933333 0.629534, gain vs best 0.133333 -0.133333 0.4","no, undecided"
+farflow,combine North America,"15/392 long/short, catch path/size/list 0.666667 0.733333 0.123343, train catch/false 0.866667 0.747449, gain vs best -0.0666667 -0.4 0.200026","no, undecided"
+farflow,combine Asian ranges,"15/392 long/short, catch path/size/list 0.866667 0.733333 0.123343, train catch/false 0.866667 0.173469, gain vs best 0.133333 -0.133333 0.4","no, undecided"
+farflow,one per named place earliest,"15/384 long/short, catch path/size/list 0.866667 0.733333 0.120826, train catch/false 0.933333 0.755208, gain vs best 0.133333 -0.133333 0.4","no, undecided"
+farflow,exclude short traces >=10,"15/388 long/short, catch path/size/list 0.933333 0.733333 0.122446, train catch/false 1 0.742268, gain vs best 0.2 0 0.4","no, undecided"
+farflow,size >=1M or .2 km2,long places regions short etc 14 14 5 307 44 7 0,"no, undecided (gate fails)"
+farflow,width only removed + no surveys,"15/53 long/short, catch path/size/list 0.4 0.4 0.371667, train catch/false 0.533333 0.528302, gain vs best 0 -0.400333 0.4","no, undecided"
+farflow,older heights,long places regions short etc 12 12 6 116 40 7 0,"no, undecided (gate fails)"
+farflow,no disputed kind,long places regions short etc 12 12 5 384 45 7 0,"no, undecided (gate fails)"
+farflow,A/B grades,long places regions short etc 13 13 5 392 53 7 0,"no, undecided (gate fails)"
+farflow,long strictly >10 km,long places regions short etc 13 13 6 392 53 7 0,"no, undecided (gate fails)"
+farflow,long >=15 km,long places regions short etc 12 12 5 392 53 7 0,"no, undecided (gate fails)"
+farflow,measured volume,long places regions short etc 14 14 6 48 48 7 0,"no, undecided (gate fails)"
+farflow,exclude L01,long places regions short etc 14 14 6 392 53 7 0,"no, undecided (gate fails)"
+farflow,exclude L02,long places regions short etc 14 14 6 392 53 7 0,"no, undecided (gate fails)"
+farflow,exclude L03,long places regions short etc 14 14 6 392 53 7 0,"no, undecided (gate fails)"
+farflow,exclude L04,long places regions short etc 14 14 6 392 53 7 0,"no, undecided (gate fails)"
+farflow,exclude L05,long places regions short etc 14 14 6 392 53 7 0,"no, undecided (gate fails)"
+farflow,exclude L06,long places regions short etc 14 14 6 392 53 7 0,"no, undecided (gate fails)"
+farflow,exclude L08,long places regions short etc 14 14 6 392 53 7 0,"no, undecided (gate fails)"
+farflow,exclude L09,long places regions short etc 14 14 6 392 53 7 0,"no, undecided (gate fails)"
+farflow,exclude L10,long places regions short etc 14 14 6 392 53 7 0,"no, undecided (gate fails)"
+farflow,exclude L11,long places regions short etc 14 14 6 392 53 7 0,"no, undecided (gate fails)"
+farflow,exclude L12,long places regions short etc 14 14 6 392 53 7 0,"no, undecided (gate fails)"
+farflow,exclude L13,long places regions short etc 14 14 6 392 53 7 0,"no, undecided (gate fails)"
+farflow,exclude L14,long places regions short etc 14 14 6 392 53 7 0,"no, undecided (gate fails)"
+farflow,exclude L15,long places regions short etc 14 14 5 392 53 7 0,"no, undecided (gate fails)"
+farflow,exclude L16,long places regions short etc 14 14 5 392 53 7 0,"no, undecided (gate fails)"
+farflow,"group within 1 km (single linkage), 201 clusters","15/392 long/short, catch path/size/list 0.866667 0.733333 0.123343, train catch/false 0.933333 0.630102, gain vs best 0.133333 -0.133333 0.4","no, undecided"
+farflow,"group within 2 km (single linkage), 161 clusters","15/392 long/short, catch path/size/list 0.866667 0.733333 0.123343, train catch/false 0.933333 0.630102, gain vs best 0.133333 -0.133333 0.4","no, undecided"
+farflow,"group within 4 km (single linkage), 109 clusters","15/392 long/short, catch path/size/list 0.866667 0.733333 0.123343, train catch/false 0.933333 0.630102, gain vs best 0.133333 -0.133333 0.4","no, undecided"
+farflow,keep only full 500m and 5km lengths,"15/384 long/short, catch path/size/list 0.866667 0.733333 0.123373, train catch/false 0.933333 0.598958, gain vs best 0.133333 -0.133333 0.4","no, undecided"
+farflow,omit incomplete slope,"15/391 long/short, catch path/size/list 0.866667 0.733333 0.123393, train catch/false 0.933333 0.629156, gain vs best 0.133333 -0.133333 0.4","no, undecided"
+farflow,exclude one uncertain long L09 and reinstate L07,"15/392 long/short, catch path/size/list 0.933333 0.8 0.123343, train catch/false 0.933333 0.471939, gain vs best 0.133333 0 0.357143","no, undecided"
+farflow,exclude frozen weak pair L07 and L09,14 14 6 392 53 7 0,"no, undecided (gate fails)"
+farflow,width within Alaska-Yukon,n long/short medians and short minus long (m) 1 16 900 3210 2310,descriptive
+farflow,width omit Alaska-Yukon,n long/short medians and short minus long (m) 14 37 660 870 210,descriptive
+farflow,width within Alps,n long/short medians and short minus long (m) 0 7 nan 510 nan,descriptive
+farflow,width omit Alps,n long/short medians and short minus long (m) 15 46 660 1200 540,descriptive
+farflow,width within Andes,n long/short medians and short minus long (m) 3 0 660 nan nan,descriptive
+farflow,width omit Andes,n long/short medians and short minus long (m) 12 53 690 1140 450,descriptive
+farflow,width within Caucasus,n long/short medians and short minus long (m) 2 0 390 nan nan,descriptive
+farflow,width omit Caucasus,n long/short medians and short minus long (m) 13 53 720 1140 420,descriptive
+farflow,width within Himalaya,n long/short medians and short minus long (m) 3 3 420 600 180,descriptive
+farflow,width omit Himalaya,n long/short medians and short minus long (m) 12 50 690 1140 450,descriptive
+farflow,width within Karakoram-Pamir-Tien Shan,n long/short medians and short minus long (m) 0 13 nan 1020 nan,descriptive
+farflow,width omit Karakoram-Pamir-Tien Shan,n long/short medians and short minus long (m) 15 40 660 1200 540,descriptive
+farflow,width within New Zealand,n long/short medians and short minus long (m) 0 1 nan 2040 nan,descriptive
+farflow,width omit New Zealand,n long/short medians and short minus long (m) 15 52 660 1125 465,descriptive
+farflow,width within SE Tibet-Hengduan,n long/short medians and short minus long (m) 0 5 nan 870 nan,descriptive
+farflow,width omit SE Tibet-Hengduan,n long/short medians and short minus long (m) 15 48 660 1185 525,descriptive
+farflow,width within Taiwan,n long/short medians and short minus long (m) 1 0 1680 nan nan,descriptive
+farflow,width omit Taiwan,n long/short medians and short minus long (m) 14 53 660 1140 480,descriptive
+farflow,width within W Canada-W USA,n long/short medians and short minus long (m) 5 8 720 1095 375,descriptive
+farflow,width omit W Canada-W USA,n long/short medians and short minus long (m) 10 45 585 1230 645,descriptive
+farflow,width drop weak,n long/short medians gap m 13 53 660 1140 480,descriptive
+farflow,width grade A,n long/short medians gap m 10 17 690 1140 450,descriptive
+farflow,width pre-event heights,n long/short medians gap m 12 40 690 1005 315,descriptive
+farflow,width river within 10,n long/short medians gap m 15 43 660 1020 360,descriptive
+farflow,width no ice at entry,n long/short medians gap m 13 35 660 870 210,descriptive
+farflow,width one per place,n long/short medians gap m 15 45 660 1110 450,descriptive
+farflow,width mixed regions,n long/short medians gap m 9 27 720 1740 1020,descriptive
+farflow,width pair check Alaska-Yukon,narrower long fraction 1.00000 over 16 pairs,descriptive
+farflow,width pair check Himalaya,narrower long fraction 0.66667 over 9 pairs,descriptive
+farflow,width pair check W Canada-W USA,narrower long fraction 0.50000 over 40 pairs,descriptive
+farflow,"width pooled short-long median gap m, 437580 exact within-region labelings",observed 480 null median 450 null95 -30 540 one-sided 0.307244 two-sided doubled smaller tail 0.614489,descriptive
+farflow,"width within pair narrower long fraction, 437580 exact within-region labelings",observed 0.646154 null median 0.5 null95 0.238462 0.761538 one-sided 0.148375 two-sided doubled smaller tail 0.29675,descriptive
+farflow,width gap bootstrap 95 m,pooled by class -90 960 region and class 0 630,descriptive
+oldphotos2,plausible truth | n=39 p=0.4 need 16,"P(miss useful) 0.49138, P(useful) 0.50862 P(drop)=0.0028557",power scenario
+oldphotos2,plausible truth | n=39 p=0.5 need 16,"P(miss useful) 0.09980, P(useful) 0.90020 P(drop)=3.5127e-05",power scenario
+oldphotos2,plausible truth | n=35 p=0.4 need 14,"P(miss useful) 0.43614, P(useful) 0.56386 P(drop)=0.0034007",power scenario
+oldphotos2,plausible truth | n=35 p=0.5 need 14,"P(miss useful) 0.08773, P(useful) 0.91227 P(drop)=5.8421e-05",power scenario
+slopehistory,plausible truth | 33 sets actual sizes p0=0.041667 OR=2,"P(miss useful) 0.86087, P(useful) 0.13913 P(lower>1) 0.1391",power scenario
+slopehistory,plausible truth | 33 sets actual sizes p0=0.041667 OR=3,"P(miss useful) 0.69547, P(useful) 0.30453 P(lower>1) 0.3045",power scenario
+slopehistory,plausible truth | 33 sets actual sizes p0=0.041667 OR=4,"P(miss useful) 0.51613, P(useful) 0.48387 P(lower>1) 0.4839",power scenario
+slopehistory,plausible truth | 33 sets actual sizes p0=0.041667 OR=5,"P(miss useful) 0.36130, P(useful) 0.63870 P(lower>1) 0.6387",power scenario
+slopehistory,plausible truth | 33 sets actual sizes p0=0.041667 OR=6,"P(miss useful) 0.23877, P(useful) 0.76123 P(lower>1) 0.7612",power scenario
+slopehistory,plausible truth | 33 sets actual sizes p0=0.1 OR=2,"P(miss useful) 0.77563, P(useful) 0.22437 P(lower>1) 0.2244",power scenario
+slopehistory,plausible truth | 33 sets actual sizes p0=0.1 OR=3,"P(miss useful) 0.47470, P(useful) 0.52530 P(lower>1) 0.5253",power scenario
+slopehistory,plausible truth | 33 sets actual sizes p0=0.1 OR=4,"P(miss useful) 0.24157, P(useful) 0.75843 P(lower>1) 0.7584",power scenario
+slopehistory,plausible truth | 33 sets actual sizes p0=0.1 OR=5,"P(miss useful) 0.11420, P(useful) 0.88580 P(lower>1) 0.8858",power scenario
+slopehistory,plausible truth | 33 sets actual sizes p0=0.1 OR=6,"P(miss useful) 0.05190, P(useful) 0.94810 P(lower>1) 0.9481",power scenario
+slopehistory,plausible truth | 33 sets actual sizes p0=0.2 OR=2,"P(miss useful) 0.67037, P(useful) 0.32963 P(lower>1) 0.3296",power scenario
+slopehistory,plausible truth | 33 sets actual sizes p0=0.2 OR=3,"P(miss useful) 0.29977, P(useful) 0.70023 P(lower>1) 0.7002",power scenario
+slopehistory,plausible truth | 33 sets actual sizes p0=0.2 OR=4,"P(miss useful) 0.11120, P(useful) 0.88880 P(lower>1) 0.8888",power scenario
+slopehistory,plausible truth | 33 sets actual sizes p0=0.2 OR=5,"P(miss useful) 0.03923, P(useful) 0.96077 P(lower>1) 0.9608",power scenario
+slopehistory,plausible truth | 33 sets actual sizes p0=0.2 OR=6,"P(miss useful) 0.01337, P(useful) 0.98663 P(lower>1) 0.9866",power scenario
+slopehistory,plausible truth | 33 sets actual sizes p0=0.3 OR=2,"P(miss useful) 0.61430, P(useful) 0.38570 P(lower>1) 0.3857",power scenario
+slopehistory,plausible truth | 33 sets actual sizes p0=0.3 OR=3,"P(miss useful) 0.23813, P(useful) 0.76187 P(lower>1) 0.7619",power scenario
+slopehistory,plausible truth | 33 sets actual sizes p0=0.3 OR=4,"P(miss useful) 0.08050, P(useful) 0.91950 P(lower>1) 0.9195",power scenario
+slopehistory,plausible truth | 33 sets actual sizes p0=0.3 OR=5,"P(miss useful) 0.02683, P(useful) 0.97317 P(lower>1) 0.9732",power scenario
+slopehistory,plausible truth | 33 sets actual sizes p0=0.3 OR=6,"P(miss useful) 0.00840, P(useful) 0.99160 P(lower>1) 0.9916",power scenario
+slopehistory,plausible truth | 33 sets actual sizes p0=0.5 OR=2,"P(miss useful) 0.60787, P(useful) 0.39213 P(lower>1) 0.3921",power scenario
+slopehistory,plausible truth | 33 sets actual sizes p0=0.5 OR=3,"P(miss useful) 0.27047, P(useful) 0.72953 P(lower>1) 0.7295",power scenario
+slopehistory,plausible truth | 33 sets actual sizes p0=0.5 OR=4,"P(miss useful) 0.10837, P(useful) 0.89163 P(lower>1) 0.8916",power scenario
+slopehistory,plausible truth | 33 sets actual sizes p0=0.5 OR=5,"P(miss useful) 0.04543, P(useful) 0.95457 P(lower>1) 0.9546",power scenario
+slopehistory,plausible truth | 33 sets actual sizes p0=0.5 OR=6,"P(miss useful) 0.02103, P(useful) 0.97897 P(lower>1) 0.9790",power scenario
+slopehistory,"A at boundary 60% overall, large 70%, false 10%, 36 judged negatives",P(fail to pass A) 0.81876,power scenario
+landform,"plausible truth | n=83 p=0.25, decoys p=0.058824","P(miss useful) 0.52507, P(useful) 0.47493 A alone 0.5177, decoy pass 0.9174",power scenario
+landform,"plausible truth | n=83 p=0.25, decoys p=0.08","P(miss useful) 0.70697, P(useful) 0.29303 A alone 0.5177, decoy pass 0.5660",power scenario
+landform,independent exact-binomial alternative p=0.25,"P(miss 21 hits)=0.48322, P(drop by exact CI)=0.014499",power scenario
+landform,"plausible truth | n=83 p=0.35, decoys p=0.058824","P(miss useful) 0.10289, P(useful) 0.89711 A alone 0.9779, decoy pass 0.9174",power scenario
+landform,"plausible truth | n=83 p=0.35, decoys p=0.08","P(miss useful) 0.44649, P(useful) 0.55351 A alone 0.9779, decoy pass 0.5660",power scenario
+landform,independent exact-binomial alternative p=0.35,"P(miss 21 hits)=0.02222, P(drop by exact CI)=0.000024",power scenario
+landform,B three regions at exactly 30% each,"P(miss at least one floor)=0.86819, excludes gain test",lower bound on missing usefulness under independence
+farflow,plausible truth | training cutoff only catch 0.85 false 0.4,"P(miss useful) 0.70451, P(useful) 0.29549 catch alone misses 0.39577, false alone misses 0.51096",power scenario
+farflow,plausible truth | training cutoff only catch 0.9 false 0.3,"P(miss useful) 0.18407, P(useful) 0.81593 catch alone misses 0.18406, false alone misses 0.00001",power scenario
+farflow,"plausible truth | full score simulation p=0.85, operating FPR=0.4, baselines=0.73/.40, long latent correlation 0","P(miss useful) 0.94733, P(useful) 0.05267 P(rate gates pass) 0.2990",power scenario
+farflow,"plausible truth | full score simulation p=0.85, operating FPR=0.4, baselines=0.73/.40, long latent correlation 0.6","P(miss useful) 0.94667, P(useful) 0.05333 P(rate gates pass) 0.3047",power scenario
+farflow,"plausible truth | full score simulation p=0.85, operating FPR=0.4, baselines=0.6/.40, long latent correlation 0.6","P(miss useful) 0.83067, P(useful) 0.16933 P(rate gates pass) 0.2970",power scenario
+farflow,"plausible truth | full score simulation p=0.9, operating FPR=0.3, baselines=0.73/.40, long latent correlation 0.6","P(miss useful) 0.65700, P(useful) 0.34300 P(rate gates pass) 0.8133",power scenario
+overlap,photo naltar_2021 x history H1460,"0.062 km, 2021-07-05 / 2021-07-01, flags 0 0",matched event
+overlap,photo to history 2km exclude 2026,"N=1 both=0, A only=0, B only=0, neither=1. B among A misses (exact95) 0/1 0 0 0.975. Expected 0.0000, null95 count 0 0, P(>=) 1","exploratory, too few"
+overlap,photo to history 2km exclude 2026 reversed,"N=1 both=0, A only=0, B only=0, neither=1. B among A misses (exact95) 0/1 0 0 0.975. Expected 0.0000, null95 count 0 0, P(>=) 1","exploratory, too few"
+overlap,photo to history 1km exclude 2026,"N=1 both=0, A only=0, B only=0, neither=1. B among A misses (exact95) 0/1 0 0 0.975. Expected 0.0000, null95 count 0 0, P(>=) 1","exploratory, too few"
+overlap,photo to history 3km exclude 2026,"N=1 both=0, A only=0, B only=0, neither=1. B among A misses (exact95) 0/1 0 0 0.975. Expected 0.0000, null95 count 0 0, P(>=) 1","exploratory, too few"
+overlap,photo to history 2km allow 2026,"N=1 both=0, A only=0, B only=0, neither=1. B among A misses (exact95) 0/1 0 0 0.975. Expected 0.0000, null95 count 0 0, P(>=) 1","exploratory, too few"
+overlap,photo naltar_2021 x land ZH29_31,"0.071 km, 2021-07-05 / 2021, flags 0 0",matched event
+overlap,photo taan_2015 x land STE188,"0.172 km, 2015-10-18 / 2015-10-17, flags 1 0",matched event
+overlap,photo to land 2km exclude 2026,"N=2 both=0, A only=1, B only=0, neither=1. B among A misses (exact95) 0/1 0 0 0.975. Expected 0.0000, null95 count 0 0, P(>=) 1","exploratory, too few"
+overlap,photo to land 2km exclude 2026 reversed,"N=2 both=0, A only=0, B only=1, neither=1. B among A misses (exact95) 1/2 0.5 0.0125791 0.987421. Expected 1.0000, null95 count 1 1, P(>=) 1","exploratory, too few"
+overlap,photo to land 1km exclude 2026,"N=2 both=0, A only=1, B only=0, neither=1. B among A misses (exact95) 0/1 0 0 0.975. Expected 0.0000, null95 count 0 0, P(>=) 1","exploratory, too few"
+overlap,photo to land 3km exclude 2026,"N=2 both=0, A only=1, B only=0, neither=1. B among A misses (exact95) 0/1 0 0 0.975. Expected 0.0000, null95 count 0 0, P(>=) 1","exploratory, too few"
+overlap,photo to land 2km allow 2026,"N=2 both=0, A only=1, B only=0, neither=1. B among A misses (exact95) 0/1 0 0 0.975. Expected 0.0000, null95 count 0 0, P(>=) 1","exploratory, too few"
+overlap,photo to land Alaska primary only,"N=1 both=0, A only=1, B only=0, neither=0. B among A misses (exact95) 0/0. Expected 0.0000, null95 count 0 0, P(>=) 1","exploratory, too few"
+overlap,photo naltar_2021 x flow S12,"0.062 km, 2021-07-05 / 2021-07-05, flags 0 1, long=no",matched event
+overlap,photo brienz_2023 x flow U307,"0.092 km, 2023-06-15 / 2023-06-15, flags 1 1, long=no",matched event
+overlap,photo shovi_2023 x flow L05,"0.105 km, 2023-08-03 / 2023-08-03, flags 0 1, long=yes",matched event
+overlap,photo ellsworth_2022 x flow U294,"0.148 km, 2022-09-15 / 2022-09-15, flags 0 0, long=no",matched event
+overlap,photo sheemahant_2010 x flow U188,"0.283 km, 2010-07-09 / 2010-07-09, flags 0 1, long=no",matched event
+overlap,photo kameng_2021 x flow L03,"0.328 km, 2021-10-29 / 2021-10-28, flags 0 1, long=yes",matched event
+overlap,photo taan_2015 x flow STE188,"0.368 km, 2015-10-18 / 2015-10-17, flags 1 1, long=no",matched event
+overlap,photo westsalt_2014 x flow U013,"0.442 km, 2014-05-25 / 2014-05-25, flags 0 1, long=no",matched event
+overlap,photo attabad_2010 x flow S20,"0.446 km, 2010-01-04 / 2010-01-04, flags 0 1, long=no",matched event
+overlap,photo meager_2010 x flow L10,"0.766 km, 2010-08-06 / 2010-08-06, flags 0 1, long=yes",matched event
+overlap,photo hsiaolin_2009 x flow L16,"1.919 km, 2009-08-08 / 2009-08-08, flags 0 1, long=yes",matched event
+overlap,photo to flow 2km exclude 2026 correct outcome incl shorts,"N=11 both=0, A only=2, B only=5, neither=4. B among A misses (exact95) 5/9 0.555556 0.212009 0.863004. Expected 4.0909, null95 count 3 5, P(>=) 0.27273","exploratory, different outcomes"
+overlap,photo to flow 2km exclude 2026 long only,"N=4 both=0, A only=0, B only=4, neither=0. B among A misses (exact95) 4/4 1 0.397635 1. Expected 4.0000, null95 count 4 4, P(>=) 1","exploratory, different outcomes"
+overlap,photo to flow 2km exclude 2026 long only reversed,"N=4 both=0, A only=4, B only=0, neither=0. B among A misses (exact95) 0/0. Expected 0.0000, null95 count 0 0, P(>=) 1","exploratory, different outcomes"
+overlap,photo to flow 1km exclude 2026 long only,"N=3 both=0, A only=0, B only=3, neither=0. B among A misses (exact95) 3/3 1 0.292402 1. Expected 3.0000, null95 count 3 3, P(>=) 1","exploratory, different outcomes"
+overlap,photo to flow 3km exclude 2026 long only,"N=4 both=0, A only=0, B only=4, neither=0. B among A misses (exact95) 4/4 1 0.397635 1. Expected 4.0000, null95 count 4 4, P(>=) 1","exploratory, different outcomes"
+overlap,photo to flow 2km allow 2026 long only,"N=4 both=0, A only=0, B only=4, neither=0. B among A misses (exact95) 4/4 1 0.397635 1. Expected 4.0000, null95 count 4 4, P(>=) 1","exploratory, different outcomes"
+overlap,history H8942 x land ZH36_40,"0.057 km, 2006-08-01 / 2006, flags 0 0",matched event
+overlap,history H9870 x land ZH49_57,"0.058 km, 2022-07-01 / 2022, flags 0 0",matched event
+overlap,history H3168 x land ZH35_39,"0.059 km, 2001-03-01 / 2001, flags 0 0",matched event
+overlap,history H5362 x land ZH34_37,"0.059 km, 2019-08-01 / 2019, flags 1 0",matched event
+overlap,history H3163 x land ZH48_56,"0.059 km, 2009-10-01 / 2009, flags 0 0",matched event
+overlap,history H5810 x land ZH27_28,"0.059 km, 2009-04-01 / 2009, flags 0 0",matched event
+overlap,history H6373 x land ZH01_0,"0.060 km, 2021-02-07 / 2021, flags 0 0",matched event
+overlap,history H1027 x land ZH28_30,"0.061 km, 2010-09-01 / 2010, flags 0 0",matched event
+overlap,history H1460 x land ZH29_31,"0.061 km, 2021-07-01 / 2021, flags 0 0",matched event
+overlap,history H9368 x land ZH16_15,"0.061 km, 2014-09-01 / 2014, flags 0 1",matched event
+overlap,history H4978 x land ZH42_46,"0.061 km, 2004-01-01 / 2004, flags 0 0",matched event
+overlap,history H5598 x land ZH18_17,"0.061 km, 2016-11-01 / 2016, flags 0 0",matched event
+overlap,history H4405 x land ZH17_16,"0.062 km, 2020-08-01 / 2020, flags 0 0",matched event
+overlap,history H7063 x land ZH03_2,"0.063 km, 2012-05-05 / 2012, flags 0 0",matched event
+overlap,history H2112 x land ZH12_11,"0.064 km, 2018-07-01 / 2018, flags 0 0",matched event
+overlap,history H9426 x land ZH13_12,"0.064 km, 2007-09-01 / 2007, flags 0 0",matched event
+overlap,history to land 2km exclude 2026,"N=16 both=0, A only=1, B only=1, neither=14. B among A misses (exact95) 1/15 0.0666667 0.00168643 0.319485. Expected 0.9375, null95 count 0 1, P(>=) 0.9375","exploratory, too few"
+overlap,history to land 2km exclude 2026 reversed,"N=16 both=0, A only=1, B only=1, neither=14. B among A misses (exact95) 1/15 0.0666667 0.00168643 0.319485. Expected 0.9375, null95 count 0 1, P(>=) 0.9375","exploratory, too few"
+overlap,history to land 1km exclude 2026,"N=16 both=0, A only=1, B only=1, neither=14. B among A misses (exact95) 1/15 0.0666667 0.00168643 0.319485. Expected 0.9375, null95 count 0 1, P(>=) 0.9375","exploratory, too few"
+overlap,history to land 3km exclude 2026,"N=16 both=0, A only=1, B only=1, neither=14. B among A misses (exact95) 1/15 0.0666667 0.00168643 0.319485. Expected 0.9375, null95 count 0 1, P(>=) 0.9375","exploratory, too few"
+overlap,history to land 2km allow 2026,"N=18 both=0, A only=1, B only=1, neither=16. B among A misses (exact95) 1/17 0.0588235 0.00148817 0.286889. Expected 0.9444, null95 count 0 1, P(>=) 0.94444","exploratory, too few"
+overlap,history to land Alaska primary only,no common cases,cannot tell
+overlap,history H6373 x flow L01,"0.000 km, 2021-02-07 / 2021-02-07, flags 0 1, long=yes",matched event
+overlap,history H7063 x flow L02,"0.000 km, 2012-05-05 / 2012-05-05, flags 0 1, long=yes",matched event
+overlap,history H7181 x flow S02,"0.000 km, 2020-08-01 / 2020-08-01, flags 1 1, long=no",matched event
+overlap,history H9368 x flow S03,"0.000 km, 2014-09-01 / 2014-09-01, flags 0 1, long=no",matched event
+overlap,history H9392 x flow S04,"0.000 km, 2004-03-01 / 2004-03-12, flags 0 1, long=no",matched event
+overlap,history H8196 x flow S07,"0.000 km, 2012-04-01 / 2012-04-07, flags 0 1, long=no",matched event
+overlap,history H1460 x flow S12,"0.000 km, 2021-07-01 / 2021-07-05, flags 0 1, long=no",matched event
+overlap,history H8586 x flow S14,"0.000 km, 2000-04-01 / 2000-04-15, flags 0 1, long=no",matched event
+overlap,history H9870 x flow S18,"0.000 km, 2022-07-01 / 2022-07-08, flags 0 1, long=no",matched event
+overlap,history H8007 x flow S05,"0.000 km, 2017-05-01 / 2017-05-01, flags 0 1, long=no",matched event
+overlap,history H3163 x flow S17,"0.000 km, 2009-10-01 / 2009-10-01, flags 0 1, long=no",matched event
+overlap,history H5362 x flow S16,"0.395 km, 2019-08-01 / 2019-08-03, flags 1 1, long=no",matched event
+overlap,history H4978 x flow S06,"0.486 km, 2004-01-01 / 2004-01-26, flags 0 1, long=no",matched event
+overlap,history H1027 x flow S11,"1.291 km, 2010-09-01 / 2010-09-12, flags 0 1, long=no",matched event
+overlap,history to flow 2km exclude 2026 correct outcome incl shorts,"N=14 both=0, A only=2, B only=2, neither=10. B among A misses (exact95) 2/12 0.166667 0.0208625 0.484138. Expected 1.7143, null95 count 1 2, P(>=) 0.72527","exploratory, different outcomes"
+overlap,history to flow 2km exclude 2026 long only,"N=2 both=0, A only=0, B only=2, neither=0. B among A misses (exact95) 2/2 1 0.158114 1. Expected 2.0000, null95 count 2 2, P(>=) 1","exploratory, different outcomes"
+overlap,history to flow 2km exclude 2026 long only reversed,"N=2 both=0, A only=2, B only=0, neither=0. B among A misses (exact95) 0/0. Expected 0.0000, null95 count 0 0, P(>=) 1","exploratory, different outcomes"
+overlap,history to flow 1km exclude 2026 long only,"N=2 both=0, A only=0, B only=2, neither=0. B among A misses (exact95) 2/2 1 0.158114 1. Expected 2.0000, null95 count 2 2, P(>=) 1","exploratory, different outcomes"
+overlap,history to flow 3km exclude 2026 long only,"N=2 both=0, A only=0, B only=2, neither=0. B among A misses (exact95) 2/2 1 0.158114 1. Expected 2.0000, null95 count 2 2, P(>=) 1","exploratory, different outcomes"
+overlap,history to flow 2km allow 2026 long only,"N=2 both=0, A only=0, B only=2, neither=0. B among A misses (exact95) 2/2 1 0.158114 1. Expected 2.0000, null95 count 2 2, P(>=) 1","exploratory, different outcomes"
+overlap,land ZH49_57 x flow S18,"0.058 km, 2022 / 2022-07-08, flags 0 1, long=no",matched event
+overlap,land ZH48_56 x flow S17,"0.059 km, 2009 / 2009-10-01, flags 0 1, long=no",matched event
+overlap,land ZH01_0 x flow L01,"0.060 km, 2021 / 2021-02-07, flags 0 1, long=yes",matched event
+overlap,land ZH29_31 x flow S12,"0.061 km, 2021 / 2021-07-05, flags 0 1, long=no",matched event
+overlap,land ZH16_15 x flow S03,"0.061 km, 2014 / 2014-09-01, flags 1 1, long=no",matched event
+overlap,land ZH03_2 x flow L02,"0.063 km, 2012 / 2012-05-05, flags 0 1, long=yes",matched event
+overlap,land GLB022 x flow GLB022,"0.088 km, 2016-07-06 / 2016-07-06, flags 0 0, long=no",matched event
+overlap,land STE196 x flow STE196,"0.103 km, 2016-08-20 / 2016-08-20, flags 0 1, long=no",matched event
+overlap,land STE218 x flow STE218,"0.106 km, 2019-06-27 / 2019-06-27, flags 0 1, long=no",matched event
+overlap,land STE185 x flow STE185,"0.108 km, 2015-05-15 / 2015-05-15, flags 0 0, long=no",matched event
+overlap,land CHU066 x flow CHU065,"0.118 km, 2022-07-24 / 2022-07-24, flags 0 1, long=no",matched event
+overlap,land STE205 x flow STE205,"0.119 km, 2017-07-14 / 2017-07-14, flags 0 1, long=no",matched event
+overlap,land CHU073 x flow CHU072,"0.120 km, 2021-08-13 / 2021-08-09, flags 0 1, long=no",matched event
+overlap,land CHU071 x flow CHU070,"0.121 km, 2022-05-27 / 2022-05-27, flags 0 0, long=no",matched event
+overlap,land STE197 x flow STE197,"0.121 km, 2016-06-09 / 2016-06-09, flags 0 1, long=no",matched event
+overlap,land STE202 x flow STE202,"0.122 km, 2016-05-31 / 2016-05-31, flags 0 0, long=no",matched event
+overlap,land STE193 x flow STE193,"0.124 km, 2016-08-20 / 2016-08-20, flags 0 0, long=no",matched event
+overlap,land STE179 x flow STE179,"0.126 km, 2015-06-23 / 2015-06-23, flags 0 1, long=no",matched event
+overlap,land STE198 x flow STE198,"0.128 km, 2016-07-11 / 2016-07-11, flags 0 0, long=no",matched event
+overlap,land GLB013 x flow GLB007,"0.131 km, 2006-07-02 / 2006-07-02, flags 0 1, long=no",matched event
+overlap,land STE216 x flow STE216,"0.132 km, 2019-07-04 / 2019-07-04, flags 0 0, long=no",matched event
+overlap,land CHU061 x flow CHU060,"0.138 km, 2016-06-21 / 2016-06-21, flags 1 1, long=no",matched event
+overlap,land CHU089 x flow CHU088,"0.140 km, 2020-08-12 / 2020-08-12, flags 0 0, long=no",matched event
+overlap,land CHU115 x flow CHU114,"0.141 km, 2019-07-28 / 2019-07-28, flags 0 1, long=no",matched event
+overlap,land STE211 x flow STE211,"0.147 km, 2018-09-03 / 2018-09-03, flags 0 1, long=no",matched event
+overlap,land STE186 x flow STE186,"0.151 km, 2015-06-23 / 2015-06-23, flags 0 0, long=no",matched event
+overlap,land STE200 x flow STE200,"0.151 km, 2016-05-15 / 2016-05-15, flags 0 0, long=no",matched event
+overlap,land CHU086 x flow CHU085,"0.154 km, 2016-08-31 / 2016-08-31, flags 0 1, long=no",matched event
+overlap,land STE209 x flow STE209,"0.154 km, 2018-07-24 / 2018-07-24, flags 0 0, long=no",matched event
+overlap,land CHU117 x flow CHU116,"0.154 km, 2024-07-27 / 2024-07-24, flags 0 1, long=no",matched event
+overlap,land CHU048 x flow CHU047,"0.156 km, 2016-07-30 / 2016-07-30, flags 0 0, long=no",matched event
+overlap,land STE195 x flow STE195,"0.156 km, 2016-07-11 / 2016-07-11, flags 0 1, long=no",matched event
+overlap,land CHU065 x flow CHU064,"0.158 km, 2020-07-14 / 2020-07-14, flags 0 0, long=no",matched event
+overlap,land CHU047 x flow CHU046,"0.160 km, 2015-06-17 / 2015-06-17, flags 0 0, long=no",matched event
+overlap,land STE213 x flow STE213,"0.160 km, 2018-06-06 / 2018-06-06, flags 0 1, long=no",matched event
+overlap,land STE189 x flow STE189,"0.161 km, 2015-06-23 / 2015-06-23, flags 0 0, long=no",matched event
+overlap,land CHU109 x flow CHU108,"0.161 km, 2016-07-14 / 2016-07-14, flags 0 1, long=no",matched event
+overlap,land CHU045 x flow CHU044,"0.162 km, 2015-06-17 / 2015-06-17, flags 0 1, long=no",matched event
+overlap,land CHU106 x flow CHU105,"0.164 km, 2016-07-30 / 2016-07-30, flags 0 1, long=no",matched event
+overlap,land GLB012 x flow GLB008,"0.165 km, 2000-06-23 / 2000-06-23, flags 0 0, long=no",matched event
+overlap,land CHU046 x flow CHU045,"0.165 km, 2015-06-17 / 2015-06-17, flags 0 0, long=no",matched event
+overlap,land STE206 x flow STE206,"0.167 km, 2018-07-03 / 2018-07-03, flags 0 0, long=no",matched event
+overlap,land STE182 x flow STE182,"0.167 km, 2015-07-25 / 2015-07-25, flags 0 1, long=no",matched event
+overlap,land STE187 x flow STE187,"0.169 km, 2015-07-25 / 2015-07-25, flags 0 0, long=no",matched event
+overlap,land CHU111 x flow CHU110,"0.172 km, 2017-07-21 / 2017-07-21, flags 0 1, long=no",matched event
+overlap,land STE215 x flow STE215,"0.173 km, 2019-06-09 / 2019-06-09, flags 0 0, long=no",matched event
+overlap,land STE207 x flow STE207,"0.175 km, 2018-09-03 / 2018-09-03, flags 0 0, long=no",matched event
+overlap,land CHU044 x flow CHU043,"0.177 km, 2015-06-17 / 2015-06-17, flags 0 1, long=no",matched event
+overlap,land STE199 x flow STE199,"0.179 km, 2016-08-20 / 2016-08-20, flags 0 1, long=no",matched event
+overlap,land CHU072 x flow CHU071,"0.184 km, 2023-08-02 / 2023-08-02, flags 0 0, long=no",matched event
+overlap,land STE192 x flow STE192,"0.186 km, 2016-08-20 / 2016-08-20, flags 0 0, long=no",matched event
+overlap,land CHU105 x flow CHU104,"0.189 km, 2016-06-28 / 2016-06-28, flags 0 1, long=no",matched event
+overlap,land STE188 x flow STE188,"0.197 km, 2015-10-17 / 2015-10-17, flags 0 1, long=no",matched event
+overlap,land STE219 x flow STE219,"0.199 km, 2019-08-21 / 2019-08-21, flags 0 1, long=no",matched event
+overlap,land CHU108 x flow CHU107,"0.199 km, 2016-07-14 / 2016-07-14, flags 0 1, long=no",matched event
+overlap,land STE180 x flow STE180,"0.201 km, 2015-06-23 / 2015-06-23, flags 0 1, long=no",matched event
+overlap,land STE181 x flow STE181,"0.217 km, 2015-07-25 / 2015-07-25, flags 0 1, long=no",matched event
+overlap,land CHU074 x flow CHU073,"0.220 km, 2015-07-03 / 2015-07-03, flags 0 1, long=no",matched event
+overlap,land STE183 x flow STE183,"0.220 km, 2015-09-02 / 2015-09-02, flags 0 1, long=no",matched event
+overlap,land CHU087 x flow CHU086,"0.222 km, 2018-08-18 / 2018-08-18, flags 0 1, long=no",matched event
+overlap,land STE184 x flow STE184,"0.255 km, 2015-09-02 / 2015-09-02, flags 0 0, long=no",matched event
+overlap,land ZH34_37 x flow S16,"0.445 km, 2019 / 2019-08-03, flags 0 1, long=no",matched event
+overlap,land STE204 x flow STE204,"0.544 km, 2017-07-22 / 2017-07-22, flags 0 1, long=no",matched event
+overlap,land ZH42_46 x flow S06,"0.546 km, 2004 / 2004-01-26, flags 0 1, long=no",matched event
+overlap,land ZH28_30 x flow S11,"1.239 km, 2010 / 2010-09-12, flags 0 1, long=no",matched event
+overlap,land to flow 2km exclude 2026 correct outcome incl shorts,"N=65 both=0, A only=2, B only=26, neither=37. B among A misses (exact95) 26/63 0.412698 0.29006 0.543823. Expected 25.2000, null95 count 24 26, P(>=) 0.35625","exploratory, different outcomes"
+overlap,land to flow 2km exclude 2026 long only,"N=2 both=0, A only=0, B only=2, neither=0. B among A misses (exact95) 2/2 1 0.158114 1. Expected 2.0000, null95 count 2 2, P(>=) 1","exploratory, different outcomes"
+overlap,land to flow 2km exclude 2026 long only reversed,"N=2 both=0, A only=2, B only=0, neither=0. B among A misses (exact95) 0/0. Expected 0.0000, null95 count 0 0, P(>=) 1","exploratory, different outcomes"
+overlap,land to flow 1km exclude 2026 long only,"N=2 both=0, A only=0, B only=2, neither=0. B among A misses (exact95) 2/2 1 0.158114 1. Expected 2.0000, null95 count 2 2, P(>=) 1","exploratory, different outcomes"
+overlap,land to flow 3km exclude 2026 long only,"N=2 both=0, A only=0, B only=2, neither=0. B among A misses (exact95) 2/2 1 0.158114 1. Expected 2.0000, null95 count 2 2, P(>=) 1","exploratory, different outcomes"
+overlap,land to flow 2km allow 2026 long only,"N=2 both=0, A only=0, B only=2, neither=0. B among A misses (exact95) 2/2 1 0.158114 1. Expected 2.0000, null95 count 2 2, P(>=) 1","exploratory, different outcomes"

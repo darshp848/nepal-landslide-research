@@ -1,0 +1,43 @@
+pairtest: rules fixed before anything was computed
+=================================================
+Question: is the slow downhill motion in fillcat real, or a one-signed phase error of short radar pairs (phase bias, fading signal: Ansari, De Zan and Parizzi 2021; Maghsoudi et al. 2022)?
+Known before writing: only the first search (fillcat) and the number of pairs per length in the archive lists. No speed by pair length, no closure and no control had been computed.
+
+DATA
+- Same seven COMET LiCSAR frames, same window. Pair classes by days between images: SHORT <= 24, MIDDLE 36-60, LONG 72-96.
+- Added: every archive pair of 72-96 days that does not cross the end of 2019 and lies in 2015 or later, and the short pairs needed to complete chains for the closure test (at most 60 long pairs per frame, spread evenly in time, those needing fewest new files first within each part). At most 3 readers. A 403 or 429 stops all downloads and the test goes on with what is there.
+- New pairs are put on the grid of the earlier ones with the earlier hp/best functions and limits.
+- Same mask, same local reference (mlcore.reference: about 1.5 km Gaussian, height slope per pair) for every pair, whatever its length.
+
+(1) SPEEDS
+- Units: every unit flagged by the all-years search. The marks use the ice-free ones in trustworthy blocks. One look per unit: the one with most flagged pixels x view. Other flagging looks are kept in the table.
+- Pixels: those flagged by S1 or S2 in the all-years search, inside the unit, at least 4. Units flagged only by the fast detector: "cannot tell".
+- Quiet: for each flagged unit the 2 nearest units never flagged in any search, ice-free, same block and look (slope, height, facing, view, coherence, measured area, as in fillcat). Pixels: a compact patch of as many searched pixels as the flagged unit has.
+- Speed per class: one summed phasor per pair (coherence squared weights); best steady speed = peak of the summed phasor. Trial speeds in line of sight: SHORT +-42, MIDDLE +-10.5, LONG +-6 cm/yr (the ranges without an equally good second peak). Divided by the view to give speed along the slope.
+- Spread: 300 draws of image dates with replacement; 95 % range = 2.5 to 97.5 percentile. At least 30 pairs with signal are needed in a class.
+- WRAP: a unit is marked "would wrap" for LONG if its SHORT line-of-sight speed is above 4.2 cm/yr (0.8 of half a cycle in 96 days), for MIDDLE above 6.7 cm/yr. The same rule is applied to the control. Such units are left out of the marks.
+
+(2) CONTROL
+- Steady downslope motion of 2, 3, 4, 5, 6, 8, 10, 14 and 20 cm/yr on 0.1, 0.25, 0.5 and 1 km2 is planted into the sign-reversed data of the same blocks and looks (shape, noise and hit rule of mlcore), in ALL pairs, short and long. The original pairs, original thresholds and the original detection (S1 or S2, all years) decide which are found. Only found ones are kept, and only the pixels that the detection flagged on them are measured, exactly as in (1).
+- Each unit is compared with the 15 found plants closest in measured SHORT line-of-sight speed, number of flagged pixels, view and coherence. Its control ratio is their median LONG/SHORT (MIDDLE/SHORT) ratio.
+- Known flaw of this control, stated in advance: if the data hold a one-signed error, reversing the sign turns it against the planted motion; it lowers the planted SHORT speed and raises the control ratio, which makes the test STRICTER. So a second control is made the same way in data whose sign is drawn at random per pair (no constant error can survive). The marks use the first control, as asked. The result with the second is reported beside it.
+
+(3) CLOSURE
+- For the same pixels and look: the sum of the phases of consecutive SHORT pairs minus the phase of the LONG pair with the same first and last date, wrapped, + = the short pairs show more downslope motion. Averaged over all chains as a phasor weighted by the coherence of the weakest pair, divided by the mean length, in cm/yr along the slope. Steady real motion gives zero. Flagged against quiet; median and 95 % range from 2,000 draws of 0.1 degree cells.
+
+(4) MARKS (as given)
+- ratio = median LONG/SHORT of the flagged ice-free units in trustworthy blocks that would not wrap, divided by the median ratio of their matched plants.
+- still moving = share of units that could be measured with LONG pairs whose LONG speed is downslope with a 95 % range that excludes zero. "Could be measured": would not wrap, at least 30 LONG pairs, and half of the 95 % range is smaller than the speed expected if the motion is real (SHORT speed x control ratio).
+- HOLDS: ratio >= 0.7 and still moving >= 60 %. MOSTLY ERROR: ratio < 0.4. Otherwise PARTLY.
+- 95 % ranges from 2,000 draws of 0.1 degree cells. The mark goes by the value, and a range that crosses a mark is said.
+
+(5) SPLITS
+- Facing: north = downslope direction within 90 degrees of north; else south. Ground kind as in moving.csv. Season: pairs with both dates in May-October of one year against both dates in November-April of one winter; SHORT and LONG each. The units that are rock or soil, flagged from both directions, and repeat. Each split has its own matched control.
+
+(6) VERDICT PER UNIT (column pairtest, every unit flagged in the all-years search)
+- expected = SHORT speed x its control ratio. LONG pairs are used; if the unit would wrap there, MIDDLE pairs with their own control; the column pairtest_basis says which.
+- fails: the 95 % range lies wholly below 0.7 x expected.
+- passes: the 95 % range lies wholly above zero, and it does not fail.
+- cannot tell: all others, among them units that would wrap in MIDDLE, have too few pairs or pixels.
+
+No threshold will be changed after the first number. Anything added later is called "added later".

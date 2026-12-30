@@ -1,0 +1,64 @@
+{
+  "note": "Every threshold of the head station. tools/make_settings.py turns this file into firmware/include/hs_settings.h; the Python reference reads it directly. Replace the numbers here when the valleyhead study has a better rule, then run make -C headstation/firmware test.",
+  "version": 1,
+  "sensor": {
+    "samples_per_second": 175,
+    "nm_s_per_code": 1.0597,
+    "prescale": 16,
+    "geophone_hz": 4.5,
+    "geophone_damping": 0.56
+  },
+  "band": { "low_hz": 1.0, "high_hz": 12.0 },
+  "background": {
+    "days": 30,
+    "learn_min": 10,
+    "recent_min": 5
+  },
+  "loud": {
+    "times_background": 10.0,
+    "times_recent": 5.0,
+    "at_least_um_s": 0.5
+  },
+  "duration": { "loud_s": 15, "out_of_s": 20 },
+  "shape": {
+    "top_fraction": 0.4,
+    "top_need_s": 12,
+    "top_window_s": 40,
+    "sharp_jump": 8.0,
+    "wave_jump": 3.0,
+    "first_wave_within_s": 3,
+    "second_wave_min_s": 3,
+    "second_wave_max_s": 40,
+    "jump_fraction": 0.1,
+    "override_top_s": 30
+  },
+  "episode": { "start_loud": 2, "start_window": 3, "end_quiet_s": 20, "max_s": 900, "merge_s": 600 },
+  "pair": {
+    "partner": 0,
+    "onset_window_s": 15,
+    "remember_s": 120,
+    "accept_suspect": true
+  },
+  "radio": {
+    "health_s": 600,
+    "watch_health_s": 30,
+    "watch_s": 3600,
+    "vote_fast_s": 5,
+    "vote_fast_for_s": 600,
+    "vote_slow_s": 60,
+    "partner_dead_s": 2100,
+    "hops": 2
+  },
+  "care": {
+    "coil_test_s": 86400,
+    "coil_ohm": 375,
+    "ring_min_dmv": 300,
+    "background_max_um_s": 30.0,
+    "battery_low_mv": 3000,
+    "battery_off_mv": 2600,
+    "battery_on_mv": 2900
+  },
+  "trial": {
+    "listen_only": false
+  }
+}

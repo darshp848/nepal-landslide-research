@@ -1,0 +1,33 @@
+{
+  "language": "en",
+  "level1": {
+    "headline": "RESEARCH TEST - Level 1: possible slope collapse detected, check",
+    "description": "RESEARCH TEST. This software is not a life-safety system. Shaking at {n_stations} stations looks like a large slope collapse at {t0} (UTC). Rough position {lat:.2f} N {lon:.2f} E, 90 % circle {r90:.0f} km. Size class {size_class} ({vol}). A flow down a valley is NOT CONFIRMED. {zones}",
+    "instruction": "RESEARCH TEST: take no action because of this message. Wording proposed for a real system, to be agreed with the responsible authority: Check valley sensors, gauges and cameras now. Call people upstream. Be ready to clear the river banks."
+  },
+  "level2": {
+    "headline": "RESEARCH TEST - Level 2: flow confirmed in {valley_name}",
+    "description": "RESEARCH TEST. This software is not a life-safety system. {confirm} Collapse time {t0} (UTC). {zones}",
+    "instruction": "RESEARCH TEST: take no action because of this message. Wording proposed for a real system, to be agreed with the responsible authority: Move away from the river to high ground now. Do not wait to see the water. Stay there until officials say it is safe."
+  },
+  "level2_silence": {
+    "headline": "RESEARCH TEST - Level 2: site in {valley_name} silent after a possible collapse, flow likely but not measured",
+    "description": "RESEARCH TEST. This software is not a life-safety system. {confirm} Collapse time {t0} (UTC). {zones}",
+    "instruction": "RESEARCH TEST: take no action because of this message. Wording proposed for a real system, to be agreed with the responsible authority: Move away from the river to high ground now. Do not wait to see the water. Stay there until officials say it is safe."
+  },
+  "update": {
+    "headline": "RESEARCH TEST - Level {level} updated: {reason}",
+    "description": "RESEARCH TEST. This software is not a life-safety system. Updated values. Rough position {lat:.2f} N {lon:.2f} E, 90 % circle {r90:.0f} km. Size class {size_class} ({vol}). {zones}",
+    "instruction": "RESEARCH TEST: take no action because of this message."
+  },
+  "cancel": {
+    "headline": "RESEARCH TEST - Cancelled: {reason}",
+    "description": "RESEARCH TEST. This software is not a life-safety system. The earlier message {incident} is withdrawn. Reason: {reason}. A withdrawn message does not prove that the valley is safe.",
+    "instruction": "RESEARCH TEST: take no action because of this message."
+  },
+  "expire": {
+    "headline": "RESEARCH TEST - Expired, not an all-clear",
+    "description": "RESEARCH TEST. This software is not a life-safety system. The message {incident} has run out. Reason: {reason}. This is NOT an all-clear: sensors can fail and flows can be late, dammed or repeated.",
+    "instruction": "RESEARCH TEST: take no action because of this message."
+  }
+}

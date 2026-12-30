@@ -1,0 +1,93 @@
+closeness,a,b,result
+0.0,gf-as-12,hma-37-3,joined
+0.0,gf-as-13,hma-37-2,joined
+0.0,gf-as-15,hma-37-1,joined
+0.0,gf-as-19,hma-43-1,joined
+0.0,gf-as-2,hma-23,joined
+0.0,gf-as-20,hma-43-2,joined
+0.0,gf-as-28,hma-60,joined
+0.0,gf-as-3,hma-24,joined
+0.0,gf-as-34,hma-11,joined
+0.0,gf-as-35,hma-11,kept apart: one of them already has a closer partner in that list
+0.0,gf-as-37,hma-13,joined
+0.0,gf-as-38,hma-12,joined
+0.0,gf-as-39,hma-12,kept apart: one of them already has a closer partner in that list
+0.0,gf-as-42,hma-50-2,joined
+0.0,gf-as-43,hma-50-5,joined
+0.0,gf-as-44,hma-50-3,joined
+0.0,gf-as-47,hma-21-2,joined
+0.0,gf-as-48,hma-21-2,kept apart: one of them already has a closer partner in that list
+0.0,gf-na-41,usgs-156,joined
+0.0007,glacierbay-3,usgs-130,joined
+0.0023,gf-na-40,usgs-128,joined
+0.0071,glacierbay-4,usgs-19,joined
+0.0139,gf-na-32,usgs-164,joined
+0.0158,comcat-usb000r40g,usgs-13,joined
+0.0231,glacierbay-26,usgs-133,joined
+0.024,glacierbay-13,usgs-131,joined
+0.0378,gf-na-2,usgs-65,joined
+0.0461,gf-na-42,usgs-112,joined
+0.0461,gf-na-42,usgs-113,kept apart: one of them already has a closer partner in that list
+0.0523,comcat-usb000r40g,usgs-31,kept apart: one of them already has a closer partner in that list
+0.0531,gf-na-17,usgs-50,joined
+0.0532,gf-na-4,usgs-77,joined
+0.0541,comcat-us20009nlg,usgs-4,joined
+0.0592,gf-na-7,usgs-105,joined
+0.0632,gf-na-3,usgs-76,joined
+0.0658,gf-as-8,hma-40,joined
+0.0682,gf-as-40,hma-52-1,joined
+0.0718,gf-na-42,usgs-111,kept apart: one of them already has a closer partner in that list
+0.0737,glacierbay-4,usgs-41,kept apart: one of them already has a closer partner in that list
+0.0754,comcat-ak024a41p7cx,usgs-326,joined
+0.0756,comcat-nc71158741,usgs-99,joined
+0.081,gf-as-4,hma-49-4,joined
+0.081,gf-as-5,hma-49-3,joined
+0.081,gf-as-6,hma-49-2,joined
+0.081,gf-as-7,hma-49-1,joined
+0.0824,glacierbay-8,usgs-18,joined
+0.0891,stelias-204,usgs-127,joined
+0.0919,gf-na-43,usgs-117,joined
+0.0942,gf-na-44,usgs-115,joined
+0.0964,chugach-72,usgs-190,joined
+0.1072,comcat-ak023bt2cfip,usgs-325,joined
+0.1241,gf-eu-28,usgs-349,joined
+0.125,gf-na-16,usgs-75,joined
+0.1407,gf-na-18,usgs-46,joined
+0.146,comcat-us6000qu4q,usgs-351,joined
+0.1577,gf-as-10,hma-38-2,joined
+0.1577,gf-as-14,hma-38-6,joined
+0.1577,gf-as-16,hma-38-5,joined
+0.1577,gf-as-17,hma-38-4,joined
+0.1577,gf-as-18,hma-38-3,joined
+0.1577,gf-as-9,hma-38-1,joined
+0.1589,gf-na-19,usgs-45,joined
+0.1665,gf-na-14,usgs-160,joined
+0.1777,gf-eu-15,usgs-304,joined
+0.1962,stelias-188,usgs-59,joined
+0.2151,glacierbay-7,usgs-189,joined
+0.2152,hma-33,usgs-271,joined
+0.2495,gf-na-33,usgs-181,joined
+0.2716,comcat-ak025a7d7cil,usgs-350,joined
+0.275,gf-na-20,usgs-47,joined
+0.2893,stelias-161,usgs-187,joined
+0.3057,gf-na-12,usgs-161,joined
+0.3179,gf-na-15,usgs-159,joined
+0.3474,gf-as-29,hma-4,joined
+0.3626,gf-na-31,usgs-57,joined
+0.3665,comcat-us7000kx2u,usgs-322,joined
+0.3713,gf-as-37,hma-12,kept apart: one of them already has a closer partner in that list
+0.3713,gf-as-38,hma-13,kept apart: one of them already has a closer partner in that list
+0.3713,gf-as-39,hma-13,kept apart: one of them already has a closer partner in that list
+0.3758,gf-as-41,hma-51,joined
+0.3814,gf-as-86,hma-31,joined
+0.4111,gf-as-37,hma-10,kept apart: one of them already has a closer partner in that list
+0.5455,gf-as-11,hma-37-1,kept apart: one of them already has a closer partner in that list
+0.5523,gf-as-46,hma-58,joined
+0.5852,gf-na-11,usgs-149,joined
+0.6053,gf-na-21,usgs-54,joined
+0.7115,gf-na-29,usgs-56,joined
+0.7174,hma-53-1,usgs-270,joined
+0.7713,gf-na-30,usgs-55,joined
+0.7823,gf-as-38,hma-10,kept apart: one of them already has a closer partner in that list
+0.7823,gf-as-39,hma-10,joined
+0.8896,glacierbay-24,usgs-81,joined

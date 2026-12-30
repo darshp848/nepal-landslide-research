@@ -1,0 +1,5 @@
+run,long,short,better_baseline,verdict,passes_on_catch,gate_ok
+main,16,392,base1,undecided,True,True
+without Alaskan surveys,16,53,base2,undecided,False,True
+without 2 weak long cases,14,392,base1,undecided,True,False
+river within 20 km,16,246,base1,undecided,True,True

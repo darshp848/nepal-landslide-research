@@ -1,79 +1,76 @@
-# Can satellite radar identify moving slopes in the central Himalaya?
+# Could satellite or ground sensors have warned of the Langtang collapse?
 
-**The analysis found 195 patches of terrain worth checking. None has been independently confirmed as a moving landslide by this project.** The most closely studied case is P523 in southern Tibet. Its radar signal changes with the satellite’s viewing direction in a way that fits downhill movement. Snow and measurement effects could still explain some or all of the signal.
+**This project did not demonstrate a reliable warning for the 26 August 2026 collapse in Nepal.** Some satellite images showed a change when the analysis focused on the known failure site. Searching an entire mountain range before knowing where to look was much harder. The regional radar method could not measure either Langtang or the later Chamar failure site.
 
-AI agents wrote the code, ran the analyses and drafted the interpretations. The work is open for independent review and has not been peer reviewed. **Do not use it for hazard alerts, evacuation decisions or predictions of when a slope will fail.**
+That result led to three questions. How can we find moving slopes? Which speed-ups end in failure? If advance warning fails, how quickly can instruments recognize a collapse already in progress?
 
-[Explore the 195 candidates](results/population.csv) · [Follow the P523 test](followup/p523-forecast/) · [Reproduce the calculations](methods/) · [See the studies in order](followup/)
+AI agents wrote the software, analyzed the data, reviewed each other’s work and drafted the reports. The results have not been independently validated or peer reviewed. **This is a research archive. Do not use it for hazard alerts, evacuation decisions or operational monitoring.**
 
-## What the satellites measure
+## Start here
 
-A radar satellite sends a signal toward the ground and records the echo. Comparing echoes from two dates can reveal a tiny change in the apparent distance between the satellite and the surface. This technique is called **interferometric synthetic aperture radar (InSAR)**.
+| What you want to understand | Where to start |
+| --- | --- |
+| How each hypothesis was tested, which ideas failed and why | [Research guide](archive/) · [December 24 report, edited for release](archive/notes/REPORT_V2.md) |
+| What was measured at Langtang | [Radar evidence](archive/notes/nisar.md) · [Sentinel-1](archive/notes/s1slc.md) · [Optical checks](results/langtang_terrain.csv) |
+| Where the 195 unconfirmed signals are | [Locations and study membership](archive/candidates.csv) · [Patch boundaries and comparison areas](archive/cloud/patches/patches.csv) |
+| Whether rapid movement predicts failure | [Speed-up register](archive/data/results/episodes/) · [Forecast tests](archive/data/results/sixfold/) · [Merged event database](archive/prototypes/collapsedb/) |
+| What the sensors and cameras actually did | [Eight research prototypes](archive/prototypes/) · [Electronics and KiCad files](archive/prototypes/board/) · [Seismic results](archive/notes/netalarm.md) |
+| Why the project is still following P523 in southern Tibet | [Snow versus movement](followup/p523-snow/) · [2027 radar test](followup/p523-forecast/) |
+| How to check or extend the analysis | [47 experiment folders](archive/cloud/) · [Technical guide](methods/) · [Coverage and exclusions](archive/coverage.md) · [File inventory](archive/inventory.csv) |
 
-Imagine looking at the same moving object from two directions. From one side it may move straight toward you. From another it may move mostly across your view. Radar is sensitive to the part of that motion toward or away from the satellite. Snow can also change how long the signal takes to return, even if the rock stays still.
+## The main findings
 
-Here, a **candidate** is a patch of terrain that passed a set of radar checks. A patch can include disconnected areas. A **control** is nearby terrain used to estimate how much apparent movement the measurement process can produce. A control can also move, which is one reason to compare several.
+### 1. A signal at a known site is easier to spot than an impending collapse
 
-## How the investigation developed
+The AI tested whether a search could have found the source without being told where it was. One NISAR rule flagged the scar in just one of 24 earlier image pairs. Only seven of those pairs were public before the collapse. The rule also flagged many other places. A separate Sentinel-1 search missed the source in 14 pairs. Later, looking directly at the scar revealed apparent movement of roughly half a meter in targeted radar analyses. Changing the image alignment correction reversed the estimated east–west direction in optical images.
 
-### 1. Could the August 2026 Langtang collapse be seen in earlier images?
+The known-site results deserve study. They do not establish that the search could have issued a useful warning. [Test designs and corrections](archive/)
 
-**Why this test.** The 26 August collapse in Nepal prompted a search for earlier signs of movement. A small shift between photographs can also come from imperfect image alignment.
+### 2. Regional screening found 195 candidates with an important blind spot
 
-**What the AI did.** It compared pre-collapse satellite images and tried several ways of using surrounding terrain to correct for alignment errors.
+Radar compares satellite echoes on different dates to estimate a change in apparent distance. Downslope movement, changes in snow and errors in the measurement can all affect the result. The search started with 11,401 terrain units, including 9,073 with no earlier search recorded. It flagged 811. Of those, 233 passed the check using images 72–96 days apart, and 195 survived additional checks. Their centers fall in Nepal (36) and southern Tibet (159).
 
-**What it found.** The estimated east–west movement changed direction when the correction changed. These images could not establish a reliable precursor. The [Langtang measurements](results/langtang_terrain.csv) concern the known collapse. The regional search below examined a separate question.
+The search could not measure 3,379 of the 9,073 units reliably. Training a model to treat these places as stable would erase a major source of uncertainty. A machine-learning model improved recovery of simulated motion but showed no clear improvement on previously mapped real movers. [Regional results](archive/data/results/fillcat/) · [Machine learning test](archive/notes/mlscan.md)
 
-### 2. Which radar signals held up across dates?
+### 3. Many slopes sped up and then slowed again
 
-**Why this test.** If a slope moves steadily, measurements taken farther apart should generally show more accumulated movement. A recurring seasonal effect can also repeat year after year.
+The AI collected histories of 122 slopes and glaciers to see how often similar changes ended differently. Among 76 exceptional speed-ups, 46 slowed down, six ended in major falls, three ended in partial falls, two were still fast when observation stopped and 19 had unclear outcomes. This selected collection cannot establish a collapse probability.
 
-**What the AI did.** It examined a [Sentinel-1 radar catalog](results/radar_screen.csv) and compared short intervals with longer ones. It also repeated the analysis while leaving out one year at a time and checked how much the result depended on elevation.
+A rule based on reaching six times the usual speed gave at least a week of warning in 9 of 17 tested collapses. Two had been explored earlier. Excluding them leaves 7 of 15. Across eight comparison landslides the average was 3.94 false starts per slope-year. The analysis rejected the rule as a stand-alone warning method. [Case records](archive/data/results/sixfold/cases.csv) · [Results and definitions](archive/data/results/sixfold/sixfold.md)
 
-| Screening step | Patches remaining |
-| --- | ---: |
-| Terrain patches in the catalog | 11,401 |
-| No earlier search recorded in the catalog | 9,073 |
-| Flagged by the regional search | 811 |
-| Passed the check using images 72–96 days apart | 233 |
-| Also passed the year and elevation checks | **195** |
+### 4. Recognizing a collapse after it starts is a separate problem
 
-**What it found.** Of the 195 candidate centers, **36 are in Nepal and 159 in southern Tibet**. This corrects an earlier description that placed all 195 in Nepal. [Candidate table](results/population.csv) · [Selection rules and checks](methods/)
+In a different set of 17 events, a network of seismic stations detected six within five minutes. Only three were detected within one minute by the catalog timestamps. Tests also found false alarms, outages and delays. A model that assumes an immediate alert cannot establish how many people would have received one in time. The [prototype guide](archive/prototypes/) distinguishes simulated sensor behavior, recorded data, software tests and hardware that was never built. [Event-by-event timing](archive/cloud/netalarm/netalarm_cases.csv)
 
-A separate test showed why repetition alone is weak evidence. Among 249 eligible patches, **84 of 94** that failed the longer-interval check still appeared again after 2019. So did **118 of 155** that passed. The selection already used later observations, which favors repeated signals. These counts cannot tell us how many candidates are false alarms.
+### 5. P523 is an unresolved follow-up in southern Tibet
 
-### 3. Could other satellites confirm movement?
+Full-resolution PlanetScope comparisons at seven sites could not separate the expected movement from image errors. A separate ten-site study failed to confirm any candidate in both radar viewing directions. Two sites, P179 and P523, showed unusually large signals. When the same pixels were required on every date, P179 had too little coverage. P523 retained a concentrated signal.
 
-**Why this test.** A different sensor can reveal whether a pattern survives a change in how the surface is observed.
+At a point selected after examining summer data, two southbound tracks showed typical apparent distance changes of 18.2 and 15.0 mm over 12 days. The northbound track showed 3.7 mm. Movement along the local slope would produce a similar contrast. A simple dry-snow model fit less well, but the views were on different dates and snow can vary. Independent observations have not established ground movement. [Follow the evidence in order](followup/) · [Read the detailed regional explanation](methods/regional/)
 
-**What the AI did.** It compared full-resolution PlanetScope images at seven candidates. In a separate study it tested ten candidates with NASA–ISRO’s NISAR radar and optical satellite measurements.
+## Further development
 
-**What it found.** In the first PlanetScope comparison, radar implied a typical horizontal shift of about 11 cm. For comparison, the typical error threshold from nearby control terrain was about 80 cm. For each usable pair, the analysis used a value that covered 90% of the apparent shifts in the controls, then took the median across pairs. New dates did not resolve the direction. All seven centers were in southern Tibet. [Seven-site results](results/two_rounds.csv)
+**Scheduled.** The [P523 test](followup/p523-forecast/) fixes the location, 68 planned radar intervals and scoring rules before the 2027 observations. It predicts radar readings. It cannot predict a landslide. The first quarterly test needs at least four usable intervals on each track. [Observation status](followup/p523-forecast/status.csv) · [Quarterly scores](followup/p523-forecast/scores.csv)
 
-None of the ten candidates met the radar checks in both viewing directions. Coverage, viewing angle and noise often limited the test. **An inconclusive measurement leaves open the possibility of movement.** [Ten-site study](followup/ten-sites/)
+**Proposed.** The following work still requires new data or independent evaluation.
 
-### 4. Why did the investigation focus on P523?
+1. Measure the [P523 test area](followup/p523-forecast/P523.kml) and nearby controls with repeat ground surveys and simultaneous snow observations.
+2. Test the regional search on surveyed moving and stable sites. Reserve entire basins and future dates before selecting the model. Report how much terrain the method cannot measure.
+3. Expand the speed-up register with quiet years and non-failing episodes. Replay forecasts using only information available on each date.
+4. Test the detection and communication components against independent event recordings and hardware measurements. Record misses, outages, delays and false alarms together.
 
-**Why this test.** P179 and P523 showed unusually large NISAR signals. Using different pixels on different dates can create an apparent shift.
+[Detailed validation priorities](followup/#further-development) · [Important corrections to the early interpretation](archive/notes/codex_16_final.md)
 
-**What the AI did.** It repeated the comparison using the same pixels throughout. It then checked whether the viewing directions matched what the local slope would predict for downhill movement.
+## Check the results
 
-**What it found.** P179 had too few consistent pixels. At P523 the estimated change shrank but remained concentrated in a small area. Choosing a point after examining the summer data favored unusually strong signals. [Comparison of P179 and P523](followup/two-slopes/)
+With Python 3.10 or later, run these commands from the repository root. No satellite account or extra packages are required.
 
-In the 2026 check, the two southbound tracks showed median apparent distance changes of **18.2 mm and 15.0 mm** over 12 days. The northbound track showed **3.7 mm**. The shape of the slope matters here. Motion straight downhill would change the distance to the satellite much less on the northbound track.
+```sh
+python archive/verify_archive.py
+python repeatability.py
+python verify.py
+```
 
-The AI used two tracks to predict the third, taking turns with each track. The downhill model predicted those readings more closely than a simple model of uniform dry-snow change. The passes occurred on different dates, and local snow depth or wetness could vary. Earlier radar and optical images did not independently confirm steady movement. [Evidence for and against movement](followup/p523-snow/)
+These commands check the published tables. They cannot verify the physical cause of a signal. Download HTML reports and open them in a browser. The [technical guide](methods/) explains the remaining tests and data requirements. Raw imagery, credentials, private communication and some inputs are excluded. Historical scripts may write files immediately or require an earlier environment.
 
-## What happens next?
-
-**Scheduled test.** The AI fixed the P523 location, 68 expected radar intervals and scoring rules before the 2027 observations. The test predicts **radar readings**. It cannot predict a landslide. The first evaluation covers January–March 2027 and needs at least four usable intervals in each of three viewing tracks. [Predictions](followup/p523-forecast/predictions.csv) · [Observation status](followup/p523-forecast/status.csv) · [Quarterly results](followup/p523-forecast/scores.csv)
-
-**Proposed work.** The priorities are to measure snow at the same time as radar, check the point with independent ground surveys, and repeat the regional screen on dates and areas excluded from selection. [Development priorities and evidence needed](followup/#further-development)
-
-## How to use this repository
-
-- **Read the reports.** Download an HTML file and open it in a browser. Start with the [illustrated optical report](report.html), [radar report](radar.html) or [P523 study](followup/p523-forecast/findings.html).
-- **Check the published numbers.** From the repository root, run `python repeatability.py` and `python verify.py` with Python 3.10 or later. Both use the included tables and the Python standard library. They check arithmetic and consistency. Independent validation requires new evidence.
-- **Reuse the methods.** The [technical guide](methods/) covers fields, assumptions, software tests, data sources and attribution. Raw imagery, credentials and the private working environment are excluded. Some archived scripts require additional inputs and write files in place.
-
-The [MIT license](LICENSE) covers the original software. Satellite data remain subject to their providers’ terms. PlanetScope imagery © Planet Labs PBC. Research supported by [Planet’s Education and Research Program](https://www.planet.com/industries/education-and-research/).
+Original software is available under the [MIT license](LICENSE). Third-party material retains its [source-specific terms](archive/coverage.md). PlanetScope imagery © Planet Labs PBC. Research supported by [Planet’s Education and Research Program](https://www.planet.com/industries/education-and-research/).

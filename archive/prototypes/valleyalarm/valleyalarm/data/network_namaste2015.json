@@ -1,0 +1,74 @@
+{
+ "name": "namaste2015",
+ "real": true,
+ "centre": [
+  28.2,
+  85.4
+ ],
+ "region_km": 200,
+ "zones": [
+  {
+   "code": "TRISHULI",
+   "name": "Lende - Bhote Koshi - Trishuli valley",
+   "lat": 28.29,
+   "lon": 85.53
+  },
+  {
+   "code": "BUDHI",
+   "name": "Syar - Budhi Gandaki valley",
+   "lat": 28.53,
+   "lon": 84.94
+  }
+ ],
+ "stations": [
+  {
+   "code": "XQ.NA010..HHZ",
+   "lat": 27.8366,
+   "lon": 85.1509,
+   "scale": 946612000.0
+  },
+  {
+   "code": "XQ.NA080..HHZ",
+   "lat": 28.271,
+   "lon": 85.3793,
+   "scale": 946612000.0
+  },
+  {
+   "code": "XQ.NA100..HHZ",
+   "lat": 27.9277,
+   "lon": 85.5546,
+   "scale": 946612000.0
+  },
+  {
+   "code": "XQ.NA130..HHZ",
+   "lat": 27.8776,
+   "lon": 85.8915,
+   "scale": 946629000.0
+  },
+  {
+   "code": "XQ.NA150..HHZ",
+   "lat": 28.0016,
+   "lon": 84.623,
+   "scale": 747785000.0
+  },
+  {
+   "code": "XQ.NA360..HHZ",
+   "lat": 27.2719,
+   "lon": 85.6978,
+   "scale": 946612000.0
+  },
+  {
+   "code": "XQ.NA390..HHZ",
+   "lat": 27.4321,
+   "lon": 84.3927,
+   "scale": 946629000.0
+  },
+  {
+   "code": "XQ.NA400..HHZ",
+   "lat": 27.2828,
+   "lon": 84.9888,
+   "scale": 509250000.0
+  }
+ ],
+ "note": "Eight of about 30 stations of the rapid-response network after the 2015 Gorkha earthquake (NAMASTE), 2015-2016, now closed (network XQ). All but one lie south of the high range. Chosen by spacing alone, before any waveform was seen. Scales are those of July and August 2015."
+}

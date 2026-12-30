@@ -1,0 +1,76 @@
+{
+ "strike_out_time_share": 0.05184327684954282,
+ "days": 699,
+ "T1|both|all": {
+  "live_days": 353.0,
+  "days_asked": 699,
+  "share_live": 0.505,
+  "n": 15,
+  "per_year": 15.5,
+  "lo": 8.7,
+  "hi": 25.6
+ },
+ "T1|both|after strike-out": {
+  "live_days": 353.0,
+  "days_asked": 699,
+  "share_live": 0.505,
+  "n": 0,
+  "per_year": 0.0,
+  "lo": 0,
+  "hi": 3.8
+ },
+ "T1b|both|all": {
+  "live_days": 353.0,
+  "days_asked": 699,
+  "share_live": 0.505,
+  "n": 33,
+  "per_year": 34.1,
+  "lo": 23.5,
+  "hi": 48.0
+ },
+ "T1b|both|after strike-out": {
+  "live_days": 353.0,
+  "days_asked": 699,
+  "share_live": 0.505,
+  "n": 5,
+  "per_year": 5.2,
+  "lo": 1.7,
+  "hi": 12.1
+ },
+ "T1|Kakani alone|all": {
+  "live_days": 476.0,
+  "days_asked": 699,
+  "share_live": 0.681,
+  "n": 54,
+  "per_year": 41.4,
+  "lo": 31.1,
+  "hi": 54.1
+ },
+ "T1|Kakani alone|after strike-out": {
+  "live_days": 476.0,
+  "days_asked": 699,
+  "share_live": 0.681,
+  "n": 29,
+  "per_year": 22.3,
+  "lo": 14.9,
+  "hi": 32.0
+ },
+ "T1b|Kakani alone|all": {
+  "live_days": 476.0,
+  "days_asked": 699,
+  "share_live": 0.681,
+  "n": 112,
+  "per_year": 85.9,
+  "lo": 70.8,
+  "hi": 103.4
+ },
+ "T1b|Kakani alone|after strike-out": {
+  "live_days": 476.0,
+  "days_asked": 699,
+  "share_live": 0.681,
+  "n": 70,
+  "per_year": 53.7,
+  "lo": 41.9,
+  "hi": 67.9
+ }
+}

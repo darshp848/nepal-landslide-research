@@ -1,0 +1,5 @@
+region,collapses_2015_on,hillsides,middle_size_km2,valley_starts_at_km2,ground_in_hillsides_that_fell_before,same_hillside,plain_distance,random_pieces,random_lo,random_hi
+STE,42,1355.0,2.09,2.025,0.127,20.0,19.0,16.594,12.975,20.0
+GLBA,25,1303.0,2.082,2.025,0.078,4.0,5.0,4.284,2.084,6.064
+CHU,47,1585.0,2.074,2.025,0.065,9.124,15.0,12.048,8.174,15.139
+all,114,,,,,33.124,39.0,32.927,28.196,38.134

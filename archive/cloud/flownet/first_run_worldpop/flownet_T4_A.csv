@@ -1,0 +1,7 @@
+valley,case,sensors,greedy,best_rule,best_rule_value,gain_pct,gain_low,gain_high,greedy_pct_of_perfect,added_greedy,added_rule
+A,"stream posts, no distant seismic",5,364011.94,R2 evenly spaced,317723.44,14.568806,13.375652,15.830181,94.76079,,
+A,"stream posts, no distant seismic",10,373790.8,R2 evenly spaced,344293.0,8.567643,7.7522864,9.463493,97.30646,,
+A,"stream posts, no distant seismic",20,378335.53,R2 evenly spaced,363605.6,4.0510774,3.5320098,4.6598964,98.489555,,
+A,stream posts added to distant seismic,5,370930.66,R2 evenly spaced,336019.38,10.389662,9.347732,11.528156,96.56189,263359.40625,228448.125
+A,stream posts added to distant seismic,10,376116.0,R2 evenly spaced,355923.34,5.673313,4.9960976,6.436804,97.91176,268544.75,248352.09375
+A,stream posts added to distant seismic,20,378559.4,R2 evenly spaced,370092.34,2.287829,1.8120896,2.822723,98.54784,,

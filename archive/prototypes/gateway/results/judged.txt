@@ -1,0 +1,96 @@
+First seed 10001
+== 10,000 alarms (marks 1, 2a, 3, 6)
+PASS  1 within 60 s with a link up: 7789/7801 = 99.85 % (95 % interval 99.73 to 99.91)
+PASS  2a nothing lost, random cuts: 10000 alarms, 0 heard by the box but never arrived; 1 NEVER HEARD: no alarm frame got through while the box had power; 72749 stored items, 0 lost; 1774 power cuts
+
+Delay of counted alarms, s: median 6.4, 95 % 24.9, 99 % 31.7, worst 289.5
+
+| Links | Counted | Within 60 s | Median s | 99 % s |
+|---|---|---|---|---|
+| mobile | 866 | 99.88 % | 1.0 | 12.0 |
+| mobile+nano | 1781 | 99.78 % | 11.0 | 35.0 |
+| mobile+iridium | 1625 | 99.94 % | 9.3 | 33.3 |
+| mobile+nano+iridium | 1770 | 99.89 % | 10.7 | 29.1 |
+| all four | 1759 | 99.77 % | 10.4 | 28.3 |
+
+| Only this network up | Counted | Within 60 s |
+|---|---|---|
+| mobile | 1000 | 99.90 % |
+| nano | 1070 | 99.44 % |
+| iridium | 803 | 99.88 % |
+| starlink | 4 | 75.00 % |
+
+Not counted: 1145 with the power away within 60 s (of these 966 arrived within 60 s all the same, slowest 12.8 h), 1054 without any network (slowest 18.5 h).
+PASS  
+3 no wrong siren: 0 wrong of 10966 starts; 399582 replayed, 131941 forged, 67256 damaged frames sent
+PASS  6 siren within 2 s: 0 late or missing of 1430527 frames that called for it; 957 went on after a cut
+PASS    the siren stops: 0 s of ringing beyond the siren time after the last true reason
+      siren on within 2 s of the FIRST frame that met the rule: 9033/10006 = 90.28 % (95 % interval 89.68 to 90.84); later than 11 s: 39; worst 247 s; not at all before a power cut: 7
+      living units called dead: 31 in 76.2 unit-months, 0.41 per unit and month
+      doubles at the receiver 91488, two numbers for one line 0, bad lines 0, damaged packets refused 21994, most erases of one sector 4
+      mobile: 408 kB a day averaged over all worlds
+      nano: 43 kB a day averaged over all worlds
+      iridium: 25 kB a day averaged over all worlds
+      starlink: 19 kB a day averaged over all worlds
+
+all marks in this summary passed
+
+== power cut at every byte (mark 2b)
+PASS  2b power cut at every byte: 27431 runs, 13548 of them with a second cut, 0 failed
+
+all marks in this summary passed
+
+== dead units (mark 5)
+PASS  
+3 no wrong siren: 0 wrong of 0 starts; 218517 replayed, 72499 forged, 4182 damaged frames sent
+PASS  6 siren within 2 s: 0 late or missing of 0 frames that called for it; 0 went on after a cut
+PASS    the siren stops: 0 s of ringing beyond the siren time after the last true reason
+      living units called dead: 2 in 41.5 unit-months, 0.05 per unit and month
+      doubles at the receiver 134, two numbers for one line 0, bad lines 0, damaged packets refused 3882, most erases of one sector 1
+      mobile: 91 kB a day averaged over all worlds
+      nano: 2 kB a day averaged over all worlds
+      iridium: 2 kB a day averaged over all worlds
+      starlink: 0 kB a day averaged over all worlds
+PASS  5 dead unit within 25 min: 899/899 = 100.00 % (95 % interval 99.57 to 100.00), slowest 17.2 min; not counted: 101, never reported 0
+
+all marks in this summary passed
+
+== 30 days in 8 worlds, memory and overflow checks on (marks 4, 7)
+PASS  
+3 no wrong siren: 0 wrong of 289 starts; 209409 replayed, 69773 forged, 6303 damaged frames sent
+PASS  6 siren within 2 s: 0 late or missing of 34715 frames that called for it; 27 went on after a cut
+FAIL    the siren stops: 4 s of ringing beyond the siren time after the last true reason
+      siren on within 2 s of the FIRST frame that met the rule: 241/262 = 91.98 % (95 % interval 88.06 to 94.70); later than 11 s: 1; worst 15 s; not at all before a power cut: 0
+      living units called dead: 6 in 40.2 unit-months, 0.15 per unit and month
+PASS  7 living units called dead: at most 1 per unit and month
+      doubles at the receiver 2183, two numbers for one line 0, bad lines 0, damaged packets refused 4065, most erases of one sector 8
+      mobile: 107 kB a day averaged over all worlds
+      nano: 5 kB a day averaged over all worlds
+      iridium: 4 kB a day averaged over all worlds
+      starlink: 0 kB a day averaged over all worlds
+
+NOT ALL PASSED
+errors found by the checker: 0
+
+== 30 days, normal process (mark 4)
+PASS  
+3 no wrong siren: 0 wrong of 21 starts; 25914 replayed, 8690 forged, 716 damaged frames sent
+PASS  6 siren within 2 s: 0 late or missing of 5236 frames that called for it; 0 went on after a cut
+PASS    the siren stops: 0 s of ringing beyond the siren time after the last true reason
+      siren on within 2 s of the FIRST frame that met the rule: 21/21 = 100.00 % (95 % interval 84.54 to 100.00); later than 11 s: 0; worst 0 s; not at all before a power cut: 0
+      living units called dead: 1 in 5.0 unit-months, 0.20 per unit and month
+PASS  7 living units called dead: at most 1 per unit and month
+      doubles at the receiver 12, two numbers for one line 0, bad lines 0, damaged packets refused 489, most erases of one sector 8
+      mobile: 136 kB a day averaged over all worlds
+PASS  4 memory after the last day: largest growth 4 kB in 1 runs of 30 days
+
+all marks in this summary passed
+
+== the program killed (mark 9)
+40 of 40 alarms arrived, 76 kills, slowest 12.1 s
+
+== the Python receiver reads what one world sent
+stored items 344, doubles 634, refused 0, wrong 0, by class {'alarm': 225, 'life': 7813, 'notice': 20, 'update': 13402, 'watch': 99}
+
+== NO MARK: a stranger who plays two recorded votes with the right pause after each restart
+3 no wrong siren: 9 wrong of 5506 starts; 323469 replayed, 65608 forged, 34629 damaged frames sent

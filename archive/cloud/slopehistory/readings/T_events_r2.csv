@@ -1,0 +1,25 @@
+code,last_without,first_with,dist_km,dir,size_km2,p,what,group
+T167,Y08,Y09,0.2,N,0.12,55,"compact dark patch on ice north of the ridge, rows 1 and 2 only",1
+T460,Y03,Y04,0.5,W,0.5,95,long dark brown tongue running west across the glacier,1
+T460,Y08,Y09,0.5,W,0.35,92,dark brown star-shaped lobe at foot of west face,1
+T460,Y01,Y02,0.4,NW,0.2,33,dusty dark fans below the west face,1
+T460,Y05,Y06,0.7,S,0.12,35,small curved dark fan on snow south of centre,1
+T458,Y06,Y07,0.2,W,0.3,97,dark tongue from ridge running north-west onto glacier,1
+T359,Y10,Y11,0.1,N,0.35,92,narrow dark tongue running east-south-east down the cirque glacier,1
+T337,Y08,Y09,0.8,N,0.2,30,dusty brown fringe spreading east from foot of face,1
+T271,Y06,Y07,0.4,S,0.2,50,dark fan on glacier below the gullies,1
+T271,Y05,Y06,0.4,S,0.2,32,weaker dark fan on glacier below the gullies,1
+T252,Y05,Y06,0.4,SE,0.12,45,compact dark patch on glacier below the slope,1
+T252,Y03,Y04,0.7,E,0.1,32,faint dark patch at foot of north-east ridge,1
+T264,Y03,Y04,0.1,N,0.3,95,brown tongue from ridge running east onto the glacier,1
+T264,Y11,Y12,0.1,W,0.1,42,small fresh brown patch on snow slope in autumn,1
+T264,Y01,Y02,0.5,NW,0.1,32,small brown stub on north side of the ridge,1
+T710,Y06,Y07,0.1,W,0.4,80,Outlined tongue from fresh rock patch at centre running south-east onto glacier,2
+T710,Y06,Y07,1.4,E,0.3,38,"Dark arc and smooth tongue below eastern gullies, same summer",2
+T942,Y04,Y04,0.2,W,0.3,58,"Dark dirty tongue from wall north-west onto glacier, no clear year before",2
+T917,Y09,Y10,0.2,N,0.2,87,Compact dark tongue on snow running south-east from headwall at centre,2
+T917,Y07,Y08,0.3,N,0.1,33,Short dark streak on snow below headwall in summer,2
+T509,Y02,Y03,1.0,WNW,0.3,50,Dark-topped smooth tongue below west gully on glacier,2
+T789,Y07,Y08,0.2,NW,0.35,92,Dark lobe on glacier north-west below centre wall,2
+T789,Y08,Y09,0.3,NW,0.15,35,"Dirty streak on glacier below centre wall, new or remnant",2
+T789,Y01,Y02,0.9,SW,0.1,32,Dark curved streak on ice below south-west wall,2

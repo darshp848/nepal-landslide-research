@@ -1,0 +1,5 @@
+stations_per_valley,range_factor,works_pct,right_valley_warned_pct,both_warned_pct,nobody_warned_pct,warned_needlessly_per_slide,missed_pct_of_flooded
+1,0.5,90.0,72.1,0.5,17.1,21847.2,13.3
+1,1.0,90.0,80.8,0.8,2.1,26195.6,9.1
+2,0.5,90.0,83.0,0.0,6.3,25319.0,6.6
+2,1.0,90.0,86.6,0.1,0.4,27069.7,5.4

@@ -1,0 +1,793 @@
+{
+ "height": {
+  "all": {
+   "cases": 78,
+   "usable": 39,
+   "moving": 3,
+   "share": 0.07692307692307693,
+   "share_ci": [
+    0.016153300310658383,
+    0.2087019212264432
+   ],
+   "p_vs_5pct": 0.309380654470081,
+   "verdict": "drop",
+   "failed_states": {
+    "seen and quiet": 39,
+    "not measurable": 36,
+    "seen and moving": 3
+   },
+   "like_states": {
+    "seen and quiet": 4643,
+    "not measurable": 3539,
+    "seen and moving": 190
+   },
+   "odds_ratio": {
+    "failed_yes": 3,
+    "failed_n": 39,
+    "like_yes": 129,
+    "like_n": 3099,
+    "odds_ratio": 1.92544544617419,
+    "lo": 0.5928402763488301,
+    "hi": 6.253522768435369,
+    "method": "Mantel-Haenszel, one stratum per case"
+   },
+   "not_measurable": {
+    "failed_yes": 36,
+    "failed_n": 78,
+    "like_yes": 3539,
+    "like_n": 8372,
+    "odds_ratio": 1.2349956263296165,
+    "lo": 0.7294631206497564,
+    "hi": 2.090872250943576,
+    "method": "Mantel-Haenszel, one stratum per case"
+   }
+  },
+  "ice or ice-and-rock": {
+   "cases": 68,
+   "usable": 35,
+   "moving": 2,
+   "share": 0.05714285714285714,
+   "share_ci": [
+    0.006996763628309516,
+    0.19157140634523914
+   ],
+   "p_vs_5pct": 0.5279735402457464,
+   "verdict": "drop",
+   "failed_states": {
+    "seen and quiet": 36,
+    "not measurable": 30,
+    "seen and moving": 2
+   },
+   "like_states": {
+    "seen and quiet": 4141,
+    "not measurable": 3013,
+    "seen and moving": 172
+   },
+   "odds_ratio": {
+    "failed_yes": 2,
+    "failed_n": 35,
+    "like_yes": 119,
+    "like_n": 2830,
+    "odds_ratio": 1.3923135145888021,
+    "lo": 0.33329157766604217,
+    "hi": 5.81633936411389,
+    "method": "Mantel-Haenszel, one stratum per case"
+   },
+   "not_measurable": {
+    "failed_yes": 30,
+    "failed_n": 68,
+    "like_yes": 3013,
+    "like_n": 7326,
+    "odds_ratio": 1.1815972952052152,
+    "lo": 0.667126695459973,
+    "hi": 2.0928141199231165,
+    "method": "Mantel-Haenszel, one stratum per case"
+   }
+  },
+  "deep rock slide": {
+   "cases": 7,
+   "usable": 3,
+   "moving": 1,
+   "share": 0.3333333333333333,
+   "share_ci": [
+    0.008403758659612645,
+    0.9057006759497537
+   ],
+   "p_vs_5pct": 0.142625,
+   "verdict": "not testable",
+   "failed_states": {
+    "not measurable": 4,
+    "seen and quiet": 2,
+    "seen and moving": 1
+   },
+   "like_states": {
+    "seen and quiet": 405,
+    "not measurable": 293,
+    "seen and moving": 15
+   },
+   "odds_ratio": {
+    "failed_yes": 1,
+    "failed_n": 3,
+    "like_yes": 8,
+    "like_n": 215,
+    "odds_ratio": 11.491212753843232,
+    "lo": 1.0922494192784664,
+    "hi": 120.89543672297798,
+    "method": "Mantel-Haenszel, one stratum per case"
+   },
+   "not_measurable": {
+    "failed_yes": 4,
+    "failed_n": 7,
+    "like_yes": 293,
+    "like_n": 713,
+    "odds_ratio": 1.9700248219330099,
+    "lo": 0.3964687294214665,
+    "hi": 9.78891274652455,
+    "method": "Mantel-Haenszel, one stratum per case"
+   }
+  },
+  "smaller rock fall": {
+   "cases": 3,
+   "usable": 1,
+   "moving": 0,
+   "share": 0.0,
+   "share_ci": [
+    0.0,
+    0.975
+   ],
+   "p_vs_5pct": 1.0,
+   "verdict": "not testable",
+   "failed_states": {
+    "not measurable": 2,
+    "seen and quiet": 1
+   },
+   "like_states": {
+    "not measurable": 233,
+    "seen and quiet": 97,
+    "seen and moving": 3
+   },
+   "odds_ratio": {
+    "failed_yes": 0,
+    "failed_n": 1,
+    "like_yes": 2,
+    "like_n": 54,
+    "odds_ratio": 0.0,
+    "lo": 0.0,
+    "hi": 1013.999999999999,
+    "method": "exact binomial against pooled like-slope odds"
+   },
+   "not_measurable": {
+    "failed_yes": 2,
+    "failed_n": 3,
+    "like_yes": 233,
+    "like_n": 333,
+    "odds_ratio": 0.7997944531295235,
+    "lo": 0.0502703371846487,
+    "hi": 12.724624561541491,
+    "method": "Mantel-Haenszel, one stratum per case"
+   }
+  },
+  "source mostly free of mapped ice (<30 %)": {
+   "cases": 5,
+   "usable": 2,
+   "moving": 1,
+   "share": 0.5,
+   "share_ci": [
+    0.01257911709342506,
+    0.9874208829065749
+   ],
+   "p_vs_5pct": 0.0975,
+   "verdict": "not testable",
+   "failed_states": {
+    "not measurable": 3,
+    "seen and quiet": 1,
+    "seen and moving": 1
+   },
+   "like_states": {
+    "seen and quiet": 283,
+    "not measurable": 246,
+    "seen and moving": 9
+   },
+   "odds_ratio": {
+    "failed_yes": 1,
+    "failed_n": 2,
+    "like_yes": 6,
+    "like_n": 165,
+    "odds_ratio": 21.585454545454546,
+    "lo": 1.551820130011982,
+    "hi": 300.24861704190323,
+    "method": "Mantel-Haenszel, one stratum per case"
+   },
+   "not_measurable": {
+    "failed_yes": 3,
+    "failed_n": 5,
+    "like_yes": 246,
+    "like_n": 538,
+    "odds_ratio": 2.1778625342765254,
+    "lo": 0.2677453725824565,
+    "hi": 17.714910149360886,
+    "method": "Mantel-Haenszel, one stratum per case"
+   }
+  },
+  "same-season pairs (45 days)": {
+   "cases": 50,
+   "usable": 27,
+   "moving": 2,
+   "share": 0.07407407407407407,
+   "share_ci": [
+    0.00910007294230629,
+    0.24289834684562722
+   ],
+   "p_vs_5pct": 0.39390378272879195,
+   "verdict": "drop",
+   "failed_states": {
+    "seen and quiet": 25,
+    "not measurable": 23,
+    "seen and moving": 2
+   },
+   "like_states": {
+    "seen and quiet": 3276,
+    "not measurable": 2087,
+    "seen and moving": 135
+   },
+   "odds_ratio": {
+    "failed_yes": 2,
+    "failed_n": 27,
+    "like_yes": 95,
+    "like_n": 2263,
+    "odds_ratio": 1.8306847794512875,
+    "lo": 0.4346573835303965,
+    "hi": 7.710456301221991,
+    "method": "Mantel-Haenszel, one stratum per case"
+   },
+   "not_measurable": {
+    "failed_yes": 23,
+    "failed_n": 50,
+    "like_yes": 2087,
+    "like_n": 5498,
+    "odds_ratio": 1.6157376650460449,
+    "lo": 0.8305387963953018,
+    "hi": 3.1432706257419727,
+    "method": "Mantel-Haenszel, one stratum per case"
+   }
+  },
+  "good-quality pairs": {
+   "cases": 63,
+   "usable": 35,
+   "moving": 2,
+   "share": 0.05714285714285714,
+   "share_ci": [
+    0.006996763628309516,
+    0.19157140634523914
+   ],
+   "p_vs_5pct": 0.5279735402457464,
+   "verdict": "drop",
+   "failed_states": {
+    "seen and quiet": 35,
+    "not measurable": 26,
+    "seen and moving": 2
+   },
+   "like_states": {
+    "seen and quiet": 3917,
+    "not measurable": 2702,
+    "seen and moving": 161
+   },
+   "odds_ratio": {
+    "failed_yes": 2,
+    "failed_n": 35,
+    "like_yes": 116,
+    "like_n": 2798,
+    "odds_ratio": 1.4187343050713488,
+    "lo": 0.340629801420361,
+    "hi": 5.909074954667102,
+    "method": "Mantel-Haenszel, one stratum per case"
+   },
+   "not_measurable": {
+    "failed_yes": 26,
+    "failed_n": 63,
+    "like_yes": 2702,
+    "like_n": 6780,
+    "odds_ratio": 1.0861539628229397,
+    "lo": 0.6028931297445788,
+    "hi": 1.956782011192895,
+    "method": "Mantel-Haenszel, one stratum per case"
+   }
+  },
+  "published source outline": {
+   "cases": 15,
+   "usable": 8,
+   "moving": 1,
+   "share": 0.125,
+   "share_ci": [
+    0.0031597235312519093,
+    0.5265096708752065
+   ],
+   "p_vs_5pct": 0.3365795687109375,
+   "verdict": "drop",
+   "failed_states": {
+    "not measurable": 7,
+    "seen and quiet": 7,
+    "seen and moving": 1
+   },
+   "like_states": {
+    "seen and quiet": 875,
+    "not measurable": 643,
+    "seen and moving": 35
+   },
+   "odds_ratio": {
+    "failed_yes": 1,
+    "failed_n": 8,
+    "like_yes": 24,
+    "like_n": 581,
+    "odds_ratio": 3.2361122030545912,
+    "lo": 0.40478479123903605,
+    "hi": 25.871580201180528,
+    "method": "Mantel-Haenszel, one stratum per case"
+   },
+   "not_measurable": {
+    "failed_yes": 7,
+    "failed_n": 15,
+    "like_yes": 643,
+    "like_n": 1553,
+    "odds_ratio": 1.300089977518441,
+    "lo": 0.4199486345792869,
+    "hi": 4.024858781448857,
+    "method": "Mantel-Haenszel, one stratum per case"
+   }
+  },
+  "last strip within 2 years of failure": {
+   "cases": 55,
+   "usable": 29,
+   "moving": 3,
+   "share": 0.10344827586206896,
+   "share_ci": [
+    0.021863736829853642,
+    0.27351519789242296
+   ],
+   "p_vs_5pct": 0.17511622429860974,
+   "verdict": "drop",
+   "failed_states": {
+    "seen and quiet": 29,
+    "not measurable": 23,
+    "seen and moving": 3
+   },
+   "like_states": {
+    "seen and quiet": 3354,
+    "not measurable": 2562,
+    "seen and moving": 136
+   },
+   "odds_ratio": {
+    "failed_yes": 3,
+    "failed_n": 29,
+    "like_yes": 97,
+    "like_n": 2344,
+    "odds_ratio": 2.658988352009229,
+    "lo": 0.8045711004473791,
+    "hi": 8.787562779957398,
+    "method": "Mantel-Haenszel, one stratum per case"
+   },
+   "not_measurable": {
+    "failed_yes": 23,
+    "failed_n": 55,
+    "like_yes": 2562,
+    "like_n": 6052,
+    "odds_ratio": 0.9595024149920165,
+    "lo": 0.5113340182496672,
+    "hi": 1.8004765016944209,
+    "method": "Mantel-Haenszel, one stratum per case"
+   }
+  }
+ },
+ "shift": {
+  "all": {
+   "cases": 78,
+   "usable": 45,
+   "moving": 2,
+   "share": 0.044444444444444446,
+   "share_ci": [
+    0.005428488700250948,
+    0.1514929002433391
+   ],
+   "p_vs_5pct": 0.6650433448855839,
+   "verdict": "drop",
+   "failed_states": {
+    "seen and quiet": 43,
+    "not measurable": 33,
+    "seen and moving": 2
+   },
+   "like_states": {
+    "seen and quiet": 4196,
+    "not measurable": 3998,
+    "seen and moving": 178
+   },
+   "odds_ratio": {
+    "failed_yes": 2,
+    "failed_n": 45,
+    "like_yes": 129,
+    "like_n": 3057,
+    "odds_ratio": 1.0892038615398878,
+    "lo": 0.2639471927101413,
+    "hi": 4.494706080455392,
+    "method": "Mantel-Haenszel, one stratum per case"
+   },
+   "not_measurable": {
+    "failed_yes": 33,
+    "failed_n": 78,
+    "like_yes": 3998,
+    "like_n": 8372,
+    "odds_ratio": 0.7610997614669194,
+    "lo": 0.4520243418584285,
+    "hi": 1.2815080810104396,
+    "method": "Mantel-Haenszel, one stratum per case"
+   }
+  },
+  "ice or ice-and-rock": {
+   "cases": 68,
+   "usable": 41,
+   "moving": 1,
+   "share": 0.024390243902439025,
+   "share_ci": [
+    0.0006173168932865193,
+    0.1285540203841463
+   ],
+   "p_vs_5pct": 0.8779134512631518,
+   "verdict": "drop",
+   "failed_states": {
+    "seen and quiet": 40,
+    "not measurable": 27,
+    "seen and moving": 1
+   },
+   "like_states": {
+    "seen and quiet": 3677,
+    "not measurable": 3490,
+    "seen and moving": 159
+   },
+   "odds_ratio": {
+    "failed_yes": 1,
+    "failed_n": 41,
+    "like_yes": 119,
+    "like_n": 2775,
+    "odds_ratio": 0.5788286060987815,
+    "lo": 0.07961073278631359,
+    "hi": 4.208509876897627,
+    "method": "Mantel-Haenszel, one stratum per case"
+   },
+   "not_measurable": {
+    "failed_yes": 27,
+    "failed_n": 68,
+    "like_yes": 3490,
+    "like_n": 7326,
+    "odds_ratio": 0.6562627783156781,
+    "lo": 0.37049749739684046,
+    "hi": 1.1624392532436192,
+    "method": "Mantel-Haenszel, one stratum per case"
+   }
+  },
+  "deep rock slide": {
+   "cases": 7,
+   "usable": 3,
+   "moving": 1,
+   "share": 0.3333333333333333,
+   "share_ci": [
+    0.008403758659612645,
+    0.9057006759497537
+   ],
+   "p_vs_5pct": 0.142625,
+   "verdict": "not testable",
+   "failed_states": {
+    "not measurable": 4,
+    "seen and quiet": 2,
+    "seen and moving": 1
+   },
+   "like_states": {
+    "seen and quiet": 445,
+    "not measurable": 251,
+    "seen and moving": 17
+   },
+   "odds_ratio": {
+    "failed_yes": 1,
+    "failed_n": 3,
+    "like_yes": 9,
+    "like_n": 244,
+    "odds_ratio": 12.359208523592084,
+    "lo": 1.110450545867354,
+    "hi": 137.55681051993247,
+    "method": "Mantel-Haenszel, one stratum per case"
+   },
+   "not_measurable": {
+    "failed_yes": 4,
+    "failed_n": 7,
+    "like_yes": 251,
+    "like_n": 713,
+    "odds_ratio": 2.802839783357595,
+    "lo": 0.5472108558405394,
+    "hi": 14.356277415412439,
+    "method": "Mantel-Haenszel, one stratum per case"
+   }
+  },
+  "smaller rock fall": {
+   "cases": 3,
+   "usable": 1,
+   "moving": 0,
+   "share": 0.0,
+   "share_ci": [
+    0.0,
+    0.975
+   ],
+   "p_vs_5pct": 1.0,
+   "verdict": "not testable",
+   "failed_states": {
+    "not measurable": 2,
+    "seen and quiet": 1
+   },
+   "like_states": {
+    "not measurable": 257,
+    "seen and quiet": 74,
+    "seen and moving": 2
+   },
+   "odds_ratio": {
+    "failed_yes": 0,
+    "failed_n": 1,
+    "like_yes": 1,
+    "like_n": 38,
+    "odds_ratio": 0.0,
+    "lo": 0.0,
+    "hi": 1442.9999999999986,
+    "method": "exact binomial against pooled like-slope odds"
+   },
+   "not_measurable": {
+    "failed_yes": 2,
+    "failed_n": 3,
+    "like_yes": 257,
+    "like_n": 333,
+    "odds_ratio": 0.5351872799603452,
+    "lo": 0.03804396687728997,
+    "hi": 7.528800178888084,
+    "method": "Mantel-Haenszel, one stratum per case"
+   }
+  },
+  "source mostly free of mapped ice (<30 %)": {
+   "cases": 5,
+   "usable": 2,
+   "moving": 1,
+   "share": 0.5,
+   "share_ci": [
+    0.01257911709342506,
+    0.9874208829065749
+   ],
+   "p_vs_5pct": 0.0975,
+   "verdict": "not testable",
+   "failed_states": {
+    "not measurable": 3,
+    "seen and quiet": 1,
+    "seen and moving": 1
+   },
+   "like_states": {
+    "seen and quiet": 331,
+    "not measurable": 194,
+    "seen and moving": 13
+   },
+   "odds_ratio": {
+    "failed_yes": 1,
+    "failed_n": 2,
+    "like_yes": 7,
+    "like_n": 187,
+    "odds_ratio": 22.24657534246575,
+    "lo": 1.4722622815843174,
+    "hi": 336.1562139155171,
+    "method": "Mantel-Haenszel, one stratum per case"
+   },
+   "not_measurable": {
+    "failed_yes": 3,
+    "failed_n": 5,
+    "like_yes": 194,
+    "like_n": 538,
+    "odds_ratio": 3.8153455742252405,
+    "lo": 0.48045494705888014,
+    "hi": 30.298078810241023,
+    "method": "Mantel-Haenszel, one stratum per case"
+   }
+  },
+  "same-season pairs (45 days)": {
+   "cases": 50,
+   "usable": 29,
+   "moving": 1,
+   "share": 0.034482758620689655,
+   "share_ci": [
+    0.0008726468835799228,
+    0.17764429548872282
+   ],
+   "p_vs_5pct": 0.7740644590074341,
+   "verdict": "drop",
+   "failed_states": {
+    "seen and quiet": 28,
+    "not measurable": 21,
+    "seen and moving": 1
+   },
+   "like_states": {
+    "seen and quiet": 2904,
+    "not measurable": 2468,
+    "seen and moving": 126
+   },
+   "odds_ratio": {
+    "failed_yes": 1,
+    "failed_n": 29,
+    "like_yes": 89,
+    "like_n": 2097,
+    "odds_ratio": 0.8285790039052805,
+    "lo": 0.11277898967040137,
+    "hi": 6.087509452949541,
+    "method": "Mantel-Haenszel, one stratum per case"
+   },
+   "not_measurable": {
+    "failed_yes": 21,
+    "failed_n": 50,
+    "like_yes": 2468,
+    "like_n": 5498,
+    "odds_ratio": 0.887961440766188,
+    "lo": 0.46660166933460445,
+    "hi": 1.6898257595433959,
+    "method": "Mantel-Haenszel, one stratum per case"
+   }
+  },
+  "good-quality pairs": {
+   "cases": 63,
+   "usable": 40,
+   "moving": 2,
+   "share": 0.05,
+   "share_ci": [
+    0.006113646599350841,
+    0.16919686395941758
+   ],
+   "p_vs_5pct": 0.6009359348767851,
+   "verdict": "drop",
+   "failed_states": {
+    "seen and quiet": 38,
+    "not measurable": 23,
+    "seen and moving": 2
+   },
+   "like_states": {
+    "seen and quiet": 3519,
+    "not measurable": 3111,
+    "seen and moving": 150
+   },
+   "odds_ratio": {
+    "failed_yes": 2,
+    "failed_n": 40,
+    "like_yes": 115,
+    "like_n": 2738,
+    "odds_ratio": 1.2373325385915306,
+    "lo": 0.2985803593962621,
+    "hi": 5.127570393957158,
+    "method": "Mantel-Haenszel, one stratum per case"
+   },
+   "not_measurable": {
+    "failed_yes": 23,
+    "failed_n": 63,
+    "like_yes": 3111,
+    "like_n": 6780,
+    "odds_ratio": 0.6213760372253597,
+    "lo": 0.34355810930092906,
+    "hi": 1.1238511599203505,
+    "method": "Mantel-Haenszel, one stratum per case"
+   }
+  },
+  "published source outline": {
+   "cases": 15,
+   "usable": 9,
+   "moving": 1,
+   "share": 0.1111111111111111,
+   "share_ci": [
+    0.0028091367465992167,
+    0.482496514917337
+   ],
+   "p_vs_5pct": 0.36975059027539064,
+   "verdict": "drop",
+   "failed_states": {
+    "seen and quiet": 8,
+    "not measurable": 6,
+    "seen and moving": 1
+   },
+   "like_states": {
+    "seen and quiet": 788,
+    "not measurable": 734,
+    "seen and moving": 31
+   },
+   "odds_ratio": {
+    "failed_yes": 1,
+    "failed_n": 9,
+    "like_yes": 21,
+    "like_n": 548,
+    "odds_ratio": 3.270379830337613,
+    "lo": 0.40256499363239295,
+    "hi": 26.5680931125514,
+    "method": "Mantel-Haenszel, one stratum per case"
+   },
+   "not_measurable": {
+    "failed_yes": 6,
+    "failed_n": 15,
+    "like_yes": 734,
+    "like_n": 1553,
+    "odds_ratio": 0.7497623702986453,
+    "lo": 0.2515842879715897,
+    "hi": 2.2344146228214514,
+    "method": "Mantel-Haenszel, one stratum per case"
+   }
+  },
+  "last strip within 2 years of failure": {
+   "cases": 55,
+   "usable": 35,
+   "moving": 2,
+   "share": 0.05714285714285714,
+   "share_ci": [
+    0.006996763628309516,
+    0.19157140634523914
+   ],
+   "p_vs_5pct": 0.5279735402457464,
+   "verdict": "drop",
+   "failed_states": {
+    "seen and quiet": 33,
+    "not measurable": 20,
+    "seen and moving": 2
+   },
+   "like_states": {
+    "not measurable": 2982,
+    "seen and quiet": 2945,
+    "seen and moving": 125
+   },
+   "odds_ratio": {
+    "failed_yes": 2,
+    "failed_n": 35,
+    "like_yes": 97,
+    "like_n": 2335,
+    "odds_ratio": 1.442040722220658,
+    "lo": 0.34593999307073414,
+    "hi": 6.011104486891421,
+    "method": "Mantel-Haenszel, one stratum per case"
+   },
+   "not_measurable": {
+    "failed_yes": 20,
+    "failed_n": 55,
+    "like_yes": 2982,
+    "like_n": 6052,
+    "odds_ratio": 0.4871375484710828,
+    "lo": 0.2521603482965699,
+    "hi": 0.9410797246017468,
+    "method": "Mantel-Haenszel, one stratum per case"
+   }
+  }
+ },
+ "uphill": {
+  "failed": {
+   "uphill_as_strong_as_a_hit": 4,
+   "n": 45
+  },
+  "like": {
+   "uphill_as_strong_as_a_hit": 238,
+   "n": 4291
+  }
+ },
+ "planted_in_case_pairs": {
+  "height5": {
+   "recovered": 595,
+   "tested": 914,
+   "not_measurable": 646
+  },
+  "shift3": {
+   "recovered": 148,
+   "tested": 827,
+   "not_measurable": 733
+  }
+ },
+ "case_status": {
+  "measured": 57,
+  "fewer than two earlier strips cover the scar": 25,
+  "fewer than 50 like slopes seen": 21,
+  "source too small": 21,
+  "no pair a year apart": 17,
+  "no pair with 20 % valid like slopes": 10,
+  "no usable source outline (no part of the avalanche outline steeper than 28 deg)": 2,
+  "only 19 like slopes exist (50 needed)": 1
+ },
+ "candidates": 154
+}

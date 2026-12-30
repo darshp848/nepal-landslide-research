@@ -1,0 +1,43 @@
+region,window,images,trend_removed,years,events,pct_per_degC,lo,hi,p_shuffle,dating
+STE,T0,img,False,36,220,15.08,-6.014,40.92,0.1591,first visible
+STE,T0,img,True,36,220,9.476,-11.3,35.11,0.3375,first visible
+STE,T1,img,False,36,220,8.629,-11.1,32.73,0.4049,first visible
+STE,T1,img,True,36,220,3.518,-15.88,27.39,0.7087,first visible
+STE,T3,img,False,36,220,16.04,-18.2,64.62,0.457,first visible
+STE,T3,img,True,36,220,-2.247,-34.78,46.52,0.9107,first visible
+STE,T5,img,False,36,220,40.04,-10.67,119.5,0.2223,first visible
+STE,T5,img,True,36,220,12.16,-36.55,98.26,0.6998,first visible
+STE,T3,img_usgs,False,36,220,22.26,-29.03,110.6,0.4205,first visible
+STE,T3,img_usgs,True,36,220,14.45,-35.2,102.1,0.5864,first visible
+STE,T3,img,False,36,220,17.73,-17.11,67.23,0.4097,middle of window
+STE,T3,img,True,36,220,-0.0226,-33.47,50.24,0.9994,middle of window
+GLBA,T0,img,False,37,69,-16.81,-52.34,45.21,0.5588,first visible
+GLBA,T0,img,True,37,69,-21.42,-56.74,42.72,0.4831,first visible
+GLBA,T1,img,False,37,69,38.36,-7.388,106.7,0.1338,first visible
+GLBA,T1,img,True,37,69,23.88,-21.17,94.67,0.3309,first visible
+GLBA,T3,img,False,37,69,58.92,-26.02,241.4,0.2479,first visible
+GLBA,T3,img,True,37,69,18.1,-52.36,192.8,0.7141,first visible
+GLBA,T5,img,False,37,69,224.7,17.7,795.5,0.0422,first visible
+GLBA,T5,img,True,37,69,188.8,-27.38,1048,0.1513,first visible
+GLBA,T3,img,False,37,69,57.87,-25.77,235.7,0.2475,middle of window
+GLBA,T3,img,True,37,69,15.62,-52.81,183.3,0.7419,middle of window
+CHU,T0,img,False,39,118,45.74,20.83,75.79,0.0001,first visible
+CHU,T0,img,True,39,118,47.25,21.84,77.97,0.0001,first visible
+CHU,T1,img,False,39,118,4.245,-16.12,29.56,0.7131,first visible
+CHU,T1,img,True,39,118,4.003,-17.5,31.11,0.7389,first visible
+CHU,T3,img,False,39,118,-2.301,-32.84,42.13,0.9171,first visible
+CHU,T3,img,True,39,118,-4.86,-38.13,46.3,0.8513,first visible
+CHU,T5,img,False,39,118,-8.245,-41.33,43.49,0.753,first visible
+CHU,T5,img,True,39,118,-15.25,-51.3,47.48,0.6666,first visible
+CHU,T3,img_usgs,False,38,118,16.04,-21.32,71.15,0.4683,first visible
+CHU,T3,img_usgs,True,38,118,18.2,-23.82,83.4,0.4792,first visible
+CHU,T3,img,False,39,117,-4.71,-34.37,38.36,0.8246,middle of window
+CHU,T3,img,True,39,117,-7.968,-40.06,41.3,0.7516,middle of window
+HMA,T0,img,False,20,127,-5.566,-18.24,9.069,0.3308,first visible
+HMA,T0,img,True,20,127,-6.826,-19.47,7.802,0.212,first visible
+HMA,T1,img,False,20,127,-14.83,-25.46,-2.689,0.01755,first visible
+HMA,T1,img,True,20,127,-15.09,-25.04,-3.821,0.03365,first visible
+HMA,T3,img,False,20,127,-12.6,-33.57,14.99,0.2555,first visible
+HMA,T3,img,True,20,127,-6.85,-29.3,22.73,0.5007,first visible
+HMA,T5,img,False,20,127,-2.744,-41.92,62.85,0.926,first visible
+HMA,T5,img,True,20,127,6.426,-36.5,78.38,0.7459,first visible

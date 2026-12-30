@@ -1,0 +1,248 @@
+{
+ "like_the_811": {
+  "downhill": {
+   "flagged": 811,
+   "measured_long": 415,
+   "fails_any": 178,
+   "cannot_tell": 215,
+   "pass_any": 418,
+   "pass_long": 233,
+   "survive": 195
+  },
+  "uphill": {
+   "flagged": 17,
+   "measured_long": 9,
+   "fails_any": 2,
+   "cannot_tell": 10,
+   "pass_any": 5,
+   "pass_long": 3,
+   "survive": 2
+  },
+  "share": {
+   "flagged": {
+    "up": 17,
+    "down": 811,
+    "share": 0.021,
+    "range": [
+     0.0112,
+     0.033
+    ],
+    "upper_if_zero": null,
+    "exact_count_range": [
+     0.0122,
+     0.0336
+    ]
+   },
+   "pass_any": {
+    "up": 5,
+    "down": 418,
+    "share": 0.012,
+    "range": [
+     0.0025,
+     0.0239
+    ],
+    "upper_if_zero": null,
+    "exact_count_range": [
+     0.0039,
+     0.0279
+    ]
+   },
+   "pass_long": {
+    "up": 3,
+    "down": 233,
+    "share": 0.0129,
+    "range": [
+     0.0,
+     0.0304
+    ],
+    "upper_if_zero": null,
+    "exact_count_range": [
+     0.0027,
+     0.0376
+    ]
+   },
+   "survive": {
+    "up": 2,
+    "down": 195,
+    "share": 0.0103,
+    "range": [
+     0.0,
+     0.027
+    ],
+    "upper_if_zero": null,
+    "exact_count_range": [
+     0.0012,
+     0.037
+    ]
+   }
+  }
+ },
+ "like_the_811_ice_free": {
+  "downhill": {
+   "flagged": 610,
+   "measured_long": 348,
+   "fails_any": 144,
+   "cannot_tell": 139,
+   "pass_any": 327,
+   "pass_long": 198,
+   "survive": 168
+  },
+  "uphill": {
+   "flagged": 13,
+   "measured_long": 7,
+   "fails_any": 2,
+   "cannot_tell": 7,
+   "pass_any": 4,
+   "pass_long": 2,
+   "survive": 2
+  },
+  "share": {
+   "flagged": {
+    "up": 13,
+    "down": 610,
+    "share": 0.0213,
+    "range": [
+     0.0102,
+     0.0354
+    ],
+    "upper_if_zero": null,
+    "exact_count_range": [
+     0.0113,
+     0.0364
+    ]
+   },
+   "pass_any": {
+    "up": 4,
+    "down": 327,
+    "share": 0.0122,
+    "range": [
+     0.0027,
+     0.0264
+    ],
+    "upper_if_zero": null,
+    "exact_count_range": [
+     0.0033,
+     0.0313
+    ]
+   },
+   "pass_long": {
+    "up": 2,
+    "down": 198,
+    "share": 0.0101,
+    "range": [
+     0.0,
+     0.0272
+    ],
+    "upper_if_zero": null,
+    "exact_count_range": [
+     0.0012,
+     0.0365
+    ]
+   },
+   "survive": {
+    "up": 2,
+    "down": 168,
+    "share": 0.0119,
+    "range": [
+     0.0,
+     0.0313
+    ],
+    "upper_if_zero": null,
+    "exact_count_range": [
+     0.0014,
+     0.043
+    ]
+   }
+  }
+ },
+ "all_units_all_blocks": {
+  "downhill": {
+   "flagged": 1502,
+   "measured_long": 982,
+   "fails_any": 401,
+   "cannot_tell": 365,
+   "pass_any": 736,
+   "pass_long": 504
+  },
+  "uphill": {
+   "flagged": 20,
+   "measured_long": 10,
+   "fails_any": 2,
+   "cannot_tell": 12,
+   "pass_any": 6,
+   "pass_long": 4,
+   "survive": 2
+  },
+  "share": {
+   "flagged": {
+    "up": 20,
+    "down": 1502,
+    "share": 0.0133,
+    "range": [
+     0.0072,
+     0.0205
+    ],
+    "upper_if_zero": null
+   },
+   "pass_any": {
+    "up": 6,
+    "down": 736,
+    "share": 0.0082,
+    "range": [
+     0.0025,
+     0.0156
+    ],
+    "upper_if_zero": null
+   },
+   "pass_long": {
+    "up": 4,
+    "down": 504,
+    "share": 0.0079,
+    "range": [
+     0.0017,
+     0.0169
+    ],
+    "upper_if_zero": null
+   }
+  }
+ },
+ "added_later_quiet_ground": {
+  "what": "quiet patches matched to the 415 units, 72-96 day pairs",
+  "n": 829,
+  "clearly_downslope": 100,
+  "clearly_upslope": 31,
+  "share_down": [
+   0.121,
+   0.095,
+   0.148
+  ],
+  "share_up": [
+   0.037,
+   0.024,
+   0.054
+  ],
+  "median_cm_per_yr": [
+   0.22,
+   0.14,
+   0.29
+  ],
+  "would_pass_whole_rule": 22,
+  "share_pass": [
+   0.027,
+   0.013,
+   0.041
+  ],
+  "would_fail": 739,
+  "if_all_415_were_quiet_passes": 11.0,
+  "as_share_of_233": [
+   0.047,
+   0.024,
+   0.073
+  ]
+ },
+ "uphill_random_control": {
+  "cannot tell": 12,
+  "passes": 6,
+  "fails": 2
+ }
+}

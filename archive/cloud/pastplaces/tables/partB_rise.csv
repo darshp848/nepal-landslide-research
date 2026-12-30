@@ -1,0 +1,7 @@
+region,years,events,images,corr_year_logimages,raw_pct_per_decade,raw_lo,raw_hi,raw_p,image_corrected_pct_per_decade,image_corrected_lo,image_corrected_hi,image_corrected_p,scatter_vs_poisson,detectable_pct_per_decade
+STE,36,220,img,0.364,22.95,7.424,40.71,0.002701,10.39,-0.4163,22.38,0.06002,0.5565,25
+GLBA,37,69,img,0.6156,55.79,19.41,103.2,0.001085,32,-5.867,85.09,0.1075,1.268,75
+CHU,39,118,img,0.6548,31.04,3.996,65.11,0.02189,2.26,-20.09,30.86,0.859,1.601,50
+HMA,20,127,img,0.8364,71.51,21.41,142.3,0.00221,72.23,-10.28,230.6,0.1023,1.395,200
+STE,36,220,img_usgs,0.8356,22.95,7.424,40.71,0.002701,13.11,-11.94,45.29,0.3348,1.163,50
+CHU,38,118,img_usgs,0.7745,28.82,2.751,61.5,0.02814,3.063,-28.42,48.39,0.8711,1.968,100

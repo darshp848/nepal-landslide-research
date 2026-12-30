@@ -1,0 +1,186 @@
+{
+ "settlements": [
+  {
+   "name": "Rasuwagadhi (border)",
+   "valley": "A",
+   "lat": 28.27777,
+   "lon": 85.37778,
+   "point_source": "OSM node 992955542"
+  },
+  {
+   "name": "Timure",
+   "valley": "A",
+   "lat": 28.25285,
+   "lon": 85.36667,
+   "point_source": "OSM node 2553894641"
+  },
+  {
+   "name": "Syabrubesi",
+   "valley": "A",
+   "lat": 28.16457,
+   "lon": 85.34274,
+   "point_source": "OSM node 14127413536"
+  },
+  {
+   "name": "Betrawati",
+   "valley": "A",
+   "lat": 27.97311,
+   "lon": 85.18595,
+   "point_source": "OSM node 268864226"
+  },
+  {
+   "name": "Trishuli Bazar / Bidur",
+   "valley": "A",
+   "lat": 27.92255,
+   "lon": 85.14899,
+   "point_source": "GeoNames 1282641"
+  },
+  {
+   "name": "Devighat",
+   "valley": "A",
+   "lat": 27.86003,
+   "lon": 85.11006,
+   "point_source": "OSM node 4156044161"
+  },
+  {
+   "name": "Galchhi",
+   "valley": "A",
+   "lat": 27.7974,
+   "lon": 85.00046,
+   "point_source": "OSM node 279374592"
+  },
+  {
+   "name": "Malekhu",
+   "valley": "A",
+   "lat": 27.81371,
+   "lon": 84.82724,
+   "point_source": "OSM node 3013890962"
+  },
+  {
+   "name": "Mugling",
+   "valley": "A",
+   "lat": 27.85616,
+   "lon": 84.56095,
+   "point_source": "OSM node 567088223"
+  },
+  {
+   "name": "Jagat",
+   "valley": "B",
+   "lat": 28.35141,
+   "lon": 84.89586,
+   "point_source": "OSM node 1078765998"
+  },
+  {
+   "name": "Machha Khola",
+   "valley": "B",
+   "lat": 28.22931,
+   "lon": 84.87377,
+   "point_source": "OSM node 1078765777"
+  },
+  {
+   "name": "Arughat",
+   "valley": "B",
+   "lat": 28.04623,
+   "lon": 84.81238,
+   "point_source": "OSM node 267691995"
+  }
+ ],
+ "other_places": [
+  {
+   "name": "Philim / Salleri",
+   "valley": "B",
+   "lat": 28.3601,
+   "lon": 84.88839,
+   "point_source": "OSM node 3386735005"
+  },
+  {
+   "name": "Soti Khola",
+   "valley": "B",
+   "lat": 28.13534,
+   "lon": 84.85466,
+   "point_source": "OSM node 2411382436"
+  },
+  {
+   "name": "Benighat",
+   "valley": "B",
+   "lat": 27.78347,
+   "lon": 84.79512,
+   "point_source": "OSM node 4941656353"
+  }
+ ],
+ "radius_m": 1500,
+ "window_half_m": 3000,
+ "grid_m": 10,
+ "min_building_m2": 15,
+ "people_per_building": 4.18,
+ "speeds_mps": [
+  0.7,
+  1.0,
+  1.4
+ ],
+ "middle_speed": 1.0,
+ "heights_m": [
+  10,
+  20,
+  30
+ ],
+ "middle_height": 20,
+ "safe_margin_m": 2,
+ "safe_patch_ha": 1,
+ "tobler": {
+  "k": 3.5,
+  "offset": 0.05,
+  "offpath_factor": 0.6
+ },
+ "climb_floor_m_per_h_at_1p4": 540,
+ "a_max_slope_deg": 45,
+ "offpath_max_slope_deg": 35,
+ "offpath_max_m": 100,
+ "offpath_sensitivity_m": [
+  50,
+  200
+ ],
+ "osm_before": "2026-08-25T23:59:59Z",
+ "not_walkable": [
+  "proposed",
+  "construction",
+  "abandoned",
+  "destroyed",
+  "razed",
+  "demolished",
+  "platform",
+  "bus_stop",
+  "rest_area",
+  "services",
+  "raceway",
+  "corridor"
+ ],
+ "alarm_received_min": {
+  "alarm38": 38.5,
+  "alarm3": 5.0
+ },
+ "reaction_min": 3,
+ "arrivals": {
+  "A": "packet reported_min by km, linear between",
+  "B": {
+   "Salleri_km": 25.2,
+   "Salleri_min": 12,
+   "Arughat_min": 150
+  }
+ },
+ "map_near_m": 50,
+ "map_poor_below": 0.6,
+ "map_buildings_below_m": 30,
+ "marks": {
+  "worth_min_settlements": 3,
+  "worth_mid": 0.2,
+  "worth_every": 0.1,
+  "drop_below": 0.05,
+  "alarm": "alarm3"
+ },
+ "help_min_share": 0.05,
+ "wrongway": {
+  "bank_m": 200,
+  "place_share": 0.2
+ }
+}

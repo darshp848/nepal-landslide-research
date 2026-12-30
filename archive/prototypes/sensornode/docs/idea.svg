@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300" font-family="Arial, Helvetica, sans-serif" font-size="16" role="img" aria-label="Three units along a river. The wave has passed units 1 and 2. The village further down is warned by radio.">
+  <rect width="900" height="300" fill="#ffffff"/>
+  <path d="M0 120 L120 60 L260 140 L420 165 L900 215 L900 300 L0 300 Z" fill="#e9e4da"/>
+  <path d="M0 205 L900 262 L900 300 L0 300 Z" fill="#9cc7e8"/>
+  <path d="M0 165 C140 165 330 178 392 196 C414 203 424 218 430 233 L0 205 Z" fill="#8a6f52"/>
+  <text x="60" y="193" fill="#ffffff">wave of mud and water</text>
+  <path d="M440 214 h64 m-12 -8 l12 8 l-12 8" fill="none" stroke="#5c4a36" stroke-width="3"/>
+  <g stroke="#333333" stroke-width="3" fill="#f5a623">
+    <path d="M190 100 v-32" /><rect x="172" y="38" width="36" height="30" rx="4"/>
+    <path d="M390 160 v-52" /><rect x="372" y="78" width="36" height="30" rx="4"/>
+    <path d="M590 182 v-52" /><rect x="572" y="100" width="36" height="30" rx="4"/>
+  </g>
+  <g fill="#222222" text-anchor="middle"><text x="190" y="28">box 1</text><text x="390" y="68">box 2</text><text x="590" y="90">box 3</text></g>
+  <g fill="none" stroke="#1f6fb2" stroke-width="2.5" stroke-dasharray="7 6">
+    <path d="M214 50 Q290 30 366 86"/><path d="M414 90 Q490 70 566 108"/><path d="M614 112 Q700 90 776 146"/>
+  </g>
+  <text x="760" y="82" fill="#1f6fb2" text-anchor="middle">radio is faster than the wave</text>
+  <g fill="#b5482f" stroke="#333333" stroke-width="2">
+    <path d="M770 180 l20 -18 l20 18 v24 h-40 Z"/><path d="M822 184 l20 -18 l20 18 v24 h-40 Z"/>
+  </g>
+  <text x="816" y="230" fill="#222222" text-anchor="middle">village</text>
+  <text x="490" y="288" fill="#16405f" text-anchor="middle">about 1 km between the boxes (drawing not to scale)</text>
+</svg>

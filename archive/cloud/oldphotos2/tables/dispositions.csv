@@ -1,0 +1,179 @@
+list_id,name,date,list,what_became_of_it
+achoma_2020,"Achoma landslide, Colca valley",2020-06-18,packet failures_2015_2025.csv,tried as achoma_2020
+alausi_2023,Alausi (Casual),2023-03-26,packet failures_2015_2025.csv,tried as alausi_2023
+gl_bukadaban2022,Bukadaban East,2022-11-01,packet failures_2015_2025.csv,left out: ice detachment inside a mapped glacier
+hma29,Upper Naltar,2021-07-05,packet failures_2015_2025.csv,tried as naltar_2021
+usgs310,"Tbilisa Glacier-Shovi 1, Georgia",2023-08-03,packet failures_2015_2025.csv,tried as shovi_2023
+usgs347,"Sikkim 1, India",2023-10-03,packet failures_2015_2025.csv,tried as sikkim_2023
+usgs351,"Matai'an, Taiwan",2025-07-21,packet failures_2015_2025.csv,first run used it (Matai'an)
+aru1_2016,Aru-1 glacier detachment,2016-07-17,packet failures_2015_2025.csv,left out: ice detachment inside a mapped glacier
+aru2_2016,Aru-2 glacier detachment,2016-09-21,packet failures_2015_2025.csv,left out: ice detachment inside a mapped glacier
+bureya_2018,Bureya reservoir landslide,2018-12-11,packet failures_2015_2025.csv,tried as bureya_2018
+chaos_canyon_2022,"Chaos Canyon landslide, Rocky Mountain National Park",2022-06-28,packet failures_2015_2025.csv,tried as chaos_2022
+dickson_fjord_2023,Dickson Fjord (Hvide Stovhorn) rockslide and tsunami,2023-09-16,packet failures_2015_2025.csv,first run used it (Dickson)
+flat_creek_2015,Flat Creek glacier detachment (St. Elias Mountains),2015-07-31,packet failures_2015_2025.csv,left out: ice detachment inside a mapped glacier
+gl_langtang2015,Langtang,2015-04-25,packet failures_2015_2025.csv,"left out: earthquake; mostly ice, and next to the Langtang slope of the first run"
+hapuku_2016,Hapuku River (Kaikoura earthquake),2016-11-14,packet failures_2015_2025.csv,tried as hapuku_2016
+hma45,Peilong gully,2015-08,packet failures_2015_2025.csv,left out: source not outlined anywhere found; long series of falls in one gully
+karrat_nuugaatsiaq_2017,Karrat Fjord (Nuugaatsiaq) rock avalanche and tsunami,2017-06-17,packet failures_2015_2025.csv,first run used it (Karrat)
+lamplugh_2016,"Lamplugh rock avalanche, Glacier Bay",2016-06-28,packet failures_2015_2025.csv,left out: 68 % mapped glacier (USGS outline)
+pusa_2017,"Pusa, Nayong",2017-08-28,packet failures_2015_2025.csv,left out: 0.60 million m3
+taan_fiord_2015,Taan Fiord (Tyndall Glacier) landslide-tsunami,2015-10-18,packet failures_2015_2025.csv,tried as taan_2015
+usgs127,Lucia Glacier,2017-07-22,packet failures_2015_2025.csv,left out: 94 % mapped glacier (USGS outline)
+usgs134,Takhinsha Mountains,2016-05-28,packet failures_2015_2025.csv,left out: 0.60 million m3
+usgs145,Cowee Creek,2016-12-30,packet failures_2015_2025.csv,left out: 0.54 million m3
+usgs150,Taku River,2020-12-24,packet failures_2015_2025.csv,left out: 0.60 million m3
+usgs166,Barry Arm,2020-10-05,packet failures_2015_2025.csv,left out: 0.65 million m3
+usgs190,Barry Arm,2021-08-09,packet failures_2015_2025.csv,left out: 0.53 million m3
+usgs286,Lamplugh Glacier,2022-09-17,packet failures_2015_2025.csv,first run used it (Lamplugh 2022)
+usgs294,Ellsworth Glacier,2022-09-15,packet failures_2015_2025.csv,tried as ellsworth_2022
+usgs338,"Assapaat, Greenland",2021-06-13,packet failures_2015_2025.csv,tried as assapaat_2021
+usgs340,Lake Roosevelt 2,2024-11-18,packet failures_2015_2025.csv,left out: 0.75 million m3
+usgs43,Mount Steele,2015-10-12,packet failures_2015_2025.csv,"left out: ice-covered face, no source outline"
+usgs65,Mount Baker ,2016-05-25,packet failures_2015_2025.csv,left out: 0.81 million m3
+usgs98,Redoubt ,2015-06-29,packet failures_2015_2025.csv,"left out: ice fall on Redoubt, no source outline"
+sedongpu_2021,Sedongpu ice-rock avalanche of 22 March 2021 (Gyala Peri),2021-03-22,packet failures_2015_2025.csv,first run used it (Sedongpu)
+hma49,Dzhuku,2022-07-08,packet failures_2015_2025.csv,left out: 88 % mapped glacier
+mud_creek_2017,"Mud Creek landslide, Big Sur",2017-05-20,packet failures_2015_2025.csv,tried as mudcreek_2017
+usgs267,"Villa Santa Lucía, Chile",2017-12-16,packet failures_2015_2025.csv,first run used it (Villa Santa Lucia)
+anak_krakatau_2018,Anak Krakatau flank (sector) collapse and tsunami,2018-12-22,packet failures_2015_2025.csv,left out: volcano flank that fell in an eruption
+baige_2018,"Baige landslide, Jinsha River (failures of 10/11 Oct and 3 Nov 2018)",2018-10-10,packet failures_2015_2025.csv,first run used it (Baige)
+blatten_birch_2025,Kleines Nesthorn rock failures and Birch glacier collapse (Blatten),2025-05-28,packet failures_2015_2025.csv,first run used it (Blatten)
+brienz_2023,"Brienz/Brinzauls, Insel (Island) compartment",2023-06-15,packet failures_2015_2025.csv,tried as brienz_2023
+chamoli_2021,Ronti Peak north face (Chamoli disaster),2021-02-07,packet failures_2015_2025.csv,first run used it (Chamoli (its gate))
+elliot_creek_2020,"Elliot Creek landslide, tsunami and outburst flood (West Grenville Glacier)",2020-11-28,packet failures_2015_2025.csv,first run used it (Elliot Creek)
+fluchthorn_2023,Fluchthorn (Piz Fenga) summit rock-slope failure,2023-06-11,packet failures_2015_2025.csv,tried as fluchthorn_2023
+gl_amney2019,Amney Machen 2019,2019-07,packet failures_2015_2025.csv,left out: ice detachment inside a mapped glacier
+gl_degilmoni2019,Degilmoni Poyon,2019-08-03,packet failures_2015_2025.csv,left out: ice detachment inside a mapped glacier
+gl_dehdal2025,Dehdal,2025-10-25,packet failures_2015_2025.csv,left out: ice detachment inside a mapped glacier
+gl_shaklysu2019,Shaklysu,2019-07,packet failures_2015_2025.csv,left out: ice detachment inside a mapped glacier
+gl_shuraki2017,Shuraki Kapali 2017,2017-07-10,packet failures_2015_2025.csv,left out: ice detachment inside a mapped glacier
+hma12,"Yazong, ShangChayu",2018-07,packet failures_2015_2025.csv,left out: 99 % mapped glacier
+hma6,Upper Kameng 2021,2021-10-29,packet failures_2015_2025.csv,tried as kameng_2021
+joffre_peak_2019,"Joffre Peak north face (Cerise Creek), two landslides",2019-05-13,packet failures_2015_2025.csv,left out: 55 % mapped glacier
+kotropi_2017,Kotropi,2017-08-13,packet failures_2015_2025.csv,tried as kotropi_2017
+piz_cengalo_2017,Piz Cengalo north-east face (Bondo),2017-08-23,packet failures_2015_2025.csv,tried as cengalo_2017
+piz_scerscen_2024,Piz Scerscen rock-ice avalanche,2024-04-14,packet failures_2015_2025.csv,left out: 66 % mapped glacier
+sedongpu_2018,Sedongpu glacier detachment (Gyala Peri),2018-10-16,packet failures_2015_2025.csv,left out: ice detachment inside a mapped glacier
+shuicheng_jichang_2019,Shuicheng (Jichang town) landslide,2019-07-23,packet failures_2015_2025.csv,tried as shuicheng_2019
+tracy_arm_2025,Tracy Arm landslide-tsunami (near South Sawyer Glacier),2025-08-10,packet failures_2015_2025.csv,first run used it (Tracy Arm)
+usgs149,"Red Glacier, Iliamna",2019-06-21,packet failures_2015_2025.csv,left out: same Red Glacier slope as a first-run case
+usgs181,Mount Spurr,2019-07-15,packet failures_2015_2025.csv,left out: 0.83 million m3
+usgs215,"Kleine Gaisl, Italy",2016-08-19,packet failures_2015_2025.csv,left out: 0.65 million m3
+usgs284,Ecstall River,2022-09-01,packet failures_2015_2025.csv,first run used it (Ecstall)
+usgs312,"Fagraskógarfjall, Iceland",2018-07-07,packet failures_2015_2025.csv,first run used it (Hitardalur)
+usgs325,"Peters Dome, Denali National Park",2023-09-14,packet failures_2015_2025.csv,first run used it (Peters Dome)
+usgs326,Pedersen Glacier Lagoon,2024-08-07,packet failures_2015_2025.csv,tried as pedersen_2024
+xinmo_maoxian_2017,Xinmo (Maoxian) rock avalanche,2017-06-24,packet failures_2015_2025.csv,first run used it (Xinmo)
+yambali_2024,"Yambali, Enga",2024-05-24,packet failures_2015_2025.csv,tried as yambali_2024
+amney_machen_2016,Amney Machen (A'nye Maqen) glacier collapse,2016-10,packet failures_2015_2025.csv,left out: ice detachment inside a mapped glacier
+carla2019_openpit_2016,Undisclosed copper open-pit mine slope failure (Carla et al. 2019),2016-11-17,packet failures_2015_2025.csv,left out: mine slope
+naga_2018,"Naga (Tina-an), Cebu",2018-09-20,packet failures_2015_2025.csv,left out: quarry slope
+usgs148,Mount Joffre 2,2019-05-16,packet failures_2015_2025.csv,"left out: second failure of Joffre Peak, three days later"
+usgs153,Kennecott Mine,2021-05-31,packet failures_2015_2025.csv,left out: mine slope
+usgs160,"Red Glacier, Iliamna",2018-07-11,packet failures_2015_2025.csv,left out: same Red Glacier slope as a first-run case
+usgs336,Lamplugh Glacier secondary,2016-06-28,packet failures_2015_2025.csv,"left out: secondary of Lamplugh 2016, no source outline"
+usgs337,"Çöpler Mine, Turkey",2024-02-13,packet failures_2015_2025.csv,left out: mine slope
+usgs352,"Red Glacier, Iliamna",2023-06-06,packet failures_2015_2025.csv,left out: first-run case (Iliamna 2023)
+usgs75,"Red Glacier, Iliamna",2016-05-22,packet failures_2015_2025.csv,left out: same Red Glacier slope as a first-run case
+gl_zelongnong2020,Zelongnong,2020-09,packet failures_2015_2025.csv,left out: ice detachment inside a mapped glacier
+hma7,Upper Kameng 2020,2020-08,packet failures_2015_2025.csv,"left out: year uncertain in the list (""Aug 2020 (?)"")"
+hma17,XiaChayu,2020-08,packet failures_2015_2025.csv,left out: size not published and no change visible at the inventory point
+hma18,Dege,2016-11,packet failures_2015_2025.csv,left out: size not published and source not visible
+hma4,Sakkyong,2015-11,packet failures_2015_2025.csv,left out: size not published and source not visible
+hma46,Bomi,2017-05,packet failures_2015_2025.csv,left out: size not published and source not identifiable
+hma5,Mo Chu headwaters,2015-11,packet failures_2015_2025.csv,left out: size not published and source not visible
+marmolada_2022,Marmolada glacier collapse,2022-07-03,packet failures_2015_2025.csv,left out: 0.07 million m3
+veslemannen_2019,"Veslemannen (part of Mannen), Romsdalen",2019-09-05,packet failures_2015_2025.csv,left out: 0.05 million m3
+weissmies_trift_2017,Weissmies north-west face hanging glacier (above Trift glacier),2017-09-10,packet failures_2015_2025.csv,left out: 0.30 million m3
+usgs22,Mount Steele 2 (2007),2007,"USGS ESEC v4, 2005-2014","left out: ice-covered face, no source outline"
+usgs44,Mount Steele 1 (2007),2007,"USGS ESEC v4, 2005-2014",left out: ice detachment inside a mapped glacier
+usgs23,Mount Steller (2005),2005,"USGS ESEC v4, 2005-2014","left out: ice-covered face, no source outline"
+usgs304,Monte Rosa (2005),2005,"USGS ESEC v4, 2005-2014",left out: ice detachment inside a mapped glacier
+usgs342,Columbia Glacier (2005),2005,"USGS ESEC v4, 2005-2014",left out: iceberg calving
+usgs155,Crandall Canyon Mine (2007),2007,"USGS ESEC v4, 2005-2014",left out: mine
+usgs24,Chehalis Lake (2007),2007,"USGS ESEC v4, 2005-2014",left out: 0.88 million m3
+usgs8,Mount Adams (2008),2008,"USGS ESEC v4, 2005-2014",left out: 92 % mapped glacier
+usgs34,Nile Valley east (2009),2009,"USGS ESEC v4, 2005-2014",left out: 0.96 million m3
+usgs268,Hsiaolin (2009),2009,"USGS ESEC v4, 2005-2014",tried as hsiaolin_2009
+usgs275,Butangbunasi (2009),2009,"USGS ESEC v4, 2005-2014",tried as butangbunasi_2009
+usgs269,Attabad (2010),2010,"USGS ESEC v4, 2005-2014",tried as attabad_2010
+usgs188,Sheemahant (2010),2010,"USGS ESEC v4, 2005-2014",tried as sheemahant_2010
+usgs11,Mount Meager (2010),2010,"USGS ESEC v4, 2005-2014",tried as meager_2010
+usgs131,East Crillon (2010),2010,"USGS ESEC v4, 2005-2014",tried as crillon_2010
+usgs187,Hubbard Glacier (2012),2012,"USGS ESEC v4, 2005-2014",tried as hubbard_2012
+usgs19,Mount Lituya (2012),2012,"USGS ESEC v4, 2005-2014",left out: 94 % mapped glacier
+usgs277,Mount Haast (2013),2013,"USGS ESEC v4, 2005-2014","left out: ice-covered summit, no source outline"
+usgs47,Iliamna (2013),2013,"USGS ESEC v4, 2005-2014",left out: 81 % mapped glacier
+usgs20,Bingham Canyon (2013),2013,"USGS ESEC v4, 2005-2014",left out: mine wall
+usgs130,Johns Hopkins (2013),2013,"USGS ESEC v4, 2005-2014","left out: source 0.035 km2, no volume"
+usgs186,Wrangell Mountains (2013),2013,"USGS ESEC v4, 2005-2014",tried as wrangell_2013
+usgs117,Mount Sulzer / Flat Creek (2013),2013,"USGS ESEC v4, 2005-2014",left out: ice detachment inside a mapped glacier
+usgs18,Mount La Perouse (2014),2014,"USGS ESEC v4, 2005-2014",left out: 63 % mapped glacier
+usgs12,Oso (2014),2014,"USGS ESEC v4, 2005-2014",tried as oso_2014
+usgs13,West Salt Creek (2014),2014,"USGS ESEC v4, 2005-2014",tried as westsalt_2014
+usgs272,Askja (2014),2014,"USGS ESEC v4, 2005-2014",tried as askja_2014
+usgs207,Piz Cengalo (2011),2011,"USGS ESEC v4, 2005-2014","left out: same face as Piz Cengalo 2017, counted once"
+usgs14,"Redoubt (2009, several)",eral,"USGS ESEC v4, 2005-2014",left out: eruption
+hma3,Seti Khola (2012),,"High Mountain Asia list, 10.5281/zenodo.10458200","left out: source on a snow-covered face, could not be outlined"
+hma13,"Tianmo gully (2007, 2010)",,"High Mountain Asia list, 10.5281/zenodo.10458200","left out: repeated falls, date and source not separable"
+hma16,Azha Glacier (2014),,"High Mountain Asia list, 10.5281/zenodo.10458200","left out: no size, on a glacier"
+hma20,Yulong Mountain (Apr 2005),,"High Mountain Asia list, 10.5281/zenodo.10458200","left out: ice and rock on a glacier, no outline"
+hma24,Gayari (2012),,"High Mountain Asia list, 10.5281/zenodo.10458200",left out: ice detachment inside a mapped glacier
+hma27,Hunza Nagar (Apr 2009),,"High Mountain Asia list, 10.5281/zenodo.10458200","left out: no size, no scar found at the listed point"
+hma28,Siachen (2010),,"High Mountain Asia list, 10.5281/zenodo.10458200",tried as siachen_2010
+hma35,"Shikorchi (2009, 2017)",,"High Mountain Asia list, 10.5281/zenodo.10458200",left out: ice detachment inside a mapped glacier
+hma48,Miyar glacier (Oct 2009),,"High Mountain Asia list, 10.5281/zenodo.10458200","left out: deposit visible, source could not be outlined"
+pws_88,pws_88,2020-08-04,packet cases.json (USGS Alaska inventories),left out: outline is the whole avalanche and lies mostly on mapped glacier
+pws_48,pws_48,2017-08-09,packet cases.json (USGS Alaska inventories),left out: outline is the whole avalanche and lies mostly on mapped glacier
+pws_63,pws_63,2020-08-04,packet cases.json (USGS Alaska inventories),left out: outline is the whole avalanche and lies mostly on mapped glacier
+pws_114,pws_114,2019-07-24,packet cases.json (USGS Alaska inventories),left out: outline is the whole avalanche and lies mostly on mapped glacier
+pws_72,pws_72,2021-08-09,packet cases.json (USGS Alaska inventories),left out: outline is the whole avalanche and lies mostly on mapped glacier
+pws_53,pws_53,2019-06-19,packet cases.json (USGS Alaska inventories),left out: outline is the whole avalanche and lies mostly on mapped glacier
+pws_117,pws_117,2024-08-12,packet cases.json (USGS Alaska inventories),left out: outline is the whole avalanche and lies mostly on mapped glacier
+pws_69,pws_69,2023-07-14,packet cases.json (USGS Alaska inventories),left out: outline is the whole avalanche and lies mostly on mapped glacier
+pws_62,pws_62,2020-05-29,packet cases.json (USGS Alaska inventories),left out: outline is the whole avalanche and lies mostly on mapped glacier
+stelias_204,stelias_204,2017-07-22,packet cases.json (USGS Alaska inventories),left out: outline is the whole avalanche and lies mostly on mapped glacier
+stelias_216,stelias_216,2019-06-27,packet cases.json (USGS Alaska inventories),left out: outline is the whole avalanche and lies mostly on mapped glacier
+chamar_2026,Chamar (2026),2026-10-10,packet cases.json,tried as chamar_2026
+,Old Fort (2018),2018,single papers and reports,left out: no scar could be told apart on the images
+,Montescaglioso (2013),2013,single papers and reports,left out: no scar could be told apart
+,Guanling (2010),2010,single papers and reports,left out: no scar found at the published point
+,Sanxicun (2013),2013,single papers and reports,"left out: no usable picture, no scar found"
+,Dariali / Kazbek (2014),2014,single papers and reports,"left out: source on an ice-covered face, could not be outlined"
+,Aranayake (2016),2016,single papers and reports,"left out: no volume found, source edge unclear"
+,Shanyang (2015),2015,single papers and reports,left out: mine slope
+,Kuzulu (2005),2005,single papers and reports,left out: no scar found
+,Jiweishan (2009),2009,single papers and reports,"left out: mined slope, about 150 m wide"
+,Rosas (2023),2023,single papers and reports,left out: no scar found
+,"Callapa, La Paz (2011)",2011,single papers and reports,left out: no scar could be told apart
+,Baisari (2015),2015,single papers and reports,left out: no scar found; weeks after an earthquake
+,Ab Barik (2014),2014,single papers and reports,left out: no scar could be told apart
+,Hooskanaden (2019),2019,single papers and reports,left out: edges could not be told apart
+,Wanitsuka mountains (2005),2005,single papers and reports,left out: no scar over 0.05 km2 told apart
+,Punta Cola (2007),2007,single papers and reports,left out: earthquake; not outlined
+,Aso Ohashi (2016),2016,single papers and reports,"left out: earthquake; about 170 m wide, not outlined"
+grijalva_2007,Juan de Grijalva,2007-11-04,single papers and reports: landslides.org MEX1612071200,tried as grijalva_2007
+jure_2014,Jure (Sunkoshi),2014-08-02,single papers and reports: Landslide Blog and papers,tried as jure_2014
+guinsaugon_2006,Guinsaugon (Leyte),2006-02-17,single papers and reports: papers,tried as guinsaugon_2006
+akatani_2011,Akatani,2011-09-04,"single papers and reports: Chigira et al. 2012, DPRI Annuals 55A",tried as akatani_2011
+akatanieast_2011,Akatani East,2011-09-04,"single papers and reports: Arai and Chigira, DPRI D16",tried as akatanieast_2011
+nagatono_2011,Nagatono,2011-09-04,"single papers and reports: Chigira et al. 2012, DPRI Annuals 55A",tried as nagatono_2011
+kuridaira_2011,Kuridaira,2011-09-04,"single papers and reports: Chigira et al. 2012, DPRI Annuals 55A",tried as kuridaira_2011
+ui_2011,Ui (Oto-Shimizu),2011-09-04,"single papers and reports: Chigira et al. 2012, DPRI Annuals 55A",tried as ui_2011
+chilcotin_2024,Chilcotin River,2024-07-30,single papers and reports: NASA Earth Observatory; BC Government,tried as chilcotin_2024
+mantam_2016,Mantam (Dzongu),2016-08-13,single papers and reports: Current Science note; Landslide Blog,tried as mantam_2016
+wayanad_2024,Wayanad (Punchirimattam),2024-07-30,single papers and reports: reports,tried as wayanad_2024
+shaziba_2020,Shaziba (Enshi),2020-07-21,"single papers and reports: Xue et al. 2021, 10.1007/s10346-021-01782-7",tried as shaziba_2020
+maierato_2010,Maierato,2010-02-15,single papers and reports: papers,tried as maierato_2010
+todagin_2006,Todagin Creek,2006-10-03,"single papers and reports: Sakals et al. 2012, 10.1007/s10346-011-0273-9",tried as todagin_2006
+gjerdrum_2020,Gjerdrum quick clay,2020-12-30,single papers and reports: papers,tried as gjerdrum_2020
+loschorros_2009,Los Chorros,2009-01-04,single papers and reports: NASA Earth Observatory; Landslide Blog,tried as loschorros_2009
+geysers_2007,Valley of Geysers,2007-06-03,single papers and reports: papers,tried as geysers_2007
+young_2007,Young River,2007-08-29,single papers and reports: GNS Science,tried as young_2007
+chunchi_2021,Chunchi,2021-02-12,"single papers and reports: Landslide Blog, 18 Feb 2021",tried as chunchi_2021
+tbilisi_2015,Akhaldaba (Tbilisi),2015-06-13,single papers and reports: reports,tried as tbilisi_2015
+hongshiyan_2014,Hongshiyan,2014-08-03,single papers and reports: papers,"tried as hongshiyan_2014 (earthquake, apart)"
+daguangbao_2008,Daguangbao,2008-05-12,single papers and reports: papers,"tried as daguangbao_2008 (earthquake, apart)"
+hattian_2005,Hattian Bala,2005-10-08,single papers and reports: papers,"tried as hattian_2005 (earthquake, apart)"
+aratozawa_2008,Aratozawa,2008-06-14,single papers and reports: papers,"tried as aratozawa_2008 (earthquake, apart)"

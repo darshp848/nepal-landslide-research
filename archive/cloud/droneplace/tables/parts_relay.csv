@@ -1,0 +1,11 @@
+part,mass_kg,price_usd,price_status
+Two GNSS boards and antennas,0.28,542,checked / derived
+"Computer and radio, directional antenna",0.4,90,unchecked
+"Three-part geophone, 5 Hz, and digitiser",0.9,450,unchecked
+4G modem and antenna,0.1,60,unchecked
+Iridium module with antenna,0.04,300,checked
+"Battery for a week, few bytes by mobile and Iridium (1.7 kg)",1.7,95,unchecked
+Panel 20 W and mount,2.0,60,unchecked
+"Mast, box, guy lines, anchors",5.0,180,unchecked
+"Optional, only once licensed: Starlink Mini with extra battery",2.3,670,partly checked
+TOTAL without Starlink,10.4,1777,

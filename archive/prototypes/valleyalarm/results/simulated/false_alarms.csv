@@ -1,0 +1,3 @@
+# SIMULATED sources, SIMULATED background, INVENTED network hypothetical8. Rule v1 95ac1e84c1ac9755. Earthquake, glitch and traffic rates ASSUMED. Real rates are in the folders of real recordings.
+days,station_months,false_level1,per_station_month,lo,hi
+60,15.58,0,0.0,0.0,0.2367

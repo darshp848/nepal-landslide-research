@@ -1,0 +1,11 @@
+# FREEZE 1: requirements and scoring, before any computed result  2026-12-24T10:12:15+00:00
+7024643accd951cc489dda929883a36d37244586617712766eb57ac3da9fb124  freeze1_requirements_scoring.md
+# FREEZE 2: simulation, holding, flight and link settings with scripts, before any result  2026-12-24T10:24:10+00:00
+fef52745c003ba4c90d5ba5f41cf9bfec563f733439e962a869aad325c57790a  settings.json
+30f3482022426d0aadab50874e29c34a865c0cff103f4320d13bbaaae5d70979  freeze2_note.md
+298f38879de5fb27953303143e40438b87ac58536faa5cc47102c6ac69237ff9  scripts/cluster_sim.c
+1f7472856ea9abd24e12185e85a824a5591d2a1e623bfd714b83e4e15a2ee3ae  scripts/run_sim.py
+4e8c9bc8a75941318dd1b19149c3b28499dba4ad70b46b9a78fc6c4e2a26c125  scripts/holding.py
+ab5476f61e16f29549a428143747daea07363506ff4dda037ac0fc84d12fd0ad  scripts/geo.py
+142695099d214ee4e50cbbe9c7877728261979650323879b4d3b8c6f5b36f249  scripts/flight.py
+52187bcd0b18bc6990dd2ec02fa86817938a880467c8ff350d4c2f0e209476fd  scripts/links.py

@@ -1,0 +1,18 @@
+storm,source,gauges_with_data,gauges_risen_1m,gauges_silenced,left_out_zero_point_jump
+"Irene, Vermont and New York",iem,339,191,3,2
+Colorado Front Range,iem,229,42,4,1
+"Blanco River, Texas",iem,483,303,5,4
+West Virginia,iem,282,102,2,0
+"Harvey, Texas",iem,545,197,9,9
+"Fred, North Carolina",madis,80,24,0,0
+"Waverly, Tennessee",madis,29,6,0,0
+"Ida, Mid-Atlantic",madis,102,48,0,6
+"Yellowstone, Montana",madis,50,4,0,2
+Eastern Kentucky,madis,88,17,0,5
+"Fiona, Puerto Rico",madis,3,3,0,0
+Vermont,madis,34,8,1,0
+"Debby, Carolinas and New York",madis,703,290,0,23
+"Helene, southern Appalachians",madis,468,359,12,28
+Kentucky and West Virginia,madis,172,134,1,2
+Central Texas,madis,343,77,1,8
+Washington State,madis,148,78,0,5

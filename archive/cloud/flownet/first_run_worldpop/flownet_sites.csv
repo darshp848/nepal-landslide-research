@@ -1,0 +1,121 @@
+valley,list,order,lat,lon,nearest_place,km_to_place,river_height_m,drained_km2,country,share_of_test_collapses_passing_pct
+Bhote Koshi / Trishuli,main score,1,28.16,85.34,Shyaphru,0.3,1405,4051,Nepal,49.1
+Bhote Koshi / Trishuli,main score,2,28.27,85.38,Bedang,0.4,1766,3059,Nepal,33.8
+Bhote Koshi / Trishuli,main score,3,28.56,85.24,Bongseb,0.2,3591,1573,China,11.9
+Bhote Koshi / Trishuli,main score,4,27.95,85.16,Distiltyank Bajar,0.1,556,4645,Nepal,49.8
+Bhote Koshi / Trishuli,main score,5,28.2,85.47,Thangshyap,0.7,3070,427,Nepal,9.6
+Bhote Koshi / Trishuli,main score,6,28.44,85.44,Zhuocun,4.5,3332,360,China,7.3
+Bhote Koshi / Trishuli,main score,7,27.94,85.39,Bansar,0.1,988,142,Nepal,0.5
+Bhote Koshi / Trishuli,main score,8,28.45,85.24,Rukar,0.4,2995,1774,China,15.4
+Bhote Koshi / Trishuli,main score,9,28.75,85.3,Orma,1.3,3944,1053,China,5.8
+Bhote Koshi / Trishuli,main score,10,28.28,85.26,Divegan,2.4,3501,144,Nepal,3.2
+Bhote Koshi / Trishuli,main score,11,28.34,85.45,Galong,1.4,2513,367,China,7.2
+Bhote Koshi / Trishuli,main score,12,28.21,85.67,Langsisakharka,0.7,4103,187,Nepal,4.5
+Bhote Koshi / Trishuli,main score,13,28.84,85.29,Gyamo,0.4,4049,726,China,3.0
+Bhote Koshi / Trishuli,main score,14,28.16,85.41,Sherpagaun,1.0,2085,519,Nepal,10.9
+Bhote Koshi / Trishuli,main score,15,28.36,85.36,Chungsa,1.6,2263,2051,China,17.5
+Bhote Koshi / Trishuli,main score,16,28.66,85.28,Gun,0.9,3804,1340,China,9.0
+Bhote Koshi / Trishuli,main score,17,28.32,85.54,Runa,1.1,3848,186,Nepal,3.9
+Bhote Koshi / Trishuli,main score,18,28.88,85.13,Pulag,12.3,4534,171,China,1.1
+Bhote Koshi / Trishuli,main score,19,28.12,85.29,Dhunche,1.2,1243,4145,Nepal,49.4
+Bhote Koshi / Trishuli,main score,20,28.46,85.46,Zhuocun,7.7,3673,229,China,4.8
+Bhote Koshi / Trishuli,near people (within 60 min),1,28.16,85.34,Shyaphru,0.3,1405,4051,Nepal,49.1
+Bhote Koshi / Trishuli,near people (within 60 min),2,28.33,85.42,Serqung,1.1,2243,842,China,15.7
+Bhote Koshi / Trishuli,near people (within 60 min),3,28.2,85.47,Thangshyap,0.7,3070,427,Nepal,9.6
+Bhote Koshi / Trishuli,near people (within 60 min),4,28.28,85.26,Divegan,2.4,3501,144,Nepal,3.2
+Bhote Koshi / Trishuli,near people (within 60 min),5,28.3,85.35,Bedangpari,3.3,1911,2144,Nepal,18.0
+Bhote Koshi / Trishuli,near people (within 60 min),6,28.2,85.63,Numthang,1.4,3934,261,Nepal,6.1
+Bhote Koshi / Trishuli,near people (within 60 min),7,27.96,85.4,Gartir Bazar Chwok,0.2,1165,123,Nepal,0.5
+Bhote Koshi / Trishuli,near people (within 60 min),8,28.44,85.44,Zhuocun,4.5,3332,360,China,7.3
+Bhote Koshi / Trishuli,near people (within 60 min),9,28.16,85.41,Rimche,0.6,2288,516,Nepal,11.0
+Bhote Koshi / Trishuli,near people (within 60 min),10,28.45,85.24,Rukar,0.4,2995,1774,China,15.4
+Bhote Koshi / Trishuli,near people (within 60 min),11,28.09,85.36,Laurebina,1.4,2893,25,Nepal,0.4
+Bhote Koshi / Trishuli,near people (within 60 min),12,28.32,85.53,Runa,0.3,3656,189,Nepal,4.1
+Bhote Koshi / Trishuli,near people (within 60 min),13,28.33,85.21,Divegan,9.0,3949,65,China,1.7
+Bhote Koshi / Trishuli,near people (within 60 min),14,28.22,85.36,Dalphedi,1.0,1583,3142,Nepal,34.2
+Bhote Koshi / Trishuli,near people (within 60 min),15,28.04,85.36,Naukunda-02,0.7,2563,11,Nepal,0.1
+Bhote Koshi / Trishuli,near people (within 60 min),16,28.21,85.67,Langsisakharka,0.7,4103,187,Nepal,4.5
+Bhote Koshi / Trishuli,near people (within 60 min),17,28.34,85.51,Longmukangba,1.1,3282,114,China,2.1
+Bhote Koshi / Trishuli,near people (within 60 min),18,28.36,85.36,Chungsa,1.6,2263,2051,China,17.5
+Bhote Koshi / Trishuli,near people (within 60 min),19,28.18,85.2,Somdang,1.0,3125,31,Nepal,0.3
+Bhote Koshi / Trishuli,near people (within 60 min),20,28.21,85.29,Brapche,0.3,2032,213,Nepal,3.7
+Bhote Koshi / Trishuli,"near people, with distant seismic",1,28.33,85.42,Serqung,1.1,2243,842,China,15.7
+Bhote Koshi / Trishuli,"near people, with distant seismic",2,28.16,85.41,Rimche,0.6,2288,516,Nepal,11.0
+Bhote Koshi / Trishuli,"near people, with distant seismic",3,28.29,85.25,Divegan,2.9,3602,141,Nepal,3.2
+Bhote Koshi / Trishuli,"near people, with distant seismic",4,28.2,85.62,Chyadang,0.6,3917,265,Nepal,6.1
+Bhote Koshi / Trishuli,"near people, with distant seismic",5,28.44,85.44,Zhuocun,4.5,3332,360,China,7.3
+Bhote Koshi / Trishuli,"near people, with distant seismic",6,28.2,85.47,Thangshyap,0.7,3070,427,Nepal,9.6
+Bhote Koshi / Trishuli,"near people, with distant seismic",7,28.27,85.37,Ghattekholagaun,0.3,1742,3088,Nepal,34.2
+Bhote Koshi / Trishuli,"near people, with distant seismic",8,28.33,85.5,Jiangda,0.6,3212,199,China,4.3
+Bhote Koshi / Trishuli,"near people, with distant seismic",9,28.12,85.29,Dhunche,1.2,1243,4145,Nepal,49.4
+Bhote Koshi / Trishuli,"near people, with distant seismic",10,28.36,85.36,Chungsa,1.6,2263,2051,China,17.5
+Bhote Koshi / Trishuli,"near people, with distant seismic",11,28.35,85.19,Margar,11.1,4138,51,China,1.6
+Bhote Koshi / Trishuli,"near people, with distant seismic",12,28.26,85.27,Divegan,2.3,3008,165,Nepal,3.6
+Bhote Koshi / Trishuli,"near people, with distant seismic",13,28.34,85.51,Longmukangba,1.1,3282,114,China,2.1
+Bhote Koshi / Trishuli,"near people, with distant seismic",14,28.32,85.28,Divegan,5.1,3382,14,China,0.4
+Bhote Koshi / Trishuli,"near people, with distant seismic",15,28.21,85.67,Langsisakharka,0.7,4103,187,Nepal,4.5
+Bhote Koshi / Trishuli,"near people, with distant seismic",16,28.21,85.52,Mundu,0.6,3427,388,Nepal,8.5
+Bhote Koshi / Trishuli,"near people, with distant seismic",17,28.2,85.2,Somdang,0.2,3292,23,Nepal,0.2
+Bhote Koshi / Trishuli,"near people, with distant seismic",18,28.16,85.34,Shyaphru,0.3,1405,4051,Nepal,49.1
+Bhote Koshi / Trishuli,"near people, with distant seismic",19,28.3,85.22,Divegan,6.5,3909,43,Nepal,1.4
+Bhote Koshi / Trishuli,"near people, with distant seismic",20,28.32,85.55,Gongbu,0.8,3903,182,China,3.9
+Budhi Gandaki,main score,1,28.3,84.9,Dobhan,0.2,971,3364,Nepal,47.9
+Budhi Gandaki,main score,2,27.97,84.76,Mantar,0.5,395,4745,Nepal,49.9
+Budhi Gandaki,main score,3,28.18,85.06,Gobre gaun,0.6,1306,278,Nepal,1.7
+Budhi Gandaki,main score,4,28.53,84.81,Thorje,1.0,2131,2008,Nepal,29.8
+Budhi Gandaki,main score,5,28.47,85.0,Dramba,0.3,2327,525,Nepal,9.8
+Budhi Gandaki,main score,6,28.65,84.85,Nying,6.5,3322,1296,China,18.1
+Budhi Gandaki,main score,7,28.43,84.9,Chhilunkholagau,0.9,1588,3006,Nepal,45.2
+Budhi Gandaki,main score,8,28.72,84.71,Ru,1.9,3947,342,China,4.6
+Budhi Gandaki,main score,9,28.28,85.08,Rubi Valley-05,5.3,2962,66,Nepal,1.3
+Budhi Gandaki,main score,10,28.64,84.64,Samdo,1.1,3731,206,Nepal,3.2
+Budhi Gandaki,main score,11,28.73,84.77,Gyiling,0.5,3833,243,China,3.6
+Budhi Gandaki,main score,12,28.21,84.88,Khanibesi,0.5,775,3610,Nepal,48.1
+Budhi Gandaki,main score,13,28.6,85.11,Lakpakharka,1.0,3616,142,Nepal,2.5
+Budhi Gandaki,main score,14,28.23,85.14,Babil Kharka,0.8,2527,34,Nepal,0.6
+Budhi Gandaki,main score,15,28.16,85.05,Boran,1.0,1193,361,Nepal,1.8
+Budhi Gandaki,main score,16,28.56,84.74,Lukung,0.3,2741,122,Nepal,2.6
+Budhi Gandaki,main score,17,28.68,84.99,Nyam,4.4,4046,20,China,0.4
+Budhi Gandaki,main score,18,28.35,84.89,Jagat,0.3,1298,3143,Nepal,46.0
+Budhi Gandaki,main score,19,28.42,84.75,Luksum,4.1,3450,54,Nepal,1.0
+Budhi Gandaki,main score,20,28.62,85.08,Nimyangkharka,0.5,3995,54,Nepal,1.0
+Budhi Gandaki,near people (within 60 min),1,28.19,85.07,Gobregaun,0.6,1367,275,Nepal,1.7
+Budhi Gandaki,near people (within 60 min),2,28.3,84.9,Dobhan,0.2,971,3364,Nepal,47.9
+Budhi Gandaki,near people (within 60 min),3,28.25,85.08,Newor,3.4,2265,92,Nepal,1.3
+Budhi Gandaki,near people (within 60 min),4,28.23,85.14,Babil Kharka,0.8,2527,34,Nepal,0.6
+Budhi Gandaki,near people (within 60 min),5,28.6,84.72,Naksa Gumba,2.1,4518,14,Nepal,0.2
+Budhi Gandaki,near people (within 60 min),6,28.28,85.08,Rubi Valley-05,5.3,2962,66,Nepal,1.3
+Budhi Gandaki,near people (within 60 min),7,28.23,85.01,Rubi Valley-05,3.8,2876,6,Nepal,0.1
+Budhi Gandaki,near people (within 60 min),8,28.44,84.9,Nyak Phedi,0.5,1647,2806,Nepal,42.8
+Budhi Gandaki,near people (within 60 min),9,28.34,84.76,Rupina La,4.1,3889,7,Nepal,0.1
+Budhi Gandaki,near people (within 60 min),10,28.6,85.11,Lakpakharka,1.0,3616,142,Nepal,2.5
+Budhi Gandaki,near people (within 60 min),11,28.31,85.1,Dharche-01,8.6,3989,10,Nepal,0.7
+Budhi Gandaki,near people (within 60 min),12,28.29,84.99,Hulchuk,6.5,2600,44,Nepal,1.0
+Budhi Gandaki,near people (within 60 min),13,28.36,84.99,Dharche-01,3.5,3629,40,Nepal,1.0
+Budhi Gandaki,near people (within 60 min),14,28.52,85.01,Chayukharka,0.8,3060,78,Nepal,2.5
+Budhi Gandaki,near people (within 60 min),15,28.34,84.9,Jagat Bagar,0.8,1277,3182,Nepal,46.2
+Budhi Gandaki,near people (within 60 min),16,28.24,85.14,Babil Kharka,0.4,2640,28,Nepal,0.6
+Budhi Gandaki,near people (within 60 min),17,28.27,85.06,Rubi Valley-05,2.9,3674,7,Nepal,0.0
+Budhi Gandaki,near people (within 60 min),18,28.58,85.13,Phuchyungkharka,0.6,3717,30,Nepal,0.7
+Budhi Gandaki,near people (within 60 min),19,28.28,85.11,Bhabil Forest,4.8,3595,13,Nepal,0.3
+Budhi Gandaki,near people (within 60 min),20,28.3,85.08,Rubi Valley-05,7.1,3549,10,Nepal,0.3
+Budhi Gandaki,"near people, with distant seismic",1,28.25,85.08,Rubi Valley-04,3.8,2444,90,Nepal,1.3
+Budhi Gandaki,"near people, with distant seismic",2,28.24,85.14,Babil Kharka,0.4,2640,28,Nepal,0.6
+Budhi Gandaki,"near people, with distant seismic",3,28.16,85.05,Boran,1.0,1193,361,Nepal,1.8
+Budhi Gandaki,"near people, with distant seismic",4,28.3,84.9,Dobhan,0.2,971,3364,Nepal,47.9
+Budhi Gandaki,"near people, with distant seismic",5,28.31,85.1,Dharche-01,8.6,3989,10,Nepal,0.7
+Budhi Gandaki,"near people, with distant seismic",6,28.6,85.11,Lakpakharka,1.0,3616,142,Nepal,2.5
+Budhi Gandaki,"near people, with distant seismic",7,28.29,85.08,Rubi Valley-05,6.3,3214,25,Nepal,0.6
+Budhi Gandaki,"near people, with distant seismic",8,28.22,85.12,Linjo,0.6,2019,63,Nepal,0.5
+Budhi Gandaki,"near people, with distant seismic",9,28.23,85.01,Rubi Valley-05,3.8,2876,6,Nepal,0.1
+Budhi Gandaki,"near people, with distant seismic",10,28.29,84.99,Hulchuk,6.5,2600,44,Nepal,1.0
+Budhi Gandaki,"near people, with distant seismic",11,28.56,85.02,Ribukharka,0.5,4090,16,Nepal,0.7
+Budhi Gandaki,"near people, with distant seismic",12,28.61,84.72,Naksa Gumba,3.9,5091,8,Nepal,0.1
+Budhi Gandaki,"near people, with distant seismic",13,28.28,85.11,Bhabil Forest,4.8,3595,13,Nepal,0.3
+Budhi Gandaki,"near people, with distant seismic",14,28.58,85.13,Phuchyungkharka,0.6,3717,30,Nepal,0.7
+Budhi Gandaki,"near people, with distant seismic",15,28.24,85.07,Newor,2.3,2199,5,Nepal,0.0
+Budhi Gandaki,"near people, with distant seismic",16,28.62,85.07,Nimyangkharka,0.8,4059,51,Nepal,1.0
+Budhi Gandaki,"near people, with distant seismic",17,28.27,85.06,Rubi Valley-05,2.9,3674,7,Nepal,0.0
+Budhi Gandaki,"near people, with distant seismic",18,28.44,84.9,Nyak Phedi,0.5,1647,2806,Nepal,42.8
+Budhi Gandaki,"near people, with distant seismic",19,28.62,85.12,Thunbukharka,0.2,3993,57,Nepal,1.1
+Budhi Gandaki,"near people, with distant seismic",20,28.24,85.15,Babil Kharka,1.1,2889,9,Nepal,0.2

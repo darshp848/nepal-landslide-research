@@ -1,0 +1,126 @@
+{
+ "name": "hypothetical8",
+ "real": false,
+ "centre": [
+  28.2,
+  85.3
+ ],
+ "region_km": 200,
+ "stations": [
+  {
+   "code": "XX.H1..BHZ",
+   "lat": 28.21,
+   "lon": 83.98
+  },
+  {
+   "code": "XX.H2..BHZ",
+   "lat": 28.0,
+   "lon": 84.62
+  },
+  {
+   "code": "XX.H3..BHZ",
+   "lat": 28.11,
+   "lon": 85.3
+  },
+  {
+   "code": "XX.H4..BHZ",
+   "lat": 27.8,
+   "lon": 85.28
+  },
+  {
+   "code": "XX.H5..BHZ",
+   "lat": 27.7,
+   "lon": 86.2
+  },
+  {
+   "code": "XX.H6..BHZ",
+   "lat": 27.96,
+   "lon": 86.81
+  },
+  {
+   "code": "XX.H7..BHZ",
+   "lat": 28.65,
+   "lon": 84.1
+  },
+  {
+   "code": "XX.H8..BHZ",
+   "lat": 27.45,
+   "lon": 85.05
+  }
+ ],
+ "zones": [
+  {
+   "code": "TRISHULI",
+   "name": "Lende - Bhote Koshi - Trishuli valley",
+   "lat": 28.29,
+   "lon": 85.53
+  },
+  {
+   "code": "BUDHI",
+   "name": "Syar - Budhi Gandaki valley",
+   "lat": 28.53,
+   "lon": 84.94
+  }
+ ],
+ "valley_sensors": [
+  {
+   "code": "VT1",
+   "zone": "TRISHULI",
+   "km": 9.0,
+   "kind": "geophone"
+  },
+  {
+   "code": "VT2",
+   "zone": "TRISHULI",
+   "km": 15.0,
+   "kind": "geophone"
+  },
+  {
+   "code": "VT3",
+   "zone": "TRISHULI",
+   "km": 22.0,
+   "kind": "stage"
+  },
+  {
+   "code": "VB1",
+   "zone": "BUDHI",
+   "km": 8.0,
+   "kind": "geophone"
+  },
+  {
+   "code": "VB2",
+   "zone": "BUDHI",
+   "km": 15.0,
+   "kind": "geophone"
+  },
+  {
+   "code": "ST1",
+   "zone": "TRISHULI",
+   "km": 12.0,
+   "kind": "heartbeat",
+   "interval_s": 60
+  },
+  {
+   "code": "ST2",
+   "zone": "TRISHULI",
+   "km": 22.0,
+   "kind": "heartbeat",
+   "interval_s": 60
+  },
+  {
+   "code": "ST3",
+   "zone": "TRISHULI",
+   "km": 35.0,
+   "kind": "heartbeat",
+   "interval_s": 60
+  },
+  {
+   "code": "SB1",
+   "zone": "BUDHI",
+   "km": 20.0,
+   "kind": "heartbeat",
+   "interval_s": 60
+  }
+ ],
+ "note": "INVENTED. Eight quiet broadband stations about 60 km apart and nine valley sites. None of these sensors exists; H4 and H6 sit where KKN and EVN are."
+}

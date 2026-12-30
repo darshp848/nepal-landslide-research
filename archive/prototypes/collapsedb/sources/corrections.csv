@@ -1,0 +1,3 @@
+record,field,value,source,ref,note
+gf-eu-247,place_error_km,65,calculated,,"The source puts this event on the Trift glacier in canton Bern. Its own references and the paper of the same day describe the Trift glacier of the Weissmies above Saas-Grund, about 65 km away"
+usgs-321,country,Austria,usgs-seismogenic,event 321,"the name of the event says Austria, the country column of the source says CH"

@@ -1,0 +1,5 @@
+report_every_min,rule_a_low_per_gauge_year,rule_a_high_per_gauge_year,rule_bc_low_per_river_year,rule_bc_high_per_river_year,minutes_from_water_to_alarm_mean,minutes_from_water_to_alarm_longest,left_for_town_20km_below_at_5ms,left_for_town_20km_below_at_15ms
+1,45.8,178.4,14.1,114.9,11.5,12,55,11
+5,36.1,62.7,12.0,40.4,17.5,20,49,5
+10,29.0,42.3,10.4,27.2,25.0,30,42,-3
+60,11.2,13.4,7.2,8.6,100.0,130,-33,-78

@@ -1,0 +1,5 @@
+case,first_strip,later_strip,years_before_failure,upper_change_m,lower_change_m,height_state,height_p,downslope_shift_m,shift_state,shift_p,like_seen,used_in_test
+hitardalur_2018,2013-09-17,2017-10-28,0.69,-0.146,0.388,seen and moving,0.036,3.013,seen and moving,0.041,54,True
+stelias_175,2009-09-28,2013-12-02,0.58,-2.394,5.045,seen and moving,0.011,-2.277,seen and quiet,0.846,89,True
+stelias_209,2017-02-06,2018-02-13,0.38,-8.91,5.864,seen and moving,0.011,2.136,seen and quiet,0.284,91,True
+glba_61,2015-05-28,2019-03-19,0.15,1.613,-1.567,not measurable,0.58,5.167,seen and moving,0.04,49,True

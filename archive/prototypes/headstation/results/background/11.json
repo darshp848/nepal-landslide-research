@@ -1,0 +1,57 @@
+{
+ "station": "AV.ILSW",
+ "channel": "BHZ",
+ "start": "2022-07-05",
+ "days": 30,
+ "coverage": 0.9729170524691358,
+ "exit_code": 0,
+ "safe": false,
+ "python_alarms": [
+  {
+   "t": 385026,
+   "onset": 385011,
+   "peak_um_s": 1.361975920281572,
+   "background_um_s": 0.0250398826696334,
+   "top_s": 14,
+   "by_override": false
+  },
+  {
+   "t": 615603,
+   "onset": 615572,
+   "peak_um_s": 2.4520452213343145,
+   "background_um_s": 0.0250398826696334,
+   "top_s": 30,
+   "by_override": true
+  }
+ ],
+ "c_alarms": [
+  385026,
+  615603
+ ],
+ "node_alarms": [
+  385026.994,
+  615603.994
+ ],
+ "shifted_alarms": [
+  [
+   385026,
+   615602
+  ],
+  [
+   385026,
+   615603
+  ],
+  [
+   385025,
+   615607
+  ]
+ ],
+ "sent_ms": [
+  1495,
+  2466
+ ],
+ "end": "END seconds 2592000 alarms 2 health 4335 max_health_gap_ms 602160 max_silence_ms 1994 max_episode_s 122 worst_send_ms 2466 votes 248 airtime_ms 5705473 dropped 0 faults 0 pages 3793 history_min 43199 bg_um_s 0.0250 waiting 0",
+ "episodes": 47,
+ "background_um_s": 0.0250398826696334,
+ "skipped_for_gaps": []
+}

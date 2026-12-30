@@ -1,0 +1,19 @@
+record,field,status,value,source,ref,note
+veslemannen-2019,what,known,collapse,kristensen-2021,,
+veslemannen-2019,name,known,"Veslemannen, Romsdal",kristensen-2021,title,
+veslemannen-2019,country,known,Norway,kristensen-2021,abstract,
+veslemannen-2019,lat,known,62.45569,kartverket-names,"place 921081, Mannen",summit of Mannen; the slide was on its north side
+veslemannen-2019,lon,known,7.77203,kartverket-names,"place 921081, Mannen",summit of Mannen; the slide was on its north side
+veslemannen-2019,place_error_km,known,1.5,calculated,,our estimate
+veslemannen-2019,date_earliest,known,2019-09-05,kristensen-2021,abstract,local day
+veslemannen-2019,date_latest,known,2019-09-05,kristensen-2021,abstract,local day
+veslemannen-2019,kind,known,rock,kristensen-2021,abstract,
+veslemannen-2019,kind_in_source,known,rockslide,kristensen-2021,title,
+veslemannen-2019,volume_m3,known,54000,kristensen-2021,abstract,
+veslemannen-2019,volume_how,known,height models before and after,kristensen-2021,results,
+veslemannen-2019,seen_by,known,slope_instrument; photo,kristensen-2021,abstract,ground radar and cameras watched the slope for five years
+veslemannen-2019,trigger,not_known,,,,rain sharpened the last speed-up; the authors do not name one trigger
+veslemannen-2019,harm,not_known,,,,the paper does not say whether anything was damaged
+veslemannen-2019,warning,known,given,kristensen-2021,,red level and evacuation on 31 August 2019
+veslemannen-2019,warning_lead_days,known,5,kristensen-2021,,from the red level
+veslemannen-2019,earlier_false_warnings,known,15 of 16 evacuations since October 2014 were not followed by the collapse,kristensen-2021,discussion,the authors themselves put false alarms in quotation marks

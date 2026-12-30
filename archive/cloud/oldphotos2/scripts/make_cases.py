@@ -1,0 +1,42 @@
+"""Collects every case that will be tried in oldphotos2: outline, date, size, ice share, kind. Optical and list information only."""
+import json,sys,glob,math,geopandas as gpd,pandas as pd,numpy as np,types
+from shapely.geometry import shape,Polygon,mapping
+from pyproj import Transformer
+sys.path.insert(0,'./work/op2/scripts'); from outlines2 import D,ll
+PK='./work/pkt/'; old=json.load(open(PK+'first_run/cases.json')); ev=pd.read_csv('./work/dl/Events.csv',skiprows=[1],encoding='utf-8-sig').set_index('Eid'); g=gpd.read_file('./work/dl/gis/GIS_shapefiles/event_outlines/event_outlines_WGS84.shp')
+src=open(PK+'c1_outlines.py').read(); DR=eval('dict('+src.split('DR=dict(')[1].split("\nSAME=")[0].rstrip()[:-1].split('\n',1)[1]+')')   # the packet's drawn corner points
+def usgs(i): z=g[(g.Event_id.astype(int)==i)&(g.Name.isin(['Area_source','Area_source_best']))]; return z.geometry.union_all()
+F=pd.read_csv(PK+'failures_2015_2025.csv').set_index('id'); C={}
+R,S='rock','soil and debris'; BR,VG,DB='bare rock','vegetation','debris'
+def add(k,geom,date,vol,name,kind,ground,outline,vsrc,known,eq=False): C[k]=dict(name=name,failure_utc=date,volume_m3=vol,kind=kind,ground=ground,outline_source=outline,list_source=vsrc,motion_known_before=known,earthquake=eq,geometry=mapping(geom))
+N='none found'
+# 1. outlines published or taken from papers (first run's cases.json, never measured there: under its 5 million m3 limit)
+for k,nm,ground,kn in (('cengalo_2017','Piz Cengalo',BR,'yes, watched since 2011'),('ellsworth_2022','Ellsworth Glacier',BR,N),('shovi_2023','Tbilisa Glacier-Shovi',BR,'only found afterwards'),('fluchthorn_2023','Fluchthorn',BR,N),('brienz_2023','Brienz/Brinzauls',VG,'yes, watched and evacuated'),('chamar_2026','Chamar',BR,N)):
+    c=old[k]; add(k,shape(c['geometry']),c['failure_utc'][:10],c['volume_m3'],nm,R,ground,c['source'],'packet cases.json',kn)
+# 2. USGS source outlines
+for k,i,nm,kind,ground,kn in (('meager_2010',11,'Mount Meager',R,BR,'instability known, motion found afterwards'),('sheemahant_2010',188,'Sheemahant Glacier',R,BR,N),('crillon_2010',131,'East Crillon',R,BR,N),('hubbard_2012',187,'Hubbard Glacier',R,BR,N),('wrangell_2013',186,'Wrangell Mountains',R,BR,N),('taan_2015',59,'Taan Fiord',R,BR,'yes, slow slump mapped before')):
+    e=ev.loc[i]; add(k,usgs(i),e.StartTime[:10],float(e.Volume),nm,kind,ground,f'USGS 10.5066/P90VGCSK v4, event {i}','USGS ESEC v4',kn)
+# 3. drawn for the packet (c1_outlines.py)
+for k,o,f,date,nm,kind,ground,kn in (('scerscen_2024','piz_scerscen_2024','piz_scerscen_2024','2024-04-14','Piz Scerscen',R,BR,N),('joffre_2019','joffre_peak_2019','joffre_peak_2019','2019-05-13','Joffre Peak',R,BR,'only found afterwards'),('shuicheng_2019','shuicheng_jichang_2019','shuicheng_jichang_2019','2019-07-23','Shuicheng (Jichang)',S,VG,'only found afterwards'),('mudcreek_2017','mud_creek_2017','mud_creek_2017','2017-05-20','Mud Creek',S,VG,'yes, long known slow slide'),('achoma_2020','achoma_2020','achoma_2020','2020-06-18','Achoma',S,VG,'only found afterwards'),('pedersen_2024','usgs326','usgs326','2024-08-07','Pedersen Lagoon',R,VG,N),('sikkim_2023','usgs347','usgs347','2023-10-03','South Lhonak moraine (Sikkim)',S,DB,'yes, moving moraine published'),('kameng_2021','hma6','hma6','2021-10-29','Upper Kameng',R,BR,N),('yazong_2018','hma12','hma12','2018-07-01','Yazong',R,BR,N),('naltar_2021','hma29','hma29','2021-07-05','Upper Naltar',R,BR,'only found afterwards'),('yambali_2024','yambali_2024','yambali_2024','2024-05-24','Yambali',R,VG,'only found afterwards'),('kotropi_2017','kotropi_2017','kotropi_2017','2017-08-13','Kotropi',S,VG,'known old slide'),('alausi_2023','alausi_2023','alausi_2023','2023-03-26','Alausi',S,VG,'yes, cracks and slow motion reported months before'),('dzhuku_2022','hma49','hma49','2022-07-08','Dzhuku',S,DB,N)):
+    v=F.loc[f,'volume_m3']; add(k,Polygon(DR[o]),date,None if pd.isna(v) else float(v),nm,kind,ground,"packet c1_outlines.py, drawn on Sentinel-2 before/after",str(F.loc[f,'position_source']),kn)
+# 4. drawn here (outlines2.py)
+V=dict(hsiaolin_2009=(25e6,'Hsiaolin',R,VG,'USGS ESEC v4, event 268',N),butangbunasi_2009=(83.8e6,'Butangbunasi',R,DB,'USGS ESEC v4, event 275','yes, scar growing since before 2007'),attabad_2010=(45e6,'Attabad (Hunza)',R,DB,'USGS ESEC v4, event 269','yes, cracks watched for years'),oso_2014=(8.3e6,'Oso',S,VG,'USGS ESEC v4, event 12','known old slide'),westsalt_2014=(54.5e6,'West Salt Creek',R,VG,'USGS ESEC v4, event 13',N),askja_2014=(20e6,'Askja caldera wall',R,BR,'USGS ESEC v4, event 272',N),assapaat_2021=(6.9e6,'Assapaat',S,DB,'USGS ESEC v4, event 338','only found afterwards'),chaos_2022=(2.13e6,'Chaos Canyon',S,DB,'USGS ESEC v4, event 287','only found afterwards'),bureya_2018=(24.5e6,'Bureya reservoir',R,VG,'packet failures_2015_2025.csv','only found afterwards'),grijalva_2007=(50e6,'Juan de Grijalva',R,VG,'landslides.org MEX1612071200',N),jure_2014=(None,'Jure (Sunkoshi)',S,VG,'Landslide Blog and papers',N),siachen_2010=(109e6,'Siachen',R,DB,'High Mountain Asia list 10.5281/zenodo.10458200, no. 28',N),guinsaugon_2006=(None,'Guinsaugon (Leyte)',R,VG,'papers',N),akatani_2011=(8.2e6,'Akatani',R,VG,'Chigira et al. 2012, DPRI Annuals 55A',N),akatanieast_2011=(2e6,'Akatani East',R,VG,'Arai and Chigira, DPRI D16',N),nagatono_2011=(None,'Nagatono',R,VG,'Chigira et al. 2012, DPRI Annuals 55A',N),kuridaira_2011=(14e6,'Kuridaira',R,VG,'Chigira et al. 2012, DPRI Annuals 55A',N),ui_2011=(None,'Ui (Oto-Shimizu)',R,VG,'Chigira et al. 2012, DPRI Annuals 55A',N),chilcotin_2024=(None,'Chilcotin River',S,VG,'NASA Earth Observatory; BC Government','known old slide'),mantam_2016=(None,'Mantam (Dzongu)',R,VG,'Current Science note; Landslide Blog','known old slide'),wayanad_2024=(None,'Wayanad (Punchirimattam)',S,VG,'reports',N),shaziba_2020=(None,'Shaziba (Enshi)',S,VG,'Xue et al. 2021, 10.1007/s10346-021-01782-7','only found afterwards'),maierato_2010=(None,'Maierato',S,VG,'papers','yes, cracks seen days before'),todagin_2006=(4e6,'Todagin Creek',R,BR,'Sakals et al. 2012, 10.1007/s10346-011-0273-9',N),gjerdrum_2020=(None,'Gjerdrum quick clay',S,VG,'papers',N),loschorros_2009=(None,'Los Chorros',R,VG,'NASA Earth Observatory; Landslide Blog','small falls before'),geysers_2007=(None,'Valley of Geysers',R,VG,'papers',N),young_2007=(11e6,'Young River',R,DB,'GNS Science',N),chunchi_2021=(30e6,'Chunchi',S,VG,'Landslide Blog, 18 Feb 2021','only found afterwards'),tbilisi_2015=(None,'Akhaldaba (Tbilisi)',S,VG,'reports',N),
+ hapuku_2016=(17e6,'Hapuku',R,VG,'packet failures_2015_2025.csv',N),hongshiyan_2014=(None,'Hongshiyan',R,VG,'papers',N),daguangbao_2008=(None,'Daguangbao',R,VG,'papers',N),hattian_2005=(None,'Hattian Bala',R,VG,'papers','cracks reported before'),aratozawa_2008=(None,'Aratozawa',R,VG,'papers','known old slide'))
+EQ=('hapuku_2016','hongshiyan_2014','daguangbao_2008','hattian_2005','aratozawa_2008')
+for k,(v,nm,kind,ground,s,kn) in V.items(): lon,lat,d,p=D[k]; add(k,ll(lon,lat,p),d,v,nm,kind,ground,'drawn here on before/after optical images (outlines2.py)',s,kn,k in EQ)
+def ice(p):
+    a=0
+    for z in glob.glob('./work/dl/rgi/*/*.shp'):
+        q=gpd.read_file(z,bbox=p.bounds)
+        if len(q): a+=q.intersection(p).union_all().area
+    return a/p.area
+for k,c in C.items():
+    p=shape(c['geometry']); cc=p.centroid; u=gpd.GeoSeries([p],crs=4326).to_crs(f'+proj=laea +lat_0={cc.y} +lon_0={cc.x}').iloc[0]; b=list(u.minimum_rotated_rectangle.exterior.coords)
+    c.update(area_km2=round(u.area/1e6,3),narrowest_width_m=round(min(math.dist(b[0],b[1]),math.dist(b[1],b[2]))),mapped_ice_share=round(ice(p),2),centre=[round(cc.x,5),round(cc.y,5)])
+    big=(c['volume_m3'] or 0)>=1e6 or (c['volume_m3'] is None and c['area_km2']>=.05); why=[]
+    if not big: why.append('under 1 million m3 or scar under 0.05 km2')
+    if c['narrowest_width_m']<=150: why.append('150 m wide or less')
+    if c['mapped_ice_share']>=.5: why.append(f"{c['mapped_ice_share']*100:.0f} % mapped glacier")
+    c['excluded']='; '.join(why); c['size_class']='5 million m3 or more' if (c['volume_m3'] or 0)>=5e6 or (c['volume_m3'] is None and c['area_km2']>=.25) else 'under 5 million m3'
+    print(k,c['failure_utc'],c['volume_m3'],c['area_km2'],c['narrowest_width_m'],c['mapped_ice_share'],c['kind'],c['ground'],c['size_class'],'EXCL '+c['excluded'] if why else '',flush=True)
+json.dump(C,open(sys.argv[1],'w'),indent=1); print(len(C),sum(not c['excluded'] and not c['earthquake'] for c in C.values()))

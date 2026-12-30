@@ -1,0 +1,13 @@
+# Arrival of the flow front in minutes after the collapse. Ranges, not predictions.
+# From docs/notes/event_timeline.csv (published reports of the 26 Aug and 11 Oct 2026 events). One event per valley, so another
+# flow can be faster or slower. "gauge" = a 10-minute gauge bracket, "poor" = scattered accounts.
+zone,place,km,lo_min,hi_min,quality,source
+TRISHULI,Gyirong Port / Rasuwagadhi,22,6.2,9.2,camera,CCTV via Acharya; CLaSH
+TRISHULI,Timure,25,8,16,poor,Dahal; CLaSH
+TRISHULI,Syabrubesi,35,12.8,22.8,gauge,Acharya; Dahal
+TRISHULI,Betrawati,69,42.8,52.8,gauge,Acharya; Dahal
+TRISHULI,Devighat / Tadi confluence,,82.8,92.8,gauge,Acharya
+TRISHULI,Galchhi,95,102.8,112.8,gauge,Acharya; Dahal
+TRISHULI,Devghat,190,352.8,362.8,gauge,Acharya
+BUDHI,Syar Khola confluence,8.7,2.5,4,modelled,Calvelage et al.
+BUDHI,Salleri,22.6,7,17,eyewitness,Calvelage et al.; Sah

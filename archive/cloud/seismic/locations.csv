@@ -1,0 +1,10 @@
+event,v,lat,lon,offset_km,origin,misfit_s,n,mc_offset95_km
+collapse,5.6,28.379999999999978,85.53999999999978,10.3,2026-08-26T02:52:43.0,1.01,18.0,
+collapse,6.0,28.27999999999998,85.53999999999978,1.6,2026-08-26T02:52:45.6,0.72,18.0,
+collapse,6.4,28.19999999999998,85.53999999999978,9.8,2026-08-26T02:52:47.7,0.6,18.0,
+"26 Aug 01:02:31, solution north of the station line",P 6.0/S 3.47,28.2,85.58,11.1,,,4.0,44.3
+"26 Aug 01:04:41, solution north of the station line",P 6.0/S 3.47,28.24,85.56,6.2,,,6.0,15.9
+"26 Aug 02:35:31, solution north of the station line",P 6.0/S 3.47,28.22,85.58,9.2,,,6.0,19.8
+"26 Aug 01:02:31, mirror south of the line, rejected: P direction at EVN 303 deg (slope 286, mirror 243)",P 6.0/S 3.47,27.46,85.68,,,,,
+"26 Aug 01:04:41, mirror south of the line, rejected: P direction at EVN 297 deg (slope 286, mirror 243)",P 6.0/S 3.47,27.4,85.66,,,,,
+"26 Aug 02:35:31, mirror south of the line, rejected: P direction at EVN 310 deg (slope 286, mirror 243)",P 6.0/S 3.47,27.44,85.68,,,,,

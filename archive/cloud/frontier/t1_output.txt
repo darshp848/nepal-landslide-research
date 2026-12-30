@@ -1,0 +1,52 @@
+days 699 share of time within the strike-out hour 0.052
+T1 both all {'live_days': 353.0, 'days_asked': 699, 'share_live': 0.505, 'n': 15, 'per_year': 15.5, 'lo': (8.7), 'hi': (25.6)}
+T1 both after strike-out {'live_days': 353.0, 'days_asked': 699, 'share_live': 0.505, 'n': 0, 'per_year': 0.0, 'lo': 0, 'hi': (3.8)}
+T1b both all {'live_days': 353.0, 'days_asked': 699, 'share_live': 0.505, 'n': 33, 'per_year': 34.1, 'lo': (23.5), 'hi': (48.0)}
+T1b both after strike-out {'live_days': 353.0, 'days_asked': 699, 'share_live': 0.505, 'n': 5, 'per_year': 5.2, 'lo': (1.7), 'hi': (12.1)}
+T1 Kakani alone all {'live_days': 476.0, 'days_asked': 699, 'share_live': 0.681, 'n': 54, 'per_year': 41.4, 'lo': (31.1), 'hi': (54.1)}
+T1 Kakani alone after strike-out {'live_days': 476.0, 'days_asked': 699, 'share_live': 0.681, 'n': 29, 'per_year': 22.3, 'lo': (14.9), 'hi': (32.0)}
+T1b Kakani alone all {'live_days': 476.0, 'days_asked': 699, 'share_live': 0.681, 'n': 112, 'per_year': 85.9, 'lo': (70.8), 'hi': (103.4)}
+T1b Kakani alone after strike-out {'live_days': 476.0, 'days_asked': 699, 'share_live': 0.681, 'n': 70, 'per_year': 53.7, 'lo': (41.9), 'hi': (67.9)}
+{'rule': 'T1b', 'mode': 'both', 'time': '2025-03-28T06:23:43', 'LP_KKN_snr': 11.7, 'LP_EVN_snr': 760.5, 'HF_KKN_snr': 20.5, 'R': 0.2, 'quake': 'M7.7 2025 Mandalay, Burma (Myanmar) Earthquake'}
+{'rule': 'T1b', 'mode': 'both', 'time': '2025-04-03T14:53:44', 'LP_KKN_snr': 17.8, 'LP_EVN_snr': 102.1, 'HF_KKN_snr': 14.0, 'R': 0.86, 'quake': 'M6.9 Reykjanes Ridge'}
+{'rule': 'T1b', 'mode': 'both', 'time': '2025-04-04T20:16:23', 'LP_KKN_snr': 11.1, 'LP_EVN_snr': 161.4, 'HF_KKN_snr': 42.8, 'R': 0.24, 'quake': 'M6.9 184 km ESE of Kimbe, Papua New Guinea'}
+{'rule': 'T1b', 'mode': 'both', 'time': '2025-06-28T22:32:12', 'LP_KKN_snr': 12.3, 'LP_EVN_snr': 10.6, 'HF_KKN_snr': 71.3, 'R': 0.03, 'quake': ''}
+{'rule': 'T1b', 'mode': 'both', 'time': '2025-07-13T13:28:54', 'LP_KKN_snr': 11.3, 'LP_EVN_snr': 17.1, 'HF_KKN_snr': 17.0, 'R': 0.03, 'quake': ''}
+{'rule': 'T1b', 'mode': 'both', 'time': '2025-12-27T15:14:35', 'LP_KKN_snr': 18.7, 'LP_EVN_snr': 89.7, 'HF_KKN_snr': 41.2, 'R': 0.03, 'quake': 'M6.6 29 km ESE of Yilan, Taiwan'}
+{'rule': 'T1b', 'mode': 'both', 'time': '2026-01-19T06:28:39', 'LP_KKN_snr': 52.2, 'LP_EVN_snr': 50.0, 'HF_KKN_snr': 84.2, 'R': 0.06, 'quake': 'M5.6 49 km NNW of Barishal, Pakistan'}
+{'rule': 'T1b', 'mode': 'both', 'time': '2026-02-03T15:41:35', 'LP_KKN_snr': 30.3, 'LP_EVN_snr': 805.5, 'HF_KKN_snr': 227.5, 'R': 0.03, 'quake': 'M5.8 96 km W of Yenangyaung, Burma (Myanmar)'}
+{'rule': 'T1b', 'mode': 'both', 'time': '2026-02-13T06:40:56', 'LP_KKN_snr': 10.3, 'LP_EVN_snr': 172.5, 'HF_KKN_snr': 14.0, 'R': 0.52, 'quake': ''}
+{'rule': 'T1b', 'mode': 'both', 'time': '2026-02-22T17:11:09', 'LP_KKN_snr': 11.0, 'LP_EVN_snr': 692.9, 'HF_KKN_snr': 129.2, 'R': 0.09, 'quake': 'M7.1 57 km NNW of Kota Belud, Malaysia'}
+{'rule': 'T1b', 'mode': 'both', 'time': '2026-03-24T04:51:54', 'LP_KKN_snr': 22.5, 'LP_EVN_snr': 480.0, 'HF_KKN_snr': 10.4, 'R': 0.42, 'quake': 'M7.5 158 km W of Neiafu, Tonga'}
+{'rule': 'T1b', 'mode': 'both', 'time': '2026-03-26T21:11:36', 'LP_KKN_snr': 10.7, 'LP_EVN_snr': 31.6, 'HF_KKN_snr': 12.1, 'R': 0.76, 'quake': ''}
+{'rule': 'T1b', 'mode': 'both', 'time': '2026-04-01T22:57:27', 'LP_KKN_snr': 10.2, 'LP_EVN_snr': 2284.7, 'HF_KKN_snr': 141.9, 'R': 0.6, 'quake': 'M7.4 129 km ESE of Bitung, Indonesia'}
+{'rule': 'T1b', 'mode': 'both', 'time': '2026-04-20T08:01:56', 'LP_KKN_snr': 12.9, 'LP_EVN_snr': 2215.6, 'HF_KKN_snr': 213.9, 'R': 0.06, 'quake': 'M7.4 102 km ENE of Miyako, Japan'}
+{'rule': 'T1b', 'mode': 'both', 'time': '2026-06-07T23:45:49', 'LP_KKN_snr': 10.6, 'LP_EVN_snr': 262.9, 'HF_KKN_snr': 53.7, 'R': 0.22, 'quake': 'M7.8 25 km SW of Kablalan, Philippines'}
+{'rule': 'T1b', 'mode': 'both', 'time': '2026-06-16T03:36:21', 'LP_KKN_snr': 10.7, 'LP_EVN_snr': 270.6, 'HF_KKN_snr': 12.8, 'R': 0.66, 'quake': 'M6.7 40 km SE of Palu, Indonesia'}
+{'rule': 'T1b', 'mode': 'both', 'time': '2026-06-16T09:10:29', 'LP_KKN_snr': 10.2, 'LP_EVN_snr': 211.8, 'HF_KKN_snr': 39.2, 'R': 0.19, 'quake': 'M6.3 262 km SSE of Dunhuang, China'}
+{'rule': 'T1b', 'mode': 'both', 'time': '2026-06-24T22:28:09', 'LP_KKN_snr': 10.5, 'LP_EVN_snr': 221.4, 'HF_KKN_snr': 11.0, 'R': 1.05, 'quake': 'M7.5 20 km W of Catia La Mar, Venezuela'}
+{'rule': 'T1b', 'mode': 'both', 'time': '2026-06-26T11:54:15', 'LP_KKN_snr': 10.1, 'LP_EVN_snr': 253.3, 'HF_KKN_snr': 23.6, 'R': 0.44, 'quake': 'M6.5 44 km SW of Balangonan, Philippines'}
+{'rule': 'T1b', 'mode': 'both', 'time': '2026-07-17T15:11:55', 'LP_KKN_snr': 38.0, 'LP_EVN_snr': 600.0, 'HF_KKN_snr': 10.6, 'R': 1.63, 'quake': 'M7.3 60 km WSW of Puerto Madero, Mexico'}
+{'rule': 'T1b', 'mode': 'both', 'time': '2026-08-14T22:07:28', 'LP_KKN_snr': 12.9, 'LP_EVN_snr': 296.8, 'HF_KKN_snr': 32.7, 'R': 0.54, 'quake': 'M7.8 66 km NNW of Ende, Indonesia'}
+{'rule': 'T1b', 'mode': 'both', 'time': '2026-08-14T22:37:35', 'LP_KKN_snr': 461.2, 'LP_EVN_snr': 5232.3, 'HF_KKN_snr': 10.5, 'R': 2.74, 'quake': 'M7.8 66 km NNW of Ende, Indonesia'}
+{'rule': 'T1b', 'mode': 'both', 'time': '2026-10-09T18:16:00', 'LP_KKN_snr': 34.9, 'LP_EVN_snr': 15.6, 'HF_KKN_snr': 17.1, 'R': 0.12, 'quake': 'M7.7 15 km WSW of Pitaloza Arriba, Panama'}
+{'rule': 'T1b', 'mode': 'both', 'time': '2026-10-16T03:47:17', 'LP_KKN_snr': 417.1, 'LP_EVN_snr': 388.2, 'HF_KKN_snr': 135.8, 'R': 0.2, 'quake': 'M6.9 72 km NE of Ozernovskiy, Russia'}
+{'rule': 'T1b', 'mode': 'both', 'time': '2026-10-17T05:20:57', 'LP_KKN_snr': 217.5, 'LP_EVN_snr': 398.7, 'HF_KKN_snr': 10.8, 'R': 1.0, 'quake': 'M5.7 47 km WNW of Khuzdar, Pakistan'}
+{'rule': 'T1b', 'mode': 'both', 'time': '2026-10-22T14:41:05', 'LP_KKN_snr': 17195.7, 'LP_EVN_snr': 7274.9, 'HF_KKN_snr': 92.3, 'R': 2.25, 'quake': 'M7 192 km ENE of Nagqu, China'}
+{'rule': 'T1b', 'mode': 'both', 'time': '2026-10-24T02:44:46', 'LP_KKN_snr': 98.9, 'LP_EVN_snr': 129.6, 'HF_KKN_snr': 42.3, 'R': 0.07, 'quake': 'M6.8 203 km NW of Port-Olry, Vanuatu'}
+{'rule': 'T1b', 'mode': 'both', 'time': '2026-10-24T16:15:19', 'LP_KKN_snr': 29.8, 'LP_EVN_snr': 23.4, 'HF_KKN_snr': 10.1, 'R': 0.4, 'quake': 'M5.9 Bouvet Island region'}
+{'rule': 'T1b', 'mode': 'both', 'time': '2026-10-25T02:44:27', 'LP_KKN_snr': 38.4, 'LP_EVN_snr': 35.4, 'HF_KKN_snr': 10.4, 'R': 0.27, 'quake': 'M6.5 Bonin Islands, Japan region'}
+{'rule': 'T1b', 'mode': 'both', 'time': '2026-10-25T11:31:30', 'LP_KKN_snr': 496.4, 'LP_EVN_snr': 789.9, 'HF_KKN_snr': 74.1, 'R': 0.65, 'quake': 'M5.9 214 km ENE of Nagqu, China'}
+{'rule': 'T1b', 'mode': 'both', 'time': '2026-10-27T19:03:55', 'LP_KKN_snr': 61.7, 'LP_EVN_snr': 143.1, 'HF_KKN_snr': 24.9, 'R': 0.08, 'quake': ''}
+{'rule': 'T1b', 'mode': 'both', 'time': '2026-11-21T09:59:07', 'LP_KKN_snr': 78.0, 'LP_EVN_snr': 114.4, 'HF_KKN_snr': 16.0, 'R': 0.05, 'quake': 'M6.8 102 km NE of Lospalos, Timor Leste'}
+{'rule': 'T1b', 'mode': 'both', 'time': '2026-11-30T03:19:12', 'LP_KKN_snr': 414.5, 'LP_EVN_snr': 134.9, 'HF_KKN_snr': 65.1, 'R': 0.07, 'quake': 'M7.4 274 km ESE of Attu Station, Alaska'}
+{'rule': 'T1', 'size': 1, 'planted': 1205, 'caught': 4, 'share': 0.003, 'median_alarm_s': (1.5)}
+{'rule': 'T1', 'size': 0.3, 'planted': 1205, 'caught': 4, 'share': 0.003, 'median_alarm_s': (20.5)}
+{'rule': 'T1', 'size': 0.1, 'planted': 1205, 'caught': 3, 'share': 0.002, 'median_alarm_s': (25.0)}
+{'rule': 'T1', 'size': 0.03, 'planted': 1205, 'caught': 3, 'share': 0.002, 'median_alarm_s': (48.0)}
+{'rule': 'T1', 'size': 0.01, 'planted': 1205, 'caught': 3, 'share': 0.002, 'median_alarm_s': (56.0)}
+{'rule': 'T1b', 'size': 1, 'planted': 1205, 'caught': 1134, 'share': 0.941, 'median_alarm_s': (35.0)}
+{'rule': 'T1b', 'size': 0.3, 'planted': 1205, 'caught': 964, 'share': 0.8, 'median_alarm_s': (77.0)}
+{'rule': 'T1b', 'size': 0.1, 'planted': 1205, 'caught': 648, 'share': 0.538, 'median_alarm_s': (77.0)}
+{'rule': 'T1b', 'size': 0.03, 'planted': 1205, 'caught': 113, 'share': 0.094, 'median_alarm_s': (77.0)}
+{'rule': 'T1b', 'size': 0.01, 'planted': 1205, 'caught': 7, 'share': 0.006, 'median_alarm_s': (78.0)}

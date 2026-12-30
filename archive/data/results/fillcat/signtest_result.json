@@ -1,0 +1,834 @@
+{
+ "part1": {
+  "pairs_72_96_days": {
+   "TOWARDS": {
+    "n": 400,
+    "clearly_down": 28,
+    "clearly_up": 23,
+    "share_down": [
+     0.07,
+     0.0411,
+     0.1051
+    ],
+    "share_up": [
+     0.0575,
+     0.024,
+     0.1058
+    ],
+    "median_along_slope": [
+     0.0,
+     -0.2486,
+     0.2247
+    ],
+    "median_line_of_sight": [
+     0.0,
+     -0.1,
+     0.1
+    ]
+   },
+   "AWAY": {
+    "n": 400,
+    "clearly_down": 30,
+    "clearly_up": 15,
+    "share_down": [
+     0.075,
+     0.0507,
+     0.0984
+    ],
+    "share_up": [
+     0.0375,
+     0.0191,
+     0.0595
+    ],
+    "median_along_slope": [
+     0.2517,
+     0.183,
+     0.353
+    ],
+    "median_line_of_sight": [
+     -0.1,
+     -0.2,
+     -0.1
+    ]
+   },
+   "fixed_sign_part": [
+    -0.05,
+    -0.15,
+    -0.0
+   ],
+   "downhill_part": [
+    0.05,
+    0.0,
+    0.1
+   ],
+   "mark": "CANNOT TELL"
+  },
+  "pairs_to_24_days": {
+   "TOWARDS": {
+    "n": 400,
+    "clearly_down": 25,
+    "clearly_up": 1,
+    "share_down": [
+     0.0625,
+     0.0332,
+     0.0961
+    ],
+    "share_up": [
+     0.0025,
+     0.0,
+     0.0073
+    ],
+    "median_along_slope": [
+     0.6288,
+     0.4809,
+     0.8229
+    ],
+    "median_line_of_sight": [
+     0.3,
+     0.2,
+     0.3
+    ]
+   },
+   "AWAY": {
+    "n": 400,
+    "clearly_down": 27,
+    "clearly_up": 9,
+    "share_down": [
+     0.0675,
+     0.0457,
+     0.0924
+    ],
+    "share_up": [
+     0.0225,
+     0.0086,
+     0.0387
+    ],
+    "median_along_slope": [
+     -0.1944,
+     -0.3883,
+     0.0
+    ],
+    "median_line_of_sight": [
+     0.1,
+     0.0,
+     0.2
+    ]
+   },
+   "fixed_sign_part": [
+    0.2,
+    0.1,
+    0.25
+   ],
+   "downhill_part": [
+    0.1,
+    0.0,
+    0.15
+   ],
+   "mark": "CANNOT TELL"
+  },
+  "patch_means": {
+   "AWAY": {
+    "n": 6.6025,
+    "h": 4583.8004,
+    "slope": 21.7814,
+    "coh": 0.4692,
+    "sens": 0.4838,
+    "hp": 72.7594
+   },
+   "TOWARDS": {
+    "n": 6.6025,
+    "h": 4603.659,
+    "slope": 17.72,
+    "coh": 0.471,
+    "sens": 0.3852,
+    "hp": 89.3892
+   }
+  },
+  "pairs_of_patches": 400,
+  "by_look": {
+   "085A_06253": 191,
+   "121D_06267": 147,
+   "019D_06217": 31,
+   "085A_06053": 26,
+   "121D_06067": 3,
+   "012A_06241": 2
+  }
+ },
+ "part1_close_partners": {
+  "pairs_72_96_days": {
+   "TOWARDS": {
+    "n": 116,
+    "clearly_down": 8,
+    "clearly_up": 9,
+    "share_down": [
+     0.069,
+     0.0216,
+     0.1282
+    ],
+    "share_up": [
+     0.0776,
+     0.024,
+     0.15
+    ],
+    "median_along_slope": [
+     0.0,
+     -0.2939,
+     0.2384
+    ],
+    "median_line_of_sight": [
+     0.0,
+     -0.1,
+     0.1
+    ]
+   },
+   "AWAY": {
+    "n": 116,
+    "clearly_down": 6,
+    "clearly_up": 8,
+    "share_down": [
+     0.0517,
+     0.0107,
+     0.0949
+    ],
+    "share_up": [
+     0.069,
+     0.0248,
+     0.1159
+    ],
+    "median_along_slope": [
+     0.266,
+     -0.2155,
+     0.4314
+    ],
+    "median_line_of_sight": [
+     -0.1,
+     -0.2,
+     0.1
+    ]
+   },
+   "fixed_sign_part": [
+    -0.05,
+    -0.15,
+    0.05
+   ],
+   "downhill_part": [
+    0.05,
+    -0.05,
+    0.1
+   ],
+   "mark": "CANNOT TELL"
+  },
+  "pairs_to_24_days": {
+   "TOWARDS": {
+    "n": 116,
+    "clearly_down": 5,
+    "clearly_up": 1,
+    "share_down": [
+     0.0431,
+     0.0078,
+     0.0941
+    ],
+    "share_up": [
+     0.0086,
+     0.0,
+     0.0258
+    ],
+    "median_along_slope": [
+     0.7017,
+     0.3272,
+     0.9229
+    ],
+    "median_line_of_sight": [
+     0.3,
+     0.1,
+     0.4
+    ]
+   },
+   "AWAY": {
+    "n": 116,
+    "clearly_down": 5,
+    "clearly_up": 5,
+    "share_down": [
+     0.0431,
+     0.0093,
+     0.0833
+    ],
+    "share_up": [
+     0.0431,
+     0.0082,
+     0.0896
+    ],
+    "median_along_slope": [
+     -0.353,
+     -0.6667,
+     0.0
+    ],
+    "median_line_of_sight": [
+     0.15,
+     0.0,
+     0.3
+    ]
+   },
+   "fixed_sign_part": [
+    0.225,
+    0.1,
+    0.3
+   ],
+   "downhill_part": [
+    0.075,
+    -0.05,
+    0.15
+   ],
+   "mark": "CANNOT TELL"
+  },
+  "patch_means": {
+   "AWAY": {
+    "n": 7.6379,
+    "h": 4556.0066,
+    "slope": 20.7742,
+    "coh": 0.4755,
+    "sens": 0.4331,
+    "hp": 24.9162
+   },
+   "TOWARDS": {
+    "n": 7.6379,
+    "h": 4574.4435,
+    "slope": 18.4351,
+    "coh": 0.4749,
+    "sens": 0.3861,
+    "hp": 98.8969
+   }
+  },
+  "pairs_of_patches": 116,
+  "by_look": {
+   "121D_06267": 52,
+   "085A_06253": 46,
+   "085A_06053": 12,
+   "019D_06217": 5,
+   "012A_06241": 1
+  }
+ },
+ "part2_3_all_ground": {
+  "TOWARDS": {
+   "km2": 357,
+   "pixels_down": 407,
+   "share_down": 0.0124,
+   "pixels_up": 0,
+   "share_up": 0.0,
+   "clusters_down": 54,
+   "clusters_down_per_100km2": 15.1068,
+   "clusters_up": 0,
+   "clusters_up_per_100km2": 0.0,
+   "measured_on_long": 32,
+   "pass_long": 21,
+   "pass_36_60": 9,
+   "fails": 15,
+   "cannot_tell": 9,
+   "pass_long_of_all": 0.3889,
+   "pass_long_of_measured": 0.6562,
+   "pass_any_of_all": 0.5556,
+   "passing_pixels": 141,
+   "up_measured_on_long": 0,
+   "up_pass_long": 0,
+   "median_short": 9.3018,
+   "median_long_measured": 3.8994
+  },
+  "AWAY": {
+   "km2": 6570,
+   "pixels_down": 12858,
+   "share_down": 0.0213,
+   "pixels_up": 208,
+   "share_up": 0.0003,
+   "clusters_down": 944,
+   "clusters_down_per_100km2": 14.3677,
+   "clusters_up": 19,
+   "clusters_up_per_100km2": 0.2892,
+   "measured_on_long": 459,
+   "pass_long": 230,
+   "pass_36_60": 258,
+   "fails": 241,
+   "cannot_tell": 215,
+   "pass_long_of_all": 0.2436,
+   "pass_long_of_measured": 0.5011,
+   "pass_any_of_all": 0.5169,
+   "passing_pixels": 3385,
+   "up_measured_on_long": 10,
+   "up_pass_long": 4,
+   "median_short": 6.1024,
+   "median_long_measured": 2.0251
+  },
+  "matched_AWAY": {
+   "share_of_TOWARDS_ground_with_partner": 1.0,
+   "share_down": 0.0424
+  },
+  "q": {
+   "along_found": [
+    0.402,
+    0.3471,
+    0.4637
+   ],
+   "along_found_and_passes": [
+    0.4169,
+    0.3033,
+    0.5439
+   ],
+   "los_found": [
+    1.0532,
+    0.9441,
+    1.18
+   ],
+   "los_found_and_passes": [
+    1.0135,
+    0.8217,
+    1.2608
+   ]
+  },
+  "route_D": {
+   "all_finds_ground": {
+    "share": 0.0,
+    "range": [
+     0,
+     0.0286
+    ],
+    "before_cut": [
+     -0.4473,
+     -1.0886,
+     0.0286
+    ],
+    "density_ratio_TOWARDS_to_AWAY": 0.5818
+   },
+   "all_finds_clusters": {
+    "share": 0.0,
+    "range": [
+     0,
+     0
+    ],
+    "before_cut": [
+     -1.6156,
+     -2.6684,
+     -0.7689
+    ],
+    "density_ratio_TOWARDS_to_AWAY": 1.0514
+   },
+   "passing_ground": {
+    "share": 0.0,
+    "range": [
+     0,
+     0.1091
+    ],
+    "before_cut": [
+     -0.8365,
+     -2.6136,
+     0.1091
+    ],
+    "density_ratio_TOWARDS_to_AWAY": 0.7656
+   },
+   "passing_clusters": {
+    "share": 0.0,
+    "range": [
+     0,
+     0
+    ],
+    "before_cut": [
+     -3.0256,
+     -6.1633,
+     -1.0761
+    ],
+    "density_ratio_TOWARDS_to_AWAY": 1.6782
+   },
+   "all_finds_ground_matched": {
+    "share": 0.2736,
+    "range": [
+     0,
+     0.4874
+    ],
+    "before_cut": [
+     0.2736,
+     -0.0082,
+     0.4874
+    ]
+   }
+  },
+  "route_U": {
+   "all_finds": {
+    "uphill_clusters": 0,
+    "exact_upper_count": 3.6889,
+    "share": 0.0,
+    "upper_with_q": 0.0683,
+    "upper_with_low_q": 0.0762,
+    "lower": 0.0
+   },
+   "passing": {
+    "uphill_clusters": 0,
+    "exact_upper_count": 3.6889,
+    "share": 0.0,
+    "upper_with_q": 0.2912,
+    "upper_with_low_q": 0.3592,
+    "lower": 0.0
+   }
+  },
+  "mark": "PARTLY"
+ },
+ "part2_3_ice_free": {
+  "TOWARDS": {
+   "km2": 288,
+   "pixels_down": 348,
+   "share_down": 0.0131,
+   "pixels_up": 0,
+   "share_up": 0.0,
+   "clusters_down": 48,
+   "clusters_down_per_100km2": 16.6628,
+   "clusters_up": 0,
+   "clusters_up_per_100km2": 0.0,
+   "measured_on_long": 30,
+   "pass_long": 19,
+   "pass_36_60": 7,
+   "fails": 13,
+   "cannot_tell": 9,
+   "pass_long_of_all": 0.3958,
+   "pass_long_of_measured": 0.6333,
+   "pass_any_of_all": 0.5417,
+   "passing_pixels": 121,
+   "up_measured_on_long": 0,
+   "up_pass_long": 0,
+   "median_short": 9.0262,
+   "median_long_measured": 3.8994
+  },
+  "AWAY": {
+   "km2": 4998,
+   "pixels_down": 9738,
+   "share_down": 0.0212,
+   "pixels_up": 166,
+   "share_up": 0.0004,
+   "clusters_down": 694,
+   "clusters_down_per_100km2": 13.8856,
+   "clusters_up": 13,
+   "clusters_up_per_100km2": 0.2601,
+   "measured_on_long": 371,
+   "pass_long": 185,
+   "pass_36_60": 184,
+   "fails": 187,
+   "cannot_tell": 138,
+   "pass_long_of_all": 0.2666,
+   "pass_long_of_measured": 0.4987,
+   "pass_any_of_all": 0.5317,
+   "passing_pixels": 2780,
+   "up_measured_on_long": 7,
+   "up_pass_long": 3,
+   "median_short": 5.7676,
+   "median_long_measured": 2.0352
+  },
+  "matched_AWAY": {
+   "share_of_TOWARDS_ground_with_partner": 1.0,
+   "share_down": 0.0435
+  },
+  "q": {
+   "along_found": [
+    0.377,
+    0.3228,
+    0.441
+   ],
+   "along_found_and_passes": [
+    0.4012,
+    0.2924,
+    0.5264
+   ],
+   "los_found": [
+    1.0464,
+    0.935,
+    1.1782
+   ],
+   "los_found_and_passes": [
+    1.0042,
+    0.8175,
+    1.2427
+   ]
+  },
+  "route_D": {
+   "all_finds_ground": {
+    "share": 0.0,
+    "range": [
+     0,
+     0
+    ],
+    "before_cut": [
+     -0.6447,
+     -1.4785,
+     -0.0848
+    ],
+    "density_ratio_TOWARDS_to_AWAY": 0.62
+   },
+   "all_finds_clusters": {
+    "share": 0.0,
+    "range": [
+     0,
+     0
+    ],
+    "before_cut": [
+     -2.1832,
+     -3.6791,
+     -1.1271
+    ],
+    "density_ratio_TOWARDS_to_AWAY": 1.2
+   },
+   "passing_ground": {
+    "share": 0.0,
+    "range": [
+     0,
+     0.1782
+    ],
+    "before_cut": [
+     -0.8823,
+     -2.9727,
+     0.1782
+    ],
+    "density_ratio_TOWARDS_to_AWAY": 0.7552
+   },
+   "passing_clusters": {
+    "share": 0.0,
+    "range": [
+     0,
+     0
+    ],
+    "before_cut": [
+     -3.4415,
+     -7.4677,
+     -1.1445
+    ],
+    "density_ratio_TOWARDS_to_AWAY": 1.7819
+   },
+   "all_finds_ground_matched": {
+    "share": 0.1983,
+    "range": [
+     0,
+     0.453
+    ],
+    "before_cut": [
+     0.1983,
+     -0.1431,
+     0.453
+    ]
+   }
+  },
+  "route_U": {
+   "all_finds": {
+    "uphill_clusters": 0,
+    "exact_upper_count": 3.6889,
+    "share": 0.0,
+    "upper_with_q": 0.0882,
+    "upper_with_low_q": 0.0987,
+    "lower": 0.0
+   },
+   "passing": {
+    "uphill_clusters": 0,
+    "exact_upper_count": 3.6889,
+    "share": 0.0,
+    "upper_with_q": 0.3446,
+    "upper_with_low_q": 0.4233,
+    "lower": 0.0
+   }
+  },
+  "mark": "PARTLY"
+ },
+ "planted": {
+  "plants": {
+   "T": 6976,
+   "A": 13216
+  },
+  "sites": {
+   "T": 760,
+   "A": 880
+  },
+  "found_by_size": {
+   "T": [
+    0.2133,
+    0.3908,
+    0.5212,
+    0.5155
+   ],
+   "A": [
+    0.4009,
+    0.6188,
+    0.6938,
+    0.758
+   ]
+  },
+  "found_and_passes_by_size": {
+   "T": [
+    0.0772,
+    0.1933,
+    0.2991,
+    0.3234
+   ],
+   "A": [
+    0.084,
+    0.1905,
+    0.2313,
+    0.2649
+   ]
+  },
+  "found": {
+   "T": 0.3559,
+   "A": 0.6141
+  },
+  "found_and_passes": {
+   "T": 0.1797,
+   "A": 0.1908
+  },
+  "mean_view": {
+   "T": 0.3342,
+   "A": 0.6783
+  }
+ },
+ "marks": {
+  "quiet_ground": "CANNOT TELL",
+  "finds": "PARTLY",
+  "finds_ice_free": "PARTLY"
+ },
+ "blocks": [
+  "B00",
+  "B01",
+  "B02",
+  "B10",
+  "B11",
+  "B12",
+  "B13",
+  "B14"
+ ],
+ "added_later": {
+  "finer_line_of_sight_medians": {
+   "pairs_72_96_days": {
+    "TOWARDS": [
+     -0.02,
+     -0.07,
+     0.062
+    ],
+    "AWAY": [
+     -0.133,
+     -0.167,
+     -0.084
+    ],
+    "fixed_sign_part": [
+     -0.076,
+     -0.111,
+     -0.028
+    ],
+    "downhill_part": [
+     0.057,
+     0.029,
+     0.094
+    ]
+   },
+   "pairs_to_24_days": {
+    "TOWARDS": [
+     0.255,
+     0.172,
+     0.315
+    ],
+    "AWAY": [
+     0.072,
+     -0.007,
+     0.178
+    ],
+    "fixed_sign_part": [
+     0.164,
+     0.117,
+     0.221
+    ],
+    "downhill_part": [
+     0.091,
+     0.025,
+     0.14
+    ]
+   }
+  },
+  "mirror_check": {
+   "TOWARDS_finds": 54,
+   "nearest_AWAY_find_over_1500_m": 23,
+   "over_3000_m": 3,
+   "of_the_passing": 21,
+   "passing_over_1500_m": 7,
+   "passing_over_3000_m": 0,
+   "share_of_reference_weight_on_AWAY_finds": {
+    "median": 0.012,
+    "max": 0.0911
+   },
+   "passing_where": [
+    [
+     "B01",
+     "085A_06053",
+     3
+    ],
+    [
+     "B02",
+     "121D_06267",
+     2
+    ],
+    [
+     "B12",
+     "121D_06267",
+     1
+    ],
+    [
+     "B13",
+     "085A_06253",
+     3
+    ],
+    [
+     "B13",
+     "121D_06267",
+     2
+    ],
+    [
+     "B14",
+     "085A_06253",
+     7
+    ],
+    [
+     "B14",
+     "121D_06267",
+     3
+    ]
+   ],
+   "cells_all": 28,
+   "cells_passing": 14,
+   "units_passing": 21,
+   "median_line_of_sight_short": {
+    "TOWARDS": 3.7,
+    "AWAY": 4.2
+   },
+   "smallest_line_of_sight_speed_of_passing_short_and_long": [
+    1.7,
+    0.7
+   ],
+   "mirror_speed_line_of_sight": {
+    "what": "sum over the AWAY finds of the look of (weight in the local reference) x (own short-pair line-of-sight speed), at the 21 passing TOWARDS finds",
+    "largest": 0.24,
+    "largest_share_of_own_long_speed": 0.21,
+    "largest_share_of_own_short_speed": 0.11,
+    "if_all_AWAY_finds_moved_as_fast_as_the_fastest_in_the_look": {
+     "largest": 1.64,
+     "finds_where_it_reaches_own_long_speed": 2
+    }
+   }
+  },
+  "ground_needed_for_HOLDS_km2": 513,
+  "route_U_passes_on_72_96_or_36_60": {
+   "AWAY_passing": 488,
+   "TOWARDS_uphill_passing": 0,
+   "upper_without_recall": 0.139
+  },
+  "sign_only": {
+   "TOWARDS_down": 54,
+   "TOWARDS_up": 0,
+   "upper_share_uphill": 0.066,
+   "passing_down": 21,
+   "passing_upper_share_uphill": 0.161
+  },
+  "TOWARDS_steepness_deg": {
+   "median": 16.9,
+   "share_below_21": 0.8,
+   "max": 28.8
+  }
+ }
+}

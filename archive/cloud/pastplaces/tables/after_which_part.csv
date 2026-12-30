@@ -1,0 +1,37 @@
+test,unseen,kind,model,n_cases,n_controls,auc,cap1,n_in1,watched_km2_1,empty_km2_1,cap5,n_in5,watched_km2_5,empty_km2_5
+after the fact: which part,STE,logistic,ii,220,11000,0.5484,0,0,11.24,11.24,0.004545,1,56.21,55.91
+after the fact: which part,STE,logistic,+ice nearness,220,11000,0.5108,0,0,11.24,11.24,0.004545,1,56.21,55.94
+after the fact: which part,STE,logistic,+thinning,220,11000,0.546,0,0,11.24,11.24,0,0,56.21,56.21
+after the fact: which part,STE,logistic,+temperature and rain,220,11000,0.5702,0,0,11.24,11.24,0,0,56.21,56.21
+after the fact: which part,STE,logistic,iii,220,11000,0.5301,0,0,11.24,11.24,0,0,56.21,56.21
+after the fact: which part,STE,logistic,iii without ice nearness,220,11000,0.5671,0,0,11.24,11.24,0,0,56.21,56.21
+after the fact: which part,STE,forest,ii,220,11000,0.5663,0,0,11.24,11.24,0.004545,1,56.21,56.06
+after the fact: which part,STE,forest,+ice nearness,220,11000,0.5805,0,0,11.24,11.24,0.009091,2,56.21,55.94
+after the fact: which part,STE,forest,+thinning,220,11000,0.5437,0,0,11.24,11.24,0.01364,3,56.21,56.02
+after the fact: which part,STE,forest,+temperature and rain,220,11000,0.6295,0,0,11.24,11.24,0.01364,3,56.21,55.78
+after the fact: which part,STE,forest,iii,220,11000,0.6278,0.004545,1,11.24,11.13,0.02727,6,56.21,55.36
+after the fact: which part,STE,forest,iii without ice nearness,220,11000,0.6292,0,0,11.24,11.24,0.01818,4,56.21,55.61
+after the fact: which part,GLBA,logistic,ii,69,3450,0.6827,0.04348,3,10.04,9.844,0.1884,13,50.22,47.93
+after the fact: which part,GLBA,logistic,+ice nearness,69,3450,0.6992,0.05797,4,10.04,9.827,0.1884,13,50.22,47.98
+after the fact: which part,GLBA,logistic,+thinning,69,3450,0.6937,0.07246,5,10.04,9.744,0.1884,13,50.22,47.71
+after the fact: which part,GLBA,logistic,+temperature and rain,69,3450,0.7673,0.07246,5,10.04,9.559,0.2174,15,50.22,46.59
+after the fact: which part,GLBA,logistic,iii,69,3450,0.7712,0.07246,5,10.04,9.459,0.2174,15,50.22,46.51
+after the fact: which part,GLBA,logistic,iii without ice nearness,69,3450,0.7703,0.07246,5,10.04,9.476,0.2319,16,50.22,46.44
+after the fact: which part,GLBA,forest,ii,69,3450,0.7734,0.01449,1,10.04,9.995,0.1159,8,50.22,49.52
+after the fact: which part,GLBA,forest,+ice nearness,69,3450,0.778,0.04348,3,10.04,9.877,0.08696,6,50.22,49.25
+after the fact: which part,GLBA,forest,+thinning,69,3450,0.7487,0,0,10.04,10.04,0.08696,6,50.22,49.39
+after the fact: which part,GLBA,forest,+temperature and rain,69,3450,0.8139,0.04348,3,10.04,9.944,0.2319,16,50.22,47.7
+after the fact: which part,GLBA,forest,iii,69,3450,0.8001,0.04348,3,10.04,9.66,0.1884,13,50.22,48.25
+after the fact: which part,GLBA,forest,iii without ice nearness,69,3450,0.8093,0.01449,1,10.04,10.04,0.1884,13,50.22,48.45
+after the fact: which part,CHU,logistic,ii,118,5900,0.8178,0.04237,5,9.797,9.34,0.1864,22,48.99,44.94
+after the fact: which part,CHU,logistic,+ice nearness,118,5900,0.7138,0.008475,1,9.797,9.715,0.09322,11,48.99,47.89
+after the fact: which part,CHU,logistic,+thinning,118,5900,0.691,0.008475,1,9.797,9.732,0.1102,13,48.99,47.48
+after the fact: which part,CHU,logistic,+temperature and rain,118,5900,0.5534,0,0,9.797,9.797,0,0,48.99,48.99
+after the fact: which part,CHU,logistic,iii,118,5900,0.5437,0,0,9.797,9.797,0,0,48.99,48.99
+after the fact: which part,CHU,logistic,iii without ice nearness,118,5900,0.5385,0,0,9.797,9.797,0,0,48.99,48.99
+after the fact: which part,CHU,forest,ii,118,5900,0.7847,0,0,9.797,9.797,0.008475,1,48.99,48.81
+after the fact: which part,CHU,forest,+ice nearness,118,5900,0.828,0,0,9.797,9.797,0.01695,2,48.99,48.81
+after the fact: which part,CHU,forest,+thinning,118,5900,0.7713,0,0,9.797,9.797,0.0339,4,48.99,48.3
+after the fact: which part,CHU,forest,+temperature and rain,118,5900,0.8376,0.02542,3,9.797,9.699,0.1356,16,48.99,47.04
+after the fact: which part,CHU,forest,iii,118,5900,0.8447,0.01695,2,9.797,9.601,0.1102,13,48.99,47.09
+after the fact: which part,CHU,forest,iii without ice nearness,118,5900,0.8284,0.01695,2,9.797,9.438,0.1102,13,48.99,47.01

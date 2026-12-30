@@ -1,0 +1,37 @@
+rule,split,value,false_alarms,river_years,per_river_year
+a,season,DJF,1719,26.4,65.08
+a,season,MAM,1304,29.3,44.54
+a,season,JJA,1179,23.8,49.61
+a,season,SON,1376,25.4,54.18
+a,cause,network,1267,105.2,12.039
+a,cause,storm,996,105.2,9.464
+a,cause,frost,159,105.2,1.511
+a,cause,maintenance possible,895,105.2,8.504
+a,cause,unknown,2261,105.2,21.484
+b,season,DJF,205,26.4,7.76
+b,season,MAM,320,29.3,10.93
+b,season,JJA,321,23.8,13.51
+b,season,SON,226,25.4,8.9
+b,cause,network,649,105.2,6.167
+b,cause,storm,73,105.2,0.694
+b,cause,frost,0,105.2,0.0
+b,cause,maintenance possible,125,105.2,1.188
+b,cause,unknown,225,105.2,2.138
+c,season,DJF,124,26.4,4.69
+c,season,MAM,266,29.3,9.09
+c,season,JJA,206,23.8,8.67
+c,season,SON,161,25.4,6.34
+c,cause,network,334,105.2,3.174
+c,cause,storm,73,105.2,0.694
+c,cause,frost,0,105.2,0.0
+c,cause,maintenance possible,125,105.2,1.188
+c,cause,unknown,225,105.2,2.138
+d,season,DJF,7,26.4,0.27
+d,season,MAM,14,29.3,0.48
+d,season,JJA,7,23.8,0.29
+d,season,SON,0,25.4,0.0
+d,cause,network,6,105.2,0.057
+d,cause,storm,9,105.2,0.086
+d,cause,frost,0,105.2,0.0
+d,cause,maintenance possible,5,105.2,0.048
+d,cause,unknown,8,105.2,0.076

@@ -1,0 +1,8 @@
+case,role,station,km,failure_utc,data_last_24h,alert_similar,lead_h_similar,alert_counts,lead_h_counts,alert_shaking,lead_h_shaking,largest_rising_group,placebo_times_at_least_as_large,placebo_p,chance_of_success_at_random_time
+Langtang,scored,KKN,59.3,2026-08-26 02:52:10,1.0,False,,False,,False,,0,1000,1.0,0.008
+Chamar,not counted,KKN,88.1,2026-10-10 22:37:40,1.0,False,,False,,False,,0,1000,1.0,0.008
+Nuugaatsiaq,scored,NUUG,32.2,2017-06-17 23:39:00,1.0,False,,False,,False,,0,1000,1.0,0.037
+Blatten,scored,LAUCH,5.3,2025-05-28 13:24:00,1.0,False,,False,,False,,0,1000,1.0,0.026
+Tracy Arm,scored,R32K,95.2,2025-08-10 13:26:00,1.0,True,3.7,False,,False,,25,9,0.01,0.048
+Tracy Arm (S32K),not counted,S32K,95.7,2025-08-10 13:26:00,1.0,True,11.6,True,4.6,True,1.9,53,0,0.001,0.007
+Piz Cengalo,not counted,VDL,24.0,2017-08-23 07:30:00,1.0,False,,False,,False,,0,1000,1.0,0.047

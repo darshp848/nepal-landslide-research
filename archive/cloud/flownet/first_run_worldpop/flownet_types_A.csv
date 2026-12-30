@@ -1,0 +1,22 @@
+valley,type,pct5,pct10
+A,stream post (geophone + radar level),94.59507751464844,97.63977
+A,infrasound array,95.62629699707031,97.776505
+A,trip wire,93.82373809814453,96.855385
+A,"river gauge, 10-min reports",93.31488800048828,96.4111
+A,mixed posts and arrays (9 arrays of 10),95.40287780761719,97.68845
+A,"distant seismic, delay 1 min, from 1 Mm3",,28.73698
+A,"distant seismic, delay 1 min, from 5 Mm3",,28.17331
+A,"distant seismic, delay 1 min, from 10 Mm3",,26.945734
+A,"distant seismic, delay 1 min, from 27 Mm3",,16.821041
+A,"distant seismic, delay 3 min, from 1 Mm3",,28.642157
+A,"distant seismic, delay 3 min, from 5 Mm3",,28.081861
+A,"distant seismic, delay 3 min, from 10 Mm3",,26.859135
+A,"distant seismic, delay 3 min, from 27 Mm3",,16.760252
+A,"distant seismic, delay 5 min, from 1 Mm3",,28.542683
+A,"distant seismic, delay 5 min, from 5 Mm3",,27.985897
+A,"distant seismic, delay 5 min, from 10 Mm3",,26.768301
+A,"distant seismic, delay 5 min, from 27 Mm3",,16.696661
+A,"distant seismic, delay 7 min, from 1 Mm3",,28.438995
+A,"distant seismic, delay 7 min, from 5 Mm3",,27.885876
+A,"distant seismic, delay 7 min, from 10 Mm3",,26.673582
+A,"distant seismic, delay 7 min, from 27 Mm3",,16.630407

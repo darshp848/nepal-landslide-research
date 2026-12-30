@@ -1,0 +1,74 @@
+{
+ "name": "hiclimb2003",
+ "real": true,
+ "centre": [
+  28.2,
+  85.4
+ ],
+ "region_km": 200,
+ "zones": [
+  {
+   "code": "TRISHULI",
+   "name": "Lende - Bhote Koshi - Trishuli valley",
+   "lat": 28.29,
+   "lon": 85.53
+  },
+  {
+   "code": "BUDHI",
+   "name": "Syar - Budhi Gandaki valley",
+   "lat": 28.53,
+   "lon": 84.94
+  }
+ ],
+ "stations": [
+  {
+   "code": "XF.H0040.01.BHZ",
+   "lat": 27.0665,
+   "lon": 84.9373,
+   "scale": 791683000.0
+  },
+  {
+   "code": "XF.H0260.01.BHZ",
+   "lat": 27.6733,
+   "lon": 85.0928,
+   "scale": 791683000.0
+  },
+  {
+   "code": "XF.H0380.01.BHZ",
+   "lat": 27.995,
+   "lon": 85.2069,
+   "scale": 787240000.0
+  },
+  {
+   "code": "XF.H0480.01.BHZ",
+   "lat": 28.2708,
+   "lon": 85.3793,
+   "scale": 787240000.0
+  },
+  {
+   "code": "XF.H0520.01.BHZ",
+   "lat": 28.4085,
+   "lon": 85.3129,
+   "scale": 786432000.0
+  },
+  {
+   "code": "XF.H0600.01.BHZ",
+   "lat": 28.7113,
+   "lon": 85.2803,
+   "scale": 786432000.0
+  },
+  {
+   "code": "XF.H0660.01.BHZ",
+   "lat": 28.9169,
+   "lon": 85.4189,
+   "scale": 786432000.0
+  },
+  {
+   "code": "XF.H0730.01.BHZ",
+   "lat": 29.1721,
+   "lon": 85.3646,
+   "scale": 786432000.0
+  }
+ ],
+ "note": "Eight of about 60 stations of the Hi-CLIMB experiment, 2002-2005, now closed (network XF, doi:10.7914/SN/XF_2002). A north-south line through the Trishuli source valley. Chosen by spacing alone, before any waveform was seen."
+}

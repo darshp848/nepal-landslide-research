@@ -1,0 +1,353 @@
+unit,inventory,source,distance_m,radius_m,search_state,previously_unsearched
+SU-45RUM61452193,Slump,https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166947|https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166965,340.316,646.951,no motion above X,False
+SU-45RUM61542130,Slump,https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166947|https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166965,153.210,609.325,no motion above X,False
+SU-45RUM62292022,Slump,https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166947|https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166965,113.710,665.505,no motion above X,False
+SU-45RUM63312016,Slump,https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166947|https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166965,226.993,398.383,no motion above X,False
+SU-45RUM63582076,Slump,https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166947|https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166965,305.378,450.363,no motion above X,False
+SU-45RUM47562061,Field,https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166947|https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166965,302.546,302.776,"searched, not measurable",False
+SU-45RUM48042079,Field,https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166947|https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166965,283.912,359.048,"searched, not measurable",False
+SU-45RUM49242169,Field,https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166947|https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166965,135.266,555.462,no motion above X,False
+SU-45RUM51042319,Field,https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166947|https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166965,275.458,708.457,no motion above X,False
+SU-45RUM52032268,Field,https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166947|https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166965,429.076,732.122,no motion above X,False
+SU-45RUM52242364,Field,https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166947|https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166965,0.000,558.548,no motion above X,False
+SU-45RUM53082253,Field,https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166947|https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166965,0.000,269.220,"searched, not measurable",False
+SU-45RUM53532334,Field,https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166947|https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166965,476.951,563.399,no motion above X,False
+SU-45RUM53532415,Field,https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166947|https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166965,462.809,536.039,no motion above X,False
+SU-45RUM54492040,Field,https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166947|https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166965,124.288,525.787,no motion above X,False
+SU-45RUM56262076,Field,https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166947|https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166965,77.671,778.030,no motion above X,False
+SU-45RUM56472304,Field,https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166947|https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166965,37.610,558.035,no motion above X,False
+SU-45RUM56622196,Field,https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166947|https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166965,327.610,630.127,no motion above X,False
+SU-45RUM57462364,Field,https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166947|https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166965,349.561,362.226,no motion above X,False
+SU-45RUM57522187,Field,https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166947|https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166965,18.688,673.421,no motion above X,False
+SU-45RUM57641905,Field,https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166947|https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166965,170.766,279.146,no motion above X,False
+SU-45RUM58062292,Field,https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166947|https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166965,49.341,529.587,no motion above X,False
+SU-45RUM58241902,Field,https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166947|https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166965,231.707,403.386,"searched, not measurable",False
+SU-45RUM58271788,Field,https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166947|https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166965,207.369,222.623,"searched, not measurable",False
+SU-45RUM59832277,Field,https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166947|https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166965,95.925,486.448,no motion above X,False
+SU-45RUM60192148,Field,https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166947|https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166965,69.902,256.691,no motion above X,False
+SU-45RUM61092247,Field,https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166947|https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166965,66.668,638.258,not observable,False
+SU-45RUM61452193,Field,https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166947|https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166965,220.342,646.951,no motion above X,False
+SU-45RUM61542130,Field,https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166947|https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166965,153.210,609.325,no motion above X,False
+SU-45RUM62292022,Field,https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166947|https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166965,113.710,665.505,no motion above X,False
+SU-45RUM62441872,Field,https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166947|https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166965,489.950,609.325,no motion above X,False
+SU-45RUM63312016,Field,https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166947|https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166965,226.993,398.383,no motion above X,False
+SU-45RUM63371890,Field,https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166947|https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166965,0.000,365.375,no motion above X,False
+SU-45RUM63582076,Field,https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166947|https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166965,305.378,450.363,no motion above X,False
+SU-45RTM95516261,Reactivated,https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166966,446.525,449.408,no motion above X,True
+SU-45RUM00255427,Reactivated,https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166966,348.203,458.870,no motion above X,True
+SU-45RUM08864428,Reactivated,https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166966,153.064,614.242,no motion above X,False
+SU-45RUM44170183,Reactivated,https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166966,270.468,575.473,no motion above X,True
+SU-45RUM47170327,Reactivated,https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166966,418.456,448.131,no motion above X,True
+SU-45RUM48611575,Reactivated,https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166966,862.089,1005.192,moving,False
+SU-45RUM69792202,Reactivated,https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166966,40.647,232.073,no motion above X,False
+SU-45RVL17918221,Reactivated,https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166966,357.655,363.016,"searched, not measurable",False
+SU-45RVL18338263,Reactivated,https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166966,28.356,356.646,no motion above X,True
+SU-45RVL29588317,Reactivated,https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166966,172.632,355.842,no motion above X,True
+SU-45RVL29978278,Reactivated,https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166966,0.000,441.043,no motion above X,True
+SU-45RTM64614224,Monsoon,https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166966,390.276,628.078,no motion above X,True
+SU-45RTM73615778,Monsoon,https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166966,428.433,763.909,no motion above X,True
+SU-45RTM74275895,Monsoon,https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166966,487.860,634.205,no motion above X,True
+SU-45RTM84805100,Monsoon,https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166966,160.129,605.552,no motion above X,True
+SU-45RTM95516261,Monsoon,https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166966,446.525,449.408,no motion above X,True
+SU-45RTM97554356,Monsoon,https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166966,213.523,402.319,no motion above X,False
+SU-45RUM00255427,Monsoon,https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166966,348.203,458.870,no motion above X,True
+SU-45RUM03344791,Monsoon,https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166966,116.385,640.945,no motion above X,True
+SU-45RUM05143384,Monsoon,https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166966,271.451,504.090,"searched, not measurable",True
+SU-45RUM05506069,Monsoon,https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166966,354.827,787.908,no motion above X,True
+SU-45RUM08864428,Monsoon,https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166966,153.064,614.242,no motion above X,False
+SU-45RUM24734461,Monsoon,https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166966,358.901,365.375,no motion above X,True
+SU-45RUM25574533,Monsoon,https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166966,544.773,676.604,no motion above X,True
+SU-45RUM28994992,Monsoon,https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166966,625.291,639.155,no motion above X,True
+SU-45RUM34334713,Monsoon,https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166966,160.336,673.634,no motion above X,False
+SU-45RUM38864599,Monsoon,https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166966,247.026,707.040,no motion above X,False
+SU-45RUM43484158,Monsoon,https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166966,470.657,479.628,no motion above X,False
+SU-45RUM43814095,Monsoon,https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166966,376.040,497.224,no motion above X,False
+SU-45RUM44170183,Monsoon,https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166966,270.468,575.473,no motion above X,True
+SU-45RUM47170327,Monsoon,https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166966,418.456,448.131,no motion above X,True
+SU-45RUM47562061,Monsoon,https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166966,234.393,302.776,"searched, not measurable",False
+SU-45RUM47745001,Monsoon,https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166966,325.065,361.830,no motion above X,True
+SU-45RUM48042079,Monsoon,https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166966,41.724,359.048,"searched, not measurable",False
+SU-45RUM48162109,Monsoon,https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166966,187.370,228.966,"searched, not measurable",False
+SU-45RUM48255067,Monsoon,https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166966,385.558,499.810,no motion above X,True
+SU-45RUM48374992,Monsoon,https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166966,338.219,532.285,no motion above X,False
+SU-45RUM48611575,Monsoon,https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166966,862.089,1005.192,moving,False
+SU-45RUM48701395,Monsoon,https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166966,578.786,869.163,"searched, not measurable",False
+SU-45RUM49003123,Monsoon,https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166966,141.302,678.507,no motion above X,False
+SU-45RUM49361446,Monsoon,https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166966,685.907,1043.918,no motion above X,False
+SU-45RUM50440267,Monsoon,https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166966,361.336,465.379,no motion above X,True
+SU-45RUM51583153,Monsoon,https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166966,404.643,541.357,not observable,False
+SU-45RUM51913795,Monsoon,https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166966,292.672,359.845,no motion above X,False
+SU-45RUM52032268,Monsoon,https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166966,278.654,732.122,no motion above X,False
+SU-45RUM52213156,Monsoon,https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166966,205.674,573.978,no motion above X,False
+SU-45RUM52783729,Monsoon,https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166966,0.796,845.268,no motion above X,False
+SU-45RUM53293795,Monsoon,https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166966,363.745,518.379,moving,False
+SU-45RUM53293864,Monsoon,https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166966,333.705,356.245,"searched, not measurable",False
+SU-45RUM55900825,Monsoon,https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166966,0.000,417.004,no motion above X,True
+SU-45RUM64244050,Monsoon,https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166966,508.348,620.737,moving,False
+SU-45RUM64813987,Monsoon,https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166966,233.759,291.201,not observable,False
+SU-45RUM69792202,Monsoon,https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166966,40.647,232.073,no motion above X,False
+SU-45RUM78820837,Monsoon,https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166966,262.696,465.995,no motion above X,False
+SU-45RUM85750927,Monsoon,https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166966,721.497,772.116,moving,True
+SU-45RVL04839514,Monsoon,https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166966,461.832,490.553,no motion above X,True
+SU-45RVL05379541,Monsoon,https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166966,409.121,415.628,no motion above X,False
+SU-45RVL07178485,Monsoon,https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166966,300.003,605.079,no motion above X,True
+SU-45RVL17829775,Monsoon,https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166966,364.380,631.035,no motion above X,True
+SU-45RVL17918221,Monsoon,https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166966,357.655,363.016,"searched, not measurable",False
+SU-45RVL18338263,Monsoon,https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166966,28.356,356.646,no motion above X,True
+SU-45RVL18369679,Monsoon,https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166966,529.189,638.258,no motion above X,True
+SU-45RVL18549769,Monsoon,https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166966,383.593,505.225,no motion above X,True
+SU-45RVL25929091,Monsoon,https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166966,79.987,562.127,no motion above X,True
+SU-45RVL29588317,Monsoon,https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166966,172.632,355.842,no motion above X,True
+SU-45RVL29978278,Monsoon,https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166966,0.000,441.043,no motion above X,True
+SU-45RVL33248929,Monsoon,https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166966,182.542,270.811,"searched, not measurable",False
+SU-45RVL34448719,Monsoon,https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166966,383.463,533.092,no motion above X,True
+SU-45RVL35018044,Monsoon,https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166966,196.461,522.782,no motion above X,True
+SU-45RVL36848746,Monsoon,https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166966,240.645,693.127,no motion above X,True
+SU-45RVM19770207,Monsoon,https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166966,513.774,559.060,no motion above X,True
+SU-45RVM20190135,Monsoon,https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166966,180.708,426.850,"searched, not measurable",True
+SU-45RVM20640243,Monsoon,https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166966,424.513,532.823,no motion above X,True
+SU-45RVM20790111,Monsoon,https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166966,363.572,548.716,no motion above X,False
+SU-45RTM64614224,RecentRain,https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166966,390.276,628.078,no motion above X,True
+SU-45RTM73615778,RecentRain,https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166966,428.433,763.909,no motion above X,True
+SU-45RTM74275895,RecentRain,https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166966,487.860,634.205,no motion above X,True
+SU-45RTM84805100,RecentRain,https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166966,160.129,605.552,no motion above X,True
+SU-45RTM95516261,RecentRain,https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166966,446.525,449.408,no motion above X,True
+SU-45RTM97554356,RecentRain,https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166966,213.523,402.319,no motion above X,False
+SU-45RUM00255427,RecentRain,https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166966,348.203,458.870,no motion above X,True
+SU-45RUM03344791,RecentRain,https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166966,116.385,640.945,no motion above X,True
+SU-45RUM05143384,RecentRain,https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166966,271.451,504.090,"searched, not measurable",True
+SU-45RUM08864428,RecentRain,https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166966,153.064,614.242,no motion above X,False
+SU-45RUM24734461,RecentRain,https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166966,358.901,365.375,no motion above X,True
+SU-45RUM25574533,RecentRain,https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166966,544.773,676.604,no motion above X,True
+SU-45RUM28994992,RecentRain,https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166966,625.291,639.155,no motion above X,True
+SU-45RUM38864599,RecentRain,https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166966,247.026,707.040,no motion above X,False
+SU-45RUM44170183,RecentRain,https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166966,270.468,575.473,no motion above X,True
+SU-45RUM47170327,RecentRain,https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166966,418.456,448.131,no motion above X,True
+SU-45RUM47562061,RecentRain,https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166966,234.393,302.776,"searched, not measurable",False
+SU-45RUM48042079,RecentRain,https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166966,41.724,359.048,"searched, not measurable",False
+SU-45RUM48162109,RecentRain,https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166966,187.370,228.966,"searched, not measurable",False
+SU-45RUM48701395,RecentRain,https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166966,578.786,869.163,"searched, not measurable",False
+SU-45RUM49003123,RecentRain,https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166966,141.302,678.507,no motion above X,False
+SU-45RUM49361446,RecentRain,https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166966,685.907,1043.918,no motion above X,False
+SU-45RUM50440267,RecentRain,https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166966,361.336,465.379,no motion above X,True
+SU-45RUM51583153,RecentRain,https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166966,404.643,541.357,not observable,False
+SU-45RUM52213156,RecentRain,https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166966,205.674,573.978,no motion above X,False
+SU-45RUM53293795,RecentRain,https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166966,363.745,518.379,moving,False
+SU-45RUM53293864,RecentRain,https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166966,333.705,356.245,"searched, not measurable",False
+SU-45RUM64244050,RecentRain,https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166966,508.348,620.737,moving,False
+SU-45RUM64813987,RecentRain,https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166966,233.759,291.201,not observable,False
+SU-45RUM69792202,RecentRain,https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166966,40.647,232.073,no motion above X,False
+SU-45RUM85750927,RecentRain,https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166966,721.497,772.116,moving,True
+SU-45RVL04839514,RecentRain,https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166966,461.832,490.553,no motion above X,True
+SU-45RVL05379541,RecentRain,https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166966,409.121,415.628,no motion above X,False
+SU-45RVL07178485,RecentRain,https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166966,300.003,605.079,no motion above X,True
+SU-45RVL17829775,RecentRain,https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166966,364.380,631.035,no motion above X,True
+SU-45RVL18369679,RecentRain,https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166966,529.189,638.258,no motion above X,True
+SU-45RVL18549769,RecentRain,https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166966,383.593,505.225,no motion above X,True
+SU-45RVL29588317,RecentRain,https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166966,172.632,355.842,no motion above X,True
+SU-45RVL29978278,RecentRain,https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166966,0.000,441.043,no motion above X,True
+SU-45RVL34448719,RecentRain,https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166966,383.463,533.092,no motion above X,True
+SU-45RVL35018044,RecentRain,https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166966,196.461,522.782,no motion above X,True
+SU-45RVL36848746,RecentRain,https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166966,453.603,693.127,no motion above X,True
+SU-45RVM19770207,RecentRain,https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166966,513.774,559.060,no motion above X,True
+SU-45RVM20190135,RecentRain,https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166966,180.708,426.850,"searched, not measurable",True
+SU-45RVM20640243,RecentRain,https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166966,424.513,532.823,no motion above X,True
+SU-45RVM20790111,RecentRain,https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item166966,363.572,548.716,no motion above X,False
+SU-45RTM77064029,Quake,10.5066/P9GJS016,295.704,603.419,no motion above X,True
+SU-45RTM78444176,Quake,10.5066/P9GJS016,293.805,390.760,no motion above X,True
+SU-45RTM78894074,Quake,10.5066/P9GJS016,448.397,536.841,no motion above X,True
+SU-45RTM79044245,Quake,10.5066/P9GJS016,122.047,433.839,no motion above X,False
+SU-45RTM80034431,Quake,10.5066/P9GJS016,152.273,424.831,no motion above X,True
+SU-45RTM81474440,Quake,10.5066/P9GJS016,355.205,500.955,no motion above X,True
+SU-45RUM05143384,Quake,10.5066/P9GJS016,292.574,504.090,"searched, not measurable",True
+SU-45RUM07723873,Quake,10.5066/P9GJS016,322.618,456.052,no motion above X,True
+SU-45RUM08113975,Quake,10.5066/P9GJS016,538.539,862.546,no motion above X,True
+SU-45RUM20832724,Quake,10.5066/P9GJS016,610.478,681.246,no motion above X,True
+SU-45RUM21492769,Quake,10.5066/P9GJS016,33.339,396.943,no motion above X,True
+SU-45RUM21762724,Quake,10.5066/P9GJS016,234.184,384.478,no motion above X,True
+SU-45RUM28062943,Quake,10.5066/P9GJS016,83.465,646.508,no motion above X,True
+SU-45RUM42732040,Quake,10.5066/P9GJS016,168.655,322.478,"searched, not measurable",False
+SU-45RUM42940936,Quake,10.5066/P9GJS016,153.187,435.487,no motion above X,True
+SU-45RUM43122082,Quake,10.5066/P9GJS016,252.852,543.997,no motion above X,False
+SU-45RUM43572154,Quake,10.5066/P9GJS016,340.930,599.848,no motion above X,False
+SU-45RUM43811761,Quake,10.5066/P9GJS016,39.872,342.301,no motion above X,False
+SU-45RUM44202289,Quake,10.5066/P9GJS016,132.325,426.514,no motion above X,False
+SU-45RUM44322145,Quake,10.5066/P9GJS016,446.470,688.774,moving,False
+SU-45RUM44382340,Quake,10.5066/P9GJS016,157.043,357.849,no motion above X,False
+SU-45RUM44441746,Quake,10.5066/P9GJS016,22.386,491.720,no motion above X,False
+SU-45RUM45042394,Quake,10.5066/P9GJS016,310.559,318.005,no motion above X,False
+SU-45RUM45311800,Quake,10.5066/P9GJS016,392.960,446.530,no motion above X,False
+SU-45RUM45431875,Quake,10.5066/P9GJS016,375.478,576.717,no motion above X,False
+SU-45RUM45612610,Quake,10.5066/P9GJS016,755.235,774.709,no motion above X,False
+SU-45RUM45702043,Quake,10.5066/P9GJS016,279.066,443.957,no motion above X,False
+SU-45RUM45881956,Quake,10.5066/P9GJS016,99.223,542.679,no motion above X,False
+SU-45RUM46031893,Quake,10.5066/P9GJS016,46.871,346.873,no motion above X,False
+SU-45RUM46302040,Quake,10.5066/P9GJS016,279.331,433.509,no motion above X,False
+SU-45RUM46391365,Quake,10.5066/P9GJS016,355.917,458.870,no motion above X,False
+SU-45RUM46872079,Quake,10.5066/P9GJS016,175.995,629.444,no motion above X,False
+SU-45RUM47171395,Quake,10.5066/P9GJS016,414.919,680.615,no motion above X,False
+SU-45RUM47562061,Quake,10.5066/P9GJS016,159.208,302.776,"searched, not measurable",False
+SU-45RUM47623018,Quake,10.5066/P9GJS016,63.667,680.615,no motion above X,False
+SU-45RUM48042079,Quake,10.5066/P9GJS016,4.229,359.048,"searched, not measurable",False
+SU-45RUM48162109,Quake,10.5066/P9GJS016,165.485,228.966,"searched, not measurable",False
+SU-45RUM48611575,Quake,10.5066/P9GJS016,154.247,1005.192,moving,False
+SU-45RUM48611836,Quake,10.5066/P9GJS016,486.024,526.332,no motion above X,False
+SU-45RUM49242169,Quake,10.5066/P9GJS016,59.723,555.462,no motion above X,False
+SU-45RUM49302232,Quake,10.5066/P9GJS016,74.028,281.191,"searched, not measurable",False
+SU-45RUM49422289,Quake,10.5066/P9GJS016,598.986,606.969,no motion above X,False
+SU-45RUM49451926,Quake,10.5066/P9GJS016,325.548,397.664,no motion above X,False
+SU-45RUM49871659,Quake,10.5066/P9GJS016,982.831,987.509,no motion above X,False
+SU-45RUM50142193,Quake,10.5066/P9GJS016,225.491,315.291,"searched, not measurable",False
+SU-45RUM51042319,Quake,10.5066/P9GJS016,457.166,708.457,no motion above X,False
+SU-45RUM51760429,Quake,10.5066/P9GJS016,29.491,309.791,"searched, not measurable",True
+SU-45RUM52032268,Quake,10.5066/P9GJS016,303.149,732.122,no motion above X,False
+SU-45RUM52242364,Quake,10.5066/P9GJS016,0.000,558.548,no motion above X,False
+SU-45RUM52362526,Quake,10.5066/P9GJS016,223.266,480.821,"searched, not measurable",False
+SU-45RUM52390342,Quake,10.5066/P9GJS016,504.614,666.365,no motion above X,True
+SU-45RUM52992514,Quake,10.5066/P9GJS016,93.552,189.990,"searched, not measurable",False
+SU-45RUM53082253,Quake,10.5066/P9GJS016,0.000,269.220,"searched, not measurable",False
+SU-45RUM53262517,Quake,10.5066/P9GJS016,360.433,395.134,"searched, not measurable",False
+SU-45RUM53532334,Quake,10.5066/P9GJS016,350.163,563.399,no motion above X,False
+SU-45RUM53712094,Quake,10.5066/P9GJS016,386.055,755.803,no motion above X,False
+SU-45RUM54012253,Quake,10.5066/P9GJS016,341.575,427.855,no motion above X,False
+SU-45RUM54282328,Quake,10.5066/P9GJS016,0.000,591.189,"searched, not measurable",False
+SU-45RUM54492040,Quake,10.5066/P9GJS016,109.408,525.787,no motion above X,False
+SU-45RUM54732253,Quake,10.5066/P9GJS016,252.712,339.781,"searched, not measurable",False
+SU-45RUM55210579,Quake,10.5066/P9GJS016,306.157,390.026,no motion above X,True
+SU-45RUM55330879,Quake,10.5066/P9GJS016,370.148,381.861,no motion above X,True
+SU-45RUM55662238,Quake,10.5066/P9GJS016,413.335,423.481,no motion above X,False
+SU-45RUM55750951,Quake,10.5066/P9GJS016,338.193,578.453,no motion above X,True
+SU-45RUM55900825,Quake,10.5066/P9GJS016,192.539,417.004,no motion above X,True
+SU-45RUM56200882,Quake,10.5066/P9GJS016,51.965,489.091,no motion above X,True
+SU-45RUM56262076,Quake,10.5066/P9GJS016,256.670,778.030,no motion above X,False
+SU-45RUM56533978,Quake,10.5066/P9GJS016,482.655,510.303,no motion above X,False
+SU-45RUM56561005,Quake,10.5066/P9GJS016,174.396,298.007,"searched, not measurable",False
+SU-45RUM56622196,Quake,10.5066/P9GJS016,471.655,630.127,no motion above X,False
+SU-45RUM57223906,Quake,10.5066/P9GJS016,91.005,432.185,no motion above X,False
+SU-45RUM57522187,Quake,10.5066/P9GJS016,249.107,673.421,no motion above X,False
+SU-45RUM58363045,Quake,10.5066/P9GJS016,66.655,1073.414,no motion above X,False
+SU-45RUM58872910,Quake,10.5066/P9GJS016,30.642,580.924,"searched, not measurable",False
+SU-45RUM59201806,Quake,10.5066/P9GJS016,345.821,404.095,"searched, not measurable",False
+SU-45RUM59653147,Quake,10.5066/P9GJS016,578.071,824.335,moving,False
+SU-45RUM59681785,Quake,10.5066/P9GJS016,212.242,273.443,"searched, not measurable",False
+SU-45RUM59711836,Quake,10.5066/P9GJS016,0.000,407.625,no motion above X,False
+SU-45RUM60280477,Quake,10.5066/P9GJS016,433.534,590.704,no motion above X,True
+SU-45RUM61092784,Quake,10.5066/P9GJS016,885.709,1010.167,no motion above X,False
+SU-45RUM62172661,Quake,10.5066/P9GJS016,257.284,564.669,"searched, not measurable",False
+SU-45RUM62261767,Quake,10.5066/P9GJS016,10.353,339.781,no motion above X,False
+SU-45RUM62441872,Quake,10.5066/P9GJS016,480.153,609.325,no motion above X,False
+SU-45RUM62922709,Quake,10.5066/P9GJS016,518.053,579.442,no motion above X,False
+SU-45RUM64482040,Quake,10.5066/P9GJS016,383.927,711.886,moving,False
+SU-45RUM65262853,Quake,10.5066/P9GJS016,488.346,815.073,"searched, not measurable",False
+SU-45RUM66583366,Quake,10.5066/P9GJS016,398.989,464.147,moving,False
+SU-45RUM67092475,Quake,10.5066/P9GJS016,407.948,417.004,no motion above X,False
+SU-45RUM67363270,Quake,10.5066/P9GJS016,566.331,660.319,"searched, not measurable",False
+SU-45RUM67661974,Quake,10.5066/P9GJS016,0.000,611.202,no motion above X,False
+SU-45RUM67662412,Quake,10.5066/P9GJS016,330.229,875.076,no motion above X,False
+SU-45RUM70271836,Quake,10.5066/P9GJS016,245.631,546.099,"searched, not measurable",False
+SU-45RUM70301944,Quake,10.5066/P9GJS016,658.556,880.136,no motion above X,False
+SU-45RUM70931425,Quake,10.5066/P9GJS016,179.471,518.103,"searched, not measurable",False
+SU-45RUM71351488,Quake,10.5066/P9GJS016,655.408,659.451,"searched, not measurable",False
+SU-45RUM71411884,Quake,10.5066/P9GJS016,124.354,194.461,no motion above X,False
+SU-45RUM71830993,Quake,10.5066/P9GJS016,641.594,788.635,no motion above X,True
+SU-45RUM71921965,Quake,10.5066/P9GJS016,181.883,246.442,no motion above X,False
+SU-45RUM71950903,Quake,10.5066/P9GJS016,0.000,348.932,no motion above X,True
+SU-45RUM72282001,Quake,10.5066/P9GJS016,132.805,192.239,no motion above X,False
+SU-45RUM72491710,Quake,10.5066/P9GJS016,134.504,500.955,"searched, not measurable",False
+SU-45RUM72911203,Quake,10.5066/P9GJS016,172.810,598.653,no motion above X,False
+SU-45RUM72942076,Quake,10.5066/P9GJS016,26.983,569.971,no motion above X,False
+SU-45RUM73001989,Quake,10.5066/P9GJS016,140.868,596.015,no motion above X,False
+SU-45RUM73061839,Quake,10.5066/P9GJS016,88.402,238.166,"searched, not measurable",False
+SU-45RUM73211746,Quake,10.5066/P9GJS016,342.707,555.720,"searched, not measurable",False
+SU-45RUM74143171,Quake,10.5066/P9GJS016,27.540,528.504,"searched, not measurable",False
+SU-45RUM74381239,Quake,10.5066/P9GJS016,169.128,442.017,no motion above X,False
+SU-45RUM74412010,Quake,10.5066/P9GJS016,201.451,492.883,"searched, not measurable",False
+SU-45RUM74501845,Quake,10.5066/P9GJS016,427.656,450.363,moving,False
+SU-45RUM74503078,Quake,10.5066/P9GJS016,147.609,553.654,no motion above X,False
+SU-45RUM74592400,Quake,10.5066/P9GJS016,39.101,354.228,no motion above X,False
+SU-45RUM75101815,Quake,10.5066/P9GJS016,255.559,262.757,moving,False
+SU-45RUM75161959,Quake,10.5066/P9GJS016,55.298,722.075,no motion above X,False
+SU-45RUM75251776,Quake,10.5066/P9GJS016,60.356,196.659,"searched, not measurable",False
+SU-45RUM75341719,Quake,10.5066/P9GJS016,400.956,506.358,"searched, not measurable",False
+SU-45RUM75461521,Quake,10.5066/P9GJS016,231.532,387.447,"searched, not measurable",False
+SU-45RUM75490915,Quake,10.5066/P9GJS016,551.212,553.136,no motion above X,True
+SU-45RUM75491578,Quake,10.5066/P9GJS016,174.497,324.250,"searched, not measurable",True
+SU-45RUM75491812,Quake,10.5066/P9GJS016,152.326,220.684,moving,False
+SU-45RUM75522964,Quake,10.5066/P9GJS016,374.534,641.392,no motion above X,False
+SU-45RUM75524128,Quake,10.5066/P9GJS016,353.787,554.429,"searched, not measurable",False
+SU-45RUM76210927,Quake,10.5066/P9GJS016,102.511,405.511,no motion above X,True
+SU-45RUM76240972,Quake,10.5066/P9GJS016,299.308,331.242,no motion above X,True
+SU-45RUM76243819,Quake,10.5066/P9GJS016,369.113,566.442,"searched, not measurable",True
+SU-45RUM76481746,Quake,10.5066/P9GJS016,261.826,741.646,"searched, not measurable",True
+SU-45RUM76511923,Quake,10.5066/P9GJS016,360.524,781.153,"searched, not measurable",True
+SU-45RUM77023795,Quake,10.5066/P9GJS016,51.837,524.696,"searched, not measurable",True
+SU-45RUM77410849,Quake,10.5066/P9GJS016,192.924,572.729,no motion above X,True
+SU-45RUM77412637,Quake,10.5066/P9GJS016,83.683,472.709,"searched, not measurable",False
+SU-45RUM77592484,Quake,10.5066/P9GJS016,0.000,554.946,"searched, not measurable",False
+SU-45RUM77653753,Quake,10.5066/P9GJS016,229.947,432.517,"searched, not measurable",True
+SU-45RUM77681359,Quake,10.5066/P9GJS016,229.006,297.045,"searched, not measurable",True
+SU-45RUM77953714,Quake,10.5066/P9GJS016,30.760,330.376,"searched, not measurable",True
+SU-45RUM78133687,Quake,10.5066/P9GJS016,341.889,518.103,"searched, not measurable",True
+SU-45RUM78280789,Quake,10.5066/P9GJS016,98.463,494.045,no motion above X,True
+SU-45RUM78282511,Quake,10.5066/P9GJS016,356.301,534.970,"searched, not measurable",True
+SU-45RUM78580942,Quake,10.5066/P9GJS016,40.270,511.145,no motion above X,True
+SU-45RUM78820837,Quake,10.5066/P9GJS016,443.019,465.995,no motion above X,False
+SU-45RUM79270948,Quake,10.5066/P9GJS016,566.806,575.971,no motion above X,True
+SU-45RUM80050945,Quake,10.5066/P9GJS016,194.181,308.401,no motion above X,False
+SU-45RUM80110540,Quake,10.5066/P9GJS016,156.052,539.768,no motion above X,True
+SU-45RUM80233969,Quake,10.5066/P9GJS016,277.953,463.838,"searched, not measurable",False
+SU-45RUM80590480,Quake,10.5066/P9GJS016,460.902,470.583,no motion above X,True
+SU-45RUM80681020,Quake,10.5066/P9GJS016,641.598,818.930,no motion above X,True
+SU-45RUM80740642,Quake,10.5066/P9GJS016,355.620,473.617,no motion above X,True
+SU-45RUM80863936,Quake,10.5066/P9GJS016,622.517,655.311,"searched, not measurable",True
+SU-45RUM80950705,Quake,10.5066/P9GJS016,433.379,437.783,no motion above X,True
+SU-45RUM81104065,Quake,10.5066/P9GJS016,213.661,291.692,"searched, not measurable",True
+SU-45RUM81460993,Quake,10.5066/P9GJS016,473.978,484.086,not observable,False
+SU-45RUM81494053,Quake,10.5066/P9GJS016,188.433,331.674,"searched, not measurable",True
+SU-45RUM82093864,Quake,10.5066/P9GJS016,465.956,553.654,"searched, not measurable",True
+SU-45RUM82240939,Quake,10.5066/P9GJS016,452.625,640.051,no motion above X,True
+SU-45RUM82483909,Quake,10.5066/P9GJS016,107.864,221.978,"searched, not measurable",True
+SU-45RUM82662082,Quake,10.5066/P9GJS016,489.221,712.288,moving,True
+SU-45RUM82663822,Quake,10.5066/P9GJS016,202.280,348.110,"searched, not measurable",True
+SU-45RUM82810333,Quake,10.5066/P9GJS016,217.222,465.072,no motion above X,True
+SU-45RUM82963879,Quake,10.5066/P9GJS016,42.417,268.687,"searched, not measurable",True
+SU-45RUM83410900,Quake,10.5066/P9GJS016,226.121,572.979,no motion above X,True
+SU-45RUM83562070,Quake,10.5066/P9GJS016,339.879,547.932,"searched, not measurable",True
+SU-45RUM83620306,Quake,10.5066/P9GJS016,573.241,582.155,no motion above X,True
+SU-45RUM84252139,Quake,10.5066/P9GJS016,127.926,572.729,no motion above X,True
+SU-45RUM84941035,Quake,10.5066/P9GJS016,143.935,419.743,moving,True
+SU-45RUM85481044,Quake,10.5066/P9GJS016,267.547,269.220,moving,True
+SU-45RUM92950609,Quake,10.5066/P9GJS016,494.834,1226.383,no motion above X,True
+SU-45RUM93610450,Quake,10.5066/P9GJS016,568.377,687.941,moving,True
+SU-45RUM94480501,Quake,10.5066/P9GJS016,302.894,589.976,no motion above X,True
+SU-45RUM95110570,Quake,10.5066/P9GJS016,8.732,576.717,no motion above X,True
+SU-45RUM95740588,Quake,10.5066/P9GJS016,102.356,210.042,"searched, not measurable",True
+SU-45RUM95950627,Quake,10.5066/P9GJS016,28.359,221.978,"searched, not measurable",True
+SU-45RUM96130555,Quake,10.5066/P9GJS016,36.454,248.179,no motion above X,True
+SU-45RUM96940729,Quake,10.5066/P9GJS016,227.581,1201.128,no motion above X,True
+SU-45RUM97720588,Quake,10.5066/P9GJS016,147.344,979.353,no motion above X,True
+SU-45RUM97810420,Quake,10.5066/P9GJS016,0.000,252.187,"searched, not measurable",True
+SU-45RUM97840486,Quake,10.5066/P9GJS016,27.424,626.936,moving,True
+SU-45RUM98860453,Quake,10.5066/P9GJS016,463.034,514.218,no motion above X,True
+SU-45RUM57282451,Cliffs,10.1017/jog.2024.57,598.898,810.668,no motion above X,False
+SU-45RUM57372619,Cliffs,10.1017/jog.2024.57,204.561,278.117,"searched, not measurable",False
+SU-45RUM58062577,Cliffs,10.1017/jog.2024.57,369.155,479.030,"searched, not measurable",False
+SU-45RUM58782328,Cliffs,10.1017/jog.2024.57,171.710,214.095,no motion above X,False
+SU-45RUM59172364,Cliffs,10.1017/jog.2024.57,106.338,281.700,no motion above X,False
+SU-45RUM70932985,Cliffs,10.1017/jog.2024.57,428.004,574.477,"searched, not measurable",False
+SU-45RUM71233360,Cliffs,10.1017/jog.2024.57,142.628,183.860,not observable,False
+SU-45RUM71322862,Cliffs,10.1017/jog.2024.57,363.853,708.861,"searched, not measurable",False
+SU-45RUM71473405,Cliffs,10.1017/jog.2024.57,214.241,264.388,no motion above X,False
+SU-45RUM71743615,Cliffs,10.1017/jog.2024.57,350.777,689.189,"searched, not measurable",False
+SU-45RUM72733159,Cliffs,10.1017/jog.2024.57,363.777,686.065,moving,False
+SU-45RUM72763039,Cliffs,10.1017/jog.2024.57,239.657,288.731,moving,False
+SU-45RUM73062376,Cliffs,10.1017/jog.2024.57,374.052,422.465,no motion above X,False
+SU-45RUM73242985,Cliffs,10.1017/jog.2024.57,241.012,338.090,"searched, not measurable",False
+SU-45RUM73303369,Cliffs,10.1017/jog.2024.57,636.595,891.295,no motion above X,False
+SU-45RUM73632349,Cliffs,10.1017/jog.2024.57,258.176,335.112,"searched, not measurable",False
+SU-45RUM73932781,Cliffs,10.1017/jog.2024.57,489.121,849.663,no motion above X,False
+SU-45RUM74143171,Cliffs,10.1017/jog.2024.57,356.951,528.504,"searched, not measurable",False
+SU-45RUM74412484,Cliffs,10.1017/jog.2024.57,350.521,453.848,no motion above X,False
+SU-45RUM74802571,Cliffs,10.1017/jog.2024.57,143.498,233.305,"searched, not measurable",False
+SU-45RUM74862535,Cliffs,10.1017/jog.2024.57,420.737,480.523,"searched, not measurable",False
+SU-45RUM75432637,Cliffs,10.1017/jog.2024.57,564.303,605.788,moving,False

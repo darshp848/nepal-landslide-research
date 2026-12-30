@@ -1,0 +1,12 @@
+site,testable,found_F_D6,chance_F_D6,found_F_D6b,chance_F_D6b,found_D6,chance_D6,found_D6b,chance_D6b,found_D2,chance_D2,found_Br,chance_Br,found_Bt,chance_Bt
+brienz,True,False,0.005,True,0.007,True,0.007,True,0.005,True,0.015,False,0.005,False,0.01
+achoma,False,True,0.0,True,0.007,False,0.0,False,0.007,False,0.005,False,0.007,False,0.013
+baige,True,False,0.005,False,0.013,False,0.0,True,0.013,False,0.003,False,0.015,False,0.01
+xinmo,True,False,0.003,False,0.003,False,0.003,False,0.005,False,0.003,False,0.003,False,0.0
+mudcreek,False,False,0.0,False,0.0,False,0.0,False,0.0,False,0.0,False,0.0,False,0.0
+chamoli,False,False,0.003,False,0.005,False,0.005,False,0.007,False,0.003,False,0.02,False,0.007
+cengalo,True,False,0.005,False,0.005,False,0.022,False,0.018,False,0.01,True,0.018,False,0.007
+joffre,True,False,0.0,False,0.007,False,0.003,False,0.003,False,0.013,False,0.0,False,0.0
+elliot,True,True,0.007,True,0.013,True,0.007,True,0.018,True,0.005,False,0.007,False,0.013
+moosfluh,True,False,0.005,False,0.007,True,0.0,False,0.003,True,0.0,False,0.0,False,0.01
+blatten,True,False,0.0,False,0.007,False,0.0,False,0.007,False,0.003,False,0.003,False,0.01

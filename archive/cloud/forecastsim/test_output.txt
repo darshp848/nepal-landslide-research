@@ -1,0 +1,15 @@
+settings sha256 905bbd218434b13cbc1c7ee206dec992aa8d2fc06767623f1eaeb93ff61b7500
+PASS test_constant_noiseless_creep_no_alarm         300 slopes, all 2432 detector settings, lowest K = 1.05: 0 alarms, 0 watches
+PASS test_invisible_no_satellite_warning            0 satellite alarms and 0 deployments; ground-everywhere control still raises 6804
+PASS test_delay_shifts_lead_exactly                 23293 first alarms, each exactly 2.000 d later (warm-up moved with the delay)
+PASS test_no_ground_alarm_before_install_plus_day   9570 ground alarms; earliest 1.0917 d after installation (limit 1.0417 d)
+PASS test_future_does_not_change_past_alarm         17818 first alarms unchanged when the motion after the cut differs; scoring time has no influence
+PASS test_chunk_and_subset_independent              identical arrays for chunks 120 / 50+7+63 / reversed order, for one scenario alone and for reordered configs
+PASS test_onset_counts                              one 198 d alarm = 1 onset; 3 excursions = 3 onsets; 900 random cases equal a separate implementation
+PASS test_analytic_lead                             simulated minus analytic lead: -0.025 to -0.014 d (36 cases); plain formula, T = 1 d: -0.026 to -0.019 d
+PASS test_displacement_matches_numeric_velocity     4 episodes plus run-up: largest relative difference 5.7e-07
+PASS test_noise_is_carried                          sd of span velocity / floor = 0.500, 0.499, 0.501 (expected 0.5, slightly less where the baseline exceeds the floor)
+PASS test_persistence_expires                       evidence reset after each gap over 36 d (longest 180 d)
+PASS test_csv_round_trip                            names with commas and quotes survive
+PASS test_random_numbers                            unit normal; 20000 simulated slopes match the priors (alpha 2.000+-0.201, 0.90 episodes in 3 yr, 0.90 visible)
+0 failed

@@ -1,0 +1,10 @@
+score,estimate,chance_true_one_is_flagged,flagged_in_1000,flagged_per_true_one
+main,best estimate,0.205,50.155,244.506
+main,low end,0.093,50.043,538.305
+main,high end,0.365,50.315,137.983
+stricter,best estimate,0.128,50.078,390.61
+stricter,low end,0.043,49.993,1163.484
+stricter,high end,0.274,50.224,183.1
+both runs,best estimate,0.229,50.179,218.964
+both runs,low end,0.12,50.07,416.108
+both runs,high end,0.373,50.323,134.871

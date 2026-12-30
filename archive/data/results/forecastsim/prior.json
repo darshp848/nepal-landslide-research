@@ -1,0 +1,63 @@
+{
+  "_comment": "Inputs for sim.py. 'measured' = from our fits in data/forecast/fits.csv; 'assumed' = judgement, covered by a scenario. Velocities mm/day, times days.",
+  "base": {
+    "alpha_mean": 2.0, "alpha_sd": 0.2, "alpha_min": 1.4, "alpha_max": 3.0,
+    "_alpha": "measured: per-slope medians 1.9 (Vajont), 1.9 (Preonzo), 2.05 (Veslemannen), 2.0 (Stampa); sensor scatter within a slope about 0.1-0.3",
+    "T_median_d": 100.0, "T_sigma_ln": 1.3,
+    "_T": "measured where the background was resolved: Veslemannen 14-62 d, Stampa 21-128 d, Preonzo 280-630 d",
+    "v0_median_mm_d": 0.27, "v0_sigma_ln": 1.8,
+    "_v0": "from catalogue background rates of non-glacier slopes (median about 100 mm/yr, range 4 to 5000 mm/yr)",
+    "season_amp_max": 0.6,
+    "p_visible_both": 0.5, "p_visible_one": 0.2,
+    "_visible": "assumed: 50 % of slopes seen from both orbit directions, 20 % from ascending only, 20 % descending only, 10 % from neither",
+    "los_min": 0.3, "los_max": 0.95,
+    "episode_rate_per_yr": 0.3, "episode_R_median": 3.0, "episode_R_sigma_ln": 1.2, "episode_decay_median_d": 30.0,
+    "_episodes": "assumed for the general creeping population; the monitored-sites scenario uses what we measured at Veslemannen 2015-18 and Preonzo 2010",
+    "grad_factor": 1.0, "use_alias_lower_bound": true,
+    "snow_doy": [335, 120], "monsoon_doy": [152, 273],
+    "t_end_d": 1095.0, "warmup_d": 430.0, "horizon_d": 90.0, "refractory_d": 30.0, "watch_memory_d": 400.0
+  },
+  "scenarios": {
+    "base": {},
+    "alpha_low": {"alpha_mean": 1.7},
+    "alpha_high": {"alpha_mean": 2.3},
+    "T_short": {"T_median_d": 30.0},
+    "T_long": {"T_median_d": 300.0},
+    "v0_slow": {"v0_median_mm_d": 0.05},
+    "v0_fast": {"v0_median_mm_d": 1.5},
+    "episodes_monitored_sites": {"episode_rate_per_yr": 1.0, "episode_R_median": 10.0, "episode_R_sigma_ln": 0.9},
+    "episodes_mild": {"episode_rate_per_yr": 0.1, "episode_R_median": 2.0, "episode_R_sigma_ln": 0.8},
+    "smooth_gradient": {"grad_factor": 4.0},
+    "phase_only": {"use_alias_lower_bound": false},
+    "no_snow": {"snow_doy": [0, 0]}
+  },
+  "sensors": {
+    "S1": {"wavelength_mm": 55.5, "sigma_mm": 4.0, "snow_dropout": 0.9, "monsoon_noise_factor": 2.5, "monsoon_dropout": 0.3, "ot_min_mm": 500.0, "ot_sigma_mm": 150.0, "latency_d": 2.0},
+    "NISAR": {"wavelength_mm": 238.0, "sigma_mm": 10.0, "snow_dropout": 0.4, "monsoon_noise_factor": 1.5, "monsoon_dropout": 0.1, "ot_min_mm": 700.0, "ot_sigma_mm": 200.0, "latency_d": 2.0},
+    "ground": {"ground": true, "sigma_mm": 0.3, "latency_d": 0.05}
+  },
+  "configs": [
+    {"name": "C_12d (Sentinel-1, one satellite)", "streams": [{"sensor": "S1", "revisit_d": 12, "geom": 0, "offset_d": 0}, {"sensor": "S1", "revisit_d": 12, "geom": 1, "offset_d": 5}]},
+    {"name": "C_6d (Sentinel-1, two satellites)", "streams": [{"sensor": "S1", "revisit_d": 6, "geom": 0, "offset_d": 0}, {"sensor": "S1", "revisit_d": 6, "geom": 1, "offset_d": 2}]},
+    {"name": "C_3d", "streams": [{"sensor": "S1", "revisit_d": 3, "geom": 0, "offset_d": 0}, {"sensor": "S1", "revisit_d": 3, "geom": 1, "offset_d": 1}]},
+    {"name": "C_1d", "streams": [{"sensor": "S1", "revisit_d": 1, "geom": 0, "offset_d": 0}, {"sensor": "S1", "revisit_d": 1, "geom": 1, "offset_d": 0.5}]},
+    {"name": "L_12d (NISAR)", "streams": [{"sensor": "NISAR", "revisit_d": 12, "geom": 0, "offset_d": 3}, {"sensor": "NISAR", "revisit_d": 12, "geom": 1, "offset_d": 9}]},
+    {"name": "L_6d", "streams": [{"sensor": "NISAR", "revisit_d": 6, "geom": 0, "offset_d": 0}, {"sensor": "NISAR", "revisit_d": 6, "geom": 1, "offset_d": 2}]},
+    {"name": "L_3d", "streams": [{"sensor": "NISAR", "revisit_d": 3, "geom": 0, "offset_d": 0}, {"sensor": "NISAR", "revisit_d": 3, "geom": 1, "offset_d": 1}]},
+    {"name": "L_1d", "streams": [{"sensor": "NISAR", "revisit_d": 1, "geom": 0, "offset_d": 0}, {"sensor": "NISAR", "revisit_d": 1, "geom": 1, "offset_d": 0.5}]},
+    {"name": "C_6d + L_12d (Sentinel-1 and NISAR)", "streams": [{"sensor": "S1", "revisit_d": 6, "geom": 0, "offset_d": 0}, {"sensor": "S1", "revisit_d": 6, "geom": 1, "offset_d": 2}, {"sensor": "NISAR", "revisit_d": 12, "geom": 0, "offset_d": 3}, {"sensor": "NISAR", "revisit_d": 12, "geom": 1, "offset_d": 9}]},
+    {"name": "ground sensor on every slope (daily solution)", "streams": [{"sensor": "ground", "revisit_d": 1, "geom": 0, "offset_d": 0}]}
+  ],
+  "cue_configs": [
+    {"name": "cue: C_6d + L_12d -> ground hourly, 14 d to deploy", "deploy_d": 14, "streams": [{"sensor": "S1", "revisit_d": 6, "geom": 0, "offset_d": 0}, {"sensor": "S1", "revisit_d": 6, "geom": 1, "offset_d": 2}, {"sensor": "NISAR", "revisit_d": 12, "geom": 0, "offset_d": 3}, {"sensor": "NISAR", "revisit_d": 12, "geom": 1, "offset_d": 9}]},
+    {"name": "cue: C_6d + L_12d -> ground hourly, 3 d to deploy", "deploy_d": 3, "streams": [{"sensor": "S1", "revisit_d": 6, "geom": 0, "offset_d": 0}, {"sensor": "S1", "revisit_d": 6, "geom": 1, "offset_d": 2}, {"sensor": "NISAR", "revisit_d": 12, "geom": 0, "offset_d": 3}, {"sensor": "NISAR", "revisit_d": 12, "geom": 1, "offset_d": 9}]},
+    {"name": "cue: C_6d + L_12d -> ground hourly, 30 d to deploy", "deploy_d": 30, "streams": [{"sensor": "S1", "revisit_d": 6, "geom": 0, "offset_d": 0}, {"sensor": "S1", "revisit_d": 6, "geom": 1, "offset_d": 2}, {"sensor": "NISAR", "revisit_d": 12, "geom": 0, "offset_d": 3}, {"sensor": "NISAR", "revisit_d": 12, "geom": 1, "offset_d": 9}]},
+    {"name": "cue: C_12d -> ground hourly, 14 d to deploy", "deploy_d": 14, "streams": [{"sensor": "S1", "revisit_d": 12, "geom": 0, "offset_d": 0}, {"sensor": "S1", "revisit_d": 12, "geom": 1, "offset_d": 5}]}
+  ],
+  "K_grid": [1.5, 2, 3, 4, 6, 8, 12, 16, 24, 32, 48, 64, 100, 150, 250, 400],
+  "Kw_grid": [1.5, 2, 3, 5, 8, 12],
+  "leads_d": [1, 3, 7, 14],
+  "far_targets_per_slope_yr": [1.0, 0.1, 0.01],
+  "ground_step_fail_d": 0.0416667,
+  "ground_step_creep_d": 0.125
+}

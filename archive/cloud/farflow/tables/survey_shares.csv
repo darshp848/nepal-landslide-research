@@ -1,0 +1,12 @@
+group,kind,long,collapses,share,lo,hi
+all,path reaches a river,0,339,0.0,0,0.010822659317415429
+all,river within 10 km,0,83,0.0,0,0.0434711521664418
+all,river within 20 km,0,197,0.0,0,0.018551047617369316
+size,0.1-0.5 km2,0,219,0.0,0,0.016703128093158912
+size,0.5-2 km2,0,105,0.0,0,0.03452221412650563
+size,over 2 km2,0,15,0.0,0,0.218019360910534
+path,enters the valley on a glacier,0,320,0.0,0,0.011461558388074885
+path,enters an ice-free valley,0,19,0.0,0,0.17646691180696536
+survey,StElias,0,218,0.0,0,0.016779101523217443
+survey,Chugach,0,98,0.0,0,0.03694198703519287
+survey,GlacierBay,0,23,0.0,0,0.14818512891522437

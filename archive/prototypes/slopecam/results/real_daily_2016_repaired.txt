@@ -1,0 +1,7 @@
+pictures 123 usable 107
+pictures in which each zone was measured [82, 89, 65, 95, 79, 88, 101, 106, 61, 103]
+scatter px, still zones [[0.191, 0.114], [0.118, 0.162], [0.159, 0.16], [0.101, 0.143]]
+end minus start px [[0.46, -0.2], [0.11, -0.39], [0.11, 0.26], [0.11, -0.31], [1.12, 7.51], [-1.39, 5.19], [-0.48, 4.62], [0.15, -0.18], [-1.24, 4.28], [0.52, -0.29]]
+pictures in which a zone was called MOVED, still: [0, 3, 4, 0] rubble: [65, 68, 77, 6, 45, 2]
+planted 0.54 px: found with the right size and direction 43 of 44 where the zone was measured on 3 of the 4 days; not measured 8
+planted 0.81 px: found with the right size and direction 43 of 43 where the zone was measured on 3 of the 4 days; not measured 9

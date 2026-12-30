@@ -1,0 +1,7 @@
+EXPLORATORY TEST X1 (sign-flip + TFCE). Written 2026-12-24 01:26:29 UTC, before running. NOT blind: the slope has been seen.
+The frozen rule in blind_rule.txt and its results are unchanged.
+Data: ten summer maps (2015-2024) of downslope rate per pixel, same recipe as the registered summer test; slope >= 20 deg; pixels with >= 8 summers.
+Statistic: one-sample t over summers per pixel, then threshold-free cluster enhancement (E=0.5, H=2, 8 neighbours, step 0.2).
+Null: whole summer maps sign-flipped together, all 512 distinct patterns, maximum over the window -> family-wise p.
+Pass: any scar pixel with family-wise p < 0.05. Always reported: number of downslope and upslope patches passing, and between-summer map correlation
+(a persistent, place-fixed error breaks the null, since it does not flip sign from year to year).

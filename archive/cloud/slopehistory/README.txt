@@ -1,0 +1,10 @@
+slopehistory package
+slopehistory.md  the report. figures/  three figures. tables/  results. readings/  the readers' answers as hashed (A = part A, T = added Alaska history test, B, C, K = added sight test in High Mountain Asia).
+key/  answer keys and lists of the satellite scenes used (codes to places). frozen.txt  hashes and times, in order, with the amendment and the additions.
+scripts/  all programs, reading rules and scoring rules. Order: a1_draw, a2_sheets, a3_score; b1_draw, b1b_keys, b0_historytest, b2_sheets, b2b_debris, b3_score; c1_score; d1_himalayatest; figures. Pictures are fetched from open archives, no login.
+Notes
+- During the readings the keys were out of the readers' folders, but not locked away: besides the encrypted copies, plain copies lay in another folder of the same machine. The readers were told not to look elsewhere; nothing shows whether they did. frozen.txt also lists the hash of one encrypted copy, which is left out here because it opens to key/partA_key.csv (same hash as frozen).
+- frozen.txt shows earlier hashes of b2_sheets.py, reading_rule_B.md and scoring_B.md, replaced by the logged amendment and one logged repair before any reading; the last hash of each file is the one that ran, except for the part C sheets: they were made with the amended b2_sheets.py (hash 0b939188...) before the repair, which only skips broken picture files.
+- examplesB_key.csv holds the teaching examples. The picture sheets themselves (about 1,100 images) are left out for size; the scripts remake them.
+- Known slips: four pairs of slopes lie under 4 km apart, so their 2 km circles overlap a little: a like slope of Shikorchi and the Shuraki Kapali case (3.0 km), and three pairs of like slopes (3.3 to 3.9 km). No collapse was called on any of the eight. Case points come from the lists; at two Nepal sites (Saldim, Nupchu) the listed point is a lake or a debris cone, not the source.
+- Codes for like slopes are data, not a forecast. No standing slope is named as likely to fall.

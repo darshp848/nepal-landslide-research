@@ -1,0 +1,35 @@
+airtest: rules fixed before anything was computed
+=================================================
+Question: is the slow downslope motion left in the 72-96 day pairs real, or left over from air layers that follow height (stratified troposphere)?
+Known before writing: the results of fillcat and pairtest. No height difference, no single-season range and no leave-one-year-out number had been computed. (Season medians by pair length were seen in pairtest.)
+
+UNITS
+- The 233 of the 811 that pass pairtest on 72-96 day pairs, one look each, same flagged pixels, same phasors as pairtest. Their matched quiet units (2 each), same equal-sized patches.
+- WARNING stated in advance: the 233 were chosen because their long-pair range lies above zero. Among them the sign CANNOT flip. So the same test is also run on groups not chosen by long-pair speed: (A) all units of the 811 measured on 72-96 day pairs, passing or not; (B) the quiet patches. The marks use the 233, as asked; A and B are reported beside them.
+
+HEIGHT DIFFERENCE
+- dh = mean height of the patch minus the height of its reference: the Gaussian mean (sigma 1.5 km, the one used for the phase) of height over the same allowed ground, weighted by the mean squared coherence of the 72-96 day pairs. Heights from the frame's own LiCSAR height file. The patch itself is inside the reference, as in the phase.
+- Above: dh > +50 m. Level: within 50 m. Below: dh < -50 m.
+- The search had already removed one height slope per pair and block, so only a local remainder can be left.
+
+(1) HEIGHT
+- Median LONG speed along the slope in the three classes, 95 % range from 2,000 draws of 0.1 degree cells. Ratio below/above with range.
+- Growth: least-squares slope of speed against dh (cm/yr per 100 m), and Spearman correlation, ranges from the same draws; for the 233, A and B. For B also in line of sight, + towards the satellite, because an air error follows height in line of sight whichever way the slope faces.
+- Air estimate: the line-of-sight slope of B times each patch's dh, turned to along-slope. Its size against the unit's speed is reported.
+
+(2) SAME SEASON
+- Only 72-96 day pairs with both dates in May-October of one year, or both in November-April of one winter; together and each season apart. At least 30 pairs with signal: "can be measured". Still downslope: speed above zero; clearly: 95 % range (300 date draws) above zero.
+
+(3) LEAVE ONE YEAR OUT
+- For each calendar year 2015-2025: drop every long pair with either date in it, recompute speed and 95 % range (300 date draws). A unit survives if the range lies above zero for every year left out. If fewer than 30 pairs remain for some year, it does not count as surviving, and the number of such units is given.
+
+MARKS (as given)
+- REMAINING MOTION HOLDS: median of patches below / median of patches above >= 0.6, same sign, and >= 60 % of the 233 survive (3).
+- LIKELY AIR: the sign flips or the ratio is below 0.3. Otherwise PARTLY.
+- If either class has under 10 units, this is said and the ratio is called weak.
+
+COLUMN airtest IN states.csv (the 233; blank elsewhere)
+- passes: survives (3), and the lower end of its all-years range stays above zero after subtracting the air estimate (slope of B at the end of its 95 % range that is worst for the unit).
+- cannot tell: does not pass, and some year leaves under 30 pairs.
+- fails: the rest.
+No limit is changed after the first number. Additions are called "added later".

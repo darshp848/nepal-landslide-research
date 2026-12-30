@@ -1,0 +1,7 @@
+item,watt,hours_a_day,Wh_a_day,basis
+"GNSS and computer, 15 min every 3 h",0.55,2.0,1.1,guess from data sheets
+Radio sending raw data and status,0.4,0.086,0.034,guess: 24 kB a session at 5 kbit/s
+Tilt every 10 min,0.03,0.08,0.002,guess
+"Vibration chip, always on",0.0007,24.0,0.017,guess
+Sleep,5e-05,24.0,0.001,reported about 10 microamps (Iceland)
+TOTAL,,,1.15,"7 cells give 257 Wh at -25 C (60 % of label, guess): 223 days without sun; at the 1 W reported for the Iceland unit while awake: 125 days"

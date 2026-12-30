@@ -1,0 +1,47 @@
+# Settings of slopewatch. Rules live here, not in the code, so a better rule can replace them.
+
+[watch]
+satellite = "nisar"          # the only one built; "sentinel1" has a place but no code
+repeat_days = 12             # NISAR repeats its track every 12 days
+since = "2025-10-01"         # oldest image to ask the catalogue for
+# A pass is overdue when no level 2 file of it is public after normal_late_hours. If its urgent file alone is late, the page says so.
+# ASF states 36-72 h for normal and about 6 h for urgent level 2 files (NISAR Data User Guide, read 24 Dec 2026).
+normal_late_hours = 96
+pair_late_hours = 240        # files made from two images (GOFF, GUNW) take longer: middle value 99 h, worst tenth over 523 h (docs/notes/nisar.md)
+urgent_late_hours = 24
+urgent_expected_after = 2    # urgent files are expected if this many of the track's last passes had them
+
+[measure]
+layer = "layer2"             # middle one of three matching window sizes; the others are shown beside it
+ring_inner_m = 500           # surroundings: this far from the edge of the area ...
+ring_outer_m = 1500          # ... to this far
+max_abs_offset_m = 30        # larger values are matching blunders
+min_cells = 8                # fewer usable 80 m cells: refuse
+min_valid_fraction = 0.3     # less of the area usable: refuse (the report says how much was usable)
+max_cell_scatter_cm = 30     # cells disagree more than this: refuse (scatter check R06 in docs/notes/nisar.md)
+control_radius_m = 10000     # same outline is laid on places this near to learn the error
+control_count = 200
+min_controls = 30            # fewer usable places: refuse
+smear_m = 240                # width of the matching window, only used if the file does not state it (a guess); it blurs the edges of a moving area
+error_floor_cm = 10          # the stated error is never smaller
+flag_floor_cm = 20           # never flag less than this
+flag_times_error = 1.25      # flag only beyond this many times the stated error
+min_sensitivity = 0.3        # below this share of downslope motion in the viewing line: "looks the wrong way"
+
+# Corridors: boxes as west, south, east, north in degrees.
+[[corridor]]
+id = "central_nepal"
+name = "Central Nepal (box of the known answers)"
+box = [84.0, 27.5, 86.5, 29.0]
+
+[[corridor]]
+id = "bhotekoshi_trishuli"
+name = "Bhote Koshi and Trishuli, Rasuwagadhi to Syabrubesi"
+box = [85.25, 28.10, 85.60, 28.40]
+
+  # Areas a person has listed. This one has ALREADY collapsed (26 August 2026); it is an example, not a warning.
+  # The outline is a rough box around the published centre, not a survey.
+  [[corridor.area]]
+  id = "scar_2026"
+  name = "Scar of the collapse of 26 August 2026 (already fallen)"
+  outline = [[85.5201, 28.2844], [85.5301, 28.2844], [85.5301, 28.2924], [85.5201, 28.2924]]

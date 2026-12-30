@@ -233,3 +233,6 @@
 !/followup/two-slopes/README.md
 !/followup/p523-snow/README.md
 !/followup/p523-forecast/README.md
+
+# Only the reviewed archive snapshot is tracked. Keep new local files ignored.
+!/methods/regional/README.md

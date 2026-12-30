@@ -1,0 +1,53 @@
+site,window,quantity,first_run,rerun_with_repair,same
+baige_2018,W10,speed_m_yr,2.957,2.957,True
+baige_2018,W10,range5_m_yr,1.196,1.196,True
+baige_2018,W10,range95_m_yr,3.243,3.243,True
+baige_2018,W10,percentile_among_like,100.0,100.0,True
+baige_2018,W10,like_n,80.0,80.0,True
+baige_2018,W10,like_median_m_yr,0.003,0.003,True
+baige_2018,W10,like_p95_m_yr,0.217,0.217,True
+baige_2018,W10,stable_n,80.0,80.0,True
+baige_2018,W10,stable_ground_sd_m_yr,0.254,0.254,True
+baige_2018,W10,smallest_visible_creep_m_yr,0.598,0.598,True
+baige_2018,W10,case_pairs,66.0,66.0,True
+baige_2018,W10,mean_years,3.713,3.713,True
+baige_2018,P2,speed_m_yr,0.859,0.859,True
+baige_2018,P2,range5_m_yr,0.745,0.745,True
+baige_2018,P2,range95_m_yr,1.003,1.003,True
+baige_2018,P2,percentile_among_like,100.0,100.0,True
+baige_2018,P2,like_n,80.0,80.0,True
+baige_2018,P2,like_median_m_yr,0.022,0.022,True
+baige_2018,P2,like_p95_m_yr,0.177,0.177,True
+baige_2018,P2,stable_n,80.0,80.0,True
+baige_2018,P2,stable_ground_sd_m_yr,0.138,0.138,True
+baige_2018,P2,smallest_visible_creep_m_yr,0.257,0.257,True
+baige_2018,P2,case_pairs,71.0,71.0,True
+baige_2018,P2,mean_years,6.404,6.404,True
+villa_2017,W10,speed_m_yr,0.264,0.264,True
+villa_2017,W10,range5_m_yr,-0.339,-0.339,True
+villa_2017,W10,range95_m_yr,1.007,1.007,True
+villa_2017,W10,percentile_among_like,77.5,77.5,True
+villa_2017,W10,like_n,80.0,80.0,True
+villa_2017,W10,like_median_m_yr,0.028,0.028,True
+villa_2017,W10,like_p95_m_yr,0.765,0.765,True
+villa_2017,W10,stable_n,80.0,80.0,True
+villa_2017,W10,stable_ground_sd_m_yr,0.285,0.285,True
+villa_2017,W10,smallest_visible_creep_m_yr,0.737,0.737,True
+villa_2017,W10,case_pairs,45.0,45.0,True
+villa_2017,W10,mean_years,4.375,4.375,True
+villa_2017,P2,speed_m_yr,0.261,0.261,True
+villa_2017,P2,range5_m_yr,-0.317,-0.317,True
+villa_2017,P2,range95_m_yr,0.735,0.735,True
+villa_2017,P2,percentile_among_like,92.5,92.5,True
+villa_2017,P2,like_n,80.0,80.0,True
+villa_2017,P2,like_median_m_yr,0.033,0.033,True
+villa_2017,P2,like_p95_m_yr,0.295,0.295,True
+villa_2017,P2,stable_n,80.0,80.0,True
+villa_2017,P2,stable_ground_sd_m_yr,0.242,0.242,True
+villa_2017,P2,smallest_visible_creep_m_yr,0.45,0.45,True
+villa_2017,P2,case_pairs,53.0,53.0,True
+villa_2017,P2,mean_years,6.303,6.303,True
+baige_2018,W10,"like-slope speeds, largest difference",0.0,0.0005,True
+baige_2018,P2,"like-slope speeds, largest difference",0.0,0.0005,True
+villa_2017,W10,"like-slope speeds, largest difference",0.0,0.0005,True
+villa_2017,P2,"like-slope speeds, largest difference",0.0,0.0005,True

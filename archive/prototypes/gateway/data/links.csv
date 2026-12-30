@@ -1,0 +1,187 @@
+link,item,value,unit,condition,source_url,read_on,status,note
+GEO IoT Nano,ST2100 max message from terminal,1,MB,OGx,https://www.groundcontrol.com/wp-content/uploads/2026/07/Orbcomm-ST2100-Data-Sheet.pdf,2026-12-24,checked,Viasat's own sheets give smaller sizes: see notes
+GEO IoT Nano,ST2100 max message to terminal,1,MB,OGx,https://www.groundcontrol.com/wp-content/uploads/2026/07/Orbcomm-ST2100-Data-Sheet.pdf,2026-12-24,checked,
+GEO IoT Nano,ST2100 max message from terminal,6.4,kB,IsatData Pro,https://www.groundcontrol.com/wp-content/uploads/2026/07/Orbcomm-ST2100-Data-Sheet.pdf,2026-12-24,checked,
+GEO IoT Nano,ST2100 max message to terminal,10,kB,IsatData Pro,https://www.groundcontrol.com/wp-content/uploads/2026/07/Orbcomm-ST2100-Data-Sheet.pdf,2026-12-24,checked,
+GEO IoT Nano,ST2100 typical latency,<15,s,100 bytes,https://www.groundcontrol.com/wp-content/uploads/2026/07/Orbcomm-ST2100-Data-Sheet.pdf,2026-12-24,checked,
+GEO IoT Nano,ST2100 elevation angle,20 to 90,deg,,https://www.groundcontrol.com/wp-content/uploads/2026/07/Orbcomm-ST2100-Data-Sheet.pdf,2026-12-24,checked,satellite must be more than 20 deg up
+GEO IoT Nano,ST2100 supply voltage,9 to 32,V DC,,https://www.groundcontrol.com/wp-content/uploads/2026/07/Orbcomm-ST2100-Data-Sheet.pdf,2026-12-24,checked,
+GEO IoT Nano,ST2100 receive current,85,mA,"IDP receive, 12 V, 23 C typical",https://www.groundcontrol.com/wp-content/uploads/2026/07/Orbcomm-ST2100-Data-Sheet.pdf,2026-12-24,checked,= about 1.0 W; older sheet says 75 mA
+GEO IoT Nano,ST2100 transmit current,798,mA,"IDP transmit, 12 V, 23 C typical",https://www.groundcontrol.com/wp-content/uploads/2026/07/Orbcomm-ST2100-Data-Sheet.pdf,2026-12-24,checked,= about 9.6 W; older sheet says 570 mA
+GEO IoT Nano,ST2100 GNSS receive current,28,mA,"12 V, 23 C typical",https://www.groundcontrol.com/wp-content/uploads/2026/07/Orbcomm-ST2100-Data-Sheet.pdf,2026-12-24,checked,older sheet 35 mA
+GEO IoT Nano,ST2100 sleep current,100,uA,"12 V, 23 C typical",https://www.groundcontrol.com/wp-content/uploads/2026/07/Orbcomm-ST2100-Data-Sheet.pdf,2026-12-24,checked,= about 1.2 mW
+GEO IoT Nano,ST2100 GNSS acquisition,1 hot; 29/30/36 cold,s,GPS/GLONASS/BeiDou,https://www.groundcontrol.com/wp-content/uploads/2026/07/Orbcomm-ST2100-Data-Sheet.pdf,2026-12-24,checked,"GNSS only, NOT satellite registration"
+GEO IoT Nano,ST2100 operating temperature,-40 to 85,C,,https://www.groundcontrol.com/wp-content/uploads/2026/07/Orbcomm-ST2100-Data-Sheet.pdf,2026-12-24,checked,
+GEO IoT Nano,ST2100 size,12.5 x 8.5 x 3.6,cm,,https://www.groundcontrol.com/wp-content/uploads/2026/07/Orbcomm-ST2100-Data-Sheet.pdf,2026-12-24,checked,mass not in data sheet
+GEO IoT Nano,ST2100 interface,"1 x RS-232, AT commands",,,https://www.groundcontrol.com/wp-content/uploads/2026/07/Orbcomm-ST2100-Data-Sheet.pdf,2026-12-24,checked,"needs an RS-232 level shifter; also event-notification out, reset in/out, 1PPS"
+GEO IoT Nano,ST2100 supercapacitor,option P2X with; PXX without,,order codes ST2102-P2X / -PXX,https://www.groundcontrol.com/wp-content/uploads/2026/07/Orbcomm-ST2100-Data-Sheet.pdf,2026-12-24,checked,
+GEO IoT Nano,"ST2100 receive / transmit current, older sheet",75 / 570,mA,"2023 FreeWave copy, 12 V",https://www.freewave.com/wp-content/uploads/2023/11/ST_2100-letter-eng-freewave.pdf,2026-12-24,checked,"conflict with 2026 sheet; design on the newer, higher values"
+GEO IoT Nano,ST2100 start-up: search and registration,a few minutes,,"after power on, clear view",https://support.attrix.ca/en/installation-orbcom-st2100,2026-12-24,checked,installer's guide; no exact figure found in a maker's document
+GEO IoT Nano,"ST2100 price, one piece",not found,,,https://www.groundcontrol.com/product/orbcomm-st2100-satellite-iot-modem/,2026-12-24,not found,quote only
+GEO IoT Nano,Transmit time per message,about 5,s,"100 bytes at ~150 bit/s, calculated",https://developer.inmarsat.com/technology/idp/,2026-12-24,guess,100*8/150 = 5.3 s; maker's page gives only the throughput; energy about 50 J at 9.6 W
+GEO IoT Nano,IDP throughput,about 150,bit/s,IsatData Pro,https://developer.inmarsat.com/technology/idp/,2026-12-24,checked,
+GEO IoT Nano,IDP payload up / down,6398 / 9998,bytes,after 2 bytes of SIN/MIN,https://developer.inmarsat.com/technology/idp/service-description/,2026-12-24,checked,
+GEO IoT Nano,ST6100 receive / transmit / GNSS / sleep,65 / 650 / 22 / 0.1,mA,"12 V, 22 C typical average",https://www.groundcontrol.com/wp-content/uploads/2026/07/Orbcomm-ST6100-Data-Sheet.pdf,2026-12-24,checked,
+GEO IoT Nano,ST6100 elevation angle,0 to 90,deg,,https://www.groundcontrol.com/wp-content/uploads/2026/07/Orbcomm-ST6100-Data-Sheet.pdf,2026-12-24,checked,better than ST2100 for a horizon
+GEO IoT Nano,ST6100 interface,RS-232 + RS-485; Lua script; 4 I/O,,,https://www.groundcontrol.com/wp-content/uploads/2026/07/Orbcomm-ST6100-Data-Sheet.pdf,2026-12-24,checked,
+GEO IoT Nano,ST6100 size,12.6 x 12.6 x 4.9,cm,,https://www.groundcontrol.com/wp-content/uploads/2026/07/Orbcomm-ST6100-Data-Sheet.pdf,2026-12-24,checked,
+GEO IoT Nano,ST6100 supply / temperature,9-32 V; -40 to 85 C,,,https://www.groundcontrol.com/wp-content/uploads/2026/07/Orbcomm-ST6100-Data-Sheet.pdf,2026-12-24,checked,
+GEO IoT Nano,"ST6100 price, one piece",585 (list 620),USD,shop,https://satellitephonestore.com/catalog/sale/details/inmarsat-isatdatapro-st6100-orbcomm-satelliteterminal,2026-12-24,checked,search snippets of other shops said 520 and 802
+GEO IoT Nano,ST6000 receive / transmit / GNSS / sleep,125 / 1100 / 41 / <0.15,mA,"5.8 V, 25 C typical",https://cdn.prod.website-files.com/68dd23291f3e31aab6165aab/68ff27cab5e28e231d6e636d_eeb987b878f281af0c8e5a07fcd73669_st-6000.pdf,2026-12-24,checked,"= 0.73 W receive, 6.4 W transmit"
+GEO IoT Nano,ST6000 supply,VAUX 3.5-6; VIN 5.8 +/-3%,V,,https://cdn.prod.website-files.com/68dd23291f3e31aab6165aab/68ff27cab5e28e231d6e636d_eeb987b878f281af0c8e5a07fcd73669_st-6000.pdf,2026-12-24,checked,
+GEO IoT Nano,ST6000 interface,"3 ports 3.3 V TTL (console, aux, RS485)",,,https://cdn.prod.website-files.com/68dd23291f3e31aab6165aab/68ff27cab5e28e231d6e636d_eeb987b878f281af0c8e5a07fcd73669_st-6000.pdf,2026-12-24,checked,no level shifter needed
+GEO IoT Nano,ST6000 size / temperature / elevation,6.9 x 10.1 x 2.1 cm; -40 to 85 C; 0 to 90 deg,,"open board, antennas built in",https://cdn.prod.website-files.com/68dd23291f3e31aab6165aab/68ff27cab5e28e231d6e636d_eeb987b878f281af0c8e5a07fcd73669_st-6000.pdf,2026-12-24,checked,
+GEO IoT Nano,ST4000 max payload,1,MB,OGx,https://cdn.prod.website-files.com/68dd23291f3e31aab6165aab/68ff611fd1d85b6f0984a7ee_7b5797689856372d66fea6cda86dffa9_ST%204000-sky_en_letter.pdf,2026-12-24,checked,
+GEO IoT Nano,ST4000 latency,<15 s (100 B); 45 s (1 kB); 2.5 min (10 kB),,OGx,https://cdn.prod.website-files.com/68dd23291f3e31aab6165aab/68ff611fd1d85b6f0984a7ee_7b5797689856372d66fea6cda86dffa9_ST%204000-sky_en_letter.pdf,2026-12-24,checked,best public size/latency table for OGx
+GEO IoT Nano,ST4000 supply,3.0 to 4.5 (3.8 nominal),V,,https://cdn.prod.website-files.com/68dd23291f3e31aab6165aab/68ff611fd1d85b6f0984a7ee_7b5797689856372d66fea6cda86dffa9_ST%204000-sky_en_letter.pdf,2026-12-24,checked,
+GEO IoT Nano,ST4000 PSM / eDRX,1 / 180,uA,cellular modes; data sheet says 'power' but unit is uA,https://cdn.prod.website-files.com/68dd23291f3e31aab6165aab/68ff611fd1d85b6f0984a7ee_7b5797689856372d66fea6cda86dffa9_ST%204000-sky_en_letter.pdf,2026-12-24,checked,not proof of satellite-listening current
+GEO IoT Nano,ST4000 satellite transmit,2,A,"burst, 3.8 V nominal",https://cdn.prod.website-files.com/68dd23291f3e31aab6165aab/68ff611fd1d85b6f0984a7ee_7b5797689856372d66fea6cda86dffa9_ST%204000-sky_en_letter.pdf,2026-12-24,checked,about 7.6 W
+GEO IoT Nano,ST4000 LTE-M transmit,195,mA,23 dBm,https://cdn.prod.website-files.com/68dd23291f3e31aab6165aab/68ff611fd1d85b6f0984a7ee_7b5797689856372d66fea6cda86dffa9_ST%204000-sky_en_letter.pdf,2026-12-24,checked,
+GEO IoT Nano,ST4000 cellular bands,"LTE-M 1,2,3,4,5,8,12,13,18,19,20,25,26,28,66,71,85",,,https://cdn.prod.website-files.com/68dd23291f3e31aab6165aab/68ff611fd1d85b6f0984a7ee_7b5797689856372d66fea6cda86dffa9_ST%204000-sky_en_letter.pdf,2026-12-24,checked,"LTE-M only, no use in Nepal unless LTE-M starts"
+GEO IoT Nano,ST4000 interface / size,"2 UART, AT; 16 x 26 x 2.4 mm; <3 g",,bare LGA module,https://cdn.prod.website-files.com/68dd23291f3e31aab6165aab/68ff611fd1d85b6f0984a7ee_7b5797689856372d66fea6cda86dffa9_ST%204000-sky_en_letter.pdf,2026-12-24,checked,needs own antenna and board
+GEO IoT Nano,ST4000 temperature,-40 to 85,C,,https://cdn.prod.website-files.com/68dd23291f3e31aab6165aab/68ff611fd1d85b6f0984a7ee_7b5797689856372d66fea6cda86dffa9_ST%204000-sky_en_letter.pdf,2026-12-24,checked,
+GEO IoT Nano,ST4000 satellite receive current,not found,,,https://cdn.prod.website-files.com/68dd23291f3e31aab6165aab/68ff611fd1d85b6f0984a7ee_7b5797689856372d66fea6cda86dffa9_ST%204000-sky_en_letter.pdf,2026-12-24,not found,
+GEO IoT Nano,SC1000,"solar tracker, no host serial port listed",,battery -30 to 70 C,https://cdn.prod.website-files.com/68dd23291f3e31aab6165aab/69ab1b0c98e4bfabec8219f6_c9755ae4bb1a8ee034f099359429fac8_SC%201000-sky_en_letter.pdf,2026-12-24,checked,not usable as a modem
+GEO IoT Nano,ST9100 elevation,+20 to 90; -15 to 90 low-elevation antenna,deg,,https://cdn.shopify.com/s/files/1/0770/2733/files/st-9100_datasheet.pdf,2026-12-24,checked,backup battery discharge only to -20 C
+GEO IoT Nano,IDP-600 series average receive / sleep / transmit,8.3 mA / 100 uA / 0.75 A,,12 V,https://www.mackaycomm.com/wp-content/uploads/2021/08/Orbcomm-IDP-600-Asset-Tracking-Mackay-v01-HR_0416.pdf,2026-12-24,checked,"older terminal; 'average receive' is far below ST2100's 85 mA, so listening is probably duty-cycled there"
+GEO IoT Nano,UBX-S52 (SARA-S520BM10) satellite current,TBD,,,https://www.u-blox.com/sites/default/files/documents/SARA-S520BM10_ProductSummary_UBX-23008394.pdf,2026-12-24,search,"PDF gave 404; snippet: LTE-M + ORBCOMM IDP, satellite current TBD"
+GEO IoT Nano,Service message size,"10 bytes to 16 kB, '1 MB planned'",,June 2025,https://www.viasat.com/content/dam/us-site/enterprise/services/documents/ELM_IoT_Nano_service_sheet_June_2025.pdf,2026-12-24,checked,
+GEO IoT Nano,Service message size,10 bytes to 10 kB,,2024 sheet,https://viasat.com/content/dam/us-site/enterprise/services/documents/Viasat_IoT-Nano_ServiceSheet.pdf,2026-12-24,checked,same sheet's text says 'up to 1Mb'
+GEO IoT Nano,Service message size,1,MB,current web page,https://viasat.com/enterprise/services/iot-nano,2026-12-24,checked,
+GEO IoT Nano,Service latency,15 to 60,s,depends on size,https://www.viasat.com/content/dam/us-site/enterprise/services/documents/ELM_IoT_Nano_service_sheet_June_2025.pdf,2026-12-24,checked,no guaranteed worst case published
+GEO IoT Nano,Network availability,99.5,%,up to,https://www.viasat.com/content/dam/us-site/enterprise/services/documents/ELM_IoT_Nano_service_sheet_June_2025.pdf,2026-12-24,checked,2024 sheet said 99.9 %
+GEO IoT Nano,Airtime 10K plan,"18.00 / month, 10,000 bytes, then 1.00 per kB",USD,"IsatData Pro, pooled",https://satellitephonestore.com/service-plans/isatdata-pro,2026-12-24,checked,shop plan is IDP; IoT Nano/OGx price list not found
+GEO IoT Nano,Airtime 25K / 50K / 100K plan,28 / 32 / 38 per month,USD,over: 0.70 / 0.27 / 0.15 per kB,https://satellitephonestore.com/service-plans/isatdata-pro,2026-12-24,checked,
+GEO IoT Nano,Airtime test plan,"6.00 / month, 1,000 bytes, then 2.70 per kB",USD,,https://satellitephonestore.com/service-plans/isatdata-pro,2026-12-24,checked,
+GEO IoT Nano,Airtime minimum billing,"15 bytes, then rounded up to 10 bytes",,per message,https://satellitephonestore.com/service-plans/isatdata-pro,2026-12-24,checked,page states both rules
+GEO IoT Nano,Airtime activation,20,USD,each pooled plan,https://satellitephonestore.com/service-plans/isatdata-pro,2026-12-24,checked,
+GEO IoT Nano,Airtime other plan,"44.50 / month, 10 kB, then 1.25 per kB",USD,12-month minimum,https://satellitephonestore.com/catalog/sp/details/isatdata-pro-10k-pool-plan,2026-12-24,checked,
+GEO coverage,I-6 F1 position,83.8,deg E,,https://satbeams.com/satellites/2753-inmarsat-6-f1,2026-12-24,checked,"satellite database, not the owner"
+GEO coverage,I-6 F1 in service over the Indian Ocean,yes,,June 2026,https://www.icao.int/sites/default/files/APAC/Meetings/2026/2026%20FIT-Asia16/05-Presentations/SP01%20Satellite%20Safety%20Data%20Link%20Services.pdf,2026-12-24,search,file blocked; snippet of Viasat presentation
+GEO coverage,I-4 F2 moved away from 63.9 E,to 143.15,deg E,UN register,https://www.unoosa.org/res/osoindex/data/documents/gb/st/stsgser_e594add_2_html/sere_594add02E.pdf,2026-12-24,search,so the old '64 E IOR' I-4 satellite is no longer there
+GEO coverage,I-4 F2 position,143 to 143.5,deg E,,https://satbeams.com/satellites/2473-inmarsat-4f2,2026-12-24,checked,
+GEO coverage,Service moved I-4 F2 -> I-6 F1,June to August 2023,,BGAN reseller notice,https://www.outfittersatellite.com/blogs/news/inmarsat-bgan-migration,2026-12-24,checked,
+GEO coverage,Elevation / azimuth to I-6 F1,57 / 183,deg,site 28.2 N 85.0 E,calculated,2026-12-24,guess,my geometry from 83.8 E; almost due south
+GEO coverage,Elevation / azimuth to 143.5 E,19 / 106,deg,site 28.2 N 85.0 E,calculated,2026-12-24,guess,below ST2100's 20 deg limit: no real backup satellite
+GEO coverage,IoT Nano service on I-6 F1 over Nepal,not confirmed,,,https://www.viasat.com/content/dam/us-site/enterprise/services/documents/ELM_IoT_Nano_service_sheet_June_2025.pdf,2026-12-24,guess,coverage map is a picture 'for illustrative purposes'; ask the reseller
+GEO NB-NTN (Skylo),Coverage in Nepal,Nepal not named in page text,,41 countries; country map is graphical,https://www.skylo.tech/resources/geographical-coverage,2026-12-24,checked,treat as not available until shown otherwise
+GEO NB-NTN (Skylo),Packet size / price,50 to 256 bytes; 0.00075 USD/byte,,Starnote for Skylo; 10 kB included,https://dev.blues.io/datasheets/starnote-datasheet/starnote-for-skylo.md,2026-12-24,checked,
+GEO NB-NTN (Skylo),Idle / supply,~4 uA @ 5 V; supply must hold 350 mA,,,https://dev.blues.io/datasheets/starnote-datasheet/starnote-for-skylo.md,2026-12-24,checked,idle is not satellite-listening
+Iridium IMT (RockBLOCK 9704),COLD WARNING,some 9704 modules do not work reliably near or below 0 C,,reseller advisory,https://metocean.com/products/9704-transceiver/,2026-12-24,checked,says cold-rated modules expected late March to early May 2026; delivery not confirmed. Conflicts with -40 C data sheets. STREAM1 page of same firm repeats it
+Iridium IMT (RockBLOCK 9704),Max message up and down,"100,000",bytes,,https://docs.groundcontrol.com/iot/rockblock-9704/specification,2026-12-24,checked,"minimum 10 bytes on this page, 25 in the data sheet"
+Iridium IMT (RockBLOCK 9704),"Latency, small message",<10,s,"typical, device to cloud",https://docs.groundcontrol.com/iot/rockblock-9704/specification,2026-12-24,checked,
+Iridium IMT (RockBLOCK 9704),Time for 100 kB,about 170,s,4.8 kbit/s,https://docs.groundcontrol.com/iot/rockblock-9704/specification,2026-12-24,checked,
+Iridium IMT (RockBLOCK 9704),Session ramp-up,"5 to 12, sometimes longer",s,first message; new session after ~15 s silence,https://docs.groundcontrol.com/iot/rockblock-9704/imt,2026-12-24,checked,no worst case published
+Iridium IMT (RockBLOCK 9704),Start-up: capacitor charge,"about 40 (DC/USB), 25 (battery input)",s,"default current limit, then module boots",https://docs.groundcontrol.com/iot/rockblock-9704/hardware,2026-12-24,checked,
+Iridium IMT (RockBLOCK 9704),Supply,4.0-5.3 DC; 3.6-4.5 battery,V,,https://docs.groundcontrol.com/iot/rockblock-9704/specification,2026-12-24,checked,
+Iridium IMT (RockBLOCK 9704),Supply current needed,500 (DC) / 1100 (battery),mA,max,https://docs.groundcontrol.com/iot/rockblock-9704/hardware,2026-12-24,checked,
+Iridium IMT (RockBLOCK 9704),Sleep,<5,mW,LEDs off,https://docs.groundcontrol.com/iot/rockblock-9704/specification,2026-12-24,checked,
+Iridium IMT (RockBLOCK 9704),"Idle, registered, able to receive",~60,mW,,https://docs.groundcontrol.com/iot/rockblock-9704/specification,2026-12-24,checked,
+Iridium IMT (RockBLOCK 9704),Transmitting,~1.4,W,average,https://docs.groundcontrol.com/iot/rockblock-9704/specification,2026-12-24,checked,
+Iridium IMT (RockBLOCK 9704),Inrush limit,"~2.5 (DC), ~4.2 (battery)",W,,https://docs.groundcontrol.com/iot/rockblock-9704/specification,2026-12-24,checked,
+Iridium IMT (RockBLOCK 9704),Operating temperature,-40 to 70,C,RockBLOCK 9704 board,https://docs.groundcontrol.com/iot/rockblock-9704/specification,2026-12-24,checked,see COLD WARNING
+Iridium IMT (RockBLOCK 9704),Size / mass,"48 x 52 x 16 mm, 35 g (SMA); 72 x 72 x 16.5 mm, 50 g (patch)",,,https://www.groundcontrol.com/wp-content/uploads/2026/07/RockBLOCK-9704-Data-Sheet.pdf,2026-12-24,checked,
+Iridium IMT (RockBLOCK 9704),Interface,"TTL UART 230400 baud (JSPR library), USB-C",,not AT commands,https://docs.groundcontrol.com/iot/rockblock-9704/specification,2026-12-24,checked,3.3 V logic
+Iridium IMT (RockBLOCK 9704),RF power,1.58 average / 5 peak,W,at connector,https://docs.groundcontrol.com/iot/rockblock-9704/antenna,2026-12-24,checked,
+Iridium IMT (RockBLOCK 9704),Bare module peak,5,A,V_BAT_PA max,https://showcase.iridium.com/iridium-certus-9704,2026-12-24,checked,"module 31.5 x 42 x 3.9 mm, 12 g"
+Iridium IMT (RockBLOCK 9704),Bare module temperature,-40 to 85 incl. self-heating,C,,https://showcase.iridium.com/iridium-certus-9704,2026-12-24,checked,
+Iridium IMT (RockBLOCK 9704),Sky view / elevation,"clear view of sky; antenna vertical, 1 m above ground or metal",,,https://docs.groundcontrol.com/iot/rockblock-9704/antenna,2026-12-24,checked,
+Iridium IMT (RockBLOCK 9704),Minimum satellite elevation,8.2,deg,Iridium system figure,(none),2026-12-24,memory,not found in a source
+Iridium IMT (RockBLOCK 9704),Price SMA / patch,279 / 299,USD,one piece,https://store.groundcontrol.com/products.json?limit=250,2026-12-24,checked,
+Iridium IMT (RockBLOCK 9704),Airtime prepaid,15.00 / month + 29.00 per 64 kB,USD,"0.45/kB, falls to 0.29/kB for 8 MB; pack valid 12 months",https://groundcontrol.com/products/iridium-messaging-transport-imt-pricing/,2026-12-24,checked,
+Iridium IMT (RockBLOCK 9704),Airtime minimum billing,25,bytes,"prepaid, per session, then 1-byte steps",https://groundcontrol.com/products/iridium-messaging-transport-imt-pricing/,2026-12-24,checked,post-paid 75 or 25 bytes
+Iridium IMT (RockBLOCK 9704),Airtime post-paid,"17 (0 kB), 25 (50 kB), 50 (1 MB) / month",USD,over: 0.50 to 0.30 per kB; 3 months minimum,https://groundcontrol.com/products/iridium-messaging-transport-imt-pricing/,2026-12-24,checked,stated as representative
+Iridium IMT (RockBLOCK 9704),Plus 9704 (outdoor) price,479 to 539,USD,3 to 15 m cable,https://store.groundcontrol.com/products.json?limit=250,2026-12-24,checked,
+Iridium IMT (RockBLOCK 9704),Plus 9704 supply / interface,7-30 V DC; 2 x RS-232,,,https://www.groundcontrol.com/wp-content/uploads/2026/07/RockBLOCK-Plus-9704-Data-Sheet.pdf,2026-12-24,checked,see COLD WARNING
+Iridium IMT (RockBLOCK 9704),Plus 9704 idle / sleep,100-145 / 5,mW,,https://www.groundcontrol.com/wp-content/uploads/2026/07/RockBLOCK-Plus-9704-Data-Sheet.pdf,2026-12-24,checked,see COLD WARNING
+Iridium IMT (RockBLOCK 9704),Plus 9704 temperature / protection,-40 to 70 C; IP67,,,https://www.groundcontrol.com/wp-content/uploads/2026/07/RockBLOCK-Plus-9704-Data-Sheet.pdf,2026-12-24,checked,see COLD WARNING
+Iridium IMT (RockBLOCK 9704),Plus 9704 size / mass,137 mm dia x 40 mm; 460 g with 3 m cable,,,https://www.groundcontrol.com/wp-content/uploads/2026/07/RockBLOCK-Plus-9704-Data-Sheet.pdf,2026-12-24,checked,see COLD WARNING
+Iridium SBD (RockBLOCK 9603/9602),Max message up / down,340 / 270,bytes,,https://docs.groundcontrol.com/iot/rockblock/iridium,2026-12-24,checked,
+Iridium SBD (RockBLOCK 9603/9602),Latency,10 to 30,s,depends on sky view and size,https://docs.groundcontrol.com/iot/iridium-at-a-glance,2026-12-24,checked,
+Iridium SBD (RockBLOCK 9603/9602),Power-up to message sent,about 20; several minutes with very restricted view,s,,https://docs.groundcontrol.com/iot/rockblock/support/faq,2026-12-24,checked,best public 'worst case'
+Iridium SBD (RockBLOCK 9603/9602),Search back-off without satellite,up to 120,s,,https://docs.groundcontrol.com/iot/rockblock/electrical/network-availability,2026-12-24,checked,
+Iridium SBD (RockBLOCK 9603/9602),Supply 9603,"3.0-5.4 V, 470 mA max",,5 V input,https://docs.groundcontrol.com/iot/rockblock/electrical/power-supply,2026-12-24,checked,3.5-5.4 V on 3.7 V input
+Iridium SBD (RockBLOCK 9603/9602),First charge,"30 s to 90 %, ~500 mA, 12.5 A-s",,empty supercapacitor,https://docs.groundcontrol.com/iot/rockblock/user-manual/9603-power-consumption,2026-12-24,checked,another page of the same maker says ~10 s delay
+Iridium SBD (RockBLOCK 9603/9602),Sleep,73 steady; use 100,uA,,https://docs.groundcontrol.com/iot/rockblock/user-manual/9603-power-consumption,2026-12-24,checked,takes ~24 h to fall to 73
+Iridium SBD (RockBLOCK 9603/9602),"Idle, able to get ring alert",40 (open sky) to 50 (poor),mA,= 0.2-0.25 W at 5 V,https://docs.groundcontrol.com/iot/rockblock/user-manual/9603-power-consumption,2026-12-24,checked,
+Iridium SBD (RockBLOCK 9603/9602),Charge per message,2.8 (good) / 3.8 (failed) / 1.5 (best),A-s,60 s window,https://docs.groundcontrol.com/iot/rockblock/user-manual/9603-power-consumption,2026-12-24,checked,plus ~4 A-s during the hour after sleep starts
+Iridium SBD (RockBLOCK 9603/9602),Operating temperature,-40 to 85,C,all 9602 and 9603,https://docs.groundcontrol.com/iot/rockblock/specification/physical-environmental-properties,2026-12-24,checked,better cold rating than 9704
+Iridium SBD (RockBLOCK 9603/9602),Interface,"LVTTL UART 3.3 V, 19200 baud, AT",,Plus version: RS-232,https://docs.groundcontrol.com/iot/rockblock/electrical/serial-interface,2026-12-24,checked,
+Iridium SBD (RockBLOCK 9603/9602),Peak current 9602 without capacitors,1.5 A for ~10 ms,,5 V,https://docs.groundcontrol.com/iot/rockblock/electrical/power-supply,2026-12-24,checked,
+Iridium SBD (RockBLOCK 9603/9602),Size,45 x 45 x 15,mm,9603,https://wiki.smartparks.org/rockblock-9603-datasheet.pdf,2026-12-24,checked,mass not found
+Iridium SBD (RockBLOCK 9603/9602),Price 9603 / 9602,302,USD,one piece,https://store.groundcontrol.com/products.json?limit=250,2026-12-24,checked,RockBLOCK Plus 419 to 478
+Iridium SBD (RockBLOCK 9603/9602),Airtime prepaid,17.00 / month + 0.20 to 0.08 per credit,USD,1 credit = 50 bytes started; empty mailbox check = 1 credit,https://www.groundcontrol.com/products/iridium/short-burst-data-range/short-burst-data-plans/,2026-12-24,checked,340 bytes = 7 credits
+Iridium SBD (RockBLOCK 9603/9602),Airtime contract,"15.75 / month, 5,000 bytes, then 3.15 per 1,000 bytes",USD,12 months; minimum 10 bytes per message; activation 26.25,https://www.groundcontrol.com/products/iridium/short-burst-data-range/short-burst-data-plans/,2026-12-24,checked,
+Iridium SBD (RockBLOCK 9603/9602),9604 alternative (SBD + LTE-M),249 USD; idle 50 mW; sleep 4 mW; -40 to 70 C,,Iridium certification still under way,https://docs.groundcontrol.com/iot/rockblock-9604/specification,2026-12-24,checked,price from Ground Control store list
+Mobile A7670E,Bands,LTE B1/3/5/7/8/20; GSM 900/1800,,,https://files.waveshare.com/wiki/A7670E-Cat-1-GNSS-HAT/A7672X_A7670X_Series_Hardware_Design_V1.03.pdf,2026-12-24,checked,covers all Nepal bands listed below; no B28
+Mobile A7670E,Supply,3.4-4.2 (3.8 typical),V,,https://files.waveshare.com/wiki/A7670E-Cat-1-GNSS-HAT/A7672X_A7670X_Series_Hardware_Design_V1.03.pdf,2026-12-24,checked,
+Mobile A7670E,Peak current,2,A,GSM transmit burst,https://files.waveshare.com/wiki/A7670E-Cat-1-GNSS-HAT/A7672X_A7670X_Series_Hardware_Design_V1.03.pdf,2026-12-24,checked,needs >=300 uF if supply cannot give 2 A
+Mobile A7670E,LTE transmit current,600 / 520 / 540,mA,"B3 / B8 / B20, 23 dBm, 3.8 V",https://files.waveshare.com/wiki/A7670E-Cat-1-GNSS-HAT/A7672X_A7670X_Series_Hardware_Design_V1.03.pdf,2026-12-24,checked,about 2.0-2.3 W
+Mobile A7670E,GPRS transmit current,630,mA,"EGSM900, 2 Rx 4 Tx",https://files.waveshare.com/wiki/A7670E-Cat-1-GNSS-HAT/A7672X_A7670X_Series_Hardware_Design_V1.03.pdf,2026-12-24,checked,
+Mobile A7670E,Sleep / idle current,TBD in maker's document,,V1.03,https://files.waveshare.com/wiki/A7670E-Cat-1-GNSS-HAT/A7672X_A7670X_Series_Hardware_Design_V1.03.pdf,2026-12-24,checked,gap: measure it
+Mobile A7670E,Power-on to UART ready,8,s,typical,https://files.waveshare.com/wiki/A7670E-Cat-1-GNSS-HAT/A7672X_A7670X_Series_Hardware_Design_V1.03.pdf,2026-12-24,checked,network registration comes on top; not stated
+Mobile A7670E,Temperature normal,-30 to 80,C,,https://files.waveshare.com/wiki/A7670E-Cat-1-GNSS-HAT/A7672X_A7670X_Series_Hardware_Design_V1.03.pdf,2026-12-24,checked,
+Mobile A7670E,Temperature extended,-40 to 85,C,may fall slightly outside 3GPP limits,https://files.waveshare.com/wiki/A7670E-Cat-1-GNSS-HAT/A7672X_A7670X_Series_Hardware_Design_V1.03.pdf,2026-12-24,checked,
+Mobile A7670E,Size / mass,24 x 24 x 2.4 mm; 2.8 g,,,https://files.waveshare.com/wiki/A7670E-Cat-1-GNSS-HAT/A7672X_A7670X_Series_Hardware_Design_V1.03.pdf,2026-12-24,checked,
+Mobile A7670E,Interface,"UART (AT) up to 3.6864 Mbaud, USB 2.0",,,https://files.waveshare.com/wiki/A7670E-Cat-1-GNSS-HAT/A7672X_A7670X_Series_Hardware_Design_V1.03.pdf,2026-12-24,checked,
+Mobile Quectel,EG915U-EU bands,LTE B1/3/5/7/8/20/28; GSM 850/900/1800/1900,,,https://developer.quectel.com/wp-content/uploads/2024/09/Quectel_EG915U%E7%B3%BB%E5%88%97_LTE_Standard_%E6%A8%A1%E5%9D%97%E4%BA%A7%E5%93%81%E8%A7%84%E6%A0%BC%E4%B9%A6_V1.2.pdf,2026-12-24,checked,best documented fit (Chinese-language V1.2 spec)
+Mobile Quectel,EG915U-EU off / sleep / idle,"32 uA / 1.6 mA (PF128), 1.5 mA (PF256) / 12.5 mA (USB off)",,typical,https://developer.quectel.com/wp-content/uploads/2024/09/Quectel_EG915U%E7%B3%BB%E5%88%97_LTE_Standard_%E6%A8%A1%E5%9D%97%E4%BA%A7%E5%93%81%E8%A7%84%E6%A0%BC%E4%B9%A6_V1.2.pdf,2026-12-24,checked,(Chinese-language V1.2 spec)
+Mobile Quectel,EG915U-EU supply / temperature,"3.3-4.3 V; -35 to 75 C, extended -40 to 85 C",,,https://developer.quectel.com/wp-content/uploads/2024/09/Quectel_EG915U%E7%B3%BB%E5%88%97_LTE_Standard_%E6%A8%A1%E5%9D%97%E4%BA%A7%E5%93%81%E8%A7%84%E6%A0%BC%E4%B9%A6_V1.2.pdf,2026-12-24,checked,(Chinese-language V1.2 spec)
+Mobile Quectel,EG915U-EU UARTs,3,,,https://developer.quectel.com/wp-content/uploads/2024/09/Quectel_EG915U%E7%B3%BB%E5%88%97_LTE_Standard_%E6%A8%A1%E5%9D%97%E4%BA%A7%E5%93%81%E8%A7%84%E6%A0%BC%E4%B9%A6_V1.2.pdf,2026-12-24,checked,(Chinese-language V1.2 spec)
+Mobile Quectel,EG915U size,23.6 x 19.9 x 2.4,mm,,https://www.quectel.com/product/lte-cat-1-bis-eg915u-series/,2026-12-24,checked,
+Mobile Quectel,EG91-E bands,LTE B1/3/7/8/20/28A; 3G B1/8; GSM 900/1800,,,https://quectel.com/content/uploads/2024/03/Quectel_EG91_Series_LTE_Standard_Specification_V2.8.pdf,2026-12-24,checked,
+Mobile Quectel,EG91-E off / sleep / idle,13 uA / 1.1 mA / 19 mA,,typical,https://quectel.com/content/uploads/2024/03/Quectel_EG91_Series_LTE_Standard_Specification_V2.8.pdf,2026-12-24,checked,"3.3-4.3 V; -35 to 75, extended -40 to 85 C; 2 UART"
+Mobile SIM7080G,Networks,LTE-M + NB-IoT only,,"PSM 3.2 uA, sleep 0.6 mA, idle 10 mA; -40 to 85 C",https://www.simcom.com/product/SIM7080G.html,2026-12-24,checked,unusable in Nepal without NB-IoT/LTE-M
+Mobile SIM7600E,all values,not found,,maker's document not opened,(none),2026-12-24,not found,gap
+Mobile modules,Prices,not found,,,(none),2026-12-24,not found,not looked up in depth
+Nepal networks,4G frequencies,"1800, 800, 900 (Ncell)",MHz,,https://nepalitelecom.com/2016/07/frequency-bands-in-nepal-for-mobile.html,2026-12-24,checked,"news site, not the regulator; band numbers B3/B20/B8 are my mapping. B1 is not listed for 4G"
+Nepal networks,2G frequency,900,MHz,1800 MHz 2G 'seems to be fully shutdown',https://nepalitelecom.com/2016/07/frequency-bands-in-nepal-for-mobile.html,2026-12-24,checked,
+Nepal networks,2G at Nepal Telecom,stays on 900 MHz for now,,,https://nepalitelecom.com/nepal-telecom-shut-down-2g-in-1800-mhz-band,2026-12-24,checked,
+Nepal networks,2G end at Ncell,2027 announced,,,https://nepalitelecom.com/2g-users-in-nepal,2026-12-24,checked,in Nov 2026 Ncell still offered voice/SMS on 2G
+Nepal networks,2G still running at Ncell,"yes, voice and SMS",,5 Nov 2026,https://ekantipur.com/business/2026/11/05/en/ncell-to-shut-down-3g-within-a-month-telecom-to-remove-1000-sites-in-current-fiscal-year-53-19.html,2026-12-24,checked,
+Nepal networks,3G at Ncell,shut-down within a month,,5 Nov 2026 headline,https://ekantipur.com/business/2026/11/05/en/ncell-to-shut-down-3g-within-a-month-telecom-to-remove-1000-sites-in-current-fiscal-year-53-19.html,2026-12-24,checked,do not choose a 3G-dependent modem
+Nepal networks,NB-IoT,'not in use',,page updated May 2025 per search result,https://www.nepalitelecom.com/nb-iot-in-nepal,2026-12-24,checked,no later launch found; no Nepal entry on GSMA launch page as fetched
+Nepal networks,Data price,not found,,,(none),2026-12-24,not found,not searched in depth
+Starlink Mini,LEGAL STATUS,no licence to serve customers in Nepal; use without licence not allowed,,"regulator quoted, July 2026",https://kathmandupost.com/science-technology/2026/07/10/starlink-eyes-nepal-entry-via-bangladesh-but-domestic-regulatory-policy-hurdles-persist,2026-12-24,checked,blocks this link until a licence exists; no later change found
+Starlink Mini,Input,"12-48 V, 60 W",,"DC, barrel jack 5.5/2.5 mm",https://www.starlink.com/public-files/specification_sheet_mini.pdf,2026-12-24,checked,
+Starlink Mini,Average power,25-40,W,,https://www.starlink.com/public-files/specification_sheet_mini.pdf,2026-12-24,checked,
+Starlink Mini,Operating temperature,-30 to 50,C,,https://www.starlink.com/public-files/specification_sheet_mini.pdf,2026-12-24,checked,worst Himalayan nights may be lower
+Starlink Mini,Snow melt,up to 25,mm/h,,https://www.starlink.com/public-files/specification_sheet_mini.pdf,2026-12-24,checked,
+Starlink Mini,Size / mass,298.5 x 259 x 38.5 mm; 1.10 kg,,1.53 kg with stand and 15 m cable,https://www.starlink.com/public-files/specification_sheet_mini.pdf,2026-12-24,checked,
+Starlink Mini,Ethernet,1 LAN port with Starlink Plug,,IP67 lost with standard RJ45,https://www.starlink.com/public-files/specification_sheet_mini.pdf,2026-12-24,checked,speed/minimum link rate not stated
+Starlink Mini,Field of view,110,deg,,https://www.starlink.com/public-files/specification_sheet_mini.pdf,2026-12-24,checked,
+Starlink Mini,Average / idle power,20-40 / 15,W,,https://www.starlink.com/support/article/a7fe6525-5356-a837-48e6-33df176cdbc5,2026-12-24,checked,spec sheet says 25-40 average
+Starlink Mini,Start-up to internet,about 90,s,one user's first set-up,https://blog.wirelessmoves.com/2025/01/starlink-mini-part-2-power-and-performance.html,2026-12-24,checked,"not a maker's figure; ~21 W average, >40 W peaks for the first 1-2 minutes"
+Starlink Mini,Power in Standby Mode,not found,,,https://www.starlink.com/support/article/37bb3b47-9525-7224-5f0a-6d016ce26975,2026-12-24,not found,Standby limits data speed; nothing says it lowers power
+Starlink Mini,Standby speed,up to 500,kbit/s,"unlimited data, not for motion",https://www.starlink.com/support/article/37bb3b47-9525-7224-5f0a-6d016ce26975,2026-12-24,checked,
+Starlink Mini,Standby price,10 (was 5 until May 2026),USD/month,USA,https://www.notebookcheck.net/Starlink-s-new-V5-dish-doesn-t-support-Standby-Mode.1361264.0.html,2026-12-24,checked,news site; Starlink page says only 'small monthly fee'
+Starlink Mini,Standby price,8.50,AUD/month,Australia,https://www.starlink.com/public-files/Critical-Information-Summary-Standby-Mode.pdf,2026-12-24,checked,
+Starlink Mini,Roam 100 GB / 300 GB / unlimited,55 / 80 / 175,USD/month,USA page; only unlimited covers other countries,https://www.starlink.com/service-plans,2026-12-24,checked,
+Starlink Mini,Kit price,249 typical (99 offer),USD,,https://www.starlink.com/roam,2026-12-24,checked,
+Starlink Mini,Mini 2,19 W average; USB-C 20 V/3 A or battery port 12-17.8 V; -30 to 50 C; own battery only -10 to 40 C,,,https://starlink.com/public-files/specification_sheet_mini2.pdf,2026-12-24,checked,newer model; lower power
+Part DS3231,Accuracy,+/-3.5 (+/-2 from 0 to 40 C),ppm,"-40 to 85 C, industrial (N) version",https://courses.physics.illinois.edu/PHYS371/sp2023/code/DS3231.pdf,2026-12-24,checked,"Maxim data sheet, university copy; 3.5 ppm = 9 s/month"
+Part DS3231,Ageing,+/-1.0 first year; +/-5.0 in 10 years,ppm,,https://courses.physics.illinois.edu/PHYS371/sp2023/code/DS3231.pdf,2026-12-24,checked,
+Part DS3231,Backup current,"0.84 typical, 3.0 max",uA,"VBAT 3.63 V, clock running",https://courses.physics.illinois.edu/PHYS371/sp2023/code/DS3231.pdf,2026-12-24,checked,575 uA max during short temperature conversions
+Part W25Q128JV,Page program (256 bytes),"0.4 typical, 3 max",ms,,https://www.winbond.com/resource-files/W25Q128JV%20RevI%2008232021%20Plus.pdf,2026-12-24,checked,
+Part W25Q128JV,Sector erase 4 kB,"45 typical, 400 max",ms,,https://www.winbond.com/resource-files/W25Q128JV%20RevI%2008232021%20Plus.pdf,2026-12-24,checked,
+Part W25Q128JV,Block erase 64 kB,"150 typical, 2000 max",ms,,https://www.winbond.com/resource-files/W25Q128JV%20RevI%2008232021%20Plus.pdf,2026-12-24,checked,
+Part W25Q128JV,Chip erase,"40 typical, 200 max",s,,https://www.winbond.com/resource-files/W25Q128JV%20RevI%2008232021%20Plus.pdf,2026-12-24,checked,
+Part W25Q128JV,Endurance,"100,000 minimum",cycles per sector,,https://www.winbond.com/resource-files/W25Q128JV%20RevI%2008232021%20Plus.pdf,2026-12-24,checked,
+Part W25Q128JV,Data retention,more than 20,years,,https://www.winbond.com/resource-files/W25Q128JV%20RevI%2008232021%20Plus.pdf,2026-12-24,checked,
+Part W25Q128JV,Temperature,-40 to 85 (I); -40 to 105 (J),C,,https://www.winbond.com/resource-files/W25Q128JV%20RevI%2008232021%20Plus.pdf,2026-12-24,checked,
+Part W25Q128JV,Standby / power-down,10 (max 60) / 1 (max 20),uA,,https://www.winbond.com/resource-files/W25Q128JV%20RevI%2008232021%20Plus.pdf,2026-12-24,checked,
+Part W25Q128JV,Program or erase current,"20 typical, 25 max",mA,,https://www.winbond.com/resource-files/W25Q128JV%20RevI%2008232021%20Plus.pdf,2026-12-24,checked,
+Part STM32WLE5CC,Flash / RAM,256 / 64,kB,,https://www.st.com/resource/en/datasheet/stm32wle5cc.pdf,2026-12-24,checked,
+Part STM32WLE5CC,UART,2 USART + 1 LPUART,,,https://www.st.com/resource/en/datasheet/stm32wle5cc.pdf,2026-12-24,checked,
+Part STM32WLE5CC,SPI,2 (plus internal radio SPI),,,https://www.st.com/resource/en/datasheet/stm32wle5cc.pdf,2026-12-24,checked,
+Part STM32WLE5CC,Run current,5.55 (LDO) / 3.40 (SMPS),mA,"48 MHz, 25 C, from flash, peripherals off",https://www.st.com/resource/en/datasheet/stm32wle5cc.pdf,2026-12-24,checked,
+Part STM32WLE5CC,Temperature,-40 to 85 with radio (105 without),C,,https://www.st.com/resource/en/datasheet/stm32wle5cc.pdf,2026-12-24,checked,
+Part RAK3172,Temperature,-20 to 85,C,base RAK3172,https://docs.rakwireless.com/product-categories/wisduo/rak3172-module/datasheet/,2026-12-24,checked,AT the limit at -20 C: order RAK3172-T
+Part RAK3172,Temperature,-40 to 85,C,RAK3172-T / -F,https://docs.rakwireless.com/product-categories/wisduo/rak3172-module/datasheet/,2026-12-24,checked,
+Part RAK3172,UARTs on pins,"2: UART1 (PB6/PB7), UART2/LPUART1 (PA2/PA3)",,second is also the AT/firmware port,https://docs.rakwireless.com/product-categories/wisduo/rak3172-module/datasheet/,2026-12-24,checked,not enough for several serial modems
+Part RAK3172,Other pins,"17 I/O incl. SPI1, I2C, 5 ADC; PB12 has a fixed pull resistor",,plus 2 SWD,https://docs.rakwireless.com/product-categories/wisduo/rak3172-module/datasheet/,2026-12-24,checked,my count from the pin table
+Part RAK3172,Sleep / receive / transmit,1.69 uA / 5.22 mA / 87 mA,,3.3 V; 20 dBm 868 MHz,https://docs.rakwireless.com/product-categories/wisduo/rak3172-module/datasheet/,2026-12-24,checked,
+Part W5500,Current 100M link,128 (132 transmitting),mA,"3.3 V, 25 C",https://docs.wiznet.io/img/products/w5500/W5500_ds_v110e.pdf,2026-12-24,checked,about 0.42 W
+Part W5500,Current 10M link,75 (79 transmitting),mA,"3.3 V, 25 C",https://docs.wiznet.io/img/products/w5500/W5500_ds_v110e.pdf,2026-12-24,checked,about 0.25 W; whether Starlink accepts a 10M link is not known
+Part W5500,Power-down,13,mA,3.3 V,https://docs.wiznet.io/img/products/w5500/W5500_ds_v110e.pdf,2026-12-24,checked,still 43 mW: switch its supply off instead
+Part W5500,Supply / temperature,2.97-3.63 V; -40 to 85 C,,,https://docs.wiznet.io/img/products/w5500/W5500_ds_v110e.pdf,2026-12-24,checked,

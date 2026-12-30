@@ -1,0 +1,31 @@
+event,network,alarm_min,Rasuwagadhi (border port),Timure,Syabrubesi,Betrawati,Devighat,Galchhi,Devghat,Salleri,Arughat
+26 Aug 2026,"5 posts, main score",5.4,0.3,4.6,10.6,40.6,80.6,100.6,350.6,,
+26 Aug 2026,"10 posts, main score",5.4,0.3,4.6,10.6,40.6,80.6,100.6,350.6,,
+26 Aug 2026,"5 posts, near people",5.4,0.3,4.6,10.6,40.6,80.6,100.6,350.6,,
+26 Aug 2026,"10 posts, near people",5.4,0.3,4.6,10.6,40.6,80.6,100.6,350.6,,
+26 Aug 2026,"5 posts, R1 largest towns",48.7,0.0,0.0,0.0,0.0,37.3,57.3,307.3,,
+26 Aug 2026,"10 posts, R1 largest towns",48.7,0.0,0.0,0.0,0.0,37.3,57.3,307.3,,
+26 Aug 2026,"5 posts, R2 evenly spaced",41.4,0.0,0.0,0.0,4.6,44.6,64.6,314.6,,
+26 Aug 2026,"10 posts, R2 evenly spaced",27.5,0.0,0.0,0.0,18.5,58.5,78.5,328.5,,
+26 Aug 2026,"5 posts, R3 border first",8.5,0.0,1.5,7.5,37.5,77.5,97.5,347.5,,
+26 Aug 2026,"10 posts, R3 border first",8.5,0.0,1.5,7.5,37.5,77.5,97.5,347.5,,
+26 Aug 2026,"5 posts, R4 side-valley mouths",8.3,0.0,1.7,7.7,37.7,77.7,97.7,347.7,,
+26 Aug 2026,"10 posts, R4 side-valley mouths",8.3,0.0,1.7,7.7,37.7,77.7,97.7,347.7,,
+26 Aug 2026,"distant seismic only (Kakani, 59 km)",3.3,2.4,6.7,12.7,42.7,82.7,102.7,352.7,,
+26 Aug 2026,distant seismic + 5 posts,3.3,2.4,6.7,12.7,42.7,82.7,102.7,352.7,,
+26 Aug 2026,actual first SMS,38.5,0.0,0.0,0.0,9.5,49.5,69.5,319.5,,
+11 Oct 2026,"5 posts, main score",7.1,,,,,,,,2.9,117.9
+11 Oct 2026,"10 posts, main score",7.1,,,,,,,,2.9,117.9
+11 Oct 2026,"5 posts, near people",7.6,,,,,,,,2.4,117.4
+11 Oct 2026,"10 posts, near people",7.6,,,,,,,,2.4,117.4
+11 Oct 2026,"5 posts, R1 largest towns",125.5,,,,,,,,0.0,0.0
+11 Oct 2026,"10 posts, R1 largest towns",125.5,,,,,,,,0.0,0.0
+11 Oct 2026,"5 posts, R2 evenly spaced",9.2,,,,,,,,0.8,115.8
+11 Oct 2026,"10 posts, R2 evenly spaced",23.9,,,,,,,,0.0,101.1
+11 Oct 2026,"5 posts, R3 border first",inf,,,,,,,,0.0,0.0
+11 Oct 2026,"10 posts, R3 border first",inf,,,,,,,,0.0,0.0
+11 Oct 2026,"5 posts, R4 side-valley mouths",6.9,,,,,,,,3.1,118.1
+11 Oct 2026,"10 posts, R4 side-valley mouths",6.9,,,,,,,,3.1,118.1
+11 Oct 2026,"distant seismic only (Kakani, 88 km)",inf,,,,,,,,0.0,0.0
+11 Oct 2026,distant seismic + 5 posts,7.6,,,,,,,,2.4,117.4
+11 Oct 2026,actual Facebook warning,36.0,,,,,,,,0.0,91.0

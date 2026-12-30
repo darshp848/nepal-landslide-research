@@ -1,0 +1,76 @@
+time,latitude,longitude,depth,mag,magType,nst,gap,dmin,rms,net,id,updated,place,type,horizontalError,depthError,magError,magNst,status,locationSource,magSource
+2021-06-26T03:00:24.851Z,48.6789,7.8045,2.47,4.1,mb,,90,0.493,0.77,us,us6000epw5,2021-09-09T22:05:01.040Z,"2 km SE of Hœrdt, France",earthquake,2.6,9.5,0.524,1,reviewed,us,us
+2021-08-16T21:15:39.237Z,47.4326,12.0831,10,3.7,ml,,40,0.347,1.15,us,us6000f784,2021-12-11T12:48:34.694Z,"1 km S of Niederau, Austria",earthquake,3,2,0.049,54,reviewed,us,us
+2021-10-03T15:42:17.491Z,46.6685,10.8035,10,2.5,ml,,140,0.375,0.75,us,us6000frc4,2022-08-08T12:19:43.427Z,"5 km NNE of Silandro, Italy",earthquake,1.6,1.9,0.06,36,reviewed,us,us
+2021-10-05T05:39:25.163Z,46.0321,7.4204,5,4.1,mb,,47,0.341,0.74,us,us6000frtq,2021-12-10T21:14:10.040Z,"10 km SSW of Evolène, Switzerland",earthquake,4.3,1.9,0.184,8,reviewed,us,us
+2021-10-18T12:54:18.594Z,42.9218,13.1128,10,4.3,mb,,32,0.088,0.65,us,us6000fvmd,2021-12-25T22:58:46.040Z,"2 km ESE of Visso, Italy",earthquake,4,1.9,0.16,11,reviewed,us,us
+2021-10-29T10:53:08.462Z,43.8485,12.9676,17.6,4.1,mwr,,43,0.668,0.59,us,us7000fpqa,2022-01-14T17:58:42.040Z,"central Italy",earthquake,3.2,3.9,,,reviewed,us,zamg
+2021-12-18T10:34:47.765Z,45.6559,9.5873,37.73,4.5,mb,,56,0.658,0.53,us,us6000gdds,2023-09-17T11:28:49.379Z,"1 km WNW of Dalmine, Italy",earthquake,4.4,7.5,0.172,10,reviewed,us,us
+2021-12-24T23:59:55.857Z,47.3748,6.8239,9.23,4.1,mb,,88,0.871,0.76,us,us6000gf4p,2024-04-06T07:54:58.378Z,"2 km WSW of Blamont, France",earthquake,3.8,5.9,0.262,4,reviewed,us,us
+2022-02-06T01:36:38.358Z,43.7664,10.2641,10,4.3,mb,,62,0.752,0.54,us,us7000gic1,2022-04-19T17:38:40.040Z,"6 km W of Migliarino, Italy",earthquake,5.2,1.9,0.201,8,reviewed,us,us
+2022-02-09T18:55:12.103Z,44.8177,10.7571,10,4.2,mb,,44,0.492,0.74,us,us7000gjfy,2022-04-19T17:39:21.040Z,"2 km SSW of Campagnola Emilia, Italy",earthquake,4,1.8,0.2,7,reviewed,us,us
+2022-02-09T20:00:56.574Z,44.7809,10.7829,10,4.6,mb,,39,0.451,0.84,us,us7000gjgg,2022-04-19T17:39:21.040Z,"1 km N of Correggio, Italy",earthquake,4.3,1.8,0.097,32,reviewed,us,us
+2022-03-12T17:03:22.558Z,45.7171,6.2859,2.69,4.5,mb,,62,0.72,0.72,us,us6000h41e,2022-05-27T14:55:19.040Z,"3 km S of Faverges, France",earthquake,2.6,5.5,0.135,16,reviewed,us,us
+2022-04-19T15:49:07.097Z,44.2817,11.5396,6.5,4,mb,,62,0.41,0.31,us,us7000h3ce,2022-06-26T01:19:45.040Z,"2 km NNW of Fontanelice, Italy",earthquake,4.1,4.7,0.233,7,reviewed,us,us
+2022-05-02T13:37:41.176Z,44.667,7.0936,10,3.3,ml,27,75,0.485,0.55,us,us7000h6d7,2022-08-09T06:35:10.631Z,"6 km SW of Crissolo, Italy",earthquake,3,2,0.062,34,reviewed,us,us
+2022-05-03T15:50:49.842Z,43.6656,11.284,7.42,3.5,ml,27,91,0.144,0.36,us,us7000h6tk,2022-07-09T21:39:55.040Z,"1 km NW of Strada in Chianti, Italy",earthquake,2.4,7.7,0.063,33,reviewed,us,us
+2022-05-03T20:14:21.337Z,43.6888,11.2258,10,3.3,ml,36,60,0.165,0.81,us,us7000h6ut,2023-11-04T15:18:10.877Z,"2 km WNW of Impruneta, Italy",earthquake,2.5,2,0.063,33,reviewed,us,us
+2022-05-09T11:13:38.180Z,46.2293,2.5975,10.59,4.2,mb,32,105,1.66,0.42,us,us7000h83c,2022-08-09T06:41:00.462Z,"5 km SW of Villebret, France",earthquake,6.7,6.1,0.167,10,reviewed,us,us
+2022-05-12T21:12:04.312Z,43.672,11.2558,7.93,3.5,ml,38,55,0.148,0.69,us,us6000hkpc,2023-11-04T15:21:13.496Z,"1 km S of Impruneta, Italy",earthquake,4.8,7.1,0.062,34,reviewed,us,us
+2022-07-09T11:47:29.334Z,48.3554,8.8997,10,4,mb,57,61,0.381,0.57,us,us6000i17d,2026-07-04T17:02:16.558Z,"2 km NNE of Grosselfingen, Germany",earthquake,3.67,1.903,0.212,7,reviewed,us,us
+2022-08-20T18:12:14.110Z,44.797,10.6102,10,2.8,ml,17,78,0.517,0.81,us,us6000icdz,2022-11-01T15:12:34.040Z,"0 km SW of Cadelbosco di Sotto, Italy",earthquake,3.45,2.001,0.071,26,reviewed,us,us
+2022-08-23T22:29:41.976Z,46.26,7.6997,8.189,2.7,ml,20,79,0.296,0.29,us,us7000i37t,2022-11-01T15:14:25.040Z,"4 km S of Turtmann, Switzerland",earthquake,4.8,7.254,0.064,32,reviewed,us,us
+2022-09-01T11:57:42.971Z,47.1173,9.4506,7.041,3.8,mb,31,68,0.339,0.86,us,us7000i4af,2022-11-06T04:36:26.040Z,"2 km WSW of Sevelen, Switzerland",earthquake,2.51,2.342,0.294,3,reviewed,us,us
+2022-09-10T15:58:11.999Z,47.7134,7.3642,9.407,3.9,mwr,19,108,0.895,0.87,us,us6000iiqi,2025-04-24T21:14:22.296Z,"1 km WSW of Zimmersheim, France",earthquake,3.28,4.472,0.065,23,reviewed,us,us
+2022-09-22T13:40:00.345Z,44.4266,9.0637,10,4.4,mb,38,69,0.344,0.87,us,us7000ia6e,2022-11-26T20:57:53.040Z,"3 km SW of Bargagli, Italy",earthquake,1.89,1.937,0.179,9,reviewed,us,us
+2022-09-22T15:47:58.549Z,44.1339,10.6606,22.516,4.5,mb,72,94,0.314,0.79,us,us7000ia8f,2022-11-26T20:57:53.040Z,"1 km SSW of Abetone, Italy",earthquake,4.01,4.649,0.097,36,reviewed,us,us
+2022-09-25T06:17:59.644Z,46.0143,6.7182,4.672,3.3,ml,18,97,0.534,0.51,us,us7000iaw8,2024-01-18T16:54:12.152Z,"7 km ESE of Ar?ches-la-Frasse, France",earthquake,3.71,7.879,0.064,32,reviewed,us,us
+2022-10-04T21:41:09.987Z,44.3921,9.0472,8.399,3.1,ml,29,53,0.346,0.64,us,us6000iqv4,2022-12-10T22:53:10.040Z,"2 km NW of Bogliasco, Italy",earthquake,2.6,9.952,0.064,32,reviewed,us,us
+2022-10-16T04:13:19.366Z,48.3291,9.0124,10,3.4,ml,29,57,0.456,0.5,us,us6000iu2l,2023-02-16T15:12:29.143Z,"Baden-Wurttemberg, Germany",earthquake,1.9,1.978,0.062,34,reviewed,us,us
+2022-11-08T15:23:23.651Z,43.6743,8.9959,10,4.5,mb,24,48,0.744,0.45,us,us7000inal,2023-01-21T19:27:15.040Z,"Ligurian Sea",earthquake,3.74,1.851,0.544,3,reviewed,us,us
+2022-11-09T06:07:26.657Z,43.9315,13.3152,8,5.6,mww,147,14,0.881,0.88,us,us7000infp,2023-02-16T07:51:15.850Z,"central Italy",earthquake,4.38,0.527,0.032,92,reviewed,us,us
+2022-11-10T12:35:52.533Z,43.8551,13.3632,10,4.1,mb,48,31,0.85,0.9,us,us7000insu,2023-01-21T19:27:19.040Z,"central Italy",earthquake,4.27,1.85,0.303,3,reviewed,us,us
+2022-11-10T17:54:11.611Z,43.8965,13.4088,7.13,4.3,mb,68,34,0.902,0.66,us,us7000inve,2023-01-21T19:27:20.040Z,"25 km NE of Marotta, Italy",earthquake,3.23,1.902,0.089,44,reviewed,us,us
+2022-11-11T20:41:07.855Z,43.9205,13.3785,3.894,4.2,mb,77,32,0.904,0.65,us,us7000ip52,2023-01-21T19:27:23.040Z,"25 km NE of Marotta, Italy",earthquake,3.04,5.037,0.158,12,reviewed,us,us
+2022-11-20T05:20:30.071Z,43.899,13.3081,10,4.5,mwr,94,20,0.853,0.45,us,us7000ir3c,2023-01-30T06:00:20.040Z,"19 km NE of Marotta, Italy",earthquake,3.96,1.429,0.062,25,reviewed,us,us
+2022-12-05T14:43:29.273Z,43.5061,12.458,6.412,4.2,mb,29,97,0.248,0.33,us,us6000j70x,2023-02-11T23:03:08.040Z,"4 km N of Monte Grimano, Italy",earthquake,4.97,2.798,0.214,6,reviewed,us,us
+2022-12-08T07:08:18.582Z,43.8785,13.2942,7.629,4.4,mb,60,34,0.832,0.47,us,us6000j7up,2023-02-11T23:03:15.040Z,"17 km NE of Marotta, Italy",earthquake,4.32,4.082,0.162,11,reviewed,us,us
+2023-01-12T07:06:13.799Z,43.9032,13.4288,10,4,mb,28,56,0.917,0.49,us,us7000j3ua,2023-03-20T06:03:27.040Z,"27 km NE of Senigallia, Italy",earthquake,4.79,1.944,0.233,5,reviewed,us,us
+2023-01-26T10:45:41.139Z,44.2182,12.4353,10,4.3,mb,59,24,0.957,0.74,us,us6000jjcw,2023-04-11T18:51:34.040Z,"3 km NE of Cesenatico, Italy",earthquake,4.57,1.9,0.265,4,reviewed,us,us
+2023-01-28T05:32:50.156Z,44.2129,12.3668,6.196,4.2,mwr,75,32,0.956,0.67,us,us6000jjxr,2023-04-11T18:51:38.040Z,"2 km WNW of Cesenatico, Italy",earthquake,1.82,5.09,0.062,25,reviewed,us,us
+2023-02-09T08:16:06.199Z,43.2238,11.2837,10,2.1,ml,5,226,0.301,1.19,us,us6000jn8r,2023-04-15T21:39:31.040Z,"5 km ESE of Rosia, Italy",earthquake,3.36,1.923,0.115,10,reviewed,us,us
+2023-02-16T09:47:45.811Z,44.9646,14.7077,10,4.7,mwr,127,14,0.999,0.7,us,us6000jpbt,2023-04-22T21:33:13.040Z,"3 km W of Baška, Croatia",earthquake,3.95,1.527,0.047,44,reviewed,us,us
+2023-02-21T00:07:21.282Z,43.2845,13.3723,13.057,4.2,mb,45,44,0.489,0.6,us,us6000jqg3,2023-04-29T21:57:19.040Z,"2 km NE of Pollenza, Italy",earthquake,4.32,4.967,0.263,4,reviewed,us,us
+2023-03-09T15:05:40.913Z,43.267,12.3032,4.946,4.3,mwr,156,33,0.162,0.82,us,us7000jiim,2023-05-15T02:49:44.040Z,"4 km SW of Umbertide, Italy",earthquake,3.95,1.597,0.047,44,reviewed,us,us
+2023-03-09T19:08:07.123Z,43.2824,12.3414,10,4.5,mwr,110,32,0.135,0.79,us,us7000jiky,2023-05-15T02:49:42.040Z,"2 km S of Umbertide, Italy",earthquake,4.85,1.845,0.043,53,reviewed,us,us
+2023-03-09T19:13:57.305Z,43.2648,12.336,2.838,4.2,mb,66,47,0.138,1.01,us,us7000jil2,2023-05-15T02:49:42.040Z,"4 km S of Umbertide, Italy",earthquake,5.39,2.527,0.159,11,reviewed,us,us
+2023-03-22T14:50:33.025Z,47.3957,6.7567,11.8,4.4,mb,67,68,0.865,0.44,us,us7000jlxj,2024-07-09T15:05:49.915Z,"1 km NW of Pont-de-Roide, France",earthquake,3.25,4.825,0.202,8,reviewed,us,us
+2023-05-16T06:24:21.041Z,44.5555,6.811,8.462,4.1,mb,36,122,0.505,0.38,us,us6000kc87,2023-07-24T01:16:38.040Z,"16 km W of Pleyne, Italy",earthquake,3.9,5.085,0.174,9,reviewed,us,us
+2023-07-29T17:34:24.938Z,45.4781,14.4793,4.16,3.9,mwr,42,30,0.781,0.69,us,us6000kwj4,2023-09-30T21:36:33.040Z,"8 km ENE of Klana, Croatia",earthquake,2.74,6.108,0.05,38,reviewed,us,us
+2023-09-08T14:36:22.518Z,43.9014,13.3816,10,4,mb,48,32,0.892,0.65,us,us7000ku9l,2023-11-17T19:47:51.040Z,"24 km NE of Marotta, Italy",earthquake,4.18,1.895,0.134,15,reviewed,us,us
+2023-09-13T08:38:17.058Z,43.8586,13.3777,10,4.2,mb,60,54,0.86,0.79,us,us7000kvh7,2023-11-18T22:29:33.040Z,"20 km NE of Senigallia, Italy",earthquake,2.93,1.927,0.187,8,reviewed,us,us
+2023-09-18T02:38:03.893Z,44.0545,11.6631,14.926,4.2,mb,37,70,0.576,0.72,us,us7000kwdq,2023-12-02T23:01:06.040Z,"4 km ESE of Marradi, Italy",earthquake,3.59,2.022,0.187,8,reviewed,us,us
+2023-09-18T03:10:14.744Z,44.0201,11.6768,10,5.1,mww,110,26,0.586,0.65,us,us7000kwdw,2023-12-02T23:01:07.040Z,"7 km SE of Marradi, Italy",earthquake,3.84,1.769,0.045,48,reviewed,us,us
+2023-10-25T13:45:36.109Z,44.9483,11.4353,20.581,3.9,mwr,21,54,0.681,0.34,us,us7000l68x,2024-01-04T04:22:12.040Z,"0 km S of Ficarolo, Italy",earthquake,3.1,4.954,0.063,24,reviewed,us,us
+2023-10-28T15:29:22.789Z,44.9959,11.4938,10,4.1,mb,45,26,0.743,0.76,us,us7000l77d,2024-01-04T04:22:39.040Z,"2 km SSW of Bagnolo di Po, Italy",earthquake,4.36,1.973,0.521,1,reviewed,us,us
+2023-11-14T16:17:49.698Z,43.0428,13.555,14.118,4,mwr,78,33,0.385,0.88,us,us6000lnce,2024-01-26T16:37:41.040Z,"2 km ESE of Monteleone di Fermo, Italy",earthquake,2.66,4.741,0.058,29,reviewed,us,us
+2023-11-21T05:52:05.341Z,44.4556,6.8591,6.606,4.1,mb,31,91,0.61,0.73,us,us6000lprc,2024-02-01T15:13:41.040Z,"10 km WSW of Acceglio, Italy",earthquake,2.16,4.973,0.174,9,reviewed,us,us
+2024-02-09T12:06:22.712Z,44.6852,10.3074,24.964,4.2,mwr,64,75,0.584,0.53,us,us7000lxz4,2024-04-20T19:34:38.040Z,"1 km ENE of Pilastro, Italy",earthquake,4.9,6.152,,,reviewed,us,zamg
+2024-02-17T00:23:29.997Z,44.675,10.3817,31.637,4.1,mb,37,97,0.535,0.36,us,us7000lzs8,2024-04-24T14:42:04.040Z,"3 km SE of Basilicanova, Italy",earthquake,5.15,5.058,0.186,8,reviewed,us,us
+2024-02-17T11:49:34.474Z,44.1103,11.8128,1.267,3.7,mwr,34,57,0.648,0.39,us,us7000lzuy,2024-04-24T14:41:59.040Z,"5 km SSE of Modigliana, Italy",earthquake,4.72,2.401,0.086,13,reviewed,us,us
+2024-03-27T21:19:37.385Z,46.3313,12.8741,10.179,4.3,mwr,104,33,0.298,0.62,us,us7000m8em,2024-06-01T21:55:47.040Z,"6 km ENE of Tramonti di Sopra, Italy",earthquake,4.61,4.069,0.047,43,reviewed,us,us
+2024-05-09T21:25:57.656Z,46.0525,7.4174,10.756,3.2,ml,20,87,0.322,0.42,us,us6000mxke,2024-07-20T22:20:05.040Z,"9 km SW of Evolène, Switzerland",earthquake,3.99,6.784,0.057,40,reviewed,us,us
+2024-05-22T09:34:21.260Z,44.7672,10.2195,35,3,ml,28,60,0.683,0.64,us,us6000n08j,2024-08-06T02:09:55.040Z,"1 km N of Collecchio, Italy",earthquake,4.75,2.004,0.071,26,reviewed,us,us
+2024-06-04T00:34:32.581Z,47.0847,8.7955,5,4.2,mb,38,76,0.721,1.09,us,us7000mq5x,2024-08-16T21:59:23.040Z,"2 km NNW of Unteriberg, Switzerland",earthquake,2.67,1.801,0.086,38,reviewed,us,us
+2024-06-27T01:06:51.830Z,47.7294,7.998,10,3.5,mwr,40,85,0.745,1.27,us,us6000n8j2,2025-05-14T10:24:52.719Z,"1 km SSW of Todtmoos, Germany",earthquake,2.9,1.584,0.068,21,reviewed,us,us
+2024-09-14T18:47:43.886Z,42.8846,7.2336,7.094,4.1,mwr,40,95,3.002,0.79,us,us7000ndu7,2024-11-21T22:58:57.040Z,"62 km SE of Ramatuelle, France",earthquake,5.62,3.657,0.086,13,reviewed,us,us
+2024-12-09T10:41:22.413Z,44.5125,6.9032,10,3.9,mwr,50,48,1.845,0.95,us,us7000nx9v,2025-12-19T13:40:43.666Z,"8 km WNW of Acceglio, Italy",earthquake,5.54,1.917,0.06,27,reviewed,us,us
+2025-01-12T13:51:40.660Z,46.3924,12.7916,8.787,3.9,mwr,34,44,0.253,0.98,us,us6000pjjz,2025-03-20T20:55:14.040Z,"2 km S of Ampezzo, Italy",earthquake,2.64,5.924,0.071,19,reviewed,us,us
+2025-02-03T23:07:32.851Z,43.3042,11.3608,10.646,2.4,ml,11,138,0.235,0.53,us,us7000pb8c,2025-04-15T20:55:32.040Z,"2 km ESE of Siena, Italy",earthquake,2.68,4.538,0.081,20,reviewed,us,us
+2025-03-04T00:55:41.074Z,42.9102,12.6133,11.31,3.2,ml,27,89,0.359,0.59,us,us6000pwq6,2025-05-08T19:24:46.040Z,"3 km S of Bevagna, Italy",earthquake,3.51,7.502,0.053,46,reviewed,us,us
+2025-03-04T15:00:13.376Z,44.1014,10.0806,10,2.5,ml,13,119,0.458,0.6,us,us6000pwt2,2025-05-08T19:24:46.040Z,"2 km NNW of Carrara, Italy",earthquake,2.22,1.982,0.062,34,reviewed,us,us
+2025-03-18T17:44:59.970Z,43.8554,7.3311,10,3.3,ml,31,50,1.641,0.78,us,us6000pzm8,2025-05-17T19:20:01.040Z,"2 km N of Berre-les-Alpes, France",earthquake,6.27,1.994,0.06,36,reviewed,us,us
+2025-03-18T21:24:20.412Z,43.7835,7.2915,10,3.1,ml,23,149,1.691,0.7,us,us6000pzn6,2025-05-17T19:20:01.040Z,"1 km ESE of Tourrette-Levens, France",earthquake,4.27,1.926,0.06,36,reviewed,us,us
+2025-03-20T21:25:24.068Z,43.7581,7.3008,10,2.5,ml,11,203,1.693,0.6,us,us7000pm28,2025-05-29T17:36:30.040Z,"1 km WSW of Cantaron, France",earthquake,7.65,2.008,0.071,26,reviewed,us,us
+2025-05-06T01:40:08.455Z,45.4675,5.889,11.302,3.3,ml,18,103,0.968,0.86,us,us7000pxek,2025-07-12T16:30:46.040Z,"8 km W of Chapareillan, France",earthquake,4.96,7.469,0.074,24,reviewed,us,us
+2025-05-20T22:37:03.310Z,45.9604,11.135,11.615,2.7,ml,25,79,0.369,0.6,us,us7000q0g6,2025-07-25T17:06:20.040Z,"2 km NE of Besenello, Italy",earthquake,2.28,5.934,0.057,40,reviewed,us,us

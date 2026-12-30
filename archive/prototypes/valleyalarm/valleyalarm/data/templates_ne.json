@@ -1,0 +1,12 @@
+{
+  "language": "ne",
+  "note": "Empty on purpose. A native speaker must write or review every text, fill in reviewed_by and reviewed_on, and only then will the software add a Nepali block to the CAP file. Use the same fields in braces as templates_en.json. Keep the words for RESEARCH TEST and 'not a life-safety system' in every text.",
+  "reviewed_by": null,
+  "reviewed_on": null,
+  "level1": null,
+  "level2": null,
+  "level2_silence": null,
+  "update": null,
+  "cancel": null,
+  "expire": null
+}

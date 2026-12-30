@@ -1,0 +1,7 @@
+slide,origin_utc,rule,alarm_utc,delay_s,hf_rise,stands_after_veto,delay_with_veto_s
+collapse,2026-08-26T02:52:10,sensitive,2026-08-26T02:52:42,32,19.1,True,32.0
+collapse,2026-08-26T02:52:10,window120,2026-08-26T02:52:49,39,20.5,True,39.0
+second slide,2026-08-26T06:00:35,sensitive,missed,,,,
+second slide,2026-08-26T06:00:35,window120,missed,,,,
+10 Oct slide,2026-10-10T22:38:58,sensitive,missed,,,,
+10 Oct slide,2026-10-10T22:38:58,window120,2026-10-10T22:38:49,-9,20.9,True,-9.0

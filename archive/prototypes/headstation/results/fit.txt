@@ -1,0 +1,8 @@
+alarm fully sent after the decision: mean 1749 ms, worst 4380 ms in 1000 trials, 0 never sent
+164 checks, 0 failed
+cppcheck: clean
+program 11768 bytes, fixed memory 20688, deepest stack 612
+with the allowance for the hardware layer (guess): program 52728 = 20%, memory 28468 = 43%; free 80% and 57%
+emulated Cortex-M4 and PC agree: alarm at second 720, onset 704, peak 2028594, background 1798
+cost: 136 instructions a sample on average, 12520 at most (end of a minute)
+all headstation tests passed

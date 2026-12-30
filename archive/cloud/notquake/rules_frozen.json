@@ -1,0 +1,26 @@
+{
+ "second_rule": {
+  "a": 10,
+  "b": 10,
+  "c": 0.025,
+  "d": 99
+ },
+ "low_limit_variant": {
+  "a": 10,
+  "b": 10,
+  "c": -0.2,
+  "d": 99
+ },
+ "rival": {
+  "a": 10,
+  "b": 0,
+  "c": -99,
+  "d": 99
+ },
+ "meaning": "slow (20-50 s) at near AND at second station >= a x noise; fast (1-5 Hz) at near station >= b x noise; c <= log10(slow/fast) at near station <= d; one alarm per 30 min",
+ "list_check": {
+  "min_magnitude": 5.5,
+  "from_s_before_P": 90,
+  "to_s_after_P": 3600
+ }
+}

@@ -1,0 +1,11 @@
+# REAL recordings of known slides. Rule v1 95ac1e84c1ac9755. 
+id,magnitude,stations,nearest_km,third_km,found,in_time,delay_s,error_km,r90_km,index,log_force,withdrawn,later_level1_s,reason
+dickson2023,,1,,,,,,,,,,,,fewer than three stations
+elliot2020,,3,111,149,False,False,,,,,,False,,signal on too few stations
+iliamna2019,,8,26,47,False,False,,,,,,False,,probably outside the watched region (inside: 3%); position too uncertain (360 km); grew too slowly (223 s): looks like passing waves
+karrat2017,,3,32,298,False,False,,,,,,False,,"only 2 stations agree on time, 3 needed; long-period push on 2 stations, 3 needed; position too uncertain (328 km); grew too slowly (210 s): looks like passing waves"
+lamplugh2016,,8,81,119,True,True,68.0,69.4,49.8,-2.22,11.3,False,,
+taiwan2025,,7,36,59,True,True,57.0,6.0,24.9,-2.42,12.69,False,,
+tracyarm2025,,8,97,160,True,True,87.0,26.5,56.8,-2.3,12.05,False,,
+yakutat2023,,8,11,36,True,True,31.0,34.1,49.7,-2.59,11.24,False,,
+yukon2026,,5,46,81,True,True,48.0,18.4,65.5,-2.64,10.98,False,,

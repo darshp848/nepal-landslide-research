@@ -1,0 +1,7 @@
+,long,long_places,long_regions,short,short_not_survey,short_regions,passes_15_from_4_and_25
+"main, any distance",16,15,6,392,53,7,True
+river within 20 km,16,15,6,246,49,7,True
+river within 10 km,16,15,6,126,43,6,True
+without the 2 weak long cases,14,14,6,392,53,7,False
+heights from before the event only,12,12,6,116,40,7,False
+wide count (late dam breaks too),22,21,8,392,53,7,True

@@ -1,0 +1,460 @@
+{
+ "bridges": {
+  "R1_removed": {
+   "Washed out": [
+    18,
+    21
+   ],
+   "Damaged": [
+    3,
+    3
+   ],
+   "Intact": [
+    4,
+    7
+   ]
+  },
+  "R2_low_10": {
+   "Washed out": [
+    9,
+    21
+   ],
+   "Damaged": [
+    0,
+    3
+   ],
+   "Intact": [
+    0,
+    7
+   ]
+  },
+  "R2_low_20": {
+   "Washed out": [
+    16,
+    21
+   ],
+   "Damaged": [
+    3,
+    3
+   ],
+   "Intact": [
+    3,
+    7
+   ]
+  },
+  "R2_low_30": {
+   "Washed out": [
+    18,
+    21
+   ],
+   "Damaged": [
+    3,
+    3
+   ],
+   "Intact": [
+    4,
+    7
+   ]
+  }
+ },
+ "missed": [
+  "Timure Bridge 1",
+  "Ghatte Khola",
+  "Trisuli River Bridge,Khadgabhanjyang Srikhali Sadak"
+ ],
+ "images": {
+  "links": 41,
+  "seen": 38,
+  "gone": 30,
+  "stands": 5,
+  "not_seen_after": 3
+ },
+ "roads": {
+  "10": {
+   "destroyed_removed": 2.52,
+   "destroyed_kept": 29.4,
+   "undamaged_removed": 0.01,
+   "undamaged_kept": 55.56,
+   "hit": 0.079
+  },
+  "20": {
+   "destroyed_removed": 12.12,
+   "destroyed_kept": 19.79,
+   "undamaged_removed": 1.29,
+   "undamaged_kept": 54.28,
+   "hit": 0.38
+  },
+  "30": {
+   "destroyed_removed": 21.75,
+   "destroyed_kept": 10.17,
+   "undamaged_removed": 7.21,
+   "undamaged_kept": 48.37,
+   "hit": 0.681
+  }
+ },
+ "extent": {
+  "Rasuwagadhi (border)": {
+   "flooded_ha": 51.6,
+   "zone20_ha": 14.2,
+   "p95": 104.9
+  },
+  "Timure": {
+   "flooded_ha": 77.4,
+   "zone20_ha": 35.7,
+   "p95": 86.9
+  },
+  "Syabrubesi": {
+   "flooded_ha": 70.5,
+   "zone20_ha": 23.1,
+   "p95": 80.7
+  },
+  "Betrawati": {
+   "flooded_ha": 126.4,
+   "zone20_ha": 90.0,
+   "p95": 32.0
+  },
+  "Trishuli Bazar / Bidur": {
+   "flooded_ha": 121.1,
+   "zone20_ha": 68.3,
+   "p95": 33.7
+  },
+  "Devighat": {
+   "flooded_ha": 84.4,
+   "zone20_ha": 86.1,
+   "p95": 25.0
+  },
+  "Galchhi": {
+   "flooded_ha": 52.3,
+   "zone20_ha": 61.1,
+   "p95": 18.5
+  }
+ },
+ "offpath": {
+  "50": [
+   114,
+   1752,
+   0.0651
+  ],
+  "100": [
+   16,
+   1752,
+   0.0091
+  ],
+  "200": [
+   3,
+   1752,
+   0.0017
+  ],
+  "20": [
+   595,
+   1752,
+   0.3396
+  ]
+ },
+ "offpath_settlements": {
+  "Rasuwagadhi (border)": {
+   "50": 0.0,
+   "100": 0.0,
+   "200": 0.0,
+   "20": 0.0
+  },
+  "Timure": {
+   "50": 0.06779661016949153,
+   "100": 0.05084745762711865,
+   "200": 0.05084745762711865,
+   "20": 0.339
+  },
+  "Syabrubesi": {
+   "50": 0.05263157894736842,
+   "100": 0.0,
+   "200": 0.0,
+   "20": 0.263
+  },
+  "Betrawati": {
+   "50": 0.07335907335907337,
+   "100": 0.011583011583011582,
+   "200": 0.0,
+   "20": 0.363
+  },
+  "Trishuli Bazar / Bidur": {
+   "50": 0.15789473684210525,
+   "100": 0.008771929824561403,
+   "200": 0.0,
+   "20": 0.43
+  },
+  "Devighat": {
+   "50": 0.08288770053475936,
+   "100": 0.008021390374331552,
+   "200": 0.0,
+   "20": 0.38
+  },
+  "Galchhi": {
+   "50": 0.03286384976525822,
+   "100": 0.004694835680751174,
+   "200": 0.0,
+   "20": 0.347
+  },
+  "Malekhu": {
+   "50": 0.07518796992481203,
+   "100": 0.0,
+   "200": 0.0,
+   "20": 0.406
+  },
+  "Mugling": {
+   "50": null,
+   "100": null,
+   "200": null,
+   "20": null
+  },
+  "Jagat": {
+   "50": 0.0,
+   "100": 0.0,
+   "200": 0.0,
+   "20": 0.0
+  },
+  "Machha Khola": {
+   "50": 0.0,
+   "100": 0.0,
+   "200": 0.0,
+   "20": 0.217
+  },
+  "Arughat": {
+   "50": 0.017777777777777778,
+   "100": 0.008888888888888889,
+   "200": 0.0,
+   "20": 0.213
+  }
+ },
+ "paths_only_a_not_b_pooled": 0.334,
+ "paths_only_ge20": 9,
+ "observed": {
+  "Rasuwagadhi (border)": {
+   "buildings": 217,
+   "people": 907,
+   "in_time_a": 0.0,
+   "in_time_c": 0.0,
+   "a38": 0.0,
+   "c38": 0.0,
+   "median_walk_a": 6.7,
+   "minutes": 0.0,
+   "alarm_gain": 0,
+   "path_gain": 0,
+   "not_even_a": 907,
+   "wrong": 0.295,
+   "a_not_c": 0.0,
+   "best": "neither"
+  },
+  "Timure": {
+   "buildings": 371,
+   "people": 1551,
+   "in_time_a": 0.302,
+   "in_time_c": 0.294,
+   "a38": 0.0,
+   "c38": 0.0,
+   "median_walk_a": 5.6,
+   "minutes": 4.0,
+   "alarm_gain": 456,
+   "path_gain": 12,
+   "not_even_a": 1082,
+   "wrong": 0.075,
+   "a_not_c": 0.008,
+   "best": "earlier alarm"
+  },
+  "Syabrubesi": {
+   "buildings": 264,
+   "people": 1104,
+   "in_time_a": 0.996,
+   "in_time_c": 0.981,
+   "a38": 0.0,
+   "c38": 0.0,
+   "median_walk_a": 4.5,
+   "minutes": 10.0,
+   "alarm_gain": 1083,
+   "path_gain": 17,
+   "not_even_a": 4,
+   "wrong": 0.004,
+   "a_not_c": 0.015,
+   "best": "earlier alarm"
+  },
+  "Betrawati": {
+   "buildings": 800,
+   "people": 3344,
+   "in_time_a": 1.0,
+   "in_time_c": 0.871,
+   "a38": 0.869,
+   "c38": 0.718,
+   "median_walk_a": 3.9,
+   "minutes": 40.0,
+   "alarm_gain": 512,
+   "path_gain": 431,
+   "not_even_a": 0,
+   "wrong": 0.172,
+   "a_not_c": 0.129,
+   "best": "both"
+  },
+  "Trishuli Bazar / Bidur": {
+   "buildings": 600,
+   "people": 2508,
+   "in_time_a": 1.0,
+   "in_time_c": 0.977,
+   "a38": 1.0,
+   "c38": 0.977,
+   "median_walk_a": 3.1,
+   "minutes": 58.3,
+   "alarm_gain": 0,
+   "path_gain": 58,
+   "not_even_a": 0,
+   "wrong": 0.007,
+   "a_not_c": 0.023,
+   "best": "neither"
+  },
+  "Devighat": {
+   "buildings": 370,
+   "people": 1547,
+   "in_time_a": 1.0,
+   "in_time_c": 0.989,
+   "a38": 1.0,
+   "c38": 0.989,
+   "median_walk_a": 3.0,
+   "minutes": 80.0,
+   "alarm_gain": 0,
+   "path_gain": 17,
+   "not_even_a": 0,
+   "wrong": 0.049,
+   "a_not_c": 0.011,
+   "best": "neither"
+  },
+  "Galchhi": {
+   "buildings": 82,
+   "people": 343,
+   "in_time_a": 1.0,
+   "in_time_c": 1.0,
+   "a38": 1.0,
+   "c38": 1.0,
+   "median_walk_a": 1.8,
+   "minutes": 100.0,
+   "alarm_gain": 0,
+   "path_gain": 0,
+   "not_even_a": 0,
+   "wrong": 0.11,
+   "a_not_c": 0.0,
+   "best": "neither"
+  }
+ },
+ "observed_pooled": {
+  "n": 2704,
+  "a_not_c": 128,
+  "share": 0.0473,
+  "in20": 1138,
+  "in30": 1935
+ },
+ "verdict": {
+  "verdict": "drop",
+  "poor": 1,
+  "worth": 0,
+  "pooled_mid": 0.0091,
+  "pooled": {
+   "share|10m_0.7": {
+    "num": 1,
+    "den": 292,
+    "share": 0.003424657534246575
+   },
+   "share38|10m_0.7": {
+    "num": 1,
+    "den": 292,
+    "share": 0.003424657534246575
+   },
+   "share|10m_1.0": {
+    "num": 1,
+    "den": 292,
+    "share": 0.003424657534246575
+   },
+   "share38|10m_1.0": {
+    "num": 1,
+    "den": 292,
+    "share": 0.003424657534246575
+   },
+   "share|10m_1.4": {
+    "num": 1,
+    "den": 292,
+    "share": 0.003424657534246575
+   },
+   "share38|10m_1.4": {
+    "num": 1,
+    "den": 292,
+    "share": 0.003424657534246575
+   },
+   "share|20m_0.7": {
+    "num": 14,
+    "den": 1752,
+    "share": 0.007990867579908675
+   },
+   "share38|20m_0.7": {
+    "num": 10,
+    "den": 1752,
+    "share": 0.005707762557077625
+   },
+   "share|20m_1.0": {
+    "num": 16,
+    "den": 1752,
+    "share": 0.0091324200913242
+   },
+   "share38|20m_1.0": {
+    "num": 14,
+    "den": 1752,
+    "share": 0.007990867579908675
+   },
+   "share|20m_1.4": {
+    "num": 14,
+    "den": 1752,
+    "share": 0.007990867579908675
+   },
+   "share38|20m_1.4": {
+    "num": 13,
+    "den": 1752,
+    "share": 0.007420091324200913
+   },
+   "share|30m_0.7": {
+    "num": 65,
+    "den": 3868,
+    "share": 0.016804550155118926
+   },
+   "share38|30m_0.7": {
+    "num": 69,
+    "den": 3868,
+    "share": 0.017838676318510858
+   },
+   "share|30m_1.0": {
+    "num": 66,
+    "den": 3868,
+    "share": 0.017063081695966906
+   },
+   "share38|30m_1.0": {
+    "num": 84,
+    "den": 3868,
+    "share": 0.02171664943123061
+   },
+   "share|30m_1.4": {
+    "num": 68,
+    "den": 3868,
+    "share": 0.017580144777662874
+   },
+   "share38|30m_1.4": {
+    "num": 59,
+    "den": 3868,
+    "share": 0.015253360910031023
+   }
+  },
+  "zone20": 1752
+ },
+ "pure_tobler_pooled": 0.008,
+ "jagat_salleri_trail": {
+  "points": 230,
+  "lowest_m": 2.5,
+  "share_below": {
+   "10": 0.1,
+   "20": 0.465,
+   "30": 0.748
+  }
+ }
+}

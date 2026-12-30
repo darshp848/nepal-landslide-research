@@ -1,0 +1,31 @@
+patches 685 still rock used for the camera 241 in zones [33, 30, 29, 36, 42, 42, 35, 120, 28, 49]
+main usable 121 of 192 | scatter px, still: [[0.257, 0.172], [0.246, 0.185], [0.413, 0.503], [0.24, 0.239]]
+   end minus start px: [[0.01, -0.09], [0.01, 0.04], [-0.41, -0.83], [0.05, 0.14], [-0.1, 0.41], [-0.29, 0.13], [-0.2, 0.42], [0.08, 0.32], [0.08, -0.02], [-0.18, 0.25]]
+   false MOVED on still rock, pictures: 33  MOVED on rubble: [0, 13, 5, 9, 17, 1]
+   planted 0.54 px found 17 of 20 (blind trials left out: 0 )
+   planted 0.81 px found 17 of 20 (blind trials left out: 0 )
+ncc_fixed usable 76 of 192 | scatter px, still: [[0.163, 0.149], [0.296, 0.198], [0.616, 0.603], [0.193, 0.188]]
+scripts/real_series.py:93: RuntimeWarning: All-NaN slice encountered
+  print("   end minus start px:", np.round((np.nanmedian(P[ok][-n:], 0) - np.nanmedian(P[ok][:n], 0)) / 9.3, 2).tolist())
+   end minus start px: [[-0.09, -0.08], [-0.05, -0.0], [-1.2, -1.14], [0.01, 0.03], [-0.23, 0.58], [-0.08, 0.5], [-0.26, 0.65], [-0.03, 0.23], [nan, nan], [0.44, 0.09]]
+   false MOVED on still rock, pictures: 17  MOVED on rubble: [0, 0, 1, 0, 0, 0]
+   planted 0.54 px found 7 of 12 (blind trials left out: 8 )
+   planted 0.81 px found 12 of 12 (blind trials left out: 8 )
+
+main
+  still zone 0 false episodes: [['09-02T13', '09-02T14', 0.63], ['09-06T08', '09-07T08', 0.44]]
+  still zone 1 false episodes: [['09-06T10', '09-06T17', 0.4]]
+  still zone 2 false episodes: [['09-02T06', '09-02T06', 0.47], ['09-03T07', '09-04T13', 0.78]]
+  still zone 3 false episodes: [['09-02T14', '09-03T12', 0.51], ['09-06T06', '09-06T10', 0.73]]
+  planted 0.54 px: found with the right size and direction 11 of 15; left out because the still rock was already called moved: 5
+  planted 0.81 px: found with the right size and direction 11 of 15; left out because the still rock was already called moved: 5
+ncc_fixed
+  still zone 0 false episodes: []
+  still zone 1 false episodes: [['09-07T06', '09-07T09', 0.78], ['09-12T06', '09-12T06', 0.59]]
+  still zone 2 false episodes: [['09-02T15', '09-04T12', 1.45], ['09-08T06', '09-08T08', 1.51]]
+  still zone 3 false episodes: []
+  planted 0.54 px: found with the right size and direction 5 of 10; left out because the still rock was already called moved: 2
+  planted 0.81 px: found with the right size and direction 9 of 10; left out because the still rock was already called moved: 2
+
+main: hidden pictures called CANNOT_SEE 22 of 22; other pictures called CANNOT_SEE 5 of 116: 10T17(0.55) 11T06(0.35) 11T17(0.47) 12T14(0.47)
+ncc_fixed: hidden pictures called CANNOT_SEE 22 of 22; other pictures called CANNOT_SEE 57 of 116: 01T15(0.34) 01T17(0.35) 02T14(0.54) 03T06

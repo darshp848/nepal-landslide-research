@@ -1,0 +1,8 @@
+check,failed_flagged,failed_n,standing_flagged,standing_n
+main: readable in both passes,4,18,8,200
+unreadable counted as not flagged,4,25,8,250
+without the recognised slope (Brienz),3,17,8,200
+leave one case set out,4,18,8,200
+after the event: scar clearly inside the tile,3,12,8,200
+pass 1 alone,4,18,16,202
+pass 2 alone,4,19,8,206

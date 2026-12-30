@@ -1,0 +1,486 @@
+rule,year,unseen,alarm_utc,onset_utc,log10_lp_sp,lp_snr,in_tuning_window,real_slide,cause,mag,deg,event,after_P_s,hf_rise,kept
+sensitive,2020,True,2020-03-25T02:59:41,2020-03-25T02:59:11,-0.25,975.3,False,False,distant earthquake,7.5,58.2,us70008fi4,2.0,30.369541715864305,True
+sensitive,2020,True,2020-03-26T15:46:44,2020-03-26T15:46:04,-0.24,66.1,False,False,distant earthquake,6.1,43.8,us70008ghw,0.0,3.9706226236663,False
+sensitive,2020,True,2020-04-12T07:08:38,2020-04-12T07:08:25,-0.23,36.1,False,False,distant earthquake,6.1,65.2,us70008um8,-4.0,1.2349068822297522,False
+sensitive,2020,True,2020-04-25T03:05:21,2020-04-25T03:04:50,-0.21,46.6,False,False,distant earthquake,6.1,74.8,us60009c06,4.0,1.8101173404919457,False
+sensitive,2020,True,2020-05-02T13:00:18,2020-05-02T13:00:06,-0.23,26.7,False,False,distant earthquake,6.5,50.8,us700098qd,0.0,3.834227236219828,False
+sensitive,2020,True,2020-05-06T14:03:31,2020-05-06T14:03:17,-0.25,301.3,False,False,distant earthquake,6.8,55.2,us70009b14,-1.0,27.6225993774898,True
+sensitive,2020,True,2020-05-13T13:15:35,2020-05-13T13:15:30,-0.24,37.5,False,False,no catalogued source,,,,,13.365014643364857,True
+sensitive,2020,True,2020-05-21T10:45:08,2020-05-21T10:45:04,-0.24,10.1,False,False,no catalogued source,,,,,5.840626383587537,False
+sensitive,2020,True,2020-05-28T20:41:18,2020-05-28T20:40:58,1.01,5.2,False,False,no catalogued source,,,,,2.27858366324009,False
+sensitive,2020,True,2020-06-10T20:09:49,2020-06-10T20:09:28,-0.24,6.4,False,False,no catalogued source,,,,,1.031653071290526,False
+sensitive,2020,True,2020-06-13T15:58:36,2020-06-13T15:58:24,-0.24,166.1,False,False,distant earthquake,6.6,37.6,us6000abcq,1.0,20.123565900406017,True
+sensitive,2020,True,2020-06-25T21:07:39,2020-06-25T21:07:20,-0.25,87.9,True,False,regional earthquake,6.3,8.2,us7000abmk,3.0,5.757218474978124,False
+sensitive,2020,True,2020-07-04T11:19:42,2020-07-04T11:19:38,-0.06,9.0,False,False,no catalogued source,,,,,2.4214928573055055,False
+sensitive,2020,True,2020-07-17T03:01:38,2020-07-17T03:01:27,-0.2,217.1,False,False,distant earthquake,7.0,70.1,us7000aq3e,1.0,6.632200977785601,False
+sensitive,2020,True,2020-07-17T13:33:34,2020-07-17T13:33:30,-0.25,5.4,False,False,no catalogued source,,,,,1.3042562145979069,False
+sensitive,2020,True,2020-07-17T14:08:07,2020-07-17T14:07:59,-0.1,5.0,False,False,distant earthquake,6.1,18.3,us7000aqaw,4.0,2.9821708851262554,False
+sensitive,2020,True,2020-07-22T06:25:00,2020-07-22T06:24:57,-0.13,53.7,False,False,distant earthquake,7.8,80.8,us7000asvb,1.0,9.95663406248114,False
+sensitive,2020,True,2020-08-18T00:11:37,2020-08-18T00:11:21,-0.24,57.8,False,False,distant earthquake,6.6,39.6,us6000bgbr,1.0,1.084496458874277,False
+sensitive,2020,True,2020-08-18T22:31:11,2020-08-18T22:30:55,-0.24,49.1,False,False,distant earthquake,6.8,35.6,us6000bgvl,0.0,4.210418229024206,False
+sensitive,2020,True,2020-08-25T19:14:40,2020-08-25T19:14:23,-0.24,12.6,False,False,distant earthquake,6.0,72.3,us7000bctq,1.0,1.087116278140965,False
+sensitive,2020,True,2020-08-29T09:28:06,2020-08-29T09:27:58,-0.25,41.8,False,False,no catalogued source,,,,,4.689025280331565,False
+sensitive,2020,True,2020-10-14T20:20:54,2020-10-14T20:20:51,-0.2,8.3,False,False,no catalogued source,,,,,4.044374539217632,False
+sensitive,2020,True,2020-10-15T06:25:00,2020-10-15T06:24:42,-0.09,122.1,False,False,no catalogued source,,,,,25.94100522741366,True
+sensitive,2020,True,2020-10-15T07:10:52,2020-10-15T07:10:25,-0.21,174.6,False,False,no catalogued source,,,,,28.131310928561653,True
+sensitive,2020,True,2020-10-19T07:38:36,2020-10-19T07:38:18,-0.21,43.7,False,False,distant earthquake,5.6,34.4,us6000c9ci,2.0,1.0793365510841655,False
+sensitive,2020,True,2020-10-19T21:07:20,2020-10-19T21:06:50,-0.21,807.7,False,False,distant earthquake,7.6,80.6,us6000c9hg,1.0,22.615472444154943,True
+sensitive,2020,True,2020-11-08T07:56:44,2020-11-08T07:56:21,-0.21,6.5,False,False,no catalogued source,,,,,5.243697528517099,False
+sensitive,2020,True,2020-11-20T07:07:07,2020-11-20T07:06:50,-0.24,34.1,False,False,no catalogued source,,,,,5.68471854030045,False
+sensitive,2020,True,2020-12-01T16:34:54,2020-12-01T16:34:34,-0.22,106.5,False,False,distant earthquake,6.4,77.3,us7000clnv,1.0,2.4905216691331544,False
+sensitive,2020,True,2020-12-16T09:17:34,2020-12-16T09:16:58,-0.25,43.4,False,False,no catalogued source,,,,,6.208672599751609,False
+sensitive,2020,True,2020-12-23T18:21:03,2020-12-23T18:20:48,-0.22,34.8,False,False,distant earthquake,6.1,50.6,us6000d29t,2.0,1.1990593784048635,False
+sensitive,2020,True,2020-12-27T21:59:17,2020-12-27T21:59:14,-0.11,12.2,False,False,distant earthquake,6.7,160.0,us6000d3i9,1.0,1.1286339219676724,False
+window120,2020,True,2020-03-09T18:15:25,2020-03-09T18:13:28,-0.18,201.7,True,False,regional earthquake,5.2,5.0,us60008clh,3.0,23.66884897357385,True
+window120,2020,True,2020-03-10T00:23:28,2020-03-10T00:21:34,-0.21,27.7,False,False,regional earthquake,4.1,5.1,us60008cxq,4.0,12.445035318529218,True
+window120,2020,True,2020-03-12T15:47:14,2020-03-12T15:45:23,-0.25,54.6,True,False,regional earthquake,5.4,4.9,us60008ecp,6.0,28.23893177186034,True
+window120,2020,True,2020-03-15T16:20:24,2020-03-15T16:18:28,-0.23,37.0,False,False,regional earthquake,4.2,4.9,us60008g3i,10.0,6.170756024370471,False
+window120,2020,True,2020-03-25T02:59:41,2020-03-25T02:59:11,-0.25,975.3,False,False,distant earthquake,7.5,58.2,us70008fi4,2.0,30.369541715864305,True
+window120,2020,True,2020-03-26T15:46:44,2020-03-26T15:46:04,-0.24,66.1,False,False,distant earthquake,6.1,43.8,us70008ghw,0.0,3.9706226236663,False
+window120,2020,True,2020-03-27T16:03:05,2020-03-27T16:02:31,0.62,21.2,False,False,no catalogued source,,,,,4.490742191388744,False
+window120,2020,True,2020-04-03T22:57:51,2020-04-03T22:56:04,-0.22,36.7,True,False,regional earthquake,4.8,4.9,us70008n5a,8.0,6.199488921121204,False
+window120,2020,True,2020-04-12T07:08:38,2020-04-12T07:08:25,-0.23,36.1,False,False,distant earthquake,6.1,65.2,us70008um8,-4.0,1.2349068822297522,False
+window120,2020,True,2020-04-25T03:05:21,2020-04-25T03:04:50,-0.21,46.6,False,False,distant earthquake,6.1,74.8,us60009c06,4.0,1.8101173404919457,False
+window120,2020,True,2020-05-02T13:00:18,2020-05-02T13:00:06,-0.23,26.7,False,False,distant earthquake,6.5,50.8,us700098qd,0.0,3.834227236219828,False
+window120,2020,True,2020-05-06T14:03:31,2020-05-06T14:03:17,-0.25,301.3,False,False,distant earthquake,6.8,55.2,us70009b14,-1.0,27.6225993774898,True
+window120,2020,True,2020-05-13T13:15:35,2020-05-13T13:15:30,-0.24,37.5,False,False,no catalogued source,,,,,13.365014643364857,True
+window120,2020,True,2020-05-21T10:45:10,2020-05-21T10:45:04,0.03,21.8,False,False,no catalogued source,,,,,5.840626383587537,False
+window120,2020,True,2020-05-22T13:48:02,2020-05-22T13:46:13,-0.22,27.0,False,False,regional earthquake,4.3,5.0,us70009ne4,8.0,10.00824999527941,True
+window120,2020,True,2020-06-03T07:55:22,2020-06-03T07:55:19,-0.01,25.3,False,False,distant earthquake,6.8,155.9,us6000a4yi,122.0,2.8192977327393343,False
+window120,2020,True,2020-06-08T21:08:47,2020-06-08T21:08:25,-0.1,20.6,False,False,no catalogued source,,,,,13.32790812858208,True
+window120,2020,True,2020-06-09T09:26:15,2020-06-09T09:25:09,-0.21,20.0,False,False,no catalogued source,,,,,2.7569214772587327,False
+window120,2020,True,2020-06-10T20:10:29,2020-06-10T20:09:28,0.26,20.0,False,False,no catalogued source,,,,,1.119003697230076,False
+window120,2020,True,2020-06-13T15:58:36,2020-06-13T15:58:24,-0.24,166.1,False,False,distant earthquake,6.6,37.6,us6000abcq,1.0,20.123565900406017,True
+window120,2020,True,2020-06-25T21:07:39,2020-06-25T21:07:20,-0.25,87.9,True,False,regional earthquake,6.3,8.2,us7000abmk,3.0,5.757218474978124,False
+window120,2020,True,2020-07-04T11:19:45,2020-07-04T11:19:38,0.31,20.9,False,False,no catalogued source,,,,,2.4214928573055055,False
+window120,2020,True,2020-07-17T03:01:38,2020-07-17T03:01:27,-0.2,217.1,False,False,distant earthquake,7.0,70.1,us7000aq3e,1.0,6.632200977785601,False
+window120,2020,True,2020-07-17T14:08:17,2020-07-17T14:07:59,0.25,21.0,False,False,distant earthquake,6.1,18.3,us7000aqaw,4.0,2.9821708851262554,False
+window120,2020,True,2020-07-22T06:25:00,2020-07-22T06:24:57,-0.13,53.7,False,False,distant earthquake,7.8,80.8,us7000asvb,1.0,9.95663406248114,False
+window120,2020,True,2020-08-18T00:11:37,2020-08-18T00:11:21,-0.24,57.8,False,False,distant earthquake,6.6,39.6,us6000bgbr,1.0,1.084496458874277,False
+window120,2020,True,2020-08-18T22:31:11,2020-08-18T22:30:55,-0.24,49.1,False,False,distant earthquake,6.8,35.6,us6000bgvl,0.0,4.210418229024206,False
+window120,2020,True,2020-08-29T07:58:30,2020-08-29T07:57:26,-0.23,27.9,False,False,no catalogued source,,,,,10.337427197133113,True
+window120,2020,True,2020-08-29T09:28:06,2020-08-29T09:27:58,-0.25,41.8,False,False,no catalogued source,,,,,4.689025280331565,False
+window120,2020,True,2020-09-01T04:29:31,2020-09-01T04:29:29,-0.01,21.5,False,False,distant earthquake,6.8,159.3,us7000bfjr,4.0,1.05448328730787,False
+window120,2020,True,2020-09-01T21:29:29,2020-09-01T21:29:20,0.31,23.4,False,False,distant earthquake,6.5,159.4,us7000bg4v,5.0,1.211107586553459,False
+window120,2020,True,2020-09-18T22:03:14,2020-09-18T22:02:56,0.26,20.0,False,False,distant earthquake,6.9,109.0,us7000bq10,272.0,1.1655414404643418,False
+window120,2020,True,2020-10-14T20:20:58,2020-10-14T20:20:51,0.23,23.0,False,False,no catalogued source,,,,,4.044374539217632,False
+window120,2020,True,2020-10-15T06:25:00,2020-10-15T06:24:42,-0.09,122.1,False,False,no catalogued source,,,,,25.94100522741366,True
+window120,2020,True,2020-10-15T07:10:52,2020-10-15T07:10:25,-0.21,174.6,False,False,no catalogued source,,,,,28.131310928561653,True
+window120,2020,True,2020-10-19T07:38:36,2020-10-19T07:38:18,-0.21,43.7,False,False,distant earthquake,5.6,34.4,us6000c9ci,2.0,1.0793365510841655,False
+window120,2020,True,2020-10-19T21:07:20,2020-10-19T21:06:50,-0.21,807.7,False,False,distant earthquake,7.6,80.6,us6000c9hg,1.0,22.615472444154943,True
+window120,2020,True,2020-10-30T12:00:32,2020-10-30T12:00:18,-0.24,36.3,False,False,distant earthquake,7.0,49.4,us7000c7y0,3.0,1.203913577400951,False
+window120,2020,True,2020-11-05T12:10:47,2020-11-05T12:10:44,-0.17,22.6,False,False,no catalogued source,,,,,2.044441167447826,False
+window120,2020,True,2020-11-08T07:56:53,2020-11-08T07:56:21,0.29,20.5,False,False,no catalogued source,,,,,5.243697528517099,False
+window120,2020,True,2020-11-20T07:07:07,2020-11-20T07:06:50,-0.24,34.1,False,False,no catalogued source,,,,,5.68471854030045,False
+window120,2020,True,2020-12-01T16:34:54,2020-12-01T16:34:34,-0.22,106.5,False,False,distant earthquake,6.4,77.3,us7000clnv,1.0,2.4905216691331544,False
+window120,2020,True,2020-12-15T23:30:41,2020-12-15T23:30:09,-0.24,63.1,False,False,distant earthquake,6.1,44.3,us7000crdx,2.0,1.6077678377088538,False
+window120,2020,True,2020-12-16T09:17:34,2020-12-16T09:16:58,-0.25,43.4,False,False,no catalogued source,,,,,6.208672599751609,False
+window120,2020,True,2020-12-23T18:21:03,2020-12-23T18:20:48,-0.22,34.8,False,False,distant earthquake,6.1,50.6,us6000d29t,2.0,1.1990593784048635,False
+window120,2020,True,2020-12-27T21:59:21,2020-12-27T21:59:14,0.03,21.0,False,False,distant earthquake,6.7,160.0,us6000d3i9,1.0,1.1286339219676724,False
+sensitive,2021,True,2021-01-11T21:38:45,2021-01-11T21:38:34,-0.2,335.8,False,False,distant earthquake,6.7,26.1,us6000d7ix,1.0,1.4494796577387854,False
+sensitive,2021,True,2021-01-21T12:31:55,2021-01-21T12:31:20,-0.25,375.0,False,False,distant earthquake,7.0,46.1,us7000d20e,0.0,5.198169861720145,False
+sensitive,2021,True,2021-03-02T05:39:18,2021-03-02T05:38:36,-0.14,24.3,False,False,no catalogued source,,,,,4.041341083475244,False
+sensitive,2021,True,2021-03-03T10:25:49,2021-03-03T10:25:28,-0.25,54.1,False,False,distant earthquake,6.3,52.7,us7000df40,3.0,1.0740627833073424,False
+sensitive,2021,True,2021-03-05T07:40:08,2021-03-05T07:39:24,-0.24,9.5,False,False,distant earthquake,5.6,32.5,us7000dfw2,1.0,1.2597407042760276,False
+sensitive,2021,True,2021-03-20T09:18:47,2021-03-20T09:18:17,-0.24,868.7,False,False,distant earthquake,7.0,47.6,us7000dl6y,1.0,7.143271641802495,False
+sensitive,2021,True,2021-05-01T01:36:40,2021-05-01T01:36:00,-0.24,671.2,False,False,distant earthquake,6.9,47.6,us7000dz5t,1.0,9.794747509149918,False
+sensitive,2021,True,2021-05-02T02:59:45,2021-05-02T02:58:50,-0.18,36.9,False,False,no catalogued source,,,,,6.272674316575327,False
+sensitive,2021,True,2021-05-02T17:53:36,2021-05-02T17:53:17,-0.25,26.0,False,False,distant earthquake,5.5,33.2,us7000dziv,1.0,1.4898878793232893,False
+sensitive,2021,True,2021-05-06T05:14:57,2021-05-06T05:14:53,-0.04,33.6,False,False,no catalogued source,,,,,1.9512900978444807,False
+sensitive,2021,True,2021-05-12T14:14:20,2021-05-12T14:14:14,-0.24,8.8,False,False,distant earthquake,6.7,48.8,us7000e2ec,13.0,1.0214128935820823,False
+sensitive,2021,True,2021-05-21T18:07:22,2021-05-21T18:07:19,-0.2,40.4,False,False,distant earthquake,7.3,13.0,us7000e54r,1.0,8.314811180126917,False
+sensitive,2021,True,2021-10-31T16:50:20,2021-10-31T16:50:01,-0.24,11.5,False,False,no catalogued source,,,,,1.0897839570993988,False
+sensitive,2021,True,2021-11-10T15:53:01,2021-11-10T15:52:26,-0.24,86.5,False,False,distant earthquake,6.6,37.2,us7000fszl,2.0,2.8432781882928206,False
+sensitive,2021,True,2021-11-17T20:15:11,2021-11-17T20:15:07,-0.08,9.7,False,False,no catalogued source,,,,,2.292104010737345,False
+sensitive,2021,True,2021-12-09T14:04:16,2021-12-09T14:03:58,-0.24,7.3,False,False,distant earthquake,5.7,72.3,us6000gau7,3.0,1.264498877503293,False
+sensitive,2021,True,2021-12-10T06:55:31,2021-12-10T06:55:28,-0.03,42.8,False,False,no catalogued source,,,,,2.729737318502523,False
+sensitive,2021,True,2021-12-14T03:29:39,2021-12-14T03:29:21,-0.15,163.9,False,False,distant earthquake,7.3,50.3,us6000gc2a,1.0,1.3617837465329687,False
+sensitive,2021,True,2021-12-29T18:35:15,2021-12-29T18:34:58,-0.2,496.6,False,False,distant earthquake,7.3,54.0,us7000g7lx,-1.0,23.798278053538027,True
+window120,2021,True,2021-01-08T00:47:43,2021-01-08T00:46:52,-0.06,20.2,False,False,distant earthquake,6.3,108.0,us6000d6lg,247.0,1.3088420800964717,False
+window120,2021,True,2021-01-11T21:38:45,2021-01-11T21:38:34,-0.2,335.8,False,False,distant earthquake,6.7,26.1,us6000d7ix,1.0,1.4494796577387854,False
+window120,2021,True,2021-01-21T12:31:55,2021-01-21T12:31:20,-0.25,375.0,False,False,distant earthquake,7.0,46.1,us7000d20e,0.0,5.198169861720145,False
+window120,2021,True,2021-03-02T05:39:18,2021-03-02T05:38:36,-0.14,24.3,False,False,no catalogued source,,,,,4.041341083475244,False
+window120,2021,True,2021-03-03T10:25:49,2021-03-03T10:25:28,-0.25,54.1,False,False,distant earthquake,6.3,52.7,us7000df40,3.0,1.0740627833073424,False
+window120,2021,True,2021-03-20T09:18:47,2021-03-20T09:18:17,-0.24,868.7,False,False,distant earthquake,7.0,47.6,us7000dl6y,1.0,7.143271641802495,False
+window120,2021,True,2021-03-29T17:31:02,2021-03-29T17:29:06,-0.23,86.4,True,False,regional earthquake,5.5,6.9,us6000dxge,2.0,3.2287210701534583,False
+window120,2021,True,2021-05-01T01:36:40,2021-05-01T01:36:00,-0.24,671.2,False,False,distant earthquake,6.9,47.6,us7000dz5t,1.0,9.794747509149918,False
+window120,2021,True,2021-05-02T02:59:45,2021-05-02T02:58:50,-0.18,36.9,False,False,no catalogued source,,,,,6.272674316575327,False
+window120,2021,True,2021-05-02T17:53:36,2021-05-02T17:53:17,-0.25,26.0,False,False,distant earthquake,5.5,33.2,us7000dziv,1.0,1.4898878793232893,False
+window120,2021,True,2021-05-06T05:14:57,2021-05-06T05:14:53,-0.04,33.6,False,False,no catalogued source,,,,,1.9512900978444807,False
+window120,2021,True,2021-05-12T14:14:46,2021-05-12T14:14:14,-0.23,21.1,False,False,distant earthquake,6.7,48.8,us7000e2ec,13.0,1.0214128935820823,False
+window120,2021,True,2021-05-21T18:07:22,2021-05-21T18:07:19,-0.2,40.4,False,False,distant earthquake,7.3,13.0,us7000e54r,1.0,8.314811180126917,False
+window120,2021,True,2021-11-10T15:53:01,2021-11-10T15:52:26,-0.24,86.5,False,False,distant earthquake,6.6,37.2,us7000fszl,2.0,2.8432781882928206,False
+window120,2021,True,2021-11-17T20:15:15,2021-11-17T20:15:07,0.26,21.6,False,False,no catalogued source,,,,,2.292104010737345,False
+window120,2021,True,2021-11-26T02:19:16,2021-11-26T02:17:50,0.14,20.4,False,False,no catalogued source,,,,,5.102229864569834,False
+window120,2021,True,2021-11-30T10:48:44,2021-11-30T10:47:42,-0.25,26.6,False,False,distant earthquake,6.3,70.6,us6000g7v8,8.0,1.095109642854599,False
+window120,2021,True,2021-11-30T13:56:33,2021-11-30T13:54:54,-0.25,48.2,True,False,regional earthquake,5.5,4.5,us6000g7wd,4.0,28.604844913759095,True
+window120,2021,True,2021-12-10T06:55:31,2021-12-10T06:55:28,-0.03,42.8,False,False,no catalogued source,,,,,2.729737318502523,False
+window120,2021,True,2021-12-14T03:29:39,2021-12-14T03:29:21,-0.15,163.9,False,False,distant earthquake,7.3,50.3,us6000gc2a,1.0,1.3617837465329687,False
+window120,2021,True,2021-12-29T18:35:15,2021-12-29T18:34:58,-0.2,496.6,False,False,distant earthquake,7.3,54.0,us7000g7lx,-1.0,23.798278053538027,True
+sensitive,2022,True,2022-01-22T02:35:08,2022-01-22T02:34:36,-0.24,24.5,False,False,distant earthquake,6.0,46.2,us7000ge38,0.0,1.372283344980522,False
+sensitive,2022,True,2022-01-22T05:29:19,2022-01-22T05:29:01,-0.24,16.8,False,False,distant earthquake,6.2,77.9,us7000ge5q,1.0,1.982257455248127,False
+sensitive,2022,True,2022-01-27T02:34:07,2022-01-27T02:33:21,-0.1,120.4,False,False,no catalogued source,,,,,8.090741352277874,False
+sensitive,2022,True,2022-01-30T05:34:45,2022-01-30T05:34:35,-0.21,10.1,False,False,no catalogued source,,,,,5.485925523021197,False
+sensitive,2022,True,2022-01-31T07:02:30,2022-01-31T07:02:25,-0.04,1185.6,False,False,no catalogued source,,,,,43.83634601822166,True
+sensitive,2022,True,2022-02-04T20:37:12,2022-02-04T20:37:01,-0.2,7.3,False,False,distant earthquake,6.3,76.9,us7000gi25,-1.0,1.0974032476995663,False
+sensitive,2022,True,2022-02-11T16:50:10,2022-02-11T16:49:56,-0.24,6.1,False,False,no catalogued source,,,,,1.0395524560935139,False
+sensitive,2022,True,2022-03-04T09:15:33,2022-03-04T09:15:31,0.0,21.8,False,False,no catalogued source,,,,,2.7622928132515594,False
+sensitive,2022,True,2022-03-13T21:12:48,2022-03-13T21:12:38,-0.21,36.3,False,False,distant earthquake,6.4,34.5,us6000h48d,0.0,1.072296358390179,False
+sensitive,2022,True,2022-03-31T20:04:24,2022-03-31T20:04:20,-0.05,5.6,False,False,distant earthquake,6.4,96.7,us7000gysz,10.0,1.3369386798392842,False
+sensitive,2022,True,2022-04-03T10:33:28,2022-04-03T10:32:58,-0.24,11.5,False,False,distant earthquake,5.6,43.1,us7000gzcf,4.0,1.9458024182418048,False
+sensitive,2022,True,2022-04-04T02:31:48,2022-04-04T02:31:44,-0.18,30.2,False,False,no catalogued source,,,,,4.348423172620935,False
+sensitive,2022,True,2022-04-06T06:06:06,2022-04-06T06:05:59,-0.05,7.0,False,False,no catalogued source,,,,,6.74603191672239,False
+sensitive,2022,True,2022-04-09T21:05:40,2022-04-09T21:05:40,-0.23,5.4,False,False,distant earthquake,6.3,90.4,us7000h0yj,1.0,1.5090675571049301,False
+sensitive,2022,True,2022-04-19T01:31:25,2022-04-19T01:31:18,-0.21,10.4,False,False,distant earthquake,6.1,44.4,us7000h373,2.0,1.9021585488397617,False
+sensitive,2022,True,2022-04-19T06:08:53,2022-04-19T06:08:30,-0.08,7.4,False,False,no catalogued source,,,,,4.863104676881993,False
+sensitive,2022,True,2022-04-20T09:49:54,2022-04-20T09:49:49,0.08,6.3,False,False,no catalogued source,,,,,1.6487980556631046,False
+sensitive,2022,True,2022-04-20T22:06:03,2022-04-20T22:05:54,-0.17,21.3,False,False,distant earthquake,6.0,44.5,us6000hf49,1.0,1.2764548133827256,False
+sensitive,2022,True,2022-04-29T10:43:11,2022-04-29T10:42:51,0.32,5.2,False,False,no catalogued source,,,,,8.330989785989305,False
+sensitive,2022,True,2022-05-04T22:09:54,2022-05-04T22:09:00,0.9,5.1,False,False,distant earthquake,5.6,44.9,us7000h74t,1181.0,8.042832747852701,False
+sensitive,2022,True,2022-05-05T08:29:39,2022-05-05T08:29:31,-0.23,19.1,False,False,distant earthquake,6.0,45.0,us7000h781,2.0,1.0313374439814398,False
+sensitive,2022,True,2022-05-09T06:29:56,2022-05-09T06:29:44,-0.23,56.5,False,False,distant earthquake,6.2,33.6,us7000h82f,4.0,1.1384735954343566,False
+sensitive,2022,True,2022-05-12T16:59:04,2022-05-12T16:58:56,-0.13,6.5,False,False,no catalogued source,,,,,8.04105639433979,False
+sensitive,2022,True,2022-05-16T08:55:35,2022-05-16T08:55:29,-0.04,53.0,False,False,no catalogued source,,,,,6.007159980419962,False
+sensitive,2022,True,2022-10-25T15:06:12,2022-10-25T15:05:48,-0.25,107.8,False,False,distant earthquake,6.4,34.2,us6000iwds,2.0,1.9099868998161276,False
+sensitive,2022,True,2022-11-18T13:44:21,2022-11-18T13:44:10,-0.2,40.2,False,False,distant earthquake,6.9,36.0,us7000iqpn,3.0,1.4187097190832663,False
+sensitive,2022,True,2022-11-22T02:15:25,2022-11-22T02:15:24,-0.19,14.5,False,False,distant earthquake,7.0,81.0,us7000irfb,3.0,1.2959111376136476,False
+window120,2022,True,2022-01-03T09:53:26,2022-01-03T09:53:19,-0.07,20.9,False,False,distant earthquake,6.2,33.4,us7000g8n3,6.0,1.1322427325082243,False
+window120,2022,True,2022-01-07T17:49:25,2022-01-07T17:49:23,0.27,26.2,False,False,distant earthquake,6.6,16.7,us7000g9zq,-2.0,1.6162709779701343,False
+window120,2022,True,2022-01-11T11:47:54,2022-01-11T11:47:46,-0.18,63.4,False,False,distant earthquake,6.8,77.8,us7000gavu,7.0,1.6128046916891792,False
+window120,2022,True,2022-01-12T18:24:14,2022-01-12T18:23:53,-0.19,21.9,False,False,no catalogued source,,,,,85.18637992914603,True
+window120,2022,True,2022-01-14T09:13:31,2022-01-14T09:13:10,-0.22,117.3,False,False,distant earthquake,6.6,39.7,us7000gbu4,0.0,5.195210656109219,False
+window120,2022,True,2022-01-22T02:35:08,2022-01-22T02:34:36,-0.24,24.5,False,False,distant earthquake,6.0,46.2,us7000ge38,0.0,1.372283344980522,False
+window120,2022,True,2022-01-22T05:29:21,2022-01-22T05:29:01,-0.16,20.5,False,False,distant earthquake,6.2,77.9,us7000ge5q,1.0,1.982257455248127,False
+window120,2022,True,2022-01-27T02:34:07,2022-01-27T02:33:21,-0.1,120.4,False,False,no catalogued source,,,,,8.090741352277874,False
+window120,2022,True,2022-01-30T05:34:49,2022-01-30T05:34:35,-0.2,29.0,False,False,no catalogued source,,,,,5.485925523021197,False
+window120,2022,True,2022-01-31T07:02:30,2022-01-31T07:02:25,-0.04,1185.6,False,False,no catalogued source,,,,,43.83634601822166,True
+window120,2022,True,2022-02-16T20:34:31,2022-02-16T20:34:20,-0.14,21.0,False,False,distant earthquake,6.8,104.7,us7000glex,5.0,1.6366963650896125,False
+window120,2022,True,2022-03-04T09:15:33,2022-03-04T09:15:31,0.0,21.8,False,False,no catalogued source,,,,,2.7622928132515594,False
+window120,2022,True,2022-03-13T21:12:48,2022-03-13T21:12:38,-0.21,36.3,False,False,distant earthquake,6.4,34.5,us6000h48d,0.0,1.072296358390179,False
+window120,2022,True,2022-03-30T21:10:43,2022-03-30T21:10:34,0.13,20.6,False,False,distant earthquake,6.9,96.3,us7000gyj0,7.0,1.133133990411977,False
+window120,2022,True,2022-03-31T05:57:41,2022-03-31T05:57:38,0.13,20.7,False,False,distant earthquake,7.0,96.3,us7000gymk,8.0,1.3419191024903647,False
+window120,2022,True,2022-04-02T13:17:48,2022-04-02T13:17:20,-0.12,20.3,False,False,no catalogued source,,,,,32.89080991895397,True
+window120,2022,True,2022-04-04T02:31:48,2022-04-04T02:31:44,-0.18,30.2,False,False,no catalogued source,,,,,4.348423172620935,False
+window120,2022,True,2022-04-06T06:06:09,2022-04-06T06:05:59,0.39,23.3,False,False,no catalogued source,,,,,6.74603191672239,False
+window120,2022,True,2022-04-07T23:44:36,2022-04-07T23:42:57,-0.25,20.6,False,False,distant earthquake,5.7,32.9,us7000h0jz,12.0,2.768516236621846,False
+window120,2022,True,2022-04-09T21:05:47,2022-04-09T21:05:40,0.18,22.5,False,False,distant earthquake,6.3,90.4,us7000h0yj,1.0,1.5090675571049301,False
+window120,2022,True,2022-04-19T01:31:28,2022-04-19T01:31:18,0.11,21.4,False,False,distant earthquake,6.1,44.4,us7000h373,2.0,1.9021585488397617,False
+window120,2022,True,2022-04-19T06:08:56,2022-04-19T06:08:30,-0.11,25.9,False,False,no catalogued source,,,,,4.863104676881993,False
+window120,2022,True,2022-04-20T09:50:08,2022-04-20T09:49:49,0.62,21.8,False,False,no catalogued source,,,,,1.6487980556631046,False
+window120,2022,True,2022-04-20T22:06:03,2022-04-20T22:05:54,-0.17,21.3,False,False,distant earthquake,6.0,44.5,us6000hf49,1.0,1.2764548133827256,False
+window120,2022,True,2022-05-05T08:29:40,2022-05-05T08:29:31,-0.18,23.5,False,False,distant earthquake,6.0,45.0,us7000h781,2.0,1.0313374439814398,False
+window120,2022,True,2022-05-09T06:29:56,2022-05-09T06:29:44,-0.23,56.5,False,False,distant earthquake,6.2,33.6,us7000h82f,4.0,1.1384735954343566,False
+window120,2022,True,2022-05-10T23:27:43,2022-05-10T23:26:00,-0.25,91.2,False,False,distant earthquake,6.8,154.4,us7000h8g3,127.0,3.9583684515508417,False
+window120,2022,True,2022-05-12T16:59:10,2022-05-12T16:58:56,0.33,20.1,False,False,no catalogued source,,,,,8.04105639433979,False
+window120,2022,True,2022-05-12T20:56:58,2022-05-12T20:56:48,0.78,20.3,False,False,no catalogued source,,,,,7.489198585960549,False
+window120,2022,True,2022-05-13T00:52:44,2022-05-13T00:51:01,0.7,20.6,False,False,no catalogued source,,,,,3.0022408809719963,False
+window120,2022,True,2022-05-16T08:55:35,2022-05-16T08:55:29,-0.04,53.0,False,False,no catalogued source,,,,,6.007159980419962,False
+window120,2022,True,2022-10-20T12:16:48,2022-10-20T12:16:42,-0.1,23.9,False,False,distant earthquake,6.7,142.5,us6000iv6c,157.0,1.1761013374731015,False
+window120,2022,True,2022-10-25T15:06:12,2022-10-25T15:05:48,-0.25,107.8,False,False,distant earthquake,6.4,34.2,us6000iwds,2.0,1.9099868998161276,False
+window120,2022,True,2022-11-03T01:56:28,2022-11-03T01:55:07,-0.23,29.0,False,False,no catalogued source,,,,,18.08997095916246,True
+window120,2022,True,2022-11-09T09:51:54,2022-11-09T09:51:47,-0.18,20.5,False,False,distant earthquake,6.8,104.2,us7000ingh,7.0,1.464962192001082,False
+window120,2022,True,2022-11-10T02:00:36,2022-11-10T01:58:39,-0.15,36.2,False,False,no catalogued source,,,,,12.47604900931499,True
+window120,2022,True,2022-11-18T13:44:21,2022-11-18T13:44:10,-0.2,40.2,False,False,distant earthquake,6.9,36.0,us7000iqpn,3.0,1.4187097190832663,False
+window120,2022,True,2022-11-22T02:15:26,2022-11-22T02:15:24,-0.06,26.1,False,False,distant earthquake,7.0,81.0,us7000irfb,3.0,1.2959111376136476,False
+sensitive,2023,True,2023-01-08T12:45:49,2023-01-08T12:45:39,-0.23,39.7,False,False,distant earthquake,7.0,89.7,us7000j2yw,1.0,1.759342779380966,False
+sensitive,2023,True,2023-01-18T06:15:17,2023-01-18T06:14:40,-0.25,198.7,False,False,distant earthquake,7.0,47.0,us7000j553,0.0,3.917651719533279,False
+sensitive,2023,True,2023-01-24T01:01:12,2023-01-24T01:01:09,-0.07,60.9,False,False,no catalogued source,,,,,13.394386868799693,True
+sensitive,2023,True,2023-02-06T01:25:52,2023-02-06T01:25:22,-0.19,347.3,False,False,distant earthquake,7.8,41.3,us6000jllz,2.0,1.6483771154169866,False
+sensitive,2023,True,2023-02-06T10:32:38,2023-02-06T10:32:35,-0.21,77.8,False,False,distant earthquake,7.5,41.2,us6000jlqa,1.0,1.7223821868877396,False
+sensitive,2023,True,2023-03-02T18:17:39,2023-03-02T18:17:33,-0.22,10.0,False,False,distant earthquake,6.5,89.5,usd000j5jt,6.0,0.9930384228729937,False
+sensitive,2023,True,2023-03-09T09:44:34,2023-03-09T09:44:31,0.23,16366.4,False,False,no catalogued source,,,,,2.4661087980204616e+34,True
+sensitive,2023,True,2023-03-19T16:54:43,2023-03-19T16:54:26,-0.15,5.0,False,False,no catalogued source,,,,,15.401448514310028,True
+sensitive,2023,True,2023-04-02T18:15:04,2023-04-02T18:14:40,-0.24,384.1,False,False,distant earthquake,7.0,64.3,us6000k1id,1.0,5.863560725172501,False
+sensitive,2023,True,2023-04-03T03:17:27,2023-04-03T03:16:42,-0.25,148.1,False,False,distant earthquake,6.5,58.3,us6000k1mn,1.0,8.566845741985581,False
+sensitive,2023,True,2023-04-22T21:24:27,2023-04-22T21:24:09,-0.24,37.9,False,False,distant earthquake,5.7,31.4,us6000k6fs,2.0,1.1447956952446565,False
+sensitive,2023,True,2023-04-24T20:07:25,2023-04-24T20:07:15,-0.25,74.6,False,False,distant earthquake,7.1,31.3,us7000jvl3,1.0,4.216406416988312,False
+sensitive,2023,True,2023-05-05T05:50:28,2023-05-05T05:50:16,-0.23,83.4,False,False,distant earthquake,6.2,44.3,us6000k9mb,2.0,1.2052076659424817,False
+sensitive,2023,True,2023-05-06T15:34:13,2023-05-06T15:34:06,-0.17,11.0,False,False,no catalogued source,,,,,5.914166543189034,False
+sensitive,2023,True,2023-05-19T03:10:38,2023-05-19T03:10:35,-0.2,59.5,False,False,distant earthquake,7.7,96.9,us6000kd0n,2.0,1.1391872619759909,False
+sensitive,2023,True,2023-05-20T02:04:31,2023-05-20T02:04:29,-0.11,38.1,False,False,distant earthquake,7.1,96.6,us6000kdce,3.0,1.3314384734526103,False
+sensitive,2023,True,2023-05-21T15:09:38,2023-05-21T15:09:16,-0.24,44.2,False,False,distant earthquake,6.8,82.7,us6000kdmq,7.0,1.2906541073576032,False
+sensitive,2023,True,2023-06-20T08:46:10,2023-06-20T08:45:40,-0.25,31.0,False,False,distant earthquake,5.5,31.5,us7000k9ti,2.0,1.147713049181889,False
+sensitive,2023,True,2023-06-23T19:39:23,2023-06-23T19:39:16,-0.08,8.9,False,False,no catalogued source,,,,,5.949063415183621,False
+sensitive,2023,True,2023-07-02T05:31:23,2023-07-02T05:30:52,-0.24,5.0,False,False,no catalogued source,,,,,2.449155474625909,False
+sensitive,2023,True,2023-08-14T14:02:28,2023-08-14T14:02:00,-0.24,23.4,False,False,distant earthquake,6.1,59.4,us6000kzv3,3.0,1.158067334916188,False
+sensitive,2023,True,2023-09-01T05:20:54,2023-09-01T05:20:49,-0.17,141316.7,False,False,no catalogued source,,,,,18288.047901683403,True
+sensitive,2023,True,2023-09-08T22:23:16,2023-09-08T22:23:05,-0.15,192.9,False,False,distant earthquake,6.8,78.9,us7000kufc,1.0,1.1271577107942423,False
+sensitive,2023,True,2023-09-12T11:10:34,2023-09-12T11:10:00,-0.25,64.6,False,False,distant earthquake,6.2,33.9,us7000kv90,3.0,1.6214477082810907,False
+sensitive,2023,True,2023-09-19T06:31:45,2023-09-19T06:31:25,-0.25,11.1,False,False,distant earthquake,5.8,49.0,us7000kwm6,2.0,1.2002760971908901,False
+sensitive,2023,True,2023-09-28T14:53:49,2023-09-28T14:53:17,-0.22,7.0,False,False,distant earthquake,6.1,90.8,us6000lbdi,2.0,1.1296224705840294,False
+sensitive,2023,True,2023-10-05T02:08:42,2023-10-05T02:08:37,-0.22,8.7,False,False,distant earthquake,6.1,47.5,us6000lcz1,3.0,0.9211945306249765,False
+sensitive,2023,True,2023-10-07T06:46:00,2023-10-07T06:45:48,-0.24,14.4,False,False,distant earthquake,6.3,21.0,us6000ldpg,1.0,1.986552168545186,False
+sensitive,2023,True,2023-10-07T08:45:32,2023-10-07T08:45:17,-0.24,7.5,False,False,distant earthquake,6.7,67.5,us6000ldqd,0.0,3.5112718632817774,False
+sensitive,2023,True,2023-10-15T03:40:51,2023-10-15T03:40:45,-0.23,69.7,False,False,distant earthquake,6.3,20.9,us6000lfn5,2.0,1.1328880330081703,False
+sensitive,2023,True,2023-10-31T12:53:43,2023-10-31T12:53:40,-0.22,5.0,False,False,distant earthquake,6.6,159.6,us7000l7si,2.0,3.2091024429094603,False
+sensitive,2023,True,2023-11-02T06:58:40,2023-11-02T06:58:14,-0.23,18.0,False,False,distant earthquake,5.7,41.4,us7000l89a,3.0,0.9523283585337965,False
+sensitive,2023,True,2023-11-03T13:10:25,2023-11-03T13:09:46,-0.23,6.2,False,False,no catalogued source,,,,,1.584540549350502,False
+sensitive,2023,True,2023-11-08T13:11:53,2023-11-08T13:11:38,-0.19,20.6,False,False,distant earthquake,6.7,54.8,us7000l9ku,2.0,1.13493104589284,False
+sensitive,2023,True,2023-11-13T23:19:08,2023-11-13T23:18:16,-0.24,8.1,False,False,no catalogued source,,,,,19.8800042541656,True
+sensitive,2023,True,2023-11-17T08:22:17,2023-11-17T08:22:12,-0.23,5.3,False,False,distant earthquake,6.7,43.7,us6000lp12,1.0,2.70443397364422,False
+sensitive,2023,True,2023-11-19T13:49:53,2023-11-19T13:49:00,0.03,5.1,False,False,no catalogued source,,,,,6.504266766217326,False
+sensitive,2023,True,2023-12-02T14:45:17,2023-12-02T14:45:03,-0.22,182.0,False,False,distant earthquake,7.6,43.3,us7000lff4,1.0,19.2087488281504,True
+sensitive,2023,True,2023-12-03T14:44:19,2023-12-03T14:44:04,-0.13,5.0,False,False,distant earthquake,6.0,43.5,us7000lfwj,4.0,1.2061296600748526,False
+sensitive,2023,True,2023-12-03T19:57:40,2023-12-03T19:57:36,-0.25,17.7,False,False,distant earthquake,6.9,43.2,us7000lfxx,1.0,7.130304412278652,False
+sensitive,2023,True,2023-12-05T13:44:52,2023-12-05T13:44:40,-0.25,5.4,False,False,distant earthquake,5.8,43.3,us7000lges,3.0,1.315219024537086,False
+sensitive,2023,True,2023-12-07T13:09:49,2023-12-07T13:09:47,-0.16,12.1,False,False,distant earthquake,7.1,94.5,us7000lgwp,2.0,1.1386677031857217,False
+sensitive,2023,True,2023-12-08T00:53:21,2023-12-08T00:53:07,-0.25,7.3,False,False,distant earthquake,5.8,78.2,us7000lh76,6.0,1.0924454988765082,False
+sensitive,2023,True,2023-12-12T00:47:05,2023-12-12T00:46:16,0.03,5.3,False,False,no catalogued source,,,,,1.3328309261596039,False
+sensitive,2023,True,2023-12-30T17:26:42,2023-12-30T17:26:31,-0.22,9.4,False,False,distant earthquake,6.3,60.4,us6000m0n6,1.0,1.6313075542698217,False
+window120,2023,True,2023-01-08T12:45:49,2023-01-08T12:45:39,-0.23,39.7,False,False,distant earthquake,7.0,89.7,us7000j2yw,1.0,1.759342779380966,False
+window120,2023,True,2023-01-09T17:57:17,2023-01-09T17:56:58,-0.16,772.6,False,False,distant earthquake,7.6,55.5,us7000j36j,-1.0,76.17595462966258,True
+window120,2023,True,2023-01-18T06:15:17,2023-01-18T06:14:40,-0.25,198.7,False,False,distant earthquake,7.0,47.0,us7000j553,0.0,3.917651719533279,False
+window120,2023,True,2023-01-24T01:01:12,2023-01-24T01:01:09,-0.07,60.9,False,False,no catalogued source,,,,,13.394386868799693,True
+window120,2023,True,2023-02-06T01:25:52,2023-02-06T01:25:22,-0.19,347.3,False,False,distant earthquake,7.8,41.3,us6000jllz,2.0,1.6483771154169866,False
+window120,2023,True,2023-02-06T10:32:38,2023-02-06T10:32:35,-0.21,77.8,False,False,distant earthquake,7.5,41.2,us6000jlqa,1.0,1.7223821868877396,False
+window120,2023,True,2023-02-11T09:04:04,2023-02-11T09:02:49,-0.25,22.3,False,False,no catalogued source,,,,,1.5360060153793094,False
+window120,2023,True,2023-02-15T18:19:30,2023-02-15T18:17:40,-0.09,20.2,False,False,distant earthquake,6.1,39.2,us6000jp76,4.0,1.0209327591784458,False
+window120,2023,True,2023-02-20T17:14:20,2023-02-20T17:12:23,-0.23,49.8,False,False,distant earthquake,6.3,42.2,us6000jqcn,2.0,1.3539957327194763,False
+window120,2023,True,2023-02-25T21:36:14,2023-02-25T21:36:05,0.13,21.1,False,False,distant earthquake,6.2,70.8,us6000jrlp,4.0,1.58624441546773,False
+window120,2023,True,2023-03-02T18:17:48,2023-03-02T18:17:33,-0.01,22.0,False,False,distant earthquake,6.5,89.5,usd000j5jt,6.0,0.9930384228729937,False
+window120,2023,True,2023-03-09T09:31:42,2023-03-09T09:31:37,-0.13,87311.3,False,False,no catalogued source,,,,,12870.22332753046,True
+window120,2023,True,2023-04-02T18:15:04,2023-04-02T18:14:40,-0.24,384.1,False,False,distant earthquake,7.0,64.3,us6000k1id,1.0,5.863560725172501,False
+window120,2023,True,2023-04-03T03:17:27,2023-04-03T03:16:42,-0.25,148.1,False,False,distant earthquake,6.5,58.3,us6000k1mn,1.0,8.566845741985581,False
+window120,2023,True,2023-04-19T09:17:39,2023-04-19T09:17:17,-0.24,60.3,False,False,distant earthquake,6.3,70.6,us6000k5gu,3.0,1.35813123036421,False
+window120,2023,True,2023-04-22T17:16:28,2023-04-22T17:16:08,-0.17,22.8,False,False,distant earthquake,5.8,31.3,us6000k6eh,5.0,1.0003313179777291,False
+window120,2023,True,2023-04-22T21:24:27,2023-04-22T21:24:09,-0.24,37.9,False,False,distant earthquake,5.7,31.4,us6000k6fs,2.0,1.1447956952446565,False
+window120,2023,True,2023-04-24T20:07:25,2023-04-24T20:07:15,-0.25,74.6,False,False,distant earthquake,7.1,31.3,us7000jvl3,1.0,4.216406416988312,False
+window120,2023,True,2023-05-05T05:50:28,2023-05-05T05:50:16,-0.23,83.4,False,False,distant earthquake,6.2,44.3,us6000k9mb,2.0,1.2052076659424817,False
+window120,2023,True,2023-05-06T15:34:24,2023-05-06T15:34:06,0.11,20.6,False,False,no catalogued source,,,,,5.914166543189034,False
+window120,2023,True,2023-05-15T14:23:19,2023-05-15T14:22:23,-0.11,20.3,False,False,no catalogued source,,,,,18.527745741435233,True
+window120,2023,True,2023-05-19T03:10:38,2023-05-19T03:10:35,-0.2,59.5,False,False,distant earthquake,7.7,96.9,us6000kd0n,2.0,1.1391872619759909,False
+window120,2023,True,2023-05-20T02:04:31,2023-05-20T02:04:29,-0.11,38.1,False,False,distant earthquake,7.1,96.6,us6000kdce,3.0,1.3314384734526103,False
+window120,2023,True,2023-05-21T15:09:38,2023-05-21T15:09:16,-0.24,44.2,False,False,distant earthquake,6.8,82.7,us6000kdmq,7.0,1.2906541073576032,False
+window120,2023,True,2023-05-26T10:12:21,2023-05-26T10:11:55,-0.25,64.1,False,False,distant earthquake,6.1,47.0,us7000k46f,4.0,1.4555923418284469,False
+window120,2023,True,2023-06-17T00:42:44,2023-06-17T00:42:26,0.28,20.0,False,False,distant earthquake,5.6,48.3,us7000k94b,453.0,1.9043887831386246,False
+window120,2023,True,2023-06-20T08:46:10,2023-06-20T08:45:40,-0.25,31.0,False,False,distant earthquake,5.5,31.5,us7000k9ti,2.0,1.147713049181889,False
+window120,2023,True,2023-06-23T19:39:25,2023-06-23T19:39:16,0.28,26.0,False,False,no catalogued source,,,,,5.949063415183621,False
+window120,2023,True,2023-07-02T05:48:34,2023-07-02T05:46:49,-0.12,21.2,False,False,no catalogued source,,,,,6.848600077279699,False
+window120,2023,True,2023-08-14T14:02:28,2023-08-14T14:02:00,-0.24,23.4,False,False,distant earthquake,6.1,59.4,us6000kzv3,3.0,1.158067334916188,False
+window120,2023,True,2023-09-01T05:20:54,2023-09-01T05:20:49,-0.17,141316.7,False,False,no catalogued source,,,,,18288.047901683403,True
+window120,2023,True,2023-09-08T22:23:16,2023-09-08T22:23:05,-0.15,192.9,False,False,distant earthquake,6.8,78.9,us7000kufc,1.0,1.1271577107942423,False
+window120,2023,True,2023-09-12T11:10:34,2023-09-12T11:10:00,-0.25,64.6,False,False,distant earthquake,6.2,33.9,us7000kv90,3.0,1.6214477082810907,False
+window120,2023,True,2023-10-05T02:08:51,2023-10-05T02:08:37,-0.11,20.3,False,False,distant earthquake,6.1,47.5,us6000lcz1,3.0,0.9211945306249765,False
+window120,2023,True,2023-10-07T06:46:02,2023-10-07T06:45:48,-0.11,20.7,False,False,distant earthquake,6.3,21.0,us6000ldpg,1.0,1.986552168545186,False
+window120,2023,True,2023-10-11T00:46:55,2023-10-11T00:46:42,-0.23,110.5,False,False,distant earthquake,6.3,20.9,us6000len8,3.0,1.5277140302086032,False
+window120,2023,True,2023-10-15T03:40:51,2023-10-15T03:40:45,-0.23,69.7,False,False,distant earthquake,6.3,20.9,us6000lfn5,2.0,1.1328880330081703,False
+window120,2023,True,2023-10-31T12:54:06,2023-10-31T12:53:40,0.33,20.0,False,False,distant earthquake,6.6,159.6,us7000l7si,2.0,3.2091024429094603,False
+window120,2023,True,2023-11-03T13:10:41,2023-11-03T13:09:46,0.29,20.2,False,False,no catalogued source,,,,,1.584540549350502,False
+window120,2023,True,2023-11-08T05:02:34,2023-11-08T05:02:24,-0.24,29.1,False,False,distant earthquake,6.7,54.9,us7000l9h2,2.0,1.3212862557125928,False
+window120,2023,True,2023-11-08T13:11:53,2023-11-08T13:11:38,-0.19,20.6,False,False,distant earthquake,6.7,54.8,us7000l9ku,2.0,1.13493104589284,False
+window120,2023,True,2023-11-17T08:22:45,2023-11-17T08:22:12,0.24,20.1,False,False,distant earthquake,6.7,43.7,us6000lp12,1.0,2.70443397364422,False
+window120,2023,True,2023-11-18T04:43:25,2023-11-18T04:43:09,-0.21,31.6,False,False,no catalogued source,,,,,9.889630678601863,False
+window120,2023,True,2023-11-24T09:14:48,2023-11-24T09:14:39,-0.25,23.4,False,False,distant earthquake,6.9,55.1,us6000lqf9,5.0,5.537744435570363,False
+window120,2023,True,2023-11-27T09:09:54,2023-11-27T09:07:58,-0.25,23.5,False,False,no catalogued source,,,,,2.466614882757979,False
+window120,2023,True,2023-12-02T14:45:17,2023-12-02T14:45:03,-0.22,182.0,False,False,distant earthquake,7.6,43.3,us7000lff4,1.0,19.2087488281504,True
+window120,2023,True,2023-12-03T19:57:41,2023-12-03T19:57:36,-0.16,26.9,False,False,distant earthquake,6.9,43.2,us7000lfxx,1.0,7.130304412278652,False
+window120,2023,True,2023-12-07T13:09:52,2023-12-07T13:09:47,-0.18,21.1,False,False,distant earthquake,7.1,94.5,us7000lgwp,2.0,1.1386677031857217,False
+window120,2023,True,2023-12-30T17:26:54,2023-12-30T17:26:31,0.03,20.1,False,False,distant earthquake,6.3,60.4,us6000m0n6,1.0,1.6313075542698217,False
+sensitive,2024,True,2024-01-04T04:45:13,2024-01-04T04:44:50,0.02,8.8,False,False,no catalogued source,,,,,4.859963879255522,False
+sensitive,2024,True,2024-01-05T05:11:14,2024-01-05T05:10:33,-0.11,21.3,False,False,no catalogued source,,,,,20.274128164318785,True
+sensitive,2024,True,2024-01-08T20:56:56,2024-01-08T20:56:52,-0.18,16.6,False,False,distant earthquake,6.7,45.1,us6000m2jp,0.0,5.421231871520739,False
+sensitive,2024,True,2024-01-19T08:38:24,2024-01-19T08:38:19,-0.17,14.3,False,False,no catalogued source,,,,,6.407867143411893,False
+sensitive,2024,True,2024-02-10T06:06:09,2024-02-10T06:05:36,-0.17,126.6,False,False,no catalogued source,,,,,8.147740923059715,False
+sensitive,2024,True,2024-02-22T02:02:14,2024-02-22T02:01:33,-0.11,164.1,False,False,no catalogued source,,,,,9.032429821049668,False
+sensitive,2024,True,2024-03-04T15:06:21,2024-03-04T15:06:19,-0.21,5.5,False,False,no catalogued source,,,,,1.4248675604330783,False
+sensitive,2024,True,2024-03-06T20:28:33,2024-03-06T20:27:51,-0.25,5.6,False,False,no catalogued source,,,,,1.332386776017004,False
+sensitive,2024,True,2024-03-14T10:26:34,2024-03-14T10:26:15,-0.14,5.9,False,False,no catalogued source,,,,,6.369145733264534,False
+sensitive,2024,True,2024-03-29T08:51:53,2024-03-29T08:51:37,-0.02,5.1,False,False,no catalogued source,,,,,2.8865664570038154,False
+sensitive,2024,True,2024-04-15T01:31:33,2024-04-15T01:31:09,-0.13,5.3,False,False,no catalogued source,,,,,5.1950045753931375,False
+sensitive,2024,True,2024-05-10T07:52:25,2024-05-10T07:51:58,-0.23,5.0,False,False,distant earthquake,5.8,33.0,us6000mxpi,5.0,2.206380366932185,False
+sensitive,2024,True,2024-05-25T15:35:31,2024-05-25T15:34:37,0.19,5.0,False,False,no catalogued source,,,,,10.81753119267341,True
+sensitive,2024,True,2024-05-25T22:36:57,2024-05-25T22:36:27,0.21,5.1,False,False,distant earthquake,6.3,91.6,us6000n102,6.0,1.0411811789258025,False
+sensitive,2024,True,2024-05-28T05:16:45,2024-05-28T05:16:41,-0.06,36.9,False,False,no catalogued source,,,,,20.371851192234402,True
+sensitive,2024,True,2024-06-13T21:08:17,2024-06-13T21:07:58,0.65,5.3,False,False,no catalogued source,,,,,8.39516581074641,False
+sensitive,2024,True,2024-07-19T02:10:34,2024-07-19T02:10:29,-0.23,5.4,False,False,distant earthquake,7.4,155.3,us7000n05d,125.0,5.756787692233465,False
+sensitive,2024,True,2024-07-23T22:30:27,2024-07-23T22:29:51,-0.24,5.2,False,False,no catalogued source,,,,,39.34307355460131,True
+sensitive,2024,True,2024-07-27T13:42:19,2024-07-27T13:41:32,-0.15,5.2,False,False,no catalogued source,,,,,14.936205363971728,True
+sensitive,2024,True,2024-08-02T22:31:08,2024-08-02T22:31:05,-0.17,7.5,False,False,distant earthquake,6.8,43.6,us6000nhqc,2.0,5.842371958432503,False
+sensitive,2024,True,2024-08-03T04:28:44,2024-08-03T04:28:32,-0.22,18.7,False,False,distant earthquake,6.3,43.8,us6000nht0,0.0,3.2505737501908154,False
+sensitive,2024,True,2024-08-08T07:50:32,2024-08-08T07:50:30,-0.21,22.6,False,False,distant earthquake,7.1,40.0,us6000nith,2.0,6.2697932776413134,False
+sensitive,2024,True,2024-08-17T19:20:38,2024-08-17T19:20:25,-0.18,40.6,False,False,distant earthquake,7.0,59.2,us7000n7n8,0.0,23.92840523842727,True
+sensitive,2024,True,2024-09-01T20:25:40,2024-09-01T20:25:18,-0.22,7.9,False,False,distant earthquake,6.4,76.0,us6000np3z,1.0,2.6029542602454057,False
+sensitive,2024,True,2024-09-17T05:29:33,2024-09-17T05:29:07,0.12,5.2,False,False,no catalogued source,,,,,8.140299634434697,False
+sensitive,2024,True,2024-09-23T22:39:27,2024-09-23T22:39:07,0.35,5.0,False,False,no catalogued source,,,,,18.708721015723917,True
+sensitive,2024,True,2024-10-23T01:38:02,2024-10-23T01:37:45,0.52,5.3,False,False,no catalogued source,,,,,4.549828437280679,False
+sensitive,2024,True,2024-11-15T05:40:07,2024-11-15T05:39:55,-0.24,7.3,False,False,distant earthquake,6.6,73.1,us7000nrwz,0.0,2.539001882537972,False
+sensitive,2024,True,2024-11-26T13:55:33,2024-11-26T13:55:12,-0.03,5.1,False,False,distant earthquake,6.1,43.6,us7000nu90,4.0,1.039017407509103,False
+sensitive,2024,True,2024-12-01T07:03:02,2024-12-01T07:02:33,0.12,8.8,False,False,no catalogued source,,,,,4.033898025589862,False
+sensitive,2024,True,2024-12-08T20:08:58,2024-12-08T20:08:40,-0.25,9.0,False,False,distant earthquake,6.3,73.1,us7000nx3z,2.0,3.172740976503783,False
+sensitive,2024,True,2024-12-09T00:27:19,2024-12-09T00:27:03,-0.24,10.9,False,False,distant earthquake,6.3,73.2,us7000nx5r,3.0,2.715424593811441,False
+sensitive,2024,True,2024-12-17T02:00:44,2024-12-17T02:00:32,-0.09,6.1,False,False,distant earthquake,7.3,92.1,us7000nzf3,3.0,1.3866266445902387,False
+window120,2024,True,2024-01-04T04:45:15,2024-01-04T04:44:50,0.39,20.5,False,False,no catalogued source,,,,,4.859963879255522,False
+window120,2024,True,2024-01-05T05:11:14,2024-01-05T05:10:33,-0.11,21.3,False,False,no catalogued source,,,,,20.274128164318785,True
+window120,2024,True,2024-01-08T20:56:57,2024-01-08T20:56:52,-0.14,20.3,False,False,distant earthquake,6.7,45.1,us6000m2jp,0.0,5.421231871520739,False
+window120,2024,True,2024-01-18T08:07:05,2024-01-18T08:07:02,0.27,22.3,False,False,no catalogued source,,,,,2.2128047790773384,False
+window120,2024,True,2024-01-19T08:38:25,2024-01-19T08:38:19,-0.01,20.9,False,False,no catalogued source,,,,,6.407867143411893,False
+window120,2024,True,2024-01-22T18:12:39,2024-01-22T18:12:28,-0.17,63.8,False,False,distant earthquake,7.0,14.5,us7000lsze,-1.0,35.24442817925206,True
+window120,2024,True,2024-02-10T06:06:09,2024-02-10T06:05:36,-0.17,126.6,False,False,no catalogued source,,,,,8.147740923059715,False
+window120,2024,True,2024-02-14T11:49:58,2024-02-14T11:49:38,-0.12,20.0,False,False,distant earthquake,6.0,52.6,us7000lz5f,3.0,1.840918746697261,False
+window120,2024,True,2024-02-22T02:02:14,2024-02-22T02:01:33,-0.11,164.1,False,False,no catalogued source,,,,,9.032429821049668,False
+window120,2024,True,2024-03-04T15:06:25,2024-03-04T15:06:19,0.35,20.0,False,False,no catalogued source,,,,,1.4248675604330783,False
+window120,2024,True,2024-03-14T10:26:59,2024-03-14T10:26:15,0.38,20.4,False,False,no catalogued source,,,,,6.369145733264535,False
+window120,2024,True,2024-03-29T08:58:45,2024-03-29T08:58:03,0.16,26.7,False,False,no catalogued source,,,,,10.225028531828082,True
+window120,2024,True,2024-04-09T09:56:50,2024-04-09T09:56:30,-0.23,29.0,False,False,distant earthquake,6.4,47.1,us7000maxr,0.0,2.943907443390131,False
+window120,2024,True,2024-04-22T18:33:40,2024-04-22T18:33:35,-0.0,24.5,False,False,distant earthquake,6.1,32.9,us6000mt0r,8.0,1.4229647559443181,False
+window120,2024,True,2024-05-26T10:55:10,2024-05-26T10:54:34,0.25,21.0,False,False,no catalogued source,,,,,16.650677910399764,True
+window120,2024,True,2024-05-28T05:16:45,2024-05-28T05:16:41,-0.06,36.9,False,False,no catalogued source,,,,,20.371851192234402,True
+window120,2024,True,2024-06-01T00:50:00,2024-06-01T00:48:15,-0.25,47.7,True,False,regional earthquake,5.9,6.4,us7000mpe2,3.0,4.753494982597563,False
+window120,2024,True,2024-06-20T04:01:43,2024-06-20T04:00:16,0.14,20.4,False,False,no catalogued source,,,,,3.9602140551913476,False
+window120,2024,True,2024-06-28T05:56:45,2024-06-28T05:56:39,0.75,23.4,False,False,distant earthquake,7.2,157.8,us6000n8tq,123.0,1.3539425602310216,False
+window120,2024,True,2024-07-19T02:10:47,2024-07-19T02:10:29,-0.01,20.4,False,False,distant earthquake,7.4,155.3,us7000n05d,125.0,5.756787692233465,False
+window120,2024,True,2024-08-02T22:31:12,2024-08-02T22:31:05,-0.18,20.5,False,False,distant earthquake,6.8,43.6,us6000nhqc,2.0,5.842371958432503,False
+window120,2024,True,2024-08-03T04:28:45,2024-08-03T04:28:32,-0.19,21.4,False,False,distant earthquake,6.3,43.8,us6000nht0,0.0,3.2505737501908154,False
+window120,2024,True,2024-08-08T07:50:32,2024-08-08T07:50:30,-0.21,22.6,False,False,distant earthquake,7.1,40.0,us6000nith,2.0,6.2697932776413134,False
+window120,2024,True,2024-08-17T19:20:38,2024-08-17T19:20:25,-0.18,40.6,False,False,distant earthquake,7.0,59.2,us7000n7n8,0.0,23.92840523842727,True
+window120,2024,True,2024-10-13T17:38:07,2024-10-13T17:37:34,0.78,20.2,False,False,no catalogued source,,,,,25.446856876030054,True
+window120,2024,True,2024-12-01T07:03:04,2024-12-01T07:02:33,0.53,22.9,False,False,no catalogued source,,,,,4.033898025589862,False
+window120,2024,True,2024-12-17T02:00:59,2024-12-17T02:00:32,0.44,21.3,False,False,distant earthquake,7.3,92.1,us7000nzf3,3.0,1.3866266445902387,False
+sensitive,2025,True,2025-01-21T14:37:01,2025-01-21T14:36:28,0.65,5.1,False,False,no catalogued source,,,,,11.579386066366197,True
+sensitive,2025,True,2025-03-12T05:47:25,2025-03-12T05:47:06,-0.25,5.8,False,False,distant earthquake,6.0,21.9,us6000py97,3.0,1.6775940758406631,False
+sensitive,2025,True,2025-04-04T20:16:12,2025-04-04T20:16:05,-0.09,5.5,False,False,distant earthquake,6.9,72.4,us6000q41n,1.0,3.5060360608473964,False
+sensitive,2025,True,2025-04-25T12:04:50,2025-04-25T12:04:36,-0.24,5.2,False,False,distant earthquake,6.3,147.6,us7000pv06,149.0,1.1749554093838284,False
+sensitive,2025,True,2025-06-28T01:14:46,2025-06-28T01:14:23,0.46,5.1,False,False,no catalogued source,,,,,2.2331407723411423,False
+sensitive,2025,True,2025-06-29T15:55:33,2025-06-29T15:55:31,0.03,9.4,False,False,no catalogued source,,,,,9.72682709741589,False
+sensitive,2025,True,2025-07-11T08:32:22,2025-07-11T08:32:15,-0.1,5.8,False,False,no catalogued source,,,,,6.184399165902633,False
+sensitive,2025,True,2025-07-11T13:26:09,2025-07-11T13:25:50,-0.23,6.7,False,False,no catalogued source,,,,,27.03052283017532,True
+sensitive,2025,True,2025-07-11T17:20:46,2025-07-11T17:20:25,0.07,5.2,False,False,no catalogued source,,,,,21.505774760044986,True
+sensitive,2025,True,2025-07-11T19:06:15,2025-07-11T19:06:09,-0.22,5.1,False,False,no catalogued source,,,,,20.86560367896126,True
+sensitive,2025,True,2025-07-12T02:00:09,2025-07-12T01:59:46,0.12,5.2,False,False,no catalogued source,,,,,3.243150049184651,False
+sensitive,2025,True,2025-07-12T03:09:55,2025-07-12T03:09:40,-0.19,14.3,False,False,no catalogued source,,,,,12.573704972123707,True
+sensitive,2025,True,2025-07-12T03:55:14,2025-07-12T03:55:09,-0.18,5.1,False,False,no catalogued source,,,,,7.666220145885382,False
+sensitive,2025,True,2025-07-12T04:25:55,2025-07-12T04:25:50,-0.05,6.2,False,False,no catalogued source,,,,,6.851290302451035,False
+sensitive,2025,True,2025-07-12T11:20:08,2025-07-12T11:19:48,0.34,5.2,False,False,no catalogued source,,,,,18.882873049160338,True
+sensitive,2025,True,2025-07-12T16:13:28,2025-07-12T16:13:24,-0.24,7.3,False,False,no catalogued source,,,,,14.604843137478488,True
+sensitive,2025,True,2025-07-12T19:37:29,2025-07-12T19:37:20,0.1,5.1,False,False,no catalogued source,,,,,14.308669409856579,True
+sensitive,2025,True,2025-07-12T20:15:04,2025-07-12T20:14:56,-0.11,24.2,False,False,no catalogued source,,,,,1975.548405199414,True
+sensitive,2025,True,2025-07-13T03:20:51,2025-07-13T03:20:26,-0.11,5.2,False,False,no catalogued source,,,,,6.450224019345045,False
+sensitive,2025,True,2025-07-13T05:06:10,2025-07-13T05:06:07,-0.04,5.0,False,False,no catalogued source,,,,,207.86993189549167,True
+sensitive,2025,True,2025-07-13T06:44:36,2025-07-13T06:44:14,-0.25,11.7,False,False,no catalogued source,,,,,14.734998641241248,True
+sensitive,2025,True,2025-07-13T07:40:51,2025-07-13T07:40:43,0.08,5.4,False,False,no catalogued source,,,,,21.519764645548594,True
+sensitive,2025,True,2025-07-13T11:42:07,2025-07-13T11:41:24,-0.17,5.1,False,False,no catalogued source,,,,,6.9585330050933685,False
+sensitive,2025,True,2025-07-13T13:03:43,2025-07-13T13:03:37,0.04,5.7,False,False,no catalogued source,,,,,9.059937983837012,False
+sensitive,2025,True,2025-07-13T14:24:11,2025-07-13T14:23:50,-0.22,5.7,False,False,no catalogued source,,,,,15.840769398881346,True
+sensitive,2025,True,2025-07-13T18:53:56,2025-07-13T18:53:52,-0.22,10.4,False,False,no catalogued source,,,,,23.353975835337835,True
+sensitive,2025,True,2025-07-13T21:05:46,2025-07-13T21:05:41,-0.14,15.2,False,False,no catalogued source,,,,,31.736256797105433,True
+sensitive,2025,True,2025-07-13T22:57:57,2025-07-13T22:57:44,-0.24,7.9,False,False,no catalogued source,,,,,20.871438649505436,True
+sensitive,2025,True,2025-07-13T23:45:45,2025-07-13T23:45:41,-0.18,7.1,False,False,no catalogued source,,,,,40.75635072173218,True
+sensitive,2025,True,2025-07-14T00:58:08,2025-07-14T00:58:02,-0.15,9.2,False,False,no catalogued source,,,,,15.716973852432345,True
+sensitive,2025,True,2025-07-14T03:38:31,2025-07-14T03:38:27,-0.21,243.8,False,False,no catalogued source,,,,,506.8597311730929,True
+sensitive,2025,True,2025-07-14T06:00:38,2025-07-14T06:00:02,-0.24,113.3,False,False,distant earthquake,6.7,55.9,us7000qcik,34.0,915.3882626811419,True
+sensitive,2025,True,2025-07-14T06:31:31,2025-07-14T06:31:27,-0.22,7.6,False,False,distant earthquake,6.7,55.9,us7000qcik,1919.0,6.841626228012528,False
+sensitive,2025,True,2025-07-14T07:28:45,2025-07-14T07:28:31,-0.23,12.2,False,False,no catalogued source,,,,,94.5600753610535,True
+sensitive,2025,True,2025-07-14T10:03:50,2025-07-14T10:03:43,0.19,6.0,False,False,no catalogued source,,,,,6.356833350147235,False
+sensitive,2025,True,2025-07-14T11:11:00,2025-07-14T11:10:41,-0.25,5.1,False,False,no catalogued source,,,,,12.671888394833521,True
+sensitive,2025,True,2025-07-14T13:57:03,2025-07-14T13:56:47,-0.23,8.8,False,False,no catalogued source,,,,,22.963382915576354,True
+sensitive,2025,True,2025-07-14T15:05:18,2025-07-14T15:05:14,-0.1,7.4,False,False,no catalogued source,,,,,14.418264573562983,True
+sensitive,2025,True,2025-07-14T16:15:01,2025-07-14T16:14:12,-0.04,7.2,False,False,no catalogued source,,,,,7.193748238655529,False
+sensitive,2025,True,2025-07-14T19:04:03,2025-07-14T19:03:56,0.01,5.1,False,False,no catalogued source,,,,,3.085990148568013,False
+sensitive,2025,True,2025-07-14T22:03:23,2025-07-14T22:03:00,-0.1,5.1,False,False,distant earthquake,5.8,54.2,us7000qcp2,943.0,9.490081741878434,False
+sensitive,2025,True,2025-07-14T22:49:12,2025-07-14T22:48:55,0.18,5.0,False,False,no catalogued source,,,,,11.963519017809288,True
+sensitive,2025,True,2025-07-15T02:13:13,2025-07-15T02:13:06,0.19,5.9,False,False,no catalogued source,,,,,4.268035708666687,False
+sensitive,2025,True,2025-09-03T08:41:14,2025-09-03T08:40:19,0.33,5.2,False,False,no catalogued source,,,,,3.294954477839801,False
+sensitive,2025,True,2025-09-03T10:43:41,2025-09-03T10:43:36,-0.0,6.6,False,False,no catalogued source,,,,,1.8649464439700925,False
+window120,2025,True,2025-03-28T06:23:45,2025-03-28T06:23:37,0.11,20.4,False,False,distant earthquake,7.7,11.3,us7000pn9s,4.0,52.10923084424269,True
+window120,2025,True,2025-04-04T20:16:40,2025-04-04T20:16:05,0.09,21.2,False,False,distant earthquake,6.9,72.4,us6000q41n,1.0,3.5060360608473964,False
+window120,2025,True,2025-04-30T22:07:32,2025-04-30T22:07:09,0.95,20.3,False,False,no catalogued source,,,,,16.07548578088202,True
+window120,2025,True,2025-06-29T15:55:34,2025-06-29T15:55:31,0.31,26.1,False,False,no catalogued source,,,,,9.72682709741589,False
+window120,2025,True,2025-07-11T03:51:44,2025-07-11T03:50:22,0.25,22.5,False,False,no catalogued source,,,,,16.025326362942717,True
+window120,2025,True,2025-07-11T04:40:09,2025-07-11T04:38:12,-0.02,21.2,False,False,no catalogued source,,,,,85.21496752017582,True
+window120,2025,True,2025-07-11T06:34:41,2025-07-11T06:34:15,0.12,20.3,False,False,no catalogued source,,,,,8.32272553859081,False
+window120,2025,True,2025-07-11T08:09:59,2025-07-11T08:09:39,0.04,20.4,False,False,no catalogued source,,,,,50.177000831734404,True
+window120,2025,True,2025-07-11T19:06:52,2025-07-11T19:06:09,0.31,20.4,False,False,no catalogued source,,,,,20.86560367896124,True
+window120,2025,True,2025-07-12T02:31:35,2025-07-12T02:31:24,0.01,21.3,False,False,no catalogued source,,,,,10.395128269916547,True
+window120,2025,True,2025-07-12T03:09:58,2025-07-12T03:09:40,-0.01,21.7,False,False,no catalogued source,,,,,12.573704972123707,True
+window120,2025,True,2025-07-12T03:55:28,2025-07-12T03:55:09,0.43,20.6,False,False,no catalogued source,,,,,7.666220145885382,False
+window120,2025,True,2025-07-12T04:26:15,2025-07-12T04:25:50,0.46,20.3,False,False,no catalogued source,,,,,6.851290302451035,False
+window120,2025,True,2025-07-12T15:48:05,2025-07-12T15:46:25,0.26,20.1,False,False,no catalogued source,,,,,8.92349158251935,False
+window120,2025,True,2025-07-12T20:15:04,2025-07-12T20:14:56,-0.11,24.2,False,False,no catalogued source,,,,,1975.548405199414,True
+window120,2025,True,2025-07-13T05:06:16,2025-07-13T05:06:07,0.02,20.4,False,False,no catalogued source,,,,,207.86993189549167,True
+window120,2025,True,2025-07-13T10:32:39,2025-07-13T10:32:31,-0.14,22.8,False,False,no catalogued source,,,,,161.10678799140982,True
+window120,2025,True,2025-07-13T12:28:02,2025-07-13T12:26:29,-0.23,74.9,False,False,no catalogued source,,,,,308.8814898705805,True
+window120,2025,True,2025-07-13T13:04:05,2025-07-13T13:03:37,0.58,20.1,False,False,no catalogued source,,,,,9.059937983837012,False
+window120,2025,True,2025-07-13T18:25:25,2025-07-13T18:25:19,0.07,24.8,False,False,no catalogued source,,,,,22.37798517035361,True
+window120,2025,True,2025-07-13T19:06:27,2025-07-13T19:06:21,-0.19,22.7,False,False,no catalogued source,,,,,31.88925426585853,True
+window120,2025,True,2025-07-13T21:05:48,2025-07-13T21:05:41,0.07,24.3,False,False,no catalogued source,,,,,31.736256797105433,True
+window120,2025,True,2025-07-13T22:50:17,2025-07-13T22:49:47,-0.14,20.6,False,False,no catalogued source,,,,,31.875030934276214,True
+window120,2025,True,2025-07-13T23:28:46,2025-07-13T23:26:55,0.45,20.6,False,False,no catalogued source,,,,,8.656429922356162,False
+window120,2025,True,2025-07-14T00:58:11,2025-07-14T00:58:02,0.2,20.6,False,False,no catalogued source,,,,,15.716973852432345,True
+window120,2025,True,2025-07-14T03:38:31,2025-07-14T03:38:27,-0.21,243.8,False,False,no catalogued source,,,,,506.8597311730929,True
+window120,2025,True,2025-07-14T06:00:38,2025-07-14T06:00:02,-0.24,113.3,False,False,distant earthquake,6.7,55.9,us7000qcik,34.0,915.3882626811419,True
+window120,2025,True,2025-07-14T06:31:36,2025-07-14T06:31:27,0.22,21.9,False,False,distant earthquake,6.7,55.9,us7000qcik,1919.0,6.841626228012528,False
+window120,2025,True,2025-07-14T07:44:54,2025-07-14T07:43:23,-0.25,22.5,False,False,no catalogued source,,,,,22.472068122260744,True
+window120,2025,True,2025-07-14T10:21:16,2025-07-14T10:20:59,0.38,20.3,False,False,no catalogued source,,,,,15.568549271326571,True
+window120,2025,True,2025-07-14T15:05:23,2025-07-14T15:05:14,0.34,20.4,False,False,no catalogued source,,,,,14.418264573562983,True
+window120,2025,True,2025-07-14T16:15:08,2025-07-14T16:14:12,0.4,20.0,False,False,no catalogued source,,,,,7.193748238655509,False
+window120,2025,True,2025-07-14T17:27:49,2025-07-14T17:27:39,0.18,22.1,False,False,no catalogued source,,,,,16.121803769248967,True
+window120,2025,True,2025-07-14T19:28:33,2025-07-14T19:28:03,0.05,20.2,False,False,no catalogued source,,,,,23.515198790294093,True
+window120,2025,True,2025-07-14T22:03:49,2025-07-14T22:03:00,0.53,21.6,False,False,distant earthquake,5.8,54.2,us7000qcp2,943.0,9.490081741878338,False
+window120,2025,True,2025-09-03T10:43:57,2025-09-03T10:43:36,0.49,20.6,False,False,no catalogued source,,,,,1.8649464439700925,False
+window120,2025,True,2025-09-03T15:31:16,2025-09-03T15:30:28,-0.25,93.0,False,False,no catalogued source,,,,,96.46391438722488,True
+window120,2025,True,2025-12-27T15:14:00,2025-12-27T15:12:26,-0.2,21.2,False,False,distant earthquake,6.6,33.0,us7000rl2n,2.0,3.305177670073974,False
+sensitive,2026,True,2026-01-13T07:43:56,2026-01-13T07:43:39,-0.25,30.9,False,False,distant earthquake,6.2,52.9,us7000rpcg,18.0,2.3438265252464237,False
+sensitive,2026,True,2026-01-22T12:52:52,2026-01-22T12:52:26,-0.25,14.6,False,False,distant earthquake,6.2,58.4,us7000rrbj,1.0,3.923846026090632,False
+sensitive,2026,True,2026-01-24T10:21:52,2026-01-24T10:21:24,1.15,5.2,False,False,no catalogued source,,,,,2.1541717552920328,False
+sensitive,2026,True,2026-02-11T00:45:49,2026-02-11T00:44:53,0.59,5.1,False,False,no catalogued source,,,,,13.469627523403421,True
+sensitive,2026,True,2026-03-03T05:02:58,2026-03-03T05:02:36,-0.25,7.8,False,False,distant earthquake,6.2,28.0,us7000s1ln,0.0,1.3147790785971751,False
+sensitive,2026,True,2026-03-10T07:52:42,2026-03-10T07:52:37,-0.11,5665.9,False,False,no catalogued source,,,,,13708.80992706343,True
+sensitive,2026,True,2026-03-11T09:31:01,2026-03-11T09:30:26,0.05,6.7,False,False,no catalogued source,,,,,7.482390808818863,False
+sensitive,2026,True,2026-04-01T22:57:12,2026-04-01T22:56:43,0.05,5.0,False,False,distant earthquake,7.4,47.4,us6000slss,-1.0,10.612245414765457,True
+sensitive,2026,True,2026-04-06T11:14:02,2026-04-06T11:13:15,0.74,5.5,False,False,no catalogued source,,,,,1.6236336752516358,False
+sensitive,2026,True,2026-05-08T01:46:33,2026-05-08T01:46:13,0.31,5.7,False,False,no catalogued source,,,,,10.843420829586686,True
+sensitive,2026,True,2026-05-08T09:03:28,2026-05-08T09:03:09,0.94,5.1,False,False,no catalogued source,,,,,4.76830579943598,False
+sensitive,2026,False,2026-06-07T23:45:47,2026-06-07T23:45:43,0.15,8.6,False,False,distant earthquake,7.8,43.8,us7000srb1,1.0,5.582583622140591,False
+sensitive,2026,False,2026-06-16T03:36:03,2026-06-16T03:35:57,-0.02,6.3,False,False,distant earthquake,6.7,44.3,us7000st95,3.0,1.4774683488418934,False
+sensitive,2026,False,2026-06-16T09:10:15,2026-06-16T09:10:03,-0.22,7.2,False,False,distant earthquake,6.3,13.2,us7000stbz,0.0,2.357796268865852,False
+sensitive,2026,False,2026-08-05T16:59:42,2026-08-05T16:58:46,0.52,5.1,False,False,no catalogued source,,,,,1.204663333500393,False
+sensitive,2026,False,2026-08-26T02:52:42,2026-08-26T02:51:46,-0.06,11.0,False,True,no catalogued source,,,,,19.085434657116355,True
+sensitive,2026,False,2026-09-02T09:22:10,2026-09-02T09:22:00,0.14,6.0,False,False,no catalogued source,,,,,12.26593704835615,True
+sensitive,2026,False,2026-09-29T06:26:43,2026-09-29T06:26:22,0.04,6.7,False,False,no catalogued source,,,,,6.560953847799218,False
+sensitive,2026,False,2026-09-29T08:40:25,2026-09-29T08:39:42,-0.09,242.3,False,False,no catalogued source,,,,,5.939549069593721,False
+sensitive,2026,False,2026-10-08T09:13:48,2026-10-08T09:13:22,0.08,5.1,False,False,distant earthquake,6.3,91.2,us6000u0xi,10.0,1.377406028161396,False
+sensitive,2026,False,2026-10-10T04:33:58,2026-10-10T04:33:43,-0.19,5.1,False,False,no catalogued source,,,,,1.134366859847252,False
+sensitive,2026,False,2026-10-11T02:50:50,2026-10-11T02:50:44,-0.22,10.3,False,False,no catalogued source,,,,,4.529408870558272,False
+sensitive,2026,False,2026-10-13T18:56:48,2026-10-13T18:56:28,-0.22,20.2,False,False,distant earthquake,6.0,72.5,us6000u24c,0.0,1.1135076720111263,False
+sensitive,2026,True,2026-10-19T08:02:11,2026-10-19T08:01:58,-0.24,12.2,False,False,distant earthquake,6.0,88.3,us6000u3bc,2.0,1.0183590337907602,False
+sensitive,2026,True,2026-10-20T04:33:40,2026-10-20T04:33:30,-0.21,23.1,False,False,distant earthquake,6.3,88.1,us6000u3jl,1.0,1.2941739210512677,False
+sensitive,2026,True,2026-10-22T14:36:09,2026-10-22T14:35:45,-0.24,1246.6,False,False,regional earthquake,7.0,8.7,us6000u43g,0.0,225.43960452543095,True
+sensitive,2026,True,2026-10-29T21:59:56,2026-10-29T21:59:30,-0.24,16.0,False,False,distant earthquake,6.2,90.3,us7000tu4f,0.0,1.163666621526424,False
+sensitive,2026,True,2026-11-01T12:00:10,2026-11-01T11:59:59,-0.24,18.1,False,False,distant earthquake,6.0,88.5,us7000tupl,3.0,1.385436836908942,False
+sensitive,2026,True,2026-11-09T03:47:55,2026-11-09T03:47:50,-0.22,15.1,False,False,distant earthquake,6.4,86.7,us7000tx16,8.0,1.3082575826591059,False
+sensitive,2026,True,2026-11-24T11:15:34,2026-11-24T11:15:07,-0.24,27.6,False,False,distant earthquake,6.4,49.3,us6000ud6h,4.0,1.1388115503380034,False
+sensitive,2026,True,2026-11-30T03:19:12,2026-11-30T03:18:52,-0.23,158.1,False,False,distant earthquake,7.4,69.4,us6000uee5,3.0,4.938710800381833,False
+sensitive,2026,True,2026-12-07T07:21:29,2026-12-07T07:21:24,-0.18,317.5,False,False,no catalogued source,,,,,17.013591841172442,True
+sensitive,2026,True,2026-12-12T01:56:32,2026-12-12T01:56:22,-0.24,8.7,False,False,no catalogued source,,,,,5.283788009559494,False
+sensitive,2026,True,2026-12-16T12:44:59,2026-12-16T12:44:49,-0.22,517.3,False,False,no catalogued source,,,,,37.45097891203995,True
+window120,2026,True,2026-01-13T07:43:56,2026-01-13T07:43:39,-0.25,30.9,False,False,distant earthquake,6.2,52.9,us7000rpcg,18.0,2.3438265252464237,False
+window120,2026,True,2026-03-10T07:52:42,2026-03-10T07:52:37,-0.11,5665.9,False,False,no catalogued source,,,,,13708.80992706343,True
+window120,2026,True,2026-03-11T09:31:13,2026-03-11T09:30:26,0.54,20.8,False,False,no catalogued source,,,,,7.482390808818865,False
+window120,2026,True,2026-03-24T04:51:48,2026-03-24T04:51:41,0.45,24.5,False,False,distant earthquake,7.5,106.4,us7000s789,3.0,1.4415052429465742,False
+window120,2026,True,2026-03-26T14:47:46,2026-03-26T14:45:58,1.87,21.1,False,False,distant earthquake,6.5,48.9,us7000s7u4,1101.0,1.482517005639089,False
+window120,2026,True,2026-05-08T01:47:24,2026-05-08T01:46:13,0.71,20.1,False,False,no catalogued source,,,,,10.84342082958669,True
+window120,2026,False,2026-06-07T23:45:52,2026-06-07T23:45:43,0.11,20.4,False,False,distant earthquake,7.8,43.8,us7000srb1,1.0,5.582583622140591,False
+window120,2026,False,2026-08-10T12:55:14,2026-08-10T12:53:48,-0.24,31.1,False,False,distant earthquake,7.4,142.8,us6000tjl2,158.0,4.932913266188655,False
+window120,2026,False,2026-08-14T22:07:28,2026-08-14T22:07:18,0.34,21.8,False,False,distant earthquake,7.8,50.2,us6000tkt2,0.0,2.0894711434094604,False
+window120,2026,False,2026-08-15T11:01:34,2026-08-15T11:00:26,-0.11,21.1,False,False,distant earthquake,6.9,28.1,us6000tkyk,-1.0,10.982455056281031,True
+window120,2026,False,2026-08-18T06:32:36,2026-08-18T06:31:19,0.56,20.3,False,False,distant earthquake,5.6,31.0,us6000tlkt,1360.0,13.841496639145024,True
+window120,2026,False,2026-08-26T02:52:49,2026-08-26T02:51:46,0.08,21.1,False,True,no catalogued source,,,,,20.49341963189303,True
+window120,2026,False,2026-09-02T09:22:25,2026-09-02T09:22:00,0.68,21.1,False,False,no catalogued source,,,,,12.26593704835615,True
+window120,2026,False,2026-09-29T06:26:58,2026-09-29T06:26:22,0.54,21.0,False,False,no catalogued source,,,,,6.560953847799218,False
+window120,2026,False,2026-09-29T08:40:25,2026-09-29T08:39:42,-0.09,242.3,False,False,no catalogued source,,,,,5.939549069593721,False
+window120,2026,False,2026-10-10T22:38:49,2026-10-10T22:37:44,-0.22,24.9,False,False,no catalogued source,,,,,20.92685095082576,True
+window120,2026,False,2026-10-11T02:50:59,2026-10-11T02:50:44,0.1,21.6,False,False,no catalogued source,,,,,4.529408870558272,False
+window120,2026,False,2026-10-13T18:56:48,2026-10-13T18:56:28,-0.22,20.2,False,False,distant earthquake,6.0,72.5,us6000u24c,0.0,1.1135076720111263,False
+window120,2026,True,2026-10-20T04:33:40,2026-10-20T04:33:30,-0.21,23.1,False,False,distant earthquake,6.3,88.1,us6000u3jl,1.0,1.2941739210512677,False
+window120,2026,True,2026-10-22T14:36:09,2026-10-22T14:35:45,-0.24,1246.6,False,False,regional earthquake,7.0,8.7,us6000u43g,0.0,225.43960452543095,True
+window120,2026,True,2026-10-23T22:41:45,2026-10-23T22:41:19,-0.13,21.0,False,False,regional earthquake,4.3,8.9,us6000u4hp,0.0,6.2547392254209795,False
+window120,2026,True,2026-10-24T16:16:39,2026-10-24T16:15:09,0.43,20.2,False,False,distant earthquake,5.9,105.7,us6000u4mn,2199.0,22.00958577397933,True
+window120,2026,True,2026-10-28T10:53:46,2026-10-28T10:52:38,-0.25,25.0,False,False,no catalogued source,,,,,7.072061224759031,False
+window120,2026,True,2026-11-01T12:00:12,2026-11-01T11:59:59,-0.18,20.6,False,False,distant earthquake,6.0,88.5,us7000tupl,3.0,1.385436836908942,False
+window120,2026,True,2026-11-09T03:47:57,2026-11-09T03:47:50,-0.11,20.9,False,False,distant earthquake,6.4,86.7,us7000tx16,8.0,1.3082575826591059,False
+window120,2026,True,2026-11-24T11:15:34,2026-11-24T11:15:07,-0.24,27.6,False,False,distant earthquake,6.4,49.3,us6000ud6h,4.0,1.1388115503380034,False
+window120,2026,True,2026-11-30T03:19:12,2026-11-30T03:18:52,-0.23,158.1,False,False,distant earthquake,7.4,69.4,us6000uee5,3.0,4.938710800381833,False
+window120,2026,True,2026-12-07T07:21:29,2026-12-07T07:21:24,-0.18,317.5,False,False,no catalogued source,,,,,17.013591841172442,True
+window120,2026,True,2026-12-12T01:56:51,2026-12-12T01:56:22,0.14,20.9,False,False,no catalogued source,,,,,5.283788009559494,False
+window120,2026,True,2026-12-14T02:43:49,2026-12-14T02:42:35,-0.21,35.8,False,False,no catalogued source,,,,,6.555556349956331,False
+window120,2026,True,2026-12-16T12:44:59,2026-12-16T12:44:49,-0.22,517.3,False,False,no catalogued source,,,,,37.45097891203995,True

@@ -1,0 +1,6 @@
+days usable 113 windows 5266 watch days 109.7 alarms 5 per year 16.6 95% 5.4 38.8 FAIL
+{'day': '2023-12-16', 'windows': 49, 'true_windows': 1, 'alarms': 1, 'max_N': 21, 'max_target_matches': 0, 'first_true': '2023-12-16T20:30', 'N_at_alarm': 20, 'share_at_alarm': 0.56}
+{'day': '2026-05-18', 'windows': 49, 'true_windows': 1, 'alarms': 1, 'max_N': 20, 'max_target_matches': 1, 'first_true': '2026-05-18T11:00', 'N_at_alarm': 20, 'share_at_alarm': 0.79}
+{'day': '2024-06-20', 'windows': 49, 'true_windows': 6, 'alarms': 2, 'max_N': 44, 'max_target_matches': 3, 'first_true': '2024-06-20T08:00', 'N_at_alarm': 26, 'share_at_alarm': 0.59}
+{'day': '2024-08-27', 'windows': 49, 'true_windows': 3, 'alarms': 1, 'max_N': 23, 'max_target_matches': 0, 'first_true': '2024-08-27T06:30', 'N_at_alarm': 21, 'share_at_alarm': 0.73}
+target stack: largest number of matches in any 9 h window 8

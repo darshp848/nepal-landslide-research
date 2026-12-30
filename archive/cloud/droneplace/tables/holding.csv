@@ -1,0 +1,97 @@
+method,surface,slope_deg,pull_downhill_N,gust_N,snow_push_N,needed_N,hold_low_N,hold_central_N,SF_low,SF_low_no_snowpack,SF_central,holder_mass_kg,set_energy_Wh,within_mass_limit,passes_SF2,basis
+weighted bag,bare rock,25,8.3,39.0,192.8,240.0,3,4,0.01,0.06,0.02,0.9,0,True,False,G friction; every kilogram also pulls downhill
+weighted bag,bare rock,35,11.3,39.0,236.5,286.7,2,3,0.01,0.04,0.01,0.9,0,True,False,G friction; every kilogram also pulls downhill
+weighted bag,bare rock,45,13.9,39.0,251.6,304.5,1,2,0.0,0.02,0.0,0.9,0,True,False,G friction; every kilogram also pulls downhill
+weighted bag,loose rock,25,8.3,39.0,192.8,240.0,3,4,0.01,0.07,0.02,0.9,0,True,False,G friction; every kilogram also pulls downhill
+weighted bag,loose rock,35,11.3,39.0,236.5,286.7,2,3,0.01,0.05,0.01,0.9,0,True,False,G friction; every kilogram also pulls downhill
+weighted bag,loose rock,45,13.9,39.0,251.6,304.5,1,2,0.0,0.02,0.0,0.9,0,True,False,G friction; every kilogram also pulls downhill
+weighted bag,hard ice,25,8.3,39.0,192.8,240.0,0,0,0.0,0.0,0.0,0.9,0,True,False,G friction; every kilogram also pulls downhill
+weighted bag,hard ice,35,11.3,39.0,236.5,286.7,0,0,0.0,0.0,0.0,0.9,0,True,False,G friction; every kilogram also pulls downhill
+weighted bag,hard ice,45,13.9,39.0,251.6,304.5,0,0,0.0,0.0,0.0,0.9,0,True,False,G friction; every kilogram also pulls downhill
+weighted bag,snow,25,8.3,39.0,0,47.3,1,2,0.03,0.03,0.05,0.9,0,True,False,G friction; every kilogram also pulls downhill
+weighted bag,snow,35,11.3,39.0,0,50.3,1,2,0.02,0.02,0.03,0.9,0,True,False,G friction; every kilogram also pulls downhill
+weighted bag,snow,45,13.9,39.0,0,52.9,0,1,0.01,0.01,0.01,0.9,0,True,False,G friction; every kilogram also pulls downhill
+wide feet,bare rock,25,8.3,39.0,192.8,240.0,3,4,0.01,0.06,0.02,0.35,0,True,False,G friction; Iceland light legs proved too weak (R)
+wide feet,bare rock,35,11.3,39.0,236.5,286.7,2,3,0.01,0.04,0.01,0.35,0,True,False,G friction; Iceland light legs proved too weak (R)
+wide feet,bare rock,45,13.9,39.0,251.6,304.5,1,2,0.0,0.02,0.0,0.35,0,True,False,G friction; Iceland light legs proved too weak (R)
+wide feet,loose rock,25,8.3,39.0,192.8,240.0,4,5,0.02,0.08,0.02,0.35,0,True,False,G friction; Iceland light legs proved too weak (R)
+wide feet,loose rock,35,11.3,39.0,236.5,286.7,3,3,0.01,0.05,0.01,0.35,0,True,False,G friction; Iceland light legs proved too weak (R)
+wide feet,loose rock,45,13.9,39.0,251.6,304.5,1,2,0.0,0.02,0.01,0.35,0,True,False,G friction; Iceland light legs proved too weak (R)
+wide feet,hard ice,25,8.3,39.0,192.8,240.0,0,0,0.0,0.0,0.0,0.35,0,True,False,G friction; Iceland light legs proved too weak (R)
+wide feet,hard ice,35,11.3,39.0,236.5,286.7,0,0,0.0,0.0,0.0,0.35,0,True,False,G friction; Iceland light legs proved too weak (R)
+wide feet,hard ice,45,13.9,39.0,251.6,304.5,0,0,0.0,0.0,0.0,0.35,0,True,False,G friction; Iceland light legs proved too weak (R)
+wide feet,snow,25,8.3,39.0,0,47.3,2,2,0.03,0.03,0.05,0.35,0,True,False,G friction; Iceland light legs proved too weak (R)
+wide feet,snow,35,11.3,39.0,0,50.3,1,2,0.02,0.02,0.03,0.35,0,True,False,G friction; Iceland light legs proved too weak (R)
+wide feet,snow,45,13.9,39.0,0,52.9,1,1,0.01,0.01,0.02,0.35,0,True,False,G friction; Iceland light legs proved too weak (R)
+spikes,bare rock,25,8.3,39.0,192.8,240.0,2,4,0.01,0.05,0.02,0.3,0,True,False,G; China soil spikes stuck 3 of 6 (R)
+spikes,bare rock,35,11.3,39.0,236.5,286.7,2,3,0.01,0.03,0.01,0.3,0,True,False,G; China soil spikes stuck 3 of 6 (R)
+spikes,bare rock,45,13.9,39.0,251.6,304.5,1,1,0.0,0.02,0.0,0.3,0,True,False,G; China soil spikes stuck 3 of 6 (R)
+spikes,loose rock,25,8.3,39.0,192.8,240.0,4,5,0.02,0.09,0.02,0.3,0,True,False,G; China soil spikes stuck 3 of 6 (R)
+spikes,loose rock,35,11.3,39.0,236.5,286.7,3,4,0.01,0.06,0.01,0.3,0,True,False,G; China soil spikes stuck 3 of 6 (R)
+spikes,loose rock,45,13.9,39.0,251.6,304.5,2,2,0.0,0.03,0.01,0.3,0,True,False,G; China soil spikes stuck 3 of 6 (R)
+spikes,hard ice,25,8.3,39.0,192.8,240.0,1,3,0.01,0.03,0.01,0.3,0,True,False,G; China soil spikes stuck 3 of 6 (R)
+spikes,hard ice,35,11.3,39.0,236.5,286.7,1,2,0.0,0.02,0.01,0.3,0,True,False,G; China soil spikes stuck 3 of 6 (R)
+spikes,hard ice,45,13.9,39.0,251.6,304.5,0,1,0.0,0.01,0.0,0.3,0,True,False,G; China soil spikes stuck 3 of 6 (R)
+spikes,snow,25,8.3,39.0,0,47.3,2,3,0.05,0.05,0.06,0.3,0,True,False,G; China soil spikes stuck 3 of 6 (R)
+spikes,snow,35,11.3,39.0,0,50.3,2,2,0.03,0.03,0.04,0.3,0,True,False,G; China soil spikes stuck 3 of 6 (R)
+spikes,snow,45,13.9,39.0,0,52.9,1,1,0.01,0.01,0.02,0.3,0,True,False,G; China soil spikes stuck 3 of 6 (R)
+motor-turned ice screw,bare rock,25,8.3,39.0,192.8,240.0,0,0,0.0,0.0,0.0,0.62,1.5,True,False,low = 10 kN climbing standard (R) cut to a fifth for poor or melting ice (G); no drone-set screw found
+motor-turned ice screw,bare rock,35,11.3,39.0,236.5,286.7,0,0,0.0,0.0,0.0,0.62,1.5,True,False,low = 10 kN climbing standard (R) cut to a fifth for poor or melting ice (G); no drone-set screw found
+motor-turned ice screw,bare rock,45,13.9,39.0,251.6,304.5,0,0,0.0,0.0,0.0,0.62,1.5,True,False,low = 10 kN climbing standard (R) cut to a fifth for poor or melting ice (G); no drone-set screw found
+motor-turned ice screw,loose rock,25,8.3,39.0,192.8,240.0,0,0,0.0,0.0,0.0,0.62,1.5,True,False,low = 10 kN climbing standard (R) cut to a fifth for poor or melting ice (G); no drone-set screw found
+motor-turned ice screw,loose rock,35,11.3,39.0,236.5,286.7,0,0,0.0,0.0,0.0,0.62,1.5,True,False,low = 10 kN climbing standard (R) cut to a fifth for poor or melting ice (G); no drone-set screw found
+motor-turned ice screw,loose rock,45,13.9,39.0,251.6,304.5,0,0,0.0,0.0,0.0,0.62,1.5,True,False,low = 10 kN climbing standard (R) cut to a fifth for poor or melting ice (G); no drone-set screw found
+motor-turned ice screw,hard ice,25,8.3,39.0,192.8,240.0,2000,8000,8.33,42.29,33.33,0.62,1.5,True,True,low = 10 kN climbing standard (R) cut to a fifth for poor or melting ice (G); no drone-set screw found
+motor-turned ice screw,hard ice,35,11.3,39.0,236.5,286.7,2000,8000,6.98,39.8,27.9,0.62,1.5,True,True,low = 10 kN climbing standard (R) cut to a fifth for poor or melting ice (G); no drone-set screw found
+motor-turned ice screw,hard ice,45,13.9,39.0,251.6,304.5,2000,8000,6.57,37.83,26.27,0.62,1.5,True,True,low = 10 kN climbing standard (R) cut to a fifth for poor or melting ice (G); no drone-set screw found
+motor-turned ice screw,snow,25,8.3,39.0,0,47.3,0,0,0.0,0.0,0.0,0.62,1.5,True,False,low = 10 kN climbing standard (R) cut to a fifth for poor or melting ice (G); no drone-set screw found
+motor-turned ice screw,snow,35,11.3,39.0,0,50.3,0,0,0.0,0.0,0.0,0.62,1.5,True,False,low = 10 kN climbing standard (R) cut to a fifth for poor or melting ice (G); no drone-set screw found
+motor-turned ice screw,snow,45,13.9,39.0,0,52.9,0,0,0.0,0.0,0.0,0.62,1.5,True,False,low = 10 kN climbing standard (R) cut to a fifth for poor or melting ice (G); no drone-set screw found
+harpoon or dart,bare rock,25,8.3,39.0,192.8,240.0,0,0,0.0,0.0,0.0,0.45,0,True,False,"G; darts tested in labs, not on Himalayan faces"
+harpoon or dart,bare rock,35,11.3,39.0,236.5,286.7,0,0,0.0,0.0,0.0,0.45,0,True,False,"G; darts tested in labs, not on Himalayan faces"
+harpoon or dart,bare rock,45,13.9,39.0,251.6,304.5,0,0,0.0,0.0,0.0,0.45,0,True,False,"G; darts tested in labs, not on Himalayan faces"
+harpoon or dart,loose rock,25,8.3,39.0,192.8,240.0,20,100,0.08,0.42,0.42,0.45,0,True,False,"G; darts tested in labs, not on Himalayan faces"
+harpoon or dart,loose rock,35,11.3,39.0,236.5,286.7,20,100,0.07,0.4,0.35,0.45,0,True,False,"G; darts tested in labs, not on Himalayan faces"
+harpoon or dart,loose rock,45,13.9,39.0,251.6,304.5,20,100,0.07,0.38,0.33,0.45,0,True,False,"G; darts tested in labs, not on Himalayan faces"
+harpoon or dart,hard ice,25,8.3,39.0,192.8,240.0,150,800,0.62,3.17,3.33,0.45,0,True,False,"G; darts tested in labs, not on Himalayan faces"
+harpoon or dart,hard ice,35,11.3,39.0,236.5,286.7,150,800,0.52,2.98,2.79,0.45,0,True,False,"G; darts tested in labs, not on Himalayan faces"
+harpoon or dart,hard ice,45,13.9,39.0,251.6,304.5,150,800,0.49,2.84,2.63,0.45,0,True,False,"G; darts tested in labs, not on Himalayan faces"
+harpoon or dart,snow,25,8.3,39.0,0,47.3,50,200,1.06,1.06,4.23,0.45,0,True,False,"G; darts tested in labs, not on Himalayan faces"
+harpoon or dart,snow,35,11.3,39.0,0,50.3,50,200,0.99,0.99,3.98,0.45,0,True,False,"G; darts tested in labs, not on Himalayan faces"
+harpoon or dart,snow,45,13.9,39.0,0,52.9,50,200,0.95,0.95,3.78,0.45,0,True,False,"G; darts tested in labs, not on Himalayan faces"
+line round a boulder,bare rock,25,8.3,39.0,192.8,240.0,0,2355,0.0,0.0,9.81,0.35,1.0,True,False,calculated: spare friction of a 0.6 m (low) or 0.8 m boulder; not proven by drone on a slope
+line round a boulder,bare rock,35,11.3,39.0,236.5,286.7,0,793,0.0,0.0,2.77,0.35,1.0,True,False,calculated: spare friction of a 0.6 m (low) or 0.8 m boulder; not proven by drone on a slope
+line round a boulder,bare rock,45,13.9,39.0,251.6,304.5,0,0,0.0,0.0,0.0,0.35,1.0,True,False,calculated: spare friction of a 0.6 m (low) or 0.8 m boulder; not proven by drone on a slope
+line round a boulder,loose rock,25,8.3,39.0,192.8,240.0,993,2355,4.14,21.01,9.81,0.35,1.0,True,True,calculated: spare friction of a 0.6 m (low) or 0.8 m boulder; not proven by drone on a slope
+line round a boulder,loose rock,35,11.3,39.0,236.5,286.7,335,793,1.17,6.66,2.77,0.35,1.0,True,False,calculated: spare friction of a 0.6 m (low) or 0.8 m boulder; not proven by drone on a slope
+line round a boulder,loose rock,45,13.9,39.0,251.6,304.5,0,0,0.0,0.0,0.0,0.35,1.0,True,False,calculated: spare friction of a 0.6 m (low) or 0.8 m boulder; not proven by drone on a slope
+line round a boulder,hard ice,25,8.3,39.0,192.8,240.0,0,0,0.0,0.0,0.0,0.35,1.0,True,False,calculated: spare friction of a 0.6 m (low) or 0.8 m boulder; not proven by drone on a slope
+line round a boulder,hard ice,35,11.3,39.0,236.5,286.7,0,0,0.0,0.0,0.0,0.35,1.0,True,False,calculated: spare friction of a 0.6 m (low) or 0.8 m boulder; not proven by drone on a slope
+line round a boulder,hard ice,45,13.9,39.0,251.6,304.5,0,0,0.0,0.0,0.0,0.35,1.0,True,False,calculated: spare friction of a 0.6 m (low) or 0.8 m boulder; not proven by drone on a slope
+line round a boulder,snow,25,8.3,39.0,0,47.3,0,0,0.0,0.0,0.0,0.35,1.0,True,False,calculated: spare friction of a 0.6 m (low) or 0.8 m boulder; not proven by drone on a slope
+line round a boulder,snow,35,11.3,39.0,0,50.3,0,0,0.0,0.0,0.0,0.35,1.0,True,False,calculated: spare friction of a 0.6 m (low) or 0.8 m boulder; not proven by drone on a slope
+line round a boulder,snow,45,13.9,39.0,0,52.9,0,0,0.0,0.0,0.0,0.35,1.0,True,False,calculated: spare friction of a 0.6 m (low) or 0.8 m boulder; not proven by drone on a slope
+adhesive pads,bare rock,25,8.3,39.0,192.8,240.0,900,3600,3.75,19.03,15.0,0.35,0,True,True,"G: 120 cm2 pads, 30 % contact, 0.25 MPa; glued by drone at Montserrat, held 9 months (R); never shown below 0 C, wet or dusty"
+adhesive pads,bare rock,35,11.3,39.0,236.5,286.7,900,3600,3.14,17.91,12.56,0.35,0,True,True,"G: 120 cm2 pads, 30 % contact, 0.25 MPa; glued by drone at Montserrat, held 9 months (R); never shown below 0 C, wet or dusty"
+adhesive pads,bare rock,45,13.9,39.0,251.6,304.5,900,3600,2.96,17.02,11.82,0.35,0,True,True,"G: 120 cm2 pads, 30 % contact, 0.25 MPa; glued by drone at Montserrat, held 9 months (R); never shown below 0 C, wet or dusty"
+adhesive pads,loose rock,25,8.3,39.0,192.8,240.0,0,0,0.0,0.0,0.0,0.35,0,True,False,"G: 120 cm2 pads, 30 % contact, 0.25 MPa; glued by drone at Montserrat, held 9 months (R); never shown below 0 C, wet or dusty"
+adhesive pads,loose rock,35,11.3,39.0,236.5,286.7,0,0,0.0,0.0,0.0,0.35,0,True,False,"G: 120 cm2 pads, 30 % contact, 0.25 MPa; glued by drone at Montserrat, held 9 months (R); never shown below 0 C, wet or dusty"
+adhesive pads,loose rock,45,13.9,39.0,251.6,304.5,0,0,0.0,0.0,0.0,0.35,0,True,False,"G: 120 cm2 pads, 30 % contact, 0.25 MPa; glued by drone at Montserrat, held 9 months (R); never shown below 0 C, wet or dusty"
+adhesive pads,hard ice,25,8.3,39.0,192.8,240.0,0,0,0.0,0.0,0.0,0.35,0,True,False,"G: 120 cm2 pads, 30 % contact, 0.25 MPa; glued by drone at Montserrat, held 9 months (R); never shown below 0 C, wet or dusty"
+adhesive pads,hard ice,35,11.3,39.0,236.5,286.7,0,0,0.0,0.0,0.0,0.35,0,True,False,"G: 120 cm2 pads, 30 % contact, 0.25 MPa; glued by drone at Montserrat, held 9 months (R); never shown below 0 C, wet or dusty"
+adhesive pads,hard ice,45,13.9,39.0,251.6,304.5,0,0,0.0,0.0,0.0,0.35,0,True,False,"G: 120 cm2 pads, 30 % contact, 0.25 MPa; glued by drone at Montserrat, held 9 months (R); never shown below 0 C, wet or dusty"
+adhesive pads,snow,25,8.3,39.0,0,47.3,0,0,0.0,0.0,0.0,0.35,0,True,False,"G: 120 cm2 pads, 30 % contact, 0.25 MPa; glued by drone at Montserrat, held 9 months (R); never shown below 0 C, wet or dusty"
+adhesive pads,snow,35,11.3,39.0,0,50.3,0,0,0.0,0.0,0.0,0.35,0,True,False,"G: 120 cm2 pads, 30 % contact, 0.25 MPa; glued by drone at Montserrat, held 9 months (R); never shown below 0 C, wet or dusty"
+adhesive pads,snow,45,13.9,39.0,0,52.9,0,0,0.0,0.0,0.0,0.35,0,True,False,"G: 120 cm2 pads, 30 % contact, 0.25 MPa; glued by drone at Montserrat, held 9 months (R); never shown below 0 C, wet or dusty"
+expanding foam,bare rock,25,8.3,39.0,192.8,240.0,60,300,0.25,1.27,1.25,0.4,0,True,False,"G; brittle in cold, poor cure below +5 C"
+expanding foam,bare rock,35,11.3,39.0,236.5,286.7,60,300,0.21,1.19,1.05,0.4,0,True,False,"G; brittle in cold, poor cure below +5 C"
+expanding foam,bare rock,45,13.9,39.0,251.6,304.5,60,300,0.2,1.13,0.99,0.4,0,True,False,"G; brittle in cold, poor cure below +5 C"
+expanding foam,loose rock,25,8.3,39.0,192.8,240.0,60,200,0.25,1.27,0.83,0.4,0,True,False,"G; brittle in cold, poor cure below +5 C"
+expanding foam,loose rock,35,11.3,39.0,236.5,286.7,60,200,0.21,1.19,0.7,0.4,0,True,False,"G; brittle in cold, poor cure below +5 C"
+expanding foam,loose rock,45,13.9,39.0,251.6,304.5,60,200,0.2,1.13,0.66,0.4,0,True,False,"G; brittle in cold, poor cure below +5 C"
+expanding foam,hard ice,25,8.3,39.0,192.8,240.0,0,0,0.0,0.0,0.0,0.4,0,True,False,"G; brittle in cold, poor cure below +5 C"
+expanding foam,hard ice,35,11.3,39.0,236.5,286.7,0,0,0.0,0.0,0.0,0.4,0,True,False,"G; brittle in cold, poor cure below +5 C"
+expanding foam,hard ice,45,13.9,39.0,251.6,304.5,0,0,0.0,0.0,0.0,0.4,0,True,False,"G; brittle in cold, poor cure below +5 C"
+expanding foam,snow,25,8.3,39.0,0,47.3,0,0,0.0,0.0,0.0,0.4,0,True,False,"G; brittle in cold, poor cure below +5 C"
+expanding foam,snow,35,11.3,39.0,0,50.3,0,0,0.0,0.0,0.0,0.4,0,True,False,"G; brittle in cold, poor cure below +5 C"
+expanding foam,snow,45,13.9,39.0,0,52.9,0,0,0.0,0.0,0.0,0.4,0,True,False,"G; brittle in cold, poor cure below +5 C"

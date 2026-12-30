@@ -1,0 +1,50 @@
+claim,recount,status,evidence_and_limits
+9073 previously unsearched,"9073 of 11401, 5941.263 km²",match,states
+10 blocks,10,match,summary all run
+moving 811 / 12% ground,811 / 12.3564%,match,"states + summary, last category has no grid cell"
+no motion above X 4559 / 53% ground,4559 / 52.5466%,match,"states + summary, last category has no grid cell"
+"searched, not measurable 3379 / 32% ground",3379 / 32.1816%,match,"states + summary, last category has no grid cell"
+not observable 314 / 3% ground,314 / 2.8921%,match,"states + summary, last category has no grid cell"
+not yet examined 10 / 0% ground,10 / 0.0232%,match,"states + summary, last category has no grid cell"
+62% tested,61.92561%,match,"states and summary, 57 uses all ground as denominator"
+76% above people,75.65729%,match,"states and summary, 57 uses all ground as denominator"
+57% trusted contribution,56.77192%,match,"states and summary, 57 uses all ground as denominator"
+57% if discarding both blocks entirely,67.4096%,differ,"states, literal reduced denominator"
+2 rejected blocks 15–16%,"{'B03': 0.1474, 'B04': 0.1584}",match,summary all
+22% ground ice or snow,0.21895284987145916,match,states
+5 or 10 most X,"{5.0: 1813, 10.0: 1788, 20.0: 544, 3.0: 414}",match,states
+about half could miss >20,"52.665% have ceiling ≤20, {20.0: 2381, 50.0: 2158, 10.0: 20}",match,"states, not miss probabilities"
+400 rock 130 debris 281 uncertain,"{'rock or soil slope': 400, 'cannot tell': 281, 'debris on ice or rock glacier': 130}",match,states
+5 cm/yr median,4.65075 n=790,match,states
+~3% patches trusted,0.026251757359533327,match,"summary area weighted, includes old units. Notebook trusted exact .026248"
+~3% patches all searched,0.04639288016352308,differ,"summary area weighted, includes old units. Notebook trusted exact .026248"
+thresholds 50% 50% 5x,"62,77,9.2 clear thresholds",match,RULES + summary. Original score specification absent
+"431/557 77% CI 72–82 vs 8%, 9x","431/557=77.3788% interval [0.721, 0.825] vs 0.084 ratio 9.212",match,summary only. Ratios use rounded matched shares
+"74%, 5x","735/992=74.0927% interval [0.693, 0.788] vs 0.1427 ratio 5.192",match,summary only. Ratios use rounded matched shares
+4/21,"4/21=19.0476% interval [0.042, 0.389] vs 0.019 ratio 10.025",match,summary only. Ratios use rounded matched shares
+subset check,"407/525=77.5238% interval [0.72, 0.826] vs 0.0823 ratio 9.420",match,summary only. Ratios use rounded matched shares
+"431/557 from unit rows, interval and controls",,cannot tell,"repeats {'yes': 466, 'no': 127} for trusted ice-free rows. yes records both flags without requiring either X, no needs first flag and second X. Missing X_p1 X_p2, both flags separately, reversed flags, matching attributes and indices. See fc_states.py repeat and notebook export"
+0.90 rank correlation,0.9023332187287086,match,speed_change rounded speeds (different sample from repeat_main)
+"461, 1 faster 4 slower past 2 sigma","461, 1, 4",match,"speed_change and summary.change_trusted, trusted ice-free double flags with speed estimates"
+2.2 cm/yr typical change,2.238,match,speed_change
+chance 1 to 10 each way,"{'units': 461, 'faster': 1, 'slower': 4, 'luck_each_way_normal': 10.5, 'luck_faster_controls': 1.7, 'luck_slower_controls': 1.0, 'n_controls': 3977}",match,"summary only. Normal expectation 10.5, approximate"
+"1.2% towards, 0 uphill, ~5% tested","{'km2': 357, 'down_px': 407, 'up_px': 0, 'down_clusters': 60, 'share': 0.012377592603856213}, area share 5.1537%",match,"posthoc only, summed looks"
+"536 two directions, 93 either 22 both 6 expected","{'units': 536, 'asc': 50, 'desc': 65, 'both': 22, 'both_by_chance': 6.06, 'either': 93}, independent expectation 6.0634",match,summary only. both_directions prioritizes dual flags even without two valid X
+4.9x and 2.8x rock glaciers,"[4.933400577578928, 2.8034557939088334]",match,"notebook trusted only: rg and D. flagged share output, pixels vs neither glacier class, masks missing"
+"2425 pairs, 4 of 7 frames shifted","2425, ['085A_06253_131313', '012A_06041_131313', '121D_06267_131313', '121D_06067_131313'] of 7",match,"grid_alignment, amendments"
+0–0.8 reversed per 100 km² under 1,0.0–0.7964 (all-years maximum 0.5801),match,"summary across runs, not a bound on false positives"
+last archive dates 019D / 085A / 012A / 121D,20240710 / 20250110 / 20251207 / 20250218 and 20251215,match,"notebook index output, not exact pairs used"
+"2009–10 outlines, 2021 cover and 2015–25 radar acquisition dates",,cannot tell,"labels and notes consistent, no underlying scenes in tables"
+2.6M km² above 3500 m,2598653 km²,match,notebook output only
+8h and 22000h at assumed 5 min each,"8.45 h per 1000 km², 21947 h total",match,"notebook cluster count and area, not 811 units"
+0.08 core h and ~220,"0.0777, scaled 201.81",match,notebook seconds assuming one core
+2.5 minutes and 4.5 days,"2.467 min, 4.452 days",match,notebook reader seconds assuming three concurrent
+1.7 GB and 4.3 TB,,cannot tell,notebook 13.533 GB disk differs from network bytes. notes 21 GB implies 1.59 GB and 4.12 TB. displayed 1.7 x 2600 implies 4.42 TB
+26 Aug 2026 event identity,,cannot tell,not evidenced by result tables. No unique footprint or event key
+six candidate units not flagged,"{'searched, not measurable': 6}",match,"states, notes candidates only"
+one amendment before results,1 plus a later explanatory addendum,match,"amendments.txt and notebook dates, self-reported ordering"
+95% repeat intervals,"2,000 draws, 2.5th and 97.5th percentiles",match,"fc_states.py and summary, membership and draws unavailable"
+radar method publication 2020,"2020, DOI 10.1016/j.rse.2020.111983",match,"Crossref metadata, separate from the event check"
+26 August 2026 event date or opening order,,cannot tell,cannot be established from unit data
+461 versus 431,"466 trusted repeat yes, 461 with paired speeds in speed_change, 431 in summary after two X limits",match,"different eligibility rules, not interchangeable"
+speed completeness,21 missing speeds,match,"states, useful qualification to median"

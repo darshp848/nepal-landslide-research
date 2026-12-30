@@ -1,0 +1,45 @@
+{
+ "units": 11401,
+ "area_km2": 7422.4,
+ "status": {
+  "not_yet_examined": 9395,
+  "not_observable": 986,
+  "no_motion_above_limit": 930,
+  "moving": 90
+ },
+ "insar_check": {
+  "steep_high_km2_in_window": 578.1,
+  "thresholds_share_of_pairs": [
+   0.121,
+   0.438,
+   0.741
+  ],
+  "usable_by_geometry": 85.0,
+  "measurable_19D_alone": 51.2,
+  "measurable_121D_alone": 40.4,
+  "measurable_85A_alone": 39.3,
+  "all_measurable": 78.1,
+  "all_limit5": 64.3,
+  "all_limit3": 41.2,
+  "off_glacier_measurable": 85.5,
+  "off_glacier_limit5": 74.2,
+  "off_glacier_limit3": 49.2,
+  "on_glacier_measurable": 44.4,
+  "on_glacier_limit5": 19.7,
+  "on_glacier_limit3": 4.6
+ },
+ "scar_units": [
+  "SU-45RUM54552994",
+  "SU-45RUM55123045",
+  "SU-45RUM55242997",
+  "SU-45RUM55513018",
+  "SU-45RUM55663057"
+ ],
+ "nisar_zones_in_window": 71,
+ "exposure_inputs": {
+  "buildings": 944101,
+  "settled_cells": 418052,
+  "places": 1497,
+  "lakes": 497
+ }
+}

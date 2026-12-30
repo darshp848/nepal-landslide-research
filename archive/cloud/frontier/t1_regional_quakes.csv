@@ -1,0 +1,69 @@
+id,time,mag,latitude,longitude,place,stations,T1_flagged,T1b_flagged,slow_KKN_snr
+us6000m2c9,2024-01-07T14:08:34,4.1,28.0794,86.4237,"40 km WNW of Lobuche, Nepal",both,False,False,1.9
+us6000m2cb,2024-01-07T14:28:32,4.5,28.0886,86.3806,"44 km ENE of Kodāri̇̄, Nepal",both,False,False,3.3
+us6000m2d1,2024-01-07T18:46:35,4.2,27.9221,86.6116,"16 km NW of Namche Bazaar, Nepal",both,False,False,4.8
+us7000m1ln,2024-02-26T11:29:31,4.4,29.6188,88.0921,"86 km WNW of Rikaze, China",Kakani alone,False,False,13.3
+us6000n167,2024-05-26T23:02:54,4.4,30.7191,86.5185,"198 km NE of Saga, China",both,False,False,1.2
+us7000mydx,2024-07-10T19:49:26,4.1,29.7368,86.7891,"158 km ENE of Saga, China",both,False,False,2.0
+us7000mz4d,2024-07-13T22:49:33,4.5,30.0913,86.9812,"189 km ENE of Saga, China",both,False,False,3.9
+us7000mzz2,2024-07-18T10:05:29,4.4,29.8668,86.9588,"178 km ENE of Saga, China",Kakani alone,False,False,2.5
+us6000nhxg,2024-08-03T16:28:40,4.3,29.9216,87.0502,"188 km ENE of Saga, China",Kakani alone,False,False,2.1
+us6000nj06,2024-08-09T01:27:10,4.5,27.1586,88.1937,"5 km NW of Naya Bāzār, India",both,False,False,7.2
+us6000nns9,2024-08-30T22:01:59,4.1,28.6347,84.3475,"44 km N of Besisahar, Nepal",both,False,False,1.6
+us7000nmwq,2024-10-05T03:33:19,4.3,30.5673,84.194,"170 km NW of Saga, China",Kakani alone,False,False,1.8
+us7000npee,2024-10-14T16:47:47,4,27.3416,86.7989,"30 km NW of Bhojpur, Nepal",both,False,False,2.1
+us7000nrbv,2024-11-12T08:30:35,4.4,27.4254,88.33,"16 km NNE of Gyalshing, India",Kakani alone,False,False,1.8
+us7000nzxt,2024-12-19T01:52:46,4.3,28.5833,84.1037,"37 km NNE of Pokhara, Nepal",Kakani alone,False,False,1.1
+us6000pk9g,2025-01-15T20:50:52,4.4,29.0382,87.4195,Southern Tibetan Plateau,Kakani alone,False,False,2.0
+us6000pkbz,2025-01-16T02:57:22,4.1,29.1378,87.4391,Southern Tibetan Plateau,both,False,False,2.5
+us6000pkc3,2025-01-16T03:20:02,4.9,28.7777,87.4095,Southern Tibetan Plateau,both,False,False,5.7
+us6000pkch,2025-01-16T05:18:46,4,29.1529,87.5413,Southern Tibetan Plateau,both,False,False,1.2
+us6000pky9,2025-01-18T15:36:54,4.8,28.4323,87.6046,Southern Tibetan Plateau,both,False,False,15.5
+us6000pkyi,2025-01-18T16:26:31,4.6,28.6435,87.4691,Southern Tibetan Plateau,both,False,False,4.8
+us6000pl3u,2025-01-19T17:56:44,4.5,28.3527,87.5481,Southern Tibetan Plateau,both,False,False,3.0
+us7000p9v7,2025-01-19T17:59:49,4.4,28.4216,87.501,"85 km NE of Lobuche, Nepal",both,False,False,3.0
+us6000plbf,2025-01-20T21:03:11,5,28.3855,87.5651,Southern Tibetan Plateau,both,False,False,7.8
+us6000plca,2025-01-21T00:14:17,4.8,28.3525,87.488,Southern Tibetan Plateau,both,False,False,3.1
+us6000plkg,2025-01-22T11:30:24,4.2,28.6745,87.6268,Southern Tibetan Plateau,both,False,False,1.8
+us6000plzm,2025-01-24T05:59:17,4.6,28.8632,87.5218,Southern Tibetan Plateau,both,False,False,2.4
+us6000pmj5,2025-01-27T09:33:37,4.8,28.6098,87.4588,"97 km NE of Lobuche, Nepal",both,False,False,3.6
+us7000parm,2025-02-02T07:17:19,4.2,28.6434,87.2383,"87 km NNE of Lobuche, Nepal",both,False,False,2.9
+us7000pcg9,2025-02-09T07:37:01,4.3,29.1595,86.349,"110 km E of Saga, China",Kakani alone,False,False,5.5
+us7000pe20,2025-02-16T03:28:58,4.8,28.9741,87.4658,"130 km NNE of Lobuche, Nepal",Kakani alone,False,False,2.3
+us7000pf75,2025-02-21T10:11:47,4.9,28.4908,87.4621,"87 km NE of Lobuche, Nepal",both,False,False,6.7
+us6000pvwf,2025-02-27T21:06:10,5,27.8626,85.9232,"11 km SSW of Kodāri̇̄, Nepal",both,False,False,70.1
+us6000pxlv,2025-03-08T08:50:17,5,28.5719,87.5508,"100 km NE of Lobuche, Nepal",Kakani alone,False,False,37.4
+us6000pzcx,2025-03-08T09:19:54,4.1,28.4149,87.7113,"102 km ENE of Lobuche, Nepal",Kakani alone,False,False,1.2
+us6000pxpf,2025-03-08T21:00:14,4,28.7362,87.4767,"109 km NE of Lobuche, Nepal",Kakani alone,False,False,2.1
+us6000pzsi,2025-03-10T22:26:08,4.4,28.11,83.884,"18 km NE of Wāliṅ, Nepal",Kakani alone,False,False,2.4
+us6000py3e,2025-03-11T07:09:05,4.1,29.2287,87.1438,"145 km NNE of Lobuche, Nepal",Kakani alone,False,False,2.7
+us7000pmqt,2025-03-26T12:42:12,4.4,28.7659,86.5548,"94 km NNW of Lobuche, Nepal",both,False,False,3.4
+us7000ppd4,2025-04-02T00:19:26,4.3,28.4986,87.1294,"68 km NNE of Lobuche, Nepal",both,False,False,2.9
+us6000q6rl,2025-04-06T02:51:39,4.4,28.8831,87.4368,"120 km NNE of Lobuche, Nepal",Kakani alone,False,False,1.6
+us6000q522,2025-04-10T05:12:27,4.2,28.9806,86.6178,"115 km N of Lobuche, Nepal",both,False,False,1.7
+us6000q5cj,2025-04-11T09:57:27,4.3,28.5323,87.3531,"83 km NE of Lobuche, Nepal",both,False,False,2.8
+us6000q6bv,2025-04-15T22:20:34,4.2,28.0012,87.7827,"89 km NE of Khā̃dbāri̇̄, Nepal",both,False,False,1.7
+us6000q7gc,2025-04-21T00:03:23,4.2,29.1753,86.972,"136 km N of Lobuche, Nepal",Kakani alone,False,False,2.4
+us7000pvip,2025-04-28T11:00:13,4.4,29.2422,86.7678,"143 km N of Lobuche, Nepal",Kakani alone,False,False,1.6
+us7000pyq7,2025-05-11T21:11:22,5.5,29.0536,87.6068,"126 km W of Rikaze, China",both,False,False,58.4
+us7000q057,2025-05-19T12:00:09,4.3,28.4953,87.3902,"83 km NE of Lobuche, Nepal",both,False,False,2.5
+us7000q10f,2025-05-23T03:57:24,4.4,29.1857,86.802,"137 km N of Lobuche, Nepal",both,False,False,2.4
+us6000s6si,2026-02-05T19:39:28,4.6,27.2775,88.1055,"15 km W of Gyalshing, India",both,False,False,4.4
+us6000s6t5,2026-02-05T20:50:42,4.4,27.0951,88.1766,"7 km WSW of Naya Bāzār, India",both,False,False,6.4
+us6000s757,2026-02-07T13:05:24,4.6,27.381,88.1413,"15 km NW of Gyalshing, India",both,False,False,3.3
+us7000s00k,2026-02-09T12:00:28,4.2,27.0682,87.9885,"18 km NNE of Ilām, Nepal",both,False,False,2.2
+us7000s0ec,2026-02-26T06:04:05,4.8,27.2253,88.1573,"12 km SW of Gyalshing, India",both,False,False,1.5
+us7000s0fm,2026-02-26T11:52:12,4.3,27.3076,88.107,"15 km W of Gyalshing, India",Kakani alone,False,False,2.0
+us6000sfsn,2026-03-12T07:45:48,4.5,28.9576,86.8579,"111 km N of Lobuche, Nepal",both,False,False,2.4
+us7000s8h7,2026-03-29T03:14:38,4.5,27.1414,88.1012,"13 km W of Naya Bāzār, India",both,False,False,1.8
+us7000s8hk,2026-03-29T05:24:22,4.4,30.266,84.2335,"141 km NW of Saga, China",Kakani alone,False,False,1.7
+us7000s99r,2026-04-01T02:30:21,4.3,30.4678,84.1737,"162 km NW of Saga, China",both,False,False,2.2
+us7000t1s3,2026-07-19T10:45:31,4.5,28.5087,82.6592,"54 km NE of Tulsīpur, Nepal",both,False,False,2.1
+us6000tinm,2026-08-02T21:22:16,4,28.5389,82.6058,"54 km NE of Tulsīpur, Nepal",both,False,False,2.1
+us6000tn6q,2026-08-18T19:59:08,4.3,30.3201,84.2762,"143 km NW of Saga, China",Kakani alone,False,False,1.7
+us7000tfur,2026-09-08T16:08:34,4.9,29.2042,83.9776,"90 km NNE of Chitre, Nepal",both,False,False,1.9
+us6000u4em,2026-10-16T19:35:17,4.2,28.6874,87.3652,"98 km NNE of Lobuche, Nepal",both,False,False,5.9
+us6000u45b,2026-10-22T17:11:27,4.5,28.0314,87.3256,"51 km E of Lobuche, Nepal",both,False,False,1.8
+us6000u4p1,2026-10-24T19:34:13,4.3,28.7608,88.411,"71 km SW of Rikaze, China",Kakani alone,False,False,2.2
+us7000txpk,2026-11-11T23:00:22,4.6,27.9579,87.8629,"81 km NW of Mangan, India",Kakani alone,False,False,8.2
+us6000ud3i,2026-11-24T01:32:41,5.3,27.8532,87.9299,"69 km WNW of Mangan, India",Kakani alone,False,False,103.4

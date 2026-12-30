@@ -1,0 +1,9 @@
+cumulative,n,blocks,cells,towards
+new flags,811,7,81,7
+rock or soil,400,6,58,5
+both flag,53,4,27,0
+repeat,50,4,27,0
+ice free,49,4,27,0
+positive all-years speed,49,4,27,0
+no mapped rock glacier share,27,4,18,0
+zero ice and glacier shares,11,4,7,0

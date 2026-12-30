@@ -1,0 +1,4 @@
+pair,rock_m,rock_smallest_detectable_m,rock_points,rock_detected,ice_m,ice_smallest_detectable_m,ice_points,ice_detected
+T019_20250810_20250822,0.098,0.16,35,False,1.729,0.164,22,True
+T019_20180811_20180823,0.138,0.103,34,True,2.38,0.209,18,True
+T019_20180706_20180718,-0.083,0.221,33,False,1.388,0.34,15,True

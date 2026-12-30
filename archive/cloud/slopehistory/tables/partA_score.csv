@@ -1,0 +1,28 @@
+measure,count,of,share,low95,high95,mark
+"joint: events found, of all drawn",33,40,0.825,0.681,0.913,"pass >= 0.60, fail < 0.45"
+joint: events >= 0.5 km2 found,4,5,0.8,0.376,0.964,pass >= 0.70
+"joint: false events, of judged empty intervals",1,36,0.028,0.005,0.142,"pass <= 0.10, fail > 0.20"
+"joint: false events, of all empty intervals",1,40,0.025,0.004,0.129,
+joint: events not judged,0,40,0.0,0.0,0.088,
+joint: empty intervals not judged,4,40,0.1,0.04,0.231,
+"joint: events found, of those judged",33,40,0.825,0.681,0.913,
+"reader 1: events found, of all drawn",33,40,0.825,0.681,0.913,
+reader 1: events >= 0.5 km2 found,4,5,0.8,0.376,0.964,
+"reader 1: false events, of judged empty intervals",3,36,0.083,0.029,0.218,
+"reader 1: false events, of all empty intervals",3,40,0.075,0.026,0.199,
+reader 1: events not judged,0,40,0.0,0.0,0.088,
+reader 1: empty intervals not judged,4,40,0.1,0.04,0.231,
+"reader 1: events found, of those judged",33,40,0.825,0.681,0.913,
+"reader 2: events found, of all drawn",34,40,0.85,0.709,0.929,
+reader 2: events >= 0.5 km2 found,4,5,0.8,0.376,0.964,
+"reader 2: false events, of judged empty intervals",3,36,0.083,0.029,0.218,
+"reader 2: false events, of all empty intervals",3,40,0.075,0.026,0.199,
+reader 2: events not judged,0,40,0.0,0.0,0.088,
+reader 2: empty intervals not judged,4,40,0.1,0.04,0.231,
+"reader 2: events found, of those judged",34,40,0.85,0.709,0.929,
+"joint: events found, 0.1-0.25 km2",19,24,0.792,0.595,0.908,
+"joint: events found, 0.25-0.5 km2",10,11,0.909,0.623,0.984,
+"joint: events found, 0.5+ km2",4,5,0.8,0.376,0.964,
+"joint: events found, gap up to 60 days",31,37,0.838,0.689,0.923,
+"joint: events found, gap over 60 days",2,3,0.667,0.208,0.939,
+readers agree (event / none / cannot),75,80,0.938,0.862,0.973,

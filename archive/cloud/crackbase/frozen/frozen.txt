@@ -1,0 +1,21 @@
+Freeze 1, before any photo of a case was opened: 2026-12-24 07:24:56 UTC
+4cab01aa7b6fccf0068420bd0fb46a8152673cf6199e3f73748b4635fe715a91  protocol.md
+bf230369d2b993df3fde3c04210c6dcaedbbcd39e9cf9bc75513b4d384f8374b  cases.csv
+6da46e72655f073d6d8c964cb7b16cd4ac437bf0e7837f86ed932f778e2a8d15  controls.csv
+11741c1812f0d04feb799ab4882391976d20e703f0ab7bcdb4202c6f8ce61617  controls_positions.csv (kept back: standing slopes are given by code)
+7f252e7b83dca7ac74b08c451131880c6efac447306fb63a315a8119dea562c0  key.csv (names of the tiles, opened only after both passes were hashed)
+
+Change 1, still before any photo of a case was opened: 2026-12-24 07:44:32 UTC
+Three cases and their 30 controls are out: Maettenberg 2000, Zuetribistock 1996, Randa 1991. Their photos (1987-1999, black and white) are listed by swisstopo, but the open map service answers with an error for these single-band pictures at full size, for cases and controls alike. 25 cases and 250 controls stay. Nothing else changed.
+
+Pass 1 finished and saved: 2026-12-24 07:46:21 UTC
+76dc6ecd5fd1089d3b30960e59d82b2bdcd565f60ee2fa809a032012218c0a3d  pass1.txt
+
+Pass 2 finished and saved, key still closed: 2026-12-24 07:47:31 UTC
+fe85b57dc7a1a1ae459bb9b9168e8eb6457465f52cc34f4d01c75f8786cd36d3  pass2.txt
+
+Pair scores finished and saved, key still closed: 2026-12-24 07:52:23 UTC
+438ef621fb294a845d3142a493c23c7fb491b8fd244d57ee0d38890e0c5c5017  growth.txt
+82d086549469953c7332ca64a6f2a5b5c869923a03427ac608404954ff319fb5  recognised.txt
+
+Key opened: 2026-12-24 07:52:24 UTC ; hash check of key.csv 7f252e7b83dca7ac74b08c451131880c6efac447306fb63a315a8119dea562c0

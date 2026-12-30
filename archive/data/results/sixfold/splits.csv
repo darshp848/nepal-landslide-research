@@ -1,0 +1,29 @@
+group,stratum,n,week,share,lo,hi,one_day
+kind,pit,3,1,0.333333,0.0614919,0.79234,1
+kind,rock,12,8,0.666667,0.390622,0.86188,9
+kind,soil,2,0,0,0,0.65762,0
+origin,D,13,5,0.384615,0.177097,0.644771,6
+origin,O,4,4,1,0.510109,1,4
+speedup_group,1-14,2,0,0,0,0.65762,0
+speedup_group,15-45,2,1,0.5,0.0945312,0.905469,2
+speedup_group,46-90,10,8,0.8,0.490162,0.943318,8
+speedup_group,absent,3,0,0,0,0.561497,0
+size_group,<100k,6,4,0.666667,0.299993,0.903229,4
+size_group,100k to <1M,4,2,0.5,0.150039,0.849961,2
+size_group,1M+,7,3,0.428571,0.15822,0.749542,4
+method,a,6,3,0.5,0.187616,0.812384,3
+method,b,11,6,0.545455,0.280092,0.787287,7
+floored,False,7,5,0.714286,0.358934,0.917781,6
+floored,True,10,4,0.4,0.16818,0.687326,4
+kind,ice,0,0,,,,0
+kind,loess,0,0,,,,0
+cohort,primary,17,9,0.529412,0.309632,0.738349,10
+cohort,>=42 days,16,9,0.5625,0.331786,0.769013,9
+cohort,outside snapshots,15,7,0.466667,0.248095,0.69883,8
+cohort,outside prior names,11,5,0.454545,0.212713,0.719908,6
+cohort,no decision as miss,18,9,0.5,0.29031,0.70969,10
+cohort,"all new 52 + Stampa, even short as misses",46,9,0.195652,0.106506,0.331713,10
+cohort,including Njintout,18,9,0.5,0.29031,0.70969,10
+cohort,daily only,8,6,0.75,0.409275,0.928521,7
+cohort,previous two,2,2,1,0.34238,1,2
+cohort,previous blocks,2,0,0,0,0.65762,1

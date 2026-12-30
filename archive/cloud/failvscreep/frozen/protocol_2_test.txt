@@ -1,0 +1,36 @@
+PROTOCOL PART 2: THE TEST. Track failvscreep. Written after the case list, outlines, labels and the terrain/look-angle screen, and before any
+coherence, phase, velocity, count of usable pixels or time series of any candidate was read. (The Nepal window of track insar was used to test the code.)
+
+RULE    Frozen rule v1 of track insar, thresholds unchanged (blind_rule.txt, sha256 dc5dd1cec6e48d45667fd4c02c03b52c729f385e51b3b2086f3faa31897fd140):
+        maps A and C, flag, cluster >= 4 pixels, WATCH-LISTED = clusters cover >= 25 % of the outline's map-A pixels, or >= 4 outline pixels.
+        The new code rebuilds the Nepal result exactly: 27 downslope and 7 reversed clusters, 26 of 68 scar pixels measured, mean 0.94 cm/yr.
+ADAPTED (needed to leave Nepal; no threshold changed) window 40 x 40 km about each case; pixel width follows latitude, cluster size stays 4 pixels;
+        frames = those passing S3 and S5; no blank disc (controls have none either); glaciers RGI 7.0; terrain Copernicus GLO-30.
+        Pairs of 300-430 days serve only the loop check, as before. One frame per satellite track (the S5-passing frame with most pairs), because
+        overlapping frames of a track repeat the same acquisitions. Frames with more than 600 pairs: only pairs starting in the 4 years before the
+        cut-off are read, to fit the time available. All of this holds alike for case, controls and placebo dates.
+SECONDARY RULE  "loose": the same rule with all four thresholds at 75 % (r 1.5 and 2.25 cm/yr, r/sigma 3 and 2.25). It is the setting at which the Nepal
+        slope was first flagged, so it was chosen with knowledge of that one case. Reported apart, never as the main result.
+CUT-OFF second image at least 14 days before the failure; month-only dates use the first of the month. LiCSAR does not record when a pair was first
+        published; in a sample of 201 files the median file date is 1,150 days after the second image, so files were re-uploaded. So this asks what the rule could say had products appeared promptly.
+CONTROLS 30 per measurable case, from the same window and the same maps. The case's outline shape is moved to other places (centres on every second pixel).
+        Matched on mean slope +-7 deg, aspect +-30 deg, height +-500 m, glacier share +-0.25, share of pixels with a map-A value +-0.25 (and >= 0.25,
+        >= 4 pixels). At least 1.5 km from the case and 500 m clear of every known failure in the inventories used, whatever its date.
+        Nearest first in scaled distance, no overlaps. If fewer than 30 fit, limits are widened once by 1.5. Fewer than 10: the case has no comparison (S7).
+        No rate is looked at when choosing. Same shape, same pixels, same watch-listed criterion as the case.
+        Unknown failures among controls cannot be excluded.
+PLACEBO same slope and same controls with the cut-off 1 and 2 years earlier, where a frame then still passes S3.
+PRIMARY over measurable ROCK cases with controls:  D = share of cases watch-listed - mean over cases of the share of their controls watch-listed.
+        95 % interval: 10,000 resamplings of whole cases (seed 20261224), percentiles. Because few cases can make this interval too narrow, also given:
+        exact (Clopper-Pearson) interval for the case share, and the chance of at least that many flagged cases if each case were a random member of its own
+        matched set (Poisson-binomial, case included).
+        The same for all materials together and each other material.
+SECONDARY (1) percentile of the failed slope's mean downslope rate (map A) among its controls; mean percentile with interval, 50 = no signal;
+        (2) downslope rate of the last 365 days minus earlier rate (weighted stacks of pairs <= 96 d), its percentile among controls;
+        (3) reversed-sign (uphill) watch-listing of cases and controls, and reversed against downslope clusters in the windows = false-find share;
+        (4) placebo dates; (5) measurable by map A or C instead of map A.
+WHAT WOULD COUNT, decided now
+        HELPS: lower bound of D above 0 AND at least 25 % of all rock failures in the denominator (seen or not) watch-listed.
+        DOES NOT HELP: upper bound of D below 0.20, or fewer than 10 % of all rock failures in the denominator watch-listed.
+        Otherwise UNDECIDED. If less than half of the denominator is visible, open products cannot be a general screen whatever D is.
+STOPPING if the run does not fit, controls are cut before cases. No case is dropped after its motion is seen.

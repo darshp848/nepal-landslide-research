@@ -1,0 +1,3 @@
+track,chip,start,end,days,part,points,los_m,control_sd_m,smallest_detectable_m,detected,downslope_m,controls_used,controls_passing
+121,frozen,20260807,20260819,12,rock,7,,0.044,0.133,False,,65,1
+121,frozen,20260807,20260819,12,ice,16,2.231,0.121,0.363,True,2.349,15,1

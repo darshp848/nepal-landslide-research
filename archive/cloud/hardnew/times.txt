@@ -1,0 +1,6 @@
+hard_knock exit 0 311 s
+hard_gap exit 0 407 s
+hard_snowstart exit 0 293 s
+hard_jump exit 0 292 s
+hard_creep1 exit 0 446 s
+hard_creep5 exit 0 405 s

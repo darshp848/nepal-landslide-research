@@ -1,0 +1,9 @@
+rule,steep_slope,steep_squares,failure_rate,falls_per_1000_in_10y,flagged_per_1000,flagged_lo,flagged_hi,flagged_and_fall,fall_lo,fall_hi,one_in
+fresh colour change alone,"main: squares >= 34.7 deg, cases measured the same way",37808,published 1700-2019,0.07108,40.0,20.40563,76.93207,0.0158,0.0064,0.03214,2532.25674
+fresh colour change alone,"main: squares >= 34.7 deg, cases measured the same way",37808,this list 1991-2025,0.2116,40.0,20.40563,76.93207,0.04702,0.01905,0.09567,850.68
+fresh colour change alone,check: squares >= 39.6 deg,18094,published 1700-2019,0.14853,40.0,20.40563,76.93207,0.03301,0.01337,0.06716,1211.87721
+fresh colour change alone,check: squares >= 39.6 deg,18094,this list 1991-2025,0.44214,40.0,20.40563,76.93207,0.09825,0.0398,0.19991,407.115
+open crack alone,"main: squares >= 34.7 deg, cases measured the same way",37808,published 1700-2019,0.07108,55.0,30.98534,95.787,0.0,0.0,0.0125,
+open crack alone,"main: squares >= 34.7 deg, cases measured the same way",37808,this list 1991-2025,0.2116,55.0,30.98534,95.787,0.0,0.0,0.03722,
+open crack alone,check: squares >= 39.6 deg,18094,published 1700-2019,0.14853,55.0,30.98534,95.787,0.0,0.0,0.02612,
+open crack alone,check: squares >= 39.6 deg,18094,this list 1991-2025,0.44214,55.0,30.98534,95.787,0.0,0.0,0.07776,

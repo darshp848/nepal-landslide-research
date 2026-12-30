@@ -1,0 +1,10 @@
+NOTES AFTER THE FREEZE (rules, detector, features and protocol files unchanged)
+- "About 5 million m3" is read as a best published volume of 4.5 or more.
+- One channel a station: BH before HH, then location code in order. Two network codes at one site count as one station.
+- Data centres that did not answer: NIEP (no connection), AUSPASS (429). Not needed for any listed case.
+- Tailings dams and mine heaps are treated as slopes, like open pits, where volume and time qualify.
+- The sealed list was written from papers, the USGS database and station METADATA only. For 22 networks a 10-minute file from an unrelated day (9 days before) was requested to see if data are open; it was not looked at.
+- 24 Dec 2026, about 03:30 UTC, before any rule was run on any case: the first station search kept only one copy of each station (one network code, one data centre, one channel). Copies in another
+  network code (XZ/AK, G/PS), at another centre (DK at GEOFON) or on the other channel (HH instead of BH) were missed. Repaired: every copy of the nearest site is tried before the next site.
+- After the first run of the rules (kept as case_scores_first_run.csv): at Sikkim the nearest station (IO.EVN, 135 km) had so many gaps that the detector's own noise window was less than half full (my gap test counted less strictly than the detector does), so the detector was switched off. The detector's
+  ok flag at the origin second is now part of "usable", for every case. Only Sikkim changed: near station now 21.UT56 (254 km), so it leaves the group within 150 km (7 of 33 caught before, 7 of 32 after).

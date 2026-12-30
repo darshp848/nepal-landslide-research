@@ -1,0 +1,10 @@
+result,sets,cases_with_history,cases,like_with_history,like,share_cases,share_like,odds_ratio,low95,high95,informative_sets
+MAIN: within 2 km,33,2,33,4,96,0.061,0.042,1.22,0.16,6.48,6
+within 500 m,33,1,33,0,96,0.03,0.0,inf,0.17,inf,1
+"largest cases only, 2 km",13,0,13,0,38,0.0,0.0,,,,0
+"without debris-covered ice, 2 km",30,2,30,4,87,0.067,0.046,1.22,0.16,6.48,6
+"Nepal only, 2 km",5,0,5,0,15,0.0,0.0,,,,0
+"reader 1 alone, 2 km",33,2,33,5,96,0.061,0.052,1.0,0.13,5.4,6
+"reader 2 alone, 2 km",33,4,33,4,96,0.121,0.042,2.64,0.61,11.33,8
+"cannot counted as history, 2 km",33,2,33,7,99,0.061,0.071,0.82,0.1,4.23,7
+"cannot counted as none, 2 km",33,2,33,4,99,0.061,0.04,1.51,0.21,7.68,6

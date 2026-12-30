@@ -1,0 +1,26 @@
+PROTOCOL, track notquake. Written before any record of a new collapse was fetched.
+
+RULES (rules_frozen.json, t1_detector.py unchanged from track frontier, nq_features.py)
+ Second rule, exactly as it stood: slow >= 10 x noise at two stations, fast >= 10 x noise at the near one, ratio >= 0.025.
+ Low-limit variant: the same with ratio >= -0.2. No other change (the 90 s wait tried in T1c is NOT included).
+ Rival: slow >= 10 x noise at the two stations, nothing else, and no listed earthquake.
+ In Nepal the near station was Kakani (59 km) and the second Everest (131 km). Elsewhere: near = nearest usable station; second = next nearest at least 10 km from it, within 300 km.
+ If no second station is usable, the near station works alone, as the "Kakani alone" mode did. This is the "as live" mode and the one the marks apply to. Near-alone is also reported for all.
+ Usable station: open vertical broadband channel (BH or HH), 20 samples/s or more, response at 0.02 Hz at least 0.7 of that at 1 Hz by its metadata, gaps allowed exactly as in the
+ detector (none in the past 5 min, half of the past 65 min good) at the origin second, and no gap up to 180 s after it. Choice depends on distance and gaps only, never on amplitude.
+ List check, unchanged: strike out an alarm from 90 s before to 60 min after the P arrival of any quake of M >= 5.5. Also reported, not used for marks: the same with M >= 4.5.
+
+CASES
+ Slope collapses of rock, ice or soil since 2000-01-01, volume about 5 million m3 or more (best published value; mass / 2.6 t per m3 if only a mass is published, marked), anywhere,
+ with a published time good to 5 min or better, and at least one usable station within 300 km. Glacier detachments, volcano flanks and open-pit slopes count. Not counted: lava-dome collapses in
+ eruptions, slides that fell during the shaking of a large quake (no time of their own), submarine slides. Separate failures of one place count separately if they are listed with separate times;
+ a count with one case per place is also given. Left out as training cases: 26 Aug 2026 (both) and 10 Oct 2026, Nepal.
+ Sources: ESEC and the published landslide lists, USGS catalogue events typed landslide, papers. A listed landslide without a published volume is listed as "volume unknown" and not counted.
+
+CAUGHT: first alarm between 60 s before (or the published time error, if larger) and 180 s after the catalogue time. Later alarms up to 10 min are "late", not caught.
+MARKS (from TASK.md, unchanged): cases >= 10 million m3 with near station within 150 km: pass at >= 50 % caught, drop below 30 %, between: undecided. Applied to the second rule; the variant is
+ reported beside it. False alarms: at most 5 a year per station after the list check, on >= 200 random station-days; plus >= 300 quakes M4.5-7 at all distances.
+ Exact (Clopper-Pearson) 95 % intervals; exact Poisson intervals for rates.
+MISSES get one main cause each, by fixed tests on the features, in this order: earthquake at the same time (listed M>=5.5 within the check window, or M>=4.5 within 1000 km and 10 min);
+ clipped (raw counts flat at the top: >= 1 s within 2 % of a maximum above 1.5 million counts for 24-bit); too weak in slow waves at the near station; too weak only at the second station;
+ fast shaking too weak; ratio too low (quake-like: quick start or too close); in time but late (>180 s).

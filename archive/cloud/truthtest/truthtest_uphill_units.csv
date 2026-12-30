@@ -1,0 +1,21 @@
+unit_id,lon,lat,frame,uphill_pixels,uphill_speed_pairs_to_24d,uphill_speed_pairs_36_60d,uphill_speed_pairs_72_96d,low,high,basis,pairtest,every_bound_above_0_leaving_out_any_year,lowest_bound_leave_one_year_out,ice_free,ground,old_was_unsearched,block_trustworthy,also_flagged_downhill,counted_like_the_811
+SU-45RTM55285133,84.501,28.466,019D_06217_131313,9,5.951,4.889,2.125,0.425,4.463,72-96 days,passes,False,0.0,True,cannot tell,False,True,True,False
+SU-45RTM68997983,84.635,28.725,085A_06053_131313,9,14.137,3.713,-4.427,-7.854,-0.571,,cannot tell,False,-8.568,False,cannot tell,True,True,True,True
+SU-45RTM75445748,84.705,28.525,019D_06217_131313,21,5.492,3.486,4.225,-3.119,6.337,36-60 days,passes,False,-5.548,True,,True,True,False,True
+SU-45RTM75715817,84.708,28.531,019D_06217_131313,15,6.845,6.318,4.212,-6.318,5.952,36-60 days,cannot tell,False,-6.318,True,,False,True,False,False
+SU-45RUM09767029,85.054,28.646,085A_06053_131313,16,2.276,1.849,-0.427,-1.28,0.996,72-96 days,fails,False,-1.497,True,,True,True,False,True
+SU-45RUM09944605,85.06,28.427,085A_06053_131313,4,6.599,3.242,-4.631,-6.946,6.946,36-60 days,cannot tell,False,-6.946,True,,True,True,False,True
+SU-45RUM25095277,85.213,28.49,085A_06053_131313,14,7.505,2.895,2.68,-6.433,6.433,,cannot tell,False,-6.433,True,,True,True,False,True
+SU-45RUM32204944,85.286,28.461,085A_06053_131313,16,2.506,0.763,-1.199,-3.383,5.138,72-96 days,cannot tell,False,-3.659,True,cannot tell,True,True,True,True
+SU-45RUM32923750,85.295,28.353,019D_06217_131313,16,7.29,9.209,9.017,3.645,11.511,72-96 days,passes,False,-11.42,False,,True,True,False,True
+SU-45RUM75972787,85.735,28.271,121D_06267_131313,7,27.309,9.224,0.0,-3.162,7.282,,cannot tell,False,-4.925,False,,False,True,False,False
+SU-45RUM84850573,85.828,28.072,019D_06217_131313,13,2.257,3.327,5.703,-7.128,6.834,72-96 days,cannot tell,False,-7.128,True,,True,True,False,True
+SU-45RUM84850606,85.828,28.075,019D_06217_131313,8,2.806,4.209,6.504,-7.652,7.652,72-96 days,cannot tell,False,-7.652,True,,True,True,False,True
+SU-45RUM99222253,85.973,28.225,121D_06267_131313,4,24.501,-0.97,-2.911,-9.831,14.555,,cannot tell,False,-10.916,True,rock or soil slope,True,True,True,True
+SU-45RVL15339943,86.139,28.017,085A_06253_131313,4,6.25,8.392,8.928,-10.713,10.713,72-96 days,cannot tell,False,-10.713,False,,True,True,False,True
+SU-45RVL25538701,86.243,27.906,012A_06241_131313,4,4.183,-9.175,8.095,-8.095,8.095,72-96 days,cannot tell,False,-8.095,True,,True,True,False,True
+SU-45RVL49178515,86.484,27.89,121D_06267_131313,5,22.749,-3.665,2.022,-7.583,7.336,,cannot tell,False,-7.583,False,cannot tell,True,True,True,True
+SU-45RVM02850138,86.012,28.034,085A_06253_131313,10,6.515,5.012,5.262,3.257,6.647,72-96 days,passes,True,2.756,True,,True,True,False,True
+SU-45RVM24781416,86.234,28.151,085A_06253_131313,5,11.92,7.585,2.167,0.181,4.068,36-60 days,passes,False,-0.817,True,,True,True,False,True
+SU-45RVM42841812,86.418,28.188,121D_06267_131313,6,8.258,1.619,1.457,0.971,2.105,36-60 days,fails,True,0.648,True,rock or soil slope,True,True,True,True
+SU-45RVM48180723,86.473,28.09,012A_06241_131313,7,6.293,5.821,5.507,4.877,6.136,72-96 days,passes,True,4.72,True,rock or soil slope,True,True,True,True

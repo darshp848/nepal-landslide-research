@@ -1,0 +1,15 @@
+part,channel,station,km_to_channel,measured_days,wet_days,not_measurable_days,missing_days,false_per_year_wet_rule_a,false_per_year_wet_rule_b,false_per_year_all_rule_a,false_per_year_all_rule_b,silences_5min_per_year,rule_a_wet: near earthquake,rule_a_wet: distant earthquake,rule_a_wet: rain and high water,rule_a_wet: wind,rule_a_wet: people and machines,rule_a_wet: unknown,rule_b_wet: near earthquake,rule_b_wet: distant earthquake,rule_b_wet: rain and high water,rule_b_wet: wind,rule_b_wet: people and machines,rule_b_wet: unknown
+sealed,Drift River,DFR,1.6,68,35,3,4,127.0,0.0,70.5,0.0,97.7,0,0,7,0,0,5,0,0,0,0,0,0
+sealed,Casamicciola (Ischia),IOCA,0.3,33,18,0,0,0.0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0
+sealed,South Coldwater Creek,JRO,1.47,63,33,0,0,0.0,55.3,0.0,40.6,0.0,0,0,0,0,0,0,0,0,0,0,0,5
+sealed,Kennicott River,MCAR,0.42,60,36,0,6,0.0,20.3,12.2,42.6,6.1,0,0,0,0,0,0,0,0,1,0,0,1
+sealed,Bhotekoshi River,NEP07,0.1,60,33,0,3,0.0,0.0,0.0,0.0,18.3,0,0,0,0,0,0,0,0,0,0,0,0
+sealed,Montecito creeks,QAD,0.24,63,21,3,54,0.0,0.0,0.0,17.4,22.1,0,0,0,0,0,0,0,0,0,0,0,0
+sealed,South Fork Toutle River,SEP,1.8,60,41,3,30,44.7,53.7,30.6,42.8,98.6,0,0,5,0,0,0,0,0,6,0,0,0
+sealed,White River (Mount Hood),TIMB,1.13,62,35,3,13,0.0,159.0,0.0,89.3,118.0,0,0,0,0,0,0,0,1,0,0,0,14
+tuning,Kidazgeni Creek (Mount Spurr),CKN,1.3,69,33,0,12,11.1,11.1,10.6,5.3,0.0,0,1,0,0,0,0,0,0,0,0,0,1
+tuning,Whangaehu River,DRZ,1.0,62,32,1,0,0.0,11.4,11.8,88.4,5.8,0,0,0,0,0,0,0,0,0,0,0,1
+tuning,Illgraben,IGB02,0.05,36,24,1,26,45.7,45.7,30.4,30.4,9.9,0,0,2,0,0,1,0,0,1,0,0,2
+tuning,Kautz Creek,MILD,0.37,59,33,1,3,0.0,0.0,0.0,0.0,54.8,0,0,0,0,0,0,0,0,0,0,0,0
+tuning,Tahoma Creek,RER,1.23,61,33,5,3,22.3,11.1,12.1,6.0,166.0,0,0,0,0,0,2,0,0,0,0,0,1
+tuning,Tahoma Creek,TABR,0.05,60,29,6,0,0.0,0.0,0.0,0.0,27.7,0,0,0,0,0,0,0,0,0,0,0,0

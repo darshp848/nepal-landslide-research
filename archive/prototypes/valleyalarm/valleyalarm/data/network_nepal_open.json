@@ -1,0 +1,39 @@
+{
+ "name": "nepal_open",
+ "real": true,
+ "centre": [
+  28.2,
+  85.6
+ ],
+ "region_km": 200,
+ "stations": [
+  {
+   "code": "NK.KKN..BHZ",
+   "lat": 27.8,
+   "lon": 85.279,
+   "scale": 636672000.0
+  },
+  {
+   "code": "IO.EVN..BHZ",
+   "lat": 27.958651,
+   "lon": 86.811653,
+   "scale": 1812220000.0
+  }
+ ],
+ "zones": [
+  {
+   "code": "TRISHULI",
+   "name": "Lende - Bhote Koshi - Trishuli valley",
+   "lat": 28.29,
+   "lon": 85.53
+  },
+  {
+   "code": "BUDHI",
+   "name": "Syar - Budhi Gandaki valley",
+   "lat": 28.53,
+   "lon": 84.94
+  }
+ ],
+ "min_stations": 2,
+ "note": "The two broadband stations near the event whose data are openly archived. Whether they stream openly in real time was not checked."
+}

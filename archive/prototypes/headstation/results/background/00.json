@@ -1,0 +1,71 @@
+{
+ "station": "21.UT60",
+ "channel": "HHZ",
+ "start": "2023-07-02",
+ "days": 30,
+ "coverage": 1.0,
+ "exit_code": 0,
+ "safe": false,
+ "python_alarms": [
+  {
+   "t": 1711738,
+   "onset": 1711652,
+   "peak_um_s": 1.75905092780464,
+   "background_um_s": 0.027306185676265998,
+   "top_s": 30,
+   "by_override": true
+  },
+  {
+   "t": 1787124,
+   "onset": 1787111,
+   "peak_um_s": 1.4558072916860876,
+   "background_um_s": 0.027306185676265998,
+   "top_s": 14,
+   "by_override": false
+  },
+  {
+   "t": 2363820,
+   "onset": 2363791,
+   "peak_um_s": 1.0852449178967378,
+   "background_um_s": 0.027306185676265998,
+   "top_s": 30,
+   "by_override": true
+  }
+ ],
+ "c_alarms": [
+  1711738,
+  1787124,
+  2363820
+ ],
+ "node_alarms": [
+  1711738.994,
+  1787124.994,
+  2363820.994
+ ],
+ "shifted_alarms": [
+  [
+   1711742,
+   1787124,
+   2363820
+  ],
+  [
+   1711741,
+   1787138,
+   2363819
+  ],
+  [
+   1711738,
+   1787137,
+   2363819
+  ]
+ ],
+ "sent_ms": [
+  1461,
+  1592,
+  1603
+ ],
+ "end": "END seconds 2592000 alarms 3 health 4335 max_health_gap_ms 603051 max_silence_ms 1994 max_episode_s 819 worst_send_ms 1603 votes 414 airtime_ms 5769524 dropped 0 faults 0 pages 13917 history_min 43199 bg_um_s 0.0270 waiting 0",
+ "episodes": 182,
+ "background_um_s": 0.027306185676265998,
+ "skipped_for_gaps": []
+}

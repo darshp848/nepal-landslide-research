@@ -1,0 +1,45 @@
+round,checked_utc,net,sta,dist_km,channel,newest_sample_age_s,how
+1,2026-12-24T03:13:24,AM,R3B1E,51.1,EHZ,1799,newest sample found; a probe at 1800 s was empty
+1,2026-12-24T03:13:24,NK,KKN,59.3,BHZ,5,measured
+1,2026-12-24T03:13:24,NQ,KTNP2,67.2,HNZ,2591401,newest sample found; a probe at 2397151 s was empty
+1,2026-12-24T03:13:24,AM,RE497,72.4,EHZ,1800,newest sample found; a probe at 1800 s was empty
+1,2026-12-24T03:13:24,NQ,KNSET,73.7,HNZ,2396551,newest sample found; a probe at 2202900 s was empty
+1,2026-12-24T03:13:28,AM,RF015,75.0,EHZ,4534947,newest sample found; a probe at 4211323 s was empty
+1,2026-12-24T03:14:31,AM,R02C2,76.6,EHZ,981522,newest sample found; a probe at 906900 s was empty
+1,2026-12-24T03:14:46,AM,R2C6D,78.3,EHZ,1797,newest sample found; a probe at 1799 s was empty
+1,2026-12-24T03:15:01,AM,RA5AB,94.4,SHZ,1795,newest sample found; a probe at 1798 s was empty
+1,2026-12-24T03:15:43,AM,S8618,112.1,EHZ,1798,newest sample found; a probe at 1799 s was empty
+1,2026-12-24T03:15:44,AM,RE2F2,129.3,EHZ,1800,newest sample found; a probe at 1800 s was empty
+1,2026-12-24T03:15:58,IO,EVN,131.4,HHZ,236551,newest sample found; a probe at 215700 s was empty
+1,2026-12-24T03:16:00,AM,R5A68,135.5,EHZ,1799,newest sample found; a probe at 1799 s was empty
+1,2026-12-24T03:16:00,AM,R0F23,145.4,EHZ,1796,newest sample found; a probe at 1799 s was empty
+1,2026-12-24T03:16:26,AM,R51F6,154.7,EHZ,431399,newest sample found; a probe at 388349 s was empty
+1,2026-12-24T03:17:14,AM,RC951,186.3,EHZ,1797,newest sample found; a probe at 1799 s was empty
+1,2026-12-24T03:17:20,AM,R023E,207.1,SHZ,1795,newest sample found; a probe at 1798 s was empty
+1,2026-12-24T03:17:59,AM,RB628,210.3,EHZ,1511099,newest sample found; a probe at 1360349 s was empty
+1,2026-12-24T03:17:59,AM,RD14A,215.2,EHZ,1795,newest sample found; a probe at 1799 s was empty
+1,2026-12-24T03:17:59,AM,R43A3,239.0,EHZ,1798,newest sample found; a probe at 1800 s was empty
+1,2026-12-24T03:18:53,AM,R038D,242.9,EHZ,,nothing in any probe back to 60 days
+1,2026-12-24T03:19:01,AM,RCCCC,262.4,EHZ,1796,newest sample found; a probe at 1799 s was empty
+1,2026-12-24T03:19:32,AM,REDBD,532.5,EHZ,1796,newest sample found; a probe at 1799 s was empty
+1,2026-12-24T03:19:48,IN,SHL,697.0,HHZ,1,measured
+1,2026-12-24T03:19:50,21,UT60,24.7,HHZ,,nothing in any probe back to 60 days
+1,2026-12-24T03:19:53,AM,R9445,29.9,EHZ,,nothing in any probe back to 60 days
+1,2026-12-24T03:20:16,K5,WANG,439.1,HHZ,,nothing in any probe back to 60 days
+1,2026-12-24T03:20:23,IC,LSA,567.8,HHZ,,nothing in any probe back to 60 days
+2,2026-12-24T03:33:06,NK,KKN,59.3,BHZ,16,measured
+2,2026-12-24T03:33:06,NQ,KTNP2,67.2,HNZ,2591400,newest sample found; a probe at 2397150 s was empty
+2,2026-12-24T03:33:06,NQ,KNSET,73.7,HNZ,2202300,newest sample found; a probe at 2008350 s was empty
+2,2026-12-24T03:33:06,IO,EVN,131.4,HHZ,236550,newest sample found; a probe at 215700 s was empty
+2,2026-12-24T03:33:06,IN,SHL,697.0,HHZ,1,measured
+2,2026-12-24T03:33:10,21,UT60,24.7,HHZ,,nothing in any probe back to 60 days
+2,2026-12-24T03:33:10,K5,WANG,439.1,HHZ,,nothing in any probe back to 60 days
+2,2026-12-24T03:33:30,IC,LSA,567.8,HHZ,,nothing in any probe back to 60 days
+3,2026-12-24T03:43:42,NK,KKN,59.3,BHZ,23,measured
+3,2026-12-24T03:43:42,NQ,KTNP2,67.2,HNZ,2591401,newest sample found; a probe at 2397151 s was empty
+3,2026-12-24T03:43:42,NQ,KNSET,73.7,HNZ,2202301,newest sample found; a probe at 2008350 s was empty
+3,2026-12-24T03:43:42,IO,EVN,131.4,HHZ,236551,newest sample found; a probe at 215700 s was empty
+3,2026-12-24T03:43:42,IN,SHL,697.0,HHZ,3,measured
+3,2026-12-24T03:43:46,21,UT60,24.7,HHZ,,nothing in any probe back to 60 days
+3,2026-12-24T03:43:47,K5,WANG,439.1,HHZ,,nothing in any probe back to 60 days
+3,2026-12-24T03:44:08,IC,LSA,567.8,HHZ,,nothing in any probe back to 60 days

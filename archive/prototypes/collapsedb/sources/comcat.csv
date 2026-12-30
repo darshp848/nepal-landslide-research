@@ -1,0 +1,67 @@
+id,time,lat,lon,mag,place,type,horizontal_error_km
+nc71158741,2008-10-08T13:55:27,37.7323333,-119.5681667,1.22,"1 km SE of Yosemite Valley, California",rockslide,0.35
+usp000gz2k,2009-07-09T11:44:18,39.12,-108.366,2.5,"1 km NW of Palisade, Colorado",Rock Slide,
+nc71591175,2011-06-24T14:14:53,41.3915,-122.1733333,,"14 km NE of Mount Shasta, California",landslide,10.28
+nc71670391,2011-10-23T09:56:51,41.376,-122.2811667,,"7 km NNE of Mount Shasta, California",landslide,2.1
+nc71716236,2012-01-11T06:50:02,41.4021667,-122.2085,-0.09,"13 km NE of Mount Shasta, California",landslide,0.7
+nc71789591,2012-05-20T03:07:27,41.28,-121.845,,"24 km E of McCloud, California",landslide,1.67
+nc71796701,2012-05-30T18:26:24,41.2195,-122.2668333,0.54,"1 km NNE of Dunsmuir, California",landslide,7.29
+nc71798001,2012-06-05T21:48:01,41.4095,-122.2196667,,"12 km ESE of Carrick, California",landslide,0.89
+nc71838340,2012-09-05T06:39:41,41.4448333,-122.195,,"14 km E of Carrick, California",landslide,1.52
+nc71878840,2012-11-07T13:18:15,41.381,-122.1991667,0.67,"12 km NE of Mount Shasta, California",landslide,4.67
+nc72029580,2013-07-17T05:04:22,41.2305,-121.9693333,,"14 km E of McCloud, California",landslide,3.64
+nc72064001,2013-09-05T06:46:21,37.6618333,-119.1278333,0.43,"13 km W of Mammoth Lakes, California",rockslide,1.47
+nc72077511,2013-09-27T01:27:26,41.3161667,-122.1196667,-0.16,"6 km NNE of McCloud, California",landslide,2.6
+nc72108101,2013-11-15T03:31:51,41.3225,-122.1105,0.93,"7 km NNE of McCloud, California",landslide,3.41
+nc72116130,2013-12-05T18:09:34,41.3051667,-122.0626667,,"8 km NE of McCloud, California",landslide,1.52
+usb000r40g,2014-05-25T23:43:45,39.165,-107.848,2.8,"12 km SE of Collbran, Colorado",landslide,
+nc72424086,2015-03-31T01:20:16,41.3356667,-122.2341667,1.75,"7 km ENE of Mount Shasta, California",landslide,0.85
+nc72468836,2015-06-16T11:46:12,41.373,-122.1673333,0.08,"13 km N of McCloud, California",landslide,1.14
+us20009nlg,2017-06-17T23:39:12,71.64,-52.344,4.2,"108 km N of Uummannaq, Greenland",landslide,6.5
+ak023brp07sr,2023-09-13T19:19:29,60.151,-139.6046,3,"67 km N of Yakutat, Alaska",Landslide,
+ak023bt2cfip,2023-09-14T02:06:49,63.1455,-151.1904,2.6,"51 km SSE of Denali National Park, Alaska",Landslide,
+us7000kx2u,2023-09-16T12:35:00,72.797,-27.115,4.3,eastern Greenland,landslide,9.7
+ak0245xotymz,2024-05-08T21:00:41,60.1717,-140.1355,2.3,"73 km NNW of Yakutat, Alaska",landslide,
+ak02493pl0ty,2024-07-16T15:41:05,60.4529,-140.2881,1.2,"105 km NNW of Yakutat, Alaska",landslide,
+ak02498o14wa,2024-07-19T15:13:42,60.5288,-140.6159,1.3,"120 km NNW of Yakutat, Alaska",landslide,
+ak024a41p7cx,2024-08-07T12:54:36,59.9038,-149.8246,1.4,"28 km SW of Lowell Point, Alaska",landslide,
+ak024asss6ov,2024-08-22T09:22:05,61.3995,-147.2947,1,"49 km SSE of Glacier View, Alaska",landslide,
+ak024bcm54l9,2024-09-03T07:39:05,63.9181,-149.9268,1.5,"41 km WSW of Ferry, Alaska",landslide,
+ak024be8jrxr,2024-09-04T05:49:17,63.2885,-150.9807,1.6,"46 km SE of Denali National Park, Alaska",landslide,
+ak024bmkg2t4,2024-09-09T09:20:40,61.1648,-147.9938,1.6,"57 km NE of Whittier, Alaska",landslide,
+ak024bpqz126,2024-09-11T01:56:44,60.7125,-144.0094,1.4,"92 km SSE of Chitina, Alaska",landslide,
+ak024c4si23u,2024-09-20T11:12:45,61.05,-148.45,1.1,"33 km NNE of Whittier, Alaska",landslide,
+ak024c4srp18,2024-09-20T11:57:35,61.1546,-148.2668,1.8,"48 km NNE of Whittier, Alaska",landslide,
+ak024c4srowg,2024-09-20T11:57:39,61.05,-148.45,1.9,"33 km NNE of Whittier, Alaska",landslide,
+ak024c4t1z72,2024-09-20T12:05:38,61.05,-148.45,0.8,"33 km NNE of Whittier, Alaska",landslide,
+ak024c4t2d0y,2024-09-20T12:07:14,61.05,-148.45,1.9,"33 km NNE of Whittier, Alaska",landslide,
+ak024c4t453w,2024-09-20T12:15:48,61.05,-148.45,1.6,"33 km NNE of Whittier, Alaska",landslide,
+ak024cerpx6x,2024-09-26T14:47:36,60.2188,-141.3369,1.3,"117 km NW of Yakutat, Alaska",landslide,
+ak024crv79rk,2024-10-04T06:37:44,63.168,-150.555,2,"71 km SE of Denali National Park, Alaska",landslide,
+ak024dd9e0q7,2024-10-17T00:00:13,63.148,-150.6767,1.5,"68 km SE of Denali National Park, Alaska",landslide,
+ak024dk9elcz,2024-10-21T23:29:13,62.9457,-150.8251,1.5,"50 km N of Petersville, Alaska",landslide,
+ak024dsf0zxk,2024-10-26T16:46:40,63.0922,-151.2861,1.3,"54 km SSE of Denali National Park, Alaska",landslide,
+ak024eafvvcg,2024-11-06T06:29:56,61.3679,-147.7127,1.4,"49 km S of Glacier View, Alaska",landslide,
+ak024eiqrnnn,2024-11-11T08:30:42,62.1779,-143.9677,1.2,"54 km WSW of Nabesna, Alaska",landslide,
+ak024gefpudw,2024-12-22T01:44:38,61.2963,-148.1319,1.8,"45 km ESE of Knik River, Alaska",landslide,
+ak0251vv37w5,2025-02-10T03:45:21,60.7912,-141.0702,1.2,"122 km SE of McCarthy, Alaska",landslide,
+nc75197146,2025-06-18T09:19:36,37.627333333333,-119.03733333333,-0.66,"5 km W of Mammoth Lakes, CA",landslide,0.45
+us6000qu4q,2025-07-21T09:53:59,23.716,121.295,4.9,"42 km SW of Hualien City, Taiwan",landslide,3.43
+ak025a7d7cil,2025-08-10T13:26:43,57.84,-133.09,5.4,"44 km NNE of Hobart Bay, Alaska",landslide,
+ak025b2lf1oq,2025-08-29T01:51:18,61.3737,-147.3268,1.4,"51 km SSE of Glacier View, Alaska",landslide,
+ak025b5whi2h,2025-08-31T01:50:08,61.4458,-147.339,1.6,"43 km SSE of Glacier View, Alaska",landslide,
+av93777348,2025-09-18T21:49:18,53.391666666667,-168.1825,0.46,"67 km NE of Nikolski, Alaska",rockslide,0.57
+ak025cd75yay,2025-09-26T19:48:33,62.7876,-151.158,1.5,"38 km NNW of Petersville, Alaska",landslide,
+ak2026clcfgj,2026-02-04T08:48:21,60.6,-140.5,2.1,"124 km NNW of Yakutat, Alaska",landslide,
+aka2026pktbyv,2026-08-05T23:09:52,60.6,-140.3,2.2,"121 km NNW of Yakutat, Alaska",landslide,
+aka2026ppssfl,2026-08-08T15:56:57,60.114,-152.891,1.9,"67 km WNW of Happy Valley, Alaska",landslide,6
+aka2026qtfwub,2026-08-24T15:21:42,61.438,-147.212,1.3,"47 km SSE of Glacier View, Alaska",landslide,
+us7000tbwb,2026-08-26T02:52:10,28.271,85.515,5.2,"55 km NW of Kodāri̇̄, Nepal",landslide,13.39
+us7000tc90,2026-08-26T06:00:35,28.3281,85.4798,4.2,"62 km NW of Kodāri̇̄, Nepal",landslide,20
+aka2026rfsxme,2026-08-31T09:48:31,63.486,-146.416,1.8,"59 km NW of Paxson, Alaska",landslide,3.9
+aka2026stplyl,2026-09-21T23:50:41,64.785,-149.145,2.2,"20 km N of Four Mile Road, Alaska",landslide,5.2
+us6000u1j7,2026-10-10T22:38:58,28.532,84.942,3.8,"64 km ENE of Besisahar, Nepal",landslide,25.3
+us6000u1j8,2026-10-11T08:00:12,60.6,-140.3,3.2,"121 km NNW of Yakutat, Alaska",landslide,3.2
+aka2026vlfnsg,2026-10-29T16:27:58,60.228,-141.282,1.4,"115 km NW of Yakutat, Alaska",landslide,8.7
+aka2026wmsecv,2026-11-13T13:37:09,60.05,-152.8,1.3,"60 km W of Happy Valley, Alaska",landslide,
+aka2026xupvun,2026-12-01T22:15:30,61.595,-142.472,2,"29 km NE of McCarthy, Alaska",landslide,6.1

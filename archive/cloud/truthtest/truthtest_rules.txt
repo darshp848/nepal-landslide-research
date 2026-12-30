@@ -1,0 +1,28 @@
+truthtest: rules fixed before anything was computed
+==================================================
+Question: how good is the long-pair test (pairtest) itself?
+Known before writing: fillcat, pairtest, airtest. Known about uphill units: only that the thresholds let 0 to 0.8 uphill clusters per 100 km2 through. No long-pair speed of an uphill unit had been computed, no radar pair of any slope of part B had been opened.
+
+PART A - uphill finds
+- In: every unit flagged uphill by the all-years search: same maps, thresholds, minimum of 4 pixels in one look and cluster rule as downhill (column reversed_all).
+- Counted like the 811: not searched before, block trustworthy. The same count is given for ice-free units only, and for all blocks and all units.
+- Same pairtest, unchanged code (speed, wrap limit, 300 date draws, 30 pairs, control table of plants, verdict), on the uphill pixels of S1 or S2 in the look with most uphill pixels x view, with the sign of every phase turned round, so that + is uphill. Then leave-one-year-out as in airtest.
+- The control table is the one already used downhill (plants in reversed data). With the random-sign table as a check.
+- Steps: flagged; measured on 72-96 day pairs; pass on them; also survive any year left out. Downhill: 811, 415, 233, 195.
+- Implied false share = uphill passing / downhill passing at the same step. 95 % range from 2,000 draws of 0.1 degree cells (uphill and downhill drawn together). If no uphill unit passes, the upper limit is the exact 95 % Poisson limit (3.7 cells or units) over the downhill count.
+- Stated in advance: (i) errors that always point downhill (phase bias, seasonal effects) are NOT caught, so the share is a lower limit; (ii) the thresholds were set on these same uphill finds, which also makes the share look small.
+
+PART B - slopes measured without short radar pairs
+- Independent group: slopes, landslides or rock glaciers with a published speed from GNSS, levelling, inclinometer, total station, optical tracking or similar. Written down with source, place, size, speed, direction and dates, and the list hashed, BEFORE any radar pair of them is opened. The archive's lists of pairs and frame outlines may be read before.
+- Speed wanted: about 1-8 cm/yr along the line of sight range the test can handle; slope at least about 0.04 km2 (4 cells of 100 m). Frame with at least 30 archive pairs of 72-96 days.
+- Weaker group: ready inventories, mostly made with radar; reported apart, never in the marks.
+- Look: for each slope the frame with the largest |view of downslope motion|, no layover or shadow, chosen from geometry alone.
+- Pixels: those inside the written outline (circle or ellipse of the published place and size) with slope >= 5 deg, |view| >= 0.3, no layover or shadow, snow/ice/water <= 30 %; at least 4. No choosing by radar speed. Fewer: "cannot tell".
+- Same reference (1.5 km Gaussian, height slope per pair) in a window of about 16 km, same classes of pairs (<= 24, 36-60, 72-96 days), up to 110 short, 60 middle and all long pairs, from 2015 on, spread evenly. Same speeds, ranges, wrap limits, control table (Nepal plants) and verdict: passes, fails, cannot tell. 72-96 day pairs first, 36-60 if it would wrap, as before.
+- Two quiet patches per slope: same number of pixels, same window, 2-7 km away, closest in slope, height, facing and coherence, outside every slope of the list.
+- Published speeds are turned to along-slope where the paper gives horizontal or line of sight speed, if the direction is known; else used as given and marked.
+- Measurable independent slopes = verdict passes or fails, plus those with enough pairs and pixels whose range is too wide. "Measurable" for the marks: enough pixels and pairs and no wrap; a slope whose range is too wide counts as measurable and as neither pass nor fail.
+- GOOD: >= 70 % pass and <= 10 % fail. WEAK: < 50 % pass or > 25 % fail. Otherwise MIXED. Fewer than 8 measurable independent slopes: "too few", no percentage and no mark.
+- Median of long-pair speed / measured speed over the same slopes, with range by drawing slopes.
+- At most 3 readers, small windows; 403 or 429 stops all downloads. If part B is not ready in time, part A goes alone.
+No limit is changed after the first number. Additions are called "added later".

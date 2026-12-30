@@ -1,0 +1,4 @@
+# Suldenferner, 1 to 13 September 2015: hourly pictures judged by eye on small copies as clearly more than half hidden.
+# Written before the program's answers were read. "unsure" = could be either; not counted.
+hidden: 02T08 02T10 02T17 03T11 03T15 03T16 03T17 05T06 05T07 05T08 05T09 05T13 05T14 05T15 05T16 10T14 10T15 11T07 13T07 13T08 13T09 13T15
+unsure: 02T07 02T09 02T11 03T09 03T10 03T14 05T10 05T11 05T12 05T17 10T13 10T16 13T06 13T10 13T11 13T14 13T16 13T17

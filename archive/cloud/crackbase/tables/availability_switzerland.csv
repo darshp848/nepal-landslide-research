@@ -1,0 +1,29 @@
+id,name,date,vol,photo_year,photo_cm,served,scar_check
+nesthorn_2025,Kleines Nesthorn,2025-05-19,6000000.0,2023,25,True,no later photo
+dentdepro_2024,Dent de Pro,2024-11-02,130000.0,2023,25,True,no later photo
+tschingelhorn_2024,Grosses Tschingelhorn,2024-10-03,100000.0,2022,25,True,clear
+portalet_2024,Portalet / Ravines Rousses,2024-06-21,100000.0,2023,25,True,no later photo
+scerscen_2024,Piz Scerscen,2024-04-14,5500000.0,2022,25,True,clear
+fluchthorn_2023,Fluchthorn,2023-06-11,1000000.0,2022,25,True,clear
+brienz_2023,Brienz/Brinzauls (Insel),2023-06-15,1200000.0,2022,25,True,clear
+umur_2023,Piz Umur,2023-02-10,520000.0,2022,25,True,clear
+ritzlihorn_2020,Ritzlihorn/Mattenlimmi,2020-09-30,150000.0,2018,25,True,unclear
+grosserGraben_2020,Grosser Graben St. Niklaus,2020-06-29,200000.0,2017,25,True,clear
+steingletscher_2019,Steingletscher,2019-11-17,190000.0,2018,25,True,clear
+flueelawisshorn_2019,Flueela Wisshorn,2019-03-19,250000.0,2014,25,True,clear
+cengalo_2017,Pizzo Cengalo V,2017-08-23,3000000.0,2015,50,True,clear
+muletslia_2014,Mulets de la Lia,2014-12-09,300000.0,2013,50,True,clear
+kesch_2014,Piz Kesch,2014-02-10,150000.0,2012,50,True,clear
+crastaguzza_2013,Crast'Agueezza,2013-02-28,110000.0,2012,50,True,unclear
+wasenhorn_2012,Wasenhorn,2012-08-11,220000.0,2010,50,True,unclear
+preonzo_2012,Preonzo,2012-05-15,210000.0,2009,50,True,not in tile
+cengalo_2011,Pizzo Cengalo I,2011-12-27,1500000.0,2009,50,True,clear
+birghorn_2011,Birghorn,2011-11-18,500000.0,2008,50,True,clear
+valcanaria_2009,Val Canaria,2009-10-27,360000.0,2006,50,True,clear
+dentsblanches_2006,Dents Blanches,2006-11-08,1000000.0,2005,50,True,clear
+dentdumidi_2006,Dent du Midi,2006-10-29,1000000.0,2004,50,True,unclear
+eiger_2006,Eiger (east flank),2006-07-13,460000.0,2005,50,True,unclear
+gruben_2002,Gruben,2002-07-01,100000.0,1999,50,True,unclear
+maettenberg_2000,Maettenberg/Ankenbaelli,2000-09-08,100000.0,1999,50,False,not scored
+zuetribistock_1996,Zuetribistock II,1996-03-03,1800000.0,1990,50,False,not scored
+randa_1991,Randa,1991-04-18,30000000.0,1988,50,False,not scored

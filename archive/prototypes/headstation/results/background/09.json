@@ -1,0 +1,39 @@
+{
+ "station": "CH.LAUCH",
+ "channel": "BHZ",
+ "start": "2023-02-10",
+ "days": 30,
+ "coverage": 0.9935524691358024,
+ "exit_code": 0,
+ "safe": false,
+ "python_alarms": [
+  {
+   "t": 553819,
+   "onset": 553800,
+   "peak_um_s": 1.6250175774675084,
+   "background_um_s": 0.03861677812005332,
+   "top_s": 12,
+   "by_override": false
+  }
+ ],
+ "c_alarms": [
+  553819
+ ],
+ "node_alarms": [
+  553819.994
+ ],
+ "shifted_alarms": [
+  [],
+  [
+   553819
+  ],
+  []
+ ],
+ "sent_ms": [
+  2478
+ ],
+ "end": "END seconds 2592000 alarms 1 health 4335 max_health_gap_ms 603051 max_silence_ms 1994 max_episode_s 58 worst_send_ms 2478 votes 124 airtime_ms 5659649 dropped 0 faults 0 pages 1071 history_min 43199 bg_um_s 0.0350 waiting 0",
+ "episodes": 12,
+ "background_um_s": 0.03541174167162657,
+ "skipped_for_gaps": []
+}

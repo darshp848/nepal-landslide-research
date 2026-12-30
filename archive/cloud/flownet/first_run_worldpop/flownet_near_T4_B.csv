@@ -1,0 +1,7 @@
+valley,case,sensors,greedy,best_rule,best_rule_value,gain_pct,gain_low,gain_high,greedy_pct_of_perfect
+B,near people: stream posts,5,962.9724,R2 evenly spaced,246.77412,290.2242,110.53778,884.22754,65.20715
+B,near people: stream posts,10,1205.6733,R2 evenly spaced,454.25882,165.4155,58.208965,478.43994,81.64152
+B,near people: stream posts,20,1313.9818,R2 evenly spaced,516.1365,154.5803,66.54724,376.19107,88.97557
+B,near people: posts added to distant seismic,5,1266.995,R2 evenly spaced,951.9007,33.101593,19.16601,56.75975,85.79388
+B,near people: posts added to distant seismic,10,1324.1897,R2 evenly spaced,1007.5477,31.42699,16.650402,59.79082,89.66679
+B,near people: posts added to distant seismic,20,1364.7688,R1 largest towns,1015.8442,34.348236,23.864311,52.66859,92.41457
