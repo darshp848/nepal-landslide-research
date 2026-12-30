@@ -1,0 +1,26 @@
+# Only reviewed source, documents and named summary tables are published.
+*
+!*/
+!/.gitignore
+!/LICENSE
+!/README.md
+!/report.html
+!/requirements.txt
+!/smoke_test.py
+!/verify.py
+!/optical/*.py
+!/research/**/*.py
+!/results/protocol.json
+!/results/common_windows.csv
+!/results/initial_sensitivity.csv
+!/results/initial_site_checks.csv
+!/results/initial_terrain_models.csv
+!/results/langtang_offsets.csv
+!/results/langtang_terrain.csv
+!/results/leave_block.csv
+!/results/new_sensitivity.csv
+!/results/new_site_checks.csv
+!/results/new_terrain_models.csv
+!/results/population.csv
+!/results/radar_context.csv
+!/results/two_rounds.csv

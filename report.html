@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Can optical imagery resolve slow movement? | Nepal landslide research</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;padding:4vw 5vw 6vw;max-width:940px;color:#193648;background:#f9faf7;font:17px/1.55 system-ui,sans-serif}
+header{border-top:6px solid #00695e;padding-top:1.4em}small{font:bold .76em system-ui;letter-spacing:.15em;color:#00695e}
+h1,h2{font:600 clamp(32px,5vw,49px)/1.1 Georgia,serif;letter-spacing:-.02em;margin:.45em 0}
+h2{font-size:28px;margin-top:1.3em}header p{font-size:1.17em}figure{margin:1em 0;padding:1em 1.2em;background:#e8f1ee;break-inside:avoid}
+b{color:#00695e}.row{display:grid;grid-template-columns:6em 1fr 6em;align-items:center;gap:8px;font-variant-numeric:tabular-nums;font-size:.9em}
+i{height:12px;background:#007667}i.ref{background:#405b78}figcaption,footer,.note{font-size:.86em;color:#46606d}
+figcaption{margin-top:1em}.scroll{overflow:auto}table{border-collapse:collapse;font: .9em/1.3 system-ui;font-variant-numeric:tabular-nums;width:100%}
+th,td{padding:.55em;border-bottom:1px solid #c8d7da;text-align:right;white-space:nowrap}th:first-child{text-align:left}thead{background:#193648;color:white}
+span{color:#73838b}footer{margin-top:2em;border-top:1px solid #a7bdbc;padding-top:1em}a{color:#00695e}h2{break-after:avoid}
+@media print{body{padding:0;font-size:11pt}table,figure{break-inside:avoid}*{print-color-adjust:exact}}
+</style>
+<header><small>NEPAL HIMALAYA &nbsp; / &nbsp; RESEARCH NOTE</small>
+<h1>Can optical imagery resolve slow slope movement?</h1>
+<p>At seven sites flagged by Sentinel-1 radar, shifts measured in nearby reference areas exceeded the movement we expected to see. The PlanetScope measurements leave all seven sites unresolved.</p></header>
+<h2>How small was the expected signal?</h2>
+<p>We projected each radar rate into the horizontal plane by multiplying the rate by elapsed years and the cosine of the local slope angle. This assumes steady movement along the slope. We compared that projection with apparent shifts among nearby groups of reference windows.</p>
+<figure><strong>Initial dates · 6 usable pairs out of 14</strong>
+<div class="row">Projected<i style="width:6.70625%"></i>10.73 cm</div>
+<div class="row">Reference<i class="ref" style="width:50.15625%"></i>80.25 cm</div>
+<br><strong>New dates · 4 usable pairs out of 14</strong>
+<div class="row">Projected<i style="width:3.575%"></i>5.72 cm</div>
+<div class="row">Reference<i class="ref" style="width:97.5%"></i>156.00 cm</div>
+<figcaption>Bar lengths share a 0–160 cm scale. Values are medians over usable pairs. For each pair, the reference value is the 90th percentile of residual distances for nearby groups the size of the target sample. Overlapping groups limit statistical interpretation.</figcaption></figure>
+<h2>What happened on new dates?</h2>
+<p>P397, P426 and P493 initially had two usable downhill estimates each. On four different dates per site, each retained one usable estimate and all three signs reversed. The apparent uphill shifts also fall short of establishing motion. At P388 the only positive follow-up was 6.64 cm, against a reference value of 74.1 cm.</p>
+<div class="scroll"><table><thead><tr><th>Site</th><th>Radar<br>cm/year</th><th>Initial A<br>cm</th><th>Initial B<br>cm</th><th>New A<br>cm</th><th>New B<br>cm</th></tr></thead><tbody><tr><th scope="row">P128</th><td>3.91</td><td><span>—</span></td><td><span>—</span></td><td><span>—</span></td><td><span>—</span></td></tr>
+<tr><th scope="row">P276</th><td>3.15</td><td><span>—</span></td><td><span>—</span></td><td><span>—</span></td><td><span>—</span></td></tr>
+<tr><th scope="row">P370</th><td>1.45</td><td><span>—</span></td><td><span>—</span></td><td><span>—</span></td><td><span>—</span></td></tr>
+<tr><th scope="row">P388</th><td>1.56</td><td><span>—</span></td><td><span>—</span></td><td><span>—</span></td><td>+6.64</td></tr>
+<tr><th scope="row">P397</th><td>1.78</td><td>+36.69</td><td>+6.80</td><td>-11.45</td><td><span>—</span></td></tr>
+<tr><th scope="row">P426</th><td>2.31</td><td>+80.78</td><td>+42.94</td><td><span>—</span></td><td>-106.33</td></tr>
+<tr><th scope="row">P493</th><td>2.62</td><td>+14.70</td><td>+63.83</td><td><span>—</span></td><td>-299.58</td></tr></tbody></table></div>
+<p class="note">Optical columns show signed red-band horizontal offsets along the slope direction. Positive means downhill. A dash means the pair failed a quality check. Radar rates and optical displacements have different units.</p>
+<h2>How the sites were chosen</h2>
+<p>We screened 195 radar candidates from 72–96 day interferometric pairs. Of 106 locations with usable optical previews, seven showed repeatable texture loss after within-year checks. Their median radar rate was 2.31 cm/year, compared with 2.68 cm/year for the other 99. Texture loss alone gave little reason to expect faster movement in this sample.</p>
+<p>We compared eight acquisition dates per site using 3 m PlanetScope data. Each round had two multi-year pairs and two within-year controls. We matched 96 m windows, required normalized correlation of at least 0.70, and retained pairs with at least three target and eight reference matches, 60% clear coverage and 35% usable support. We subtracted the median reference shift before projecting the horizontal offset along the slope direction.</p>
+<p>The repeatability test required two usable comparisons on new dates. No site met this condition. Snow, changes in surface appearance and registration error can all affect the measured shifts. This selected sample cannot estimate the prevalence of moving slopes in Nepal.</p>
+<h2>Separate case study · Tsangbu Ri</h2>
+<p>For the 26 August 2026 collapse in the Langtang Lirung massif, we examined optical imagery from 12 and 25 August. Four target windows and 46 controls supported the comparison. A median reference yielded 0.64 m westward, while a position-dependent reference yielded 0.35 m eastward. Adding terrain terms also changed the estimate. This sensitivity leaves the direction uncertain and prevents a reliable precursor claim.</p>
+<p><b>Research use only.</b> These checks do not establish a warning threshold or determine whether any slope is safe.</p>
+<footer><a href="https://github.com/darshp848/nepal-landslide-research">Code, protocol and results</a> · Run <code>python verify.py</code> to check the published summary tables.
+<p>PlanetScope imagery © Planet Labs PBC 2019, 2020, 2023, 2024 and 2026. Research through Planet’s Education and Research Program. LiCSAR contains modified Copernicus Sentinel data (2015–2026) analysed by the Centre for the Observation and Modelling of Earthquakes, Volcanoes and Tectonics (COMET). See <a href="https://doi.org/10.3390/rs12152430">Lazecký et al. (2020)</a>. Terrain context from Copernicus DEM.</p></footer></html>
