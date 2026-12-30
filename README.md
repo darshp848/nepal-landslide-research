@@ -1,6 +1,33 @@
-# Nepal landslide research
+# Radar and optical slope screening in the central Himalaya
 
-Can optical imagery independently detect the slow movement suggested by satellite radar in the Nepal Himalaya?
+**AI-generated research materials for reuse.** AI agents wrote the analysis code, performed the calculations and drafted the interpretations and documentation. The results have not been independently verified. This is exploratory open-source work. No peer review, validated landslide inventory or operational warning capability is claimed.
+
+The project started with the 2026 Langtang collapse in Nepal. A separate Sentinel-1 analysis spans the Nepal–China border. **Geographic correction** — of 195 candidate patch centers, 36 fall in Nepal and 159 in southern Tibet, including all seven selected for optical comparisons. The earlier description of the regional sample as entirely in Nepal was incorrect. A terrain unit can contain multiple disconnected features. The 195 are unconfirmed radar signals.
+
+## Check the radar results in one command
+
+From the repository root, use Python 3.10 or later. No account, satellite imagery or external packages are needed to check the table.
+
+```sh
+python repeatability.py
+```
+
+The [radar methods and data dictionary](radar.html) describe the [11,401-row export](results/radar_screen.csv). Download the HTML file to read it offline. The script reproduces the counts, compares screening rules and checks sensitivity to removing geographic blocks. The original [pair analysis](research/insar/pairtest/pt_analyse.py) used local radar stacks that are not included here.
+
+**Does a repeat signal establish real movement?** The two screens often disagree. Among 811 units flagged by the regional search, 500 have a recorded repeat result and a decisive pair test. The table shows how often the early flag appeared again from 2020 onward. A failure means the estimate over longer intervals fell well below the expectation from short pairs and synthetic controls. It does not establish that the slope was stationary.
+
+| Comparison | Failed pair test | Passed pair test |
+| --- | ---: | ---: |
+| Recorded repeat, both interval classes | 139/151 (92.1%) | 294/349 (84.2%) |
+| Original repeat eligibility, both classes | 111/122 (91.0%) | 218/261 (83.5%) |
+| Original eligibility, 36–60 days | 27/28 (96.4%) | 100/106 (94.3%) |
+| Original eligibility, 72–96 days | 84/94 (89.4%) | 118/155 (76.1%) |
+
+For the 72–96 day subset, the gap was 13.2 percentage points using unrounded rates. It ranged from 11.3 to 15.1 points when dropping each geographic block in turn. **Selection matters.** Among all 557 eligible early flags, 426 of 506 retained by the all-years screen repeated, versus 5 of 51 outside that screen. The all-years selection uses later observations. These retrospective comparisons cannot estimate an independent false-positive rate.
+
+The **195** come from a different selection. Of 811 flags, 233 passed on 72–96 day pairs. Of these, 195 survived the archived leave-one-year-out and elevation-related sensitivity checks. This table exposes their stored membership, without recomputing raw phase measurements. Researchers can use the code to design tests with non-overlapping dates, geographic holdouts and independent ground measurements. Methods context includes [Zheng et al. on phase closure](https://doi.org/10.1109/TGRS.2022.3167648) and [Bekaert et al. on landslide detection in Nepal](https://doi.org/10.1016/j.rse.2020.111983).
+
+## Can optical imagery resolve the projected displacement?
 
 **The seven-site comparison was inconclusive.** At three sites both initial optical estimates pointed downhill. Each of those sites had only one usable measurement on the new dates, and each pointed uphill. Nearby reference areas showed apparent shifts larger than the expected displacement in every usable comparison. These measurements cannot establish the direction of movement or rule out creep.
 
@@ -17,9 +44,9 @@ A separate retrospective analysis of the **26 August 2026 Tsangbu Ri collapse** 
 
 [Read the illustrated HTML report offline](report.html) by downloading the file and opening it in a browser. See the [seven-site table](results/two_rounds.csv), [comparison protocol](results/protocol.json) and [Langtang reference sensitivity](results/langtang_terrain.csv).
 
-## Reproduce the summary
+## Check the optical summary
 
-Run from the repository root with Python 3.10 or later. The first check uses only the standard library and the published tables.
+Run from the repository root with Python 3.10 or later. The optical check uses only the standard library and the published tables.
 
 ```sh
 python verify.py
@@ -53,7 +80,7 @@ See [input preparation](research/planet/seven_pack.py) for the exact mask logic.
 * [optical](optical/) contains the matcher, injection test, reference controls, common-window analysis and terrain checks.
 * [results](results/) contains derived statistics. The two site-check CSVs distinguish multi-year comparisons (`first`, `repeat`) from within-year controls (`base`, `later`). Blank measurements are unavailable. Positive along-slope shifts point downhill. Columns with `_cm` use centimetres. Langtang east and north offsets use metres.
 * [research/insar](research/insar/) contains the regional radar screen, temporal baseline comparisons and sensitivity checks. [research/planet](research/planet/) contains site selection, data preparation and optical–radar comparison code.
-* [research](research/) also preserves exploratory Sentinel-1, NISAR, optical, seismic, runout and forecasting studies. These are historical research scripts. Some execute on import, read trusted local pickles or write outputs in place. Inspect them in an isolated workspace before use. They depend on study-specific inputs, helpers, paths and additional libraries outside the small matcher environment. Only the summary check and synthetic matcher test are standalone workflows.
+* [research](research/) also preserves exploratory Sentinel-1, NISAR, optical, seismic, runout and forecasting studies. These are historical research scripts. Some execute on import, read trusted local pickles or write outputs in place. Inspect them in an isolated workspace before use. They depend on study-specific inputs, helpers, paths and additional libraries outside the small matcher environment. The two table checks and synthetic matcher test are standalone workflows.
 
 ## Data and attribution
 
@@ -62,5 +89,7 @@ This release omits imagery, image chips, masks, scene orders, account files and 
 PlanetScope imagery © Planet Labs PBC 2019, 2020, 2023, 2024 and 2026. Research supported by [Planet’s Education and Research Program](https://www.planet.com/industries/education-and-research/).
 
 [LiCSAR](https://comet.nerc.ac.uk/earthquakes/COMET_EIDP.html) contains modified Copernicus Sentinel data (2015–2026) analysed by the Centre for the Observation and Modelling of Earthquakes, Volcanoes and Tectonics (COMET). See [Lazecký et al. (2020)](https://doi.org/10.3390/rs12152430). Terrain context uses the [Copernicus DEM](https://registry.opendata.aws/copernicus-dem/).
+
+Patch-center classifications were checked against [geoBoundaries, Open Data Nepal, 2019, CC BY 4.0](https://www.geoboundaries.org/api/current/gbOpen/NPL/ADM0/) and [GADM 4.1](https://gadm.org/download_country.html). The boundary files are excluded.
 
 The [MIT license](LICENSE) applies to the original software. Third-party data and imagery remain subject to their providers’ terms.

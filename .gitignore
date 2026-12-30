@@ -24,3 +24,6 @@
 !/results/population.csv
 !/results/radar_context.csv
 !/results/two_rounds.csv
+!/repeatability.py
+!/results/radar_screen.csv
+!/radar.html
